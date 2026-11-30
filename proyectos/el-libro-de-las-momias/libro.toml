@@ -1,8 +1,8 @@
 coleccion = "archivo-arcano"
 titulo = "El libro de las momias"
-subtitulo = "Relatos de momias y maldiciones del antiguo Egipto, de Poe a Lovecraft"   # propuesta de la ficha (CONSULTA)
+subtitulo = "Relatos de momias y maldiciones del antiguo Egipto, de Poe a Lovecraft"   # aprobado el 1-12-2026
 autor = "Poe, Alcott, Conan Doyle, Rider Haggard, Lovecraft y otros"
-volumen = "VI"                     # provisional (ficha del 30-11-2026): CONSULTA
+volumen = "VI"                     # aprobado por el responsable el 1-12-2026
 isbn = "En trámite"
 creditos_obra = [
   "Contenido y títulos originales:",

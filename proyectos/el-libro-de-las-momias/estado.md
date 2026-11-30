@@ -1,6 +1,6 @@
 # El libro de las momias — antología · Archivo Arcano (tapa dura), vol. VI provisional
 
-**Fase:** aprobado (30-11-2026)
+**Fase:** texto (11 de 12 traducidos; Alcott en curso) → maquetado; prólogo, volumen y subtítulo aprobados (1-12-2026). Envío: 13-19 de diciembre.
 
 ## Decisiones del responsable
 - 30-11-2026: aprueba el título (ficha `candidatos/2026-11-30_el-libro-de-las-momias.md`).
@@ -46,3 +46,9 @@
   «L. M. A.», no en *Frank Leslie's Popular Monthly* como decía la ficha. Para traducirlo: permitir `gutenberg.net.au` en la
   red de la sesión o dejar el texto en `fuente/alcott_lost-in-a-pyramid.txt`.
 - Notas de los traductores en `notas_traduccion/`. Pendiente: lectura de corrección, prólogo (borrador), apéndice, láminas, maqueta y cubierta.
+
+## Decisiones del responsable (1-12-2026)
+- **Prólogo aprobado**, **volumen VI** y **subtítulo** «Relatos de momias y maldiciones del antiguo Egipto, de Poe a Lovecraft».
+- **Láminas** también para este libro (hasta 6 imágenes generadas con OpenAI, como en *Licántropos*): búsqueda en curso.
+- Permite `gutenberg.net.au`: texto de Alcott descargado (Project Gutenberg Australia, n.º 0603041h); traducción en curso.
+- Papel **crema** (todas las colecciones). Tapa dura: medidas de la plantilla de KDP cuando se cierre el número de páginas.
