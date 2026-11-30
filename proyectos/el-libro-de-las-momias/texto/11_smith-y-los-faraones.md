@@ -38,7 +38,7 @@ El funcionario, que era en realidad un personaje muy importante en el Museo, mir
 
 —Entonces ¿no puede decirme nada de ella? —dijo Smith.
 
-—Bueno, solo un poco. Para empezar, eso es un vaciado. El original está en el Museo de El Cairo. Lo encontró Mariette, creo que en Karnak, y le puso un nombre a su manera. Probablemente fuera una reina, de la XVIII dinastía, a juzgar por la factura. Pero su rango puede verlo usted mismo por el *uraeus* roto. —(Smith no lo interrumpió para explicarle que no tenía la menor idea de lo que pudiera ser un *uraeus*, pues desconocía por completo la cresta en forma de cabeza de serpiente de la realeza egipcia)—. Debería ir a Egipto y estudiar la cabeza por su cuenta. Es una de las cosas más hermosas que se han encontrado jamás. Bueno, tengo que irme. Buenos días.
+—Bueno, solo un poco. Para empezar, eso es un vaciado. El original está en el Museo de El Cairo. Lo encontró Mariette, creo que en Karnak, y le puso un nombre a su manera. Probablemente fuera una reina, de la XVIII dinastía, a juzgar por la factura. Pero su rango puede verlo usted mismo por el *uraeus* roto —Smith no lo interrumpió para explicarle que no tenía la menor idea de lo que pudiera ser un *uraeus*, pues desconocía por completo la cresta en forma de cabeza de serpiente de la realeza egipcia—. Debería ir a Egipto y estudiar la cabeza por su cuenta. Es una de las cosas más hermosas que se han encontrado jamás. Bueno, tengo que irme. Buenos días.
 
 Y se alejó presuroso por la larga galería.
 
@@ -134,7 +134,7 @@ Para entonces había salido la luna y revelaba todo aquel paisaje triste y salva
 
 Su mente, o más bien su imaginación, de la que tenía de sobra, se fue por la tangente. ¡Qué escenas había presenciado aquel lugar hacía miles de años! Una vez, hacía miles de años, un cortejo había subido serpenteando por el camino, sin duda sepultado bajo la arena que él pisaba, hacia la puerta oscura de aquel sepulcro. Podía verlo avanzar entre las rocas, apareciendo y desapareciendo. Los sacerdotes, de cabeza rapada y envueltos en pieles de leopardo, o algunos de ellos de blanco inmaculado, portando los símbolos místicos de su ministerio. El trineo funerario tirado por bueyes, y sobre él la gran caja rectangular que contenía los ataúdes exterior e interior, y dentro de ellos la momia de alguna majestad difunta; según la fórmula egipcia, «el halcón que había desplegado las alas y volado al seno de Osiris», dios de la muerte. Detrás, las plañideras, que desgarraban el aire con sus lamentos. Luego, quienes portaban el ajuar y las ofrendas funerarias. Luego, los altos dignatarios del Estado y los primeros sacerdotes de Amón y de los demás dioses. Luego, las reinas hermanas, llevando de la mano a uno o dos niños asombrados. Luego, los hijos del faraón, jóvenes que portaban los emblemas de su rango.
 
-Por último, caminando solo, el propio faraón con sus vestiduras ceremoniales, su faldellín, su doble corona de lino rematada por la serpiente de oro, sus brazaletes taraceados y sus pesados pendientes tintineantes. El faraón, con la cabeza inclinada, los pies avanzando con cansancio, y en el corazón... ¿qué pensamientos? Pena, quizá, por la que se había ido. Pero tenía otras reinas, y mujeres hermosas sin cuento. Sin duda ella era dulce y bella, pero la dulzura y la belleza no le habían sido concedidas solo a ella. Además, ¿no tenía la costumbre de contrariar su voluntad y poner en duda su divinidad? No, seguramente no piensa solo en ella, en aquella para quien había preparado esta espléndida tumba con todo lo necesario para unirla a los dioses. Seguramente piensa también en sí mismo y en aquella otra tumba, al otro lado del cerro, en la que los artistas trabajan día tras día, sí, y llevan trabajando todos estos años; aquella tumba a la que, antes de mucho tiempo, también él habrá de viajar de esta misma manera para buscar su lugar más allá de las puertas de la Muerte, que posa su mano igualadora sobre el rey, la reina y el esclavo.
+Por último, caminando solo, el propio faraón con sus vestiduras ceremoniales, su faldellín, su doble corona de lino rematada por la serpiente de oro, sus brazaletes taraceados y sus pesados pendientes tintineantes. El faraón, con la cabeza inclinada, los pies avanzando con cansancio, y en el corazón… ¿qué pensamientos? Pena, quizá, por la que se había ido. Pero tenía otras reinas, y mujeres hermosas sin cuento. Sin duda ella era dulce y bella, pero la dulzura y la belleza no le habían sido concedidas solo a ella. Además, ¿no tenía la costumbre de contrariar su voluntad y poner en duda su divinidad? No, seguramente no piensa solo en ella, en aquella para quien había preparado esta espléndida tumba con todo lo necesario para unirla a los dioses. Seguramente piensa también en sí mismo y en aquella otra tumba, al otro lado del cerro, en la que los artistas trabajan día tras día, sí, y llevan trabajando todos estos años; aquella tumba a la que, antes de mucho tiempo, también él habrá de viajar de esta misma manera para buscar su lugar más allá de las puertas de la Muerte, que posa su mano igualadora sobre el rey, la reina y el esclavo.
 
 La visión se desvaneció. Había sido tan real que Smith pensó que debía de haber estado soñando. Pues bien, ahora estaba despierto y más helado que nunca. Además, los chacales se habían multiplicado. Había toda una manada, y no lejos. ¡Mira! Uno cruzó por el círculo de luz del farol, una bestia amarilla y furtiva que olfateaba los restos de la cena. O quizá lo olfateaba a él. Por otra parte, aquellos montes los frecuentaba gente de mala catadura, y él estaba solo y completamente desarmado. Quizá debiera apagar la luz que delataba su paradero. Sería lo prudente, y sin embargo en este punto rechazó la prudencia. Al fin y al cabo, la luz le hacía cierta compañía.
 
@@ -158,7 +158,7 @@ A Smith se le ocurrió al punto que la había robado de la tumba un ladrón que 
 
 La primera idea de Smith fue recuperar la otra parte. Buscó durante un buen rato, pero sin éxito. Ni entonces ni más tarde pudo encontrarse. Pensó que quizá aquella mitad inferior se había quedado en la mano del ladrón, quien, en su despecho, la había arrojado lejos, dejando la cabeza donde había caído. Smith volvió a examinar la cabeza, y con más atención. Vio entonces que, justo debajo de los pechos, había un cartucho finamente grabado.
 
-Como para entonces dominaba ya los jeroglíficos, lo leyó sin dificultad. Decía: «Ma-Mee, gran señora real. Amada de...». Aquí el cartucho estaba roto.
+Como para entonces dominaba ya los jeroglíficos, lo leyó sin dificultad. Decía: «Ma-Mee, gran señora real. Amada de…». Aquí el cartucho estaba roto.
 
 «Ma-Me, o podría ser Ma-Mi —reflexionó—. Nunca he oído hablar de una reina llamada Ma-Me, ni Ma-Mi, ni Ma-Mu. Ha de ser del todo nueva para la historia. ¿De quién sería amada? De Amón, o de Horus, o de Isis, probablemente. De algún dios, no me cabe duda; ¡o eso espero, al menos!».
 
@@ -184,7 +184,7 @@ Smith observó todo esto apresuradamente mientras balanceaba el farol de un lado
 
 Agobiado por lo enrarecido del aire, se sentó en un pequeño banco o mesa tallado en la roca, destinado evidentemente a recibir las ofrendas a la difunta. De hecho, todavía había en él los restos chamuscados de unas flores votivas. Allí, con el farol entre los pies, descansó un rato, con la mirada fija en aquellos huesos calcinados. Mira, allí estaba la mandíbula inferior, y en ella algunos dientes, pequeños, blancos, regulares y apenas gastados. Sí, había muerto joven. Luego se dispuso a marcharse, porque la decepción y la santidad del lugar lo vencían; no podía soportar más aquella noche.
 
-Salió de la sala funeraria y recorrió el corredor pintado, con el farol balanceándose y los ojos fijos en el suelo. Estaba desalentado, y las pinturas podían esperar al día siguiente. Bajó los escalones y llegó al pie de la pendiente de barro. Allí, de pronto, advirtió algo que asomaba de un poco de arena que el viento había arrastrado sobre el barro y que parecía la esquina de una caja o cesta de juncos. Apartar la arena fue fácil, y... sí, era una cesta de un pie de largo, más o menos, una de esas cestas que los antiguos egipcios usaban para guardar las figurillas funerarias llamadas *ushabtis*, u otros objetos relacionados con los muertos. Parecía que se le había caído a alguien, porque estaba volcada de lado. Smith la abrió, sin muchas esperanzas, porque sin duda nada de valor se habría abandonado de aquel modo.
+Salió de la sala funeraria y recorrió el corredor pintado, con el farol balanceándose y los ojos fijos en el suelo. Estaba desalentado, y las pinturas podían esperar al día siguiente. Bajó los escalones y llegó al pie de la pendiente de barro. Allí, de pronto, advirtió algo que asomaba de un poco de arena que el viento había arrastrado sobre el barro y que parecía la esquina de una caja o cesta de juncos. Apartar la arena fue fácil, y… sí, era una cesta de un pie de largo, más o menos, una de esas cestas que los antiguos egipcios usaban para guardar las figurillas funerarias llamadas *ushabtis*, u otros objetos relacionados con los muertos. Parecía que se le había caído a alguien, porque estaba volcada de lado. Smith la abrió, sin muchas esperanzas, porque sin duda nada de valor se habría abandonado de aquel modo.
 
 Lo primero que vieron sus ojos fue una mano momificada, arrancada por la muñeca, una pequeña mano de mujer de forma delicadísima. Estaba marchita y blanca como el papel, pero conservaba todavía los contornos; los largos dedos estaban perfectos, y las uñas almendradas se habían teñido con alheña, según la costumbre de los embalsamadores. En la mano había dos anillos de oro, y por esos anillos la habían robado. Smith la contempló durante largo rato, y el corazón se le henchía en el pecho, porque aquella era la mano de la dama real de sus sueños.
 
@@ -192,7 +192,7 @@ De hecho, hizo algo más que contemplarla: la besó, y cuando sus labios tocaron
 
 Allí encontró otros objetos toscamente envueltos en jirones de vendas de momia arrancados del cuerpo de la reina. Es innecesario describirlos, pues ¿no pueden verse en la sala del oro del Museo, con la etiqueta *Bijouterie de la Reine Ma-Me, XVIIIème Dynastie. Thèbes* (Smith's Tomb)? Cabe mencionar, no obstante, que el conjunto estaba incompleto. Por ejemplo, solo había uno de los grandes pendientes ceremoniales de oro labrados en forma de ramillete de flores de granado, y el más hermoso de los collares había sido partido en dos: faltaba la mitad.
 
-Para Smith estaba claro que solo una parte de los objetos preciosos enterrados con la momia se había puesto en aquella cesta. ¿Por qué se habían dejado donde él los encontró? Un poco de reflexión lo aclaró también. Algo había impulsado al ladrón a destruir con fuego el cuerpo profanado y su ataúd, probablemente con la esperanza de ocultar su mala obra. Luego había huido con el botín. Pero había olvidado con qué violencia pueden arder las momias y sus atavíos. O quizá fue un accidente. Debía de llevar una lámpara, ¡y si por casualidad su llama había tocado aquella yesca bituminosa...!
+Para Smith estaba claro que solo una parte de los objetos preciosos enterrados con la momia se había puesto en aquella cesta. ¿Por qué se habían dejado donde él los encontró? Un poco de reflexión lo aclaró también. Algo había impulsado al ladrón a destruir con fuego el cuerpo profanado y su ataúd, probablemente con la esperanza de ocultar su mala obra. Luego había huido con el botín. Pero había olvidado con qué violencia pueden arder las momias y sus atavíos. O quizá fue un accidente. Debía de llevar una lámpara, ¡y si por casualidad su llama había tocado aquella yesca bituminosa…!
 
 Sea como fuere, el humo alcanzó al hombre en aquel lugar estrecho cuando empezaba a trepar por la resbaladiza pendiente de arcilla. Con las prisas se le cayó la cesta y no se atrevió a volver a buscarla. Podía esperar al día siguiente, cuando el fuego se hubiera extinguido y el aire estuviera limpio. Solo que para aquel profanador de la difunta real ese día siguiente no llegó nunca, como se descubrió después.
 
@@ -220,7 +220,7 @@ Smith tenía un corazón tierno, pero, mientras reflexionaba así, notó que alg
 
 En ese momento entró apresuradamente el director, un sabio francés, despierto, vigoroso y lleno de interés.
 
-—¡Ah, mi querido señor Smith! —dijo en su excelente inglés—. Me alegro de veras de verle de vuelta, sobre todo porque tengo entendido que viene usted alborozado y cargado con sus gavillas. Me dicen que ha tenido un éxito extraordinario. ¿Cómo dice que se llama esa reina cuya tumba ha encontrado? ¿Ma-Mee? Un nombre muy poco común. ¿De dónde saca usted esa vocal de más? ¿Es por eufonía, eh? Si no supiera lo buen erudito que es usted, me sentiría tentado de creer que lo ha leído mal. Me-Mee, Ma-Mee... Sería bonito en francés, ¿no le parece? *Ma mie*: ¡amada mía! Bueno, me atrevería a decir que en su tiempo fue la *mie* de alguien. Pero cuénteme la historia.
+—¡Ah, mi querido señor Smith! —dijo en su excelente inglés—. Me alegro de veras de verle de vuelta, sobre todo porque tengo entendido que viene usted alborozado y cargado con sus gavillas. Me dicen que ha tenido un éxito extraordinario. ¿Cómo dice que se llama esa reina cuya tumba ha encontrado? ¿Ma-Mee? Un nombre muy poco común. ¿De dónde saca usted esa vocal de más? ¿Es por eufonía, eh? Si no supiera lo buen erudito que es usted, me sentiría tentado de creer que lo ha leído mal. Me-Mee, Ma-Mee… Sería bonito en francés, ¿no le parece? *Ma mie*: ¡amada mía! Bueno, me atrevería a decir que en su tiempo fue la *mie* de alguien. Pero cuénteme la historia.
 
 Smith se la contó de forma breve y clara; además, sacó sus fotografías y sus copias de las inscripciones.
 
@@ -250,11 +250,11 @@ Y así siguió la cosa.
 
 —Sí —dijo Smith—. Es decir, no. Encontré una estatuilla rota escondida en la arena, fuera de la tumba. Representa a la reina, pero pensé que quizá me permitiría usted quedármela.
 
-—Pues claro, señor Smith; es suya, sin duda. Aquí no somos tacaños. Con todo, si pudiera verla...
+—Pues claro, señor Smith; es suya, sin duda. Aquí no somos tacaños. Con todo, si pudiera verla…
 
 De otro bolsillo más sacó Smith la cabeza. El director la contempló y luego habló con emoción.
 
-—Hace un momento he dicho que era usted discreto, señor Smith, y he estado pensando que es usted honrado. Pero ahora he de añadir que es usted muy listo. Si no me hubiera hecho prometer que este bronce sería suyo antes de enseñármelo..., en fin, nunca habría vuelto a entrar en ese bolsillo. Y, en interés público, ¿no querría usted liberarme de la promesa?
+—Hace un momento he dicho que era usted discreto, señor Smith, y he estado pensando que es usted honrado. Pero ahora he de añadir que es usted muy listo. Si no me hubiera hecho prometer que este bronce sería suyo antes de enseñármelo…, en fin, nunca habría vuelto a entrar en ese bolsillo. Y, en interés público, ¿no querría usted liberarme de la promesa?
 
 —No —dijo Smith.
 
@@ -264,9 +264,9 @@ De otro bolsillo más sacó Smith la cabeza. El director la contempló y luego h
 
 El director tomó la imagen con ternura y, sosteniéndola a contraluz, leyó el cartucho roto bajo los pechos.
 
-—«Ma-Me, gran señora real. Amada de...». ¿Amada de quién? Bueno, de Smith, para empezar. Tómela, *monsieur*, y escóndala enseguida, no sea que pronto haya otra momia en esta colección, una momia moderna llamada Smith; y, en nombre de la justicia, que el museo que la herede no sea el Británico, sino el de El Cairo, porque esta reina pertenece a Egipto. Por cierto, me han dicho que es usted delicado de los pulmones. ¿Cómo está ahora de salud? Nuestros vientos fríos son muy penosos. ¿Muy bien? ¡Ah, excelente! Supongo que no tendrá usted más objetos que enseñarme.
+—«Ma-Me, gran señora real. Amada de…». ¿Amada de quién? Bueno, de Smith, para empezar. Tómela, *monsieur*, y escóndala enseguida, no sea que pronto haya otra momia en esta colección, una momia moderna llamada Smith; y, en nombre de la justicia, que el museo que la herede no sea el Británico, sino el de El Cairo, porque esta reina pertenece a Egipto. Por cierto, me han dicho que es usted delicado de los pulmones. ¿Cómo está ahora de salud? Nuestros vientos fríos son muy penosos. ¿Muy bien? ¡Ah, excelente! Supongo que no tendrá usted más objetos que enseñarme.
 
-—No tengo nada más, salvo una mano momificada que encontré en la cesta con las joyas. Ahí están los dos anillos que llevaba. Sin duda la arrancaron para llegar a ese brazalete. Supongo que no le importará que me quede con la mano...
+—No tengo nada más, salvo una mano momificada que encontré en la cesta con las joyas. Ahí están los dos anillos que llevaba. Sin duda la arrancaron para llegar a ese brazalete. Supongo que no le importará que me quede con la mano…
 
 —De la amada de Smith —le interrumpió el director, con sorna—. No, supongo que no, aunque yo, por mi parte, preferiría una que no fuese tan vieja. Con todo, quizá no le importe que la vea. Ese bolsillo suyo sigue pareciendo algo abultado; ¡creía que llevaba libros!
 
@@ -334,7 +334,7 @@ Siguió adelante, momias a la derecha, momias a la izquierda, de todos los estil
 
 Realmente, ya había visto bastante de las plantas superiores. Las estatuas de abajo eran mejores que todos aquellos muertos, aunque era cierto que, según la fe egipcia, cada una de aquellas estatuas estaba habitada eternamente por el *ka*, o doble, de la persona a quien representaba. Bajó la gran escalinata. ¿Era imaginación suya, o algo cruzó corriendo por el último escalón delante de él, una especie de animal, seguido de una sombra veloz e imprecisa? Si era así, debía de ser el gato del Museo cazando a un ratón del Museo. Solo que, entonces, ¿qué demonios era aquella sombra tan peculiar y desagradable?
 
-—¡Misi, misi, misi! —llamó, porque habría agradecido mucho su compañía; pero no le respondió ningún «miau» amistoso. Quizá no era más que el *ka* de un gato, y la sombra era... ¡bah!, no importaba qué. Los egipcios adoraban a los gatos, y había momias de gato de sobra por los estantes. ¡Pero la sombra!
+—¡Misi, misi, misi! —llamó, porque habría agradecido mucho su compañía; pero no le respondió ningún «miau» amistoso. Quizá no era más que el *ka* de un gato, y la sombra era… ¡bah!, no importaba qué. Los egipcios adoraban a los gatos, y había momias de gato de sobra por los estantes. ¡Pero la sombra!
 
 En una ocasión gritó, con la esperanza de llamar la atención, porque no había ventanas a las que pudiera trepar. No repitió el experimento, porque le pareció que mil voces le contestaban desde todos los rincones y techos del gigantesco edificio.
 
@@ -378,13 +378,13 @@ En su asombro, Smith había olvidado el miedo. Desde su escondite los observaba 
 
 —He oído hablar del dios de Vuestra Majestad —respondió Ramsés—; los sacerdotes solían hablarme de él, y también de que no duró mucho después de que Vuestra Majestad volara al cielo. Los Padres de Amón os dieron mala fama; os llamaron «el hereje» y borraron a martillazos vuestros cartuchos. En mi tiempo ya eran bastante raros. ¡Oh, que Vuestra Majestad no se enoje! Muchos de nosotros hemos sido herejes. Mi nieto Seti, ahí —y señaló a un hombre de rostro apacible y pensativo—, por ejemplo. Me dicen que en realidad adoraba al dios de aquellos esclavos hebreos a los que yo solía obligar a construir mis ciudades. Mirad a esa dama que está con él. Hermosa, ¿verdad? ¡Observad sus grandes ojos violeta! Pues bien, ella fue la que hizo el daño, hebrea también. Al menos, eso me dicen.
 
-—Hablaré con él —respondió Akenatón—. Es más que posible que coincidamos en ciertos puntos. Entretanto, permitid que explique a Vuestra Majestad...
+—Hablaré con él —respondió Akenatón—. Es más que posible que coincidamos en ciertos puntos. Entretanto, permitid que explique a Vuestra Majestad…
 
 —¡Oh, os lo ruego, ahora no! Ahí está mi esposa.
 
-—¿Vuestra esposa? —dijo Akenatón, irguiéndose—. ¿Cuál de ellas? Me han dicho que Vuestra Majestad tuvo muchas y dejó una familia numerosa; de hecho, veo a algunos cientos de ellos aquí esta noche. Pues bien, yo... Pero permitid que os presente a Nefertiti. Debo aclarar que fue mi única esposa.
+—¿Vuestra esposa? —dijo Akenatón, irguiéndose—. ¿Cuál de ellas? Me han dicho que Vuestra Majestad tuvo muchas y dejó una familia numerosa; de hecho, veo a algunos cientos de ellos aquí esta noche. Pues bien, yo… Pero permitid que os presente a Nefertiti. Debo aclarar que fue mi única esposa.
 
-—Eso tengo entendido. Vuestra Majestad era más bien enfermizo, ¿no es así? Por supuesto, en tales circunstancias uno prefiere a la enfermera en quien puede confiar. ¡Oh, os lo ruego, no lo toméis a mal! Nefertari, amor mío... ¡Ay, perdón! Isetnofret... Nefertari se ha ido a hablar con algunos de sus hijos... Permite que te presente a tu predecesora, la reina Nefertiti, esposa de Amenhotep IV..., quiero decir, de Akenatón (se cambió el nombre, ¿sabes?, porque la mitad era el del padre de los dioses). Le interesa la cuestión del matrimonio múltiple. ¡Adiós! Quiero cambiar unas palabras con mi abuelo, Ramsés I. Me tenía mucho cariño cuando era pequeño.
+—Eso tengo entendido. Vuestra Majestad era más bien enfermizo, ¿no es así? Por supuesto, en tales circunstancias uno prefiere a la enfermera en quien puede confiar. ¡Oh, os lo ruego, no lo toméis a mal! Nefertari, amor mío… ¡Ay, perdón! Isetnofret… Nefertari se ha ido a hablar con algunos de sus hijos… Permite que te presente a tu predecesora, la reina Nefertiti, esposa de Amenhotep IV…, quiero decir, de Akenatón (se cambió el nombre, ¿sabes?, porque la mitad era el del padre de los dioses). Le interesa la cuestión del matrimonio múltiple. ¡Adiós! Quiero cambiar unas palabras con mi abuelo, Ramsés I. Me tenía mucho cariño cuando era pequeño.
 
 En ese momento el interés de Smith por aquella extraña conversación se desvaneció, porque de pronto vio nada menos que a la reina de sus sueños, Ma-Mee. ¡Oh, allí estaba, sin duda alguna, solo que diez veces más hermosa de lo que él la había imaginado nunca! Era alta y de tez algo clara, de ojos oscuros y soñolientos, y en su rostro brillaba la sonrisa mística que él amaba. Llevaba una túnica blanca y sencilla y un delantal bordado de púrpura; sobre el cabello oscuro, como en su estatua, tenía una corona de *uraei* de oro con ojos de turquesa, y en el pecho y en los brazos lucía el mismo collar y los mismos brazaletes que él había sacado de su tumba. Parecía algo malhumorada, o más bien pensativa, porque estaba apoyada sola en una balaustrada, mirando a la muchedumbre sin mucho interés.
 
@@ -398,7 +398,7 @@ Ella se sobresaltó y respondió:
 
 Y le hizo una reverencia, bastante humilde, pero con un asomo de burla en sus movimientos.
 
-—Bueno, no parece que hayáis tenido mucha prisa por encontrarme, Ma-Mee, lo cual, considerando lo poco que nos vemos...
+—Bueno, no parece que hayáis tenido mucha prisa por encontrarme, Ma-Mee, lo cual, considerando lo poco que nos vemos…
 
 —Vi que Vuestra Majestad estaba ocupado con mis hermanas reinas —le interrumpió ella, con voz rica y grave—, y con algunas otras damas de aquella galería cuyos rostros creo recordar, pero que me parece que no eran reinas. A menos, claro está, que os casarais con ellas después de que yo me fuera.
 
@@ -498,7 +498,7 @@ Al pasar volvió la cabeza, y sus ojos se encontraron con los de Ma-Mee. Ella se
 
 —Sí, me lo recuerda —contestó el faraón—. Me recuerda mucho a aquel maldito escultor por el que tuvimos palabras.
 
-—¿Os referís a cierto Horu, el artista de la corte, el que labró la imagen que enterraron conmigo, y a quien enviasteis a tallar vuestras estatuas a los desiertos de Kush, hasta que murió de fiebres... o fue de veneno?
+—¿Os referís a cierto Horu, el artista de la corte, el que labró la imagen que enterraron conmigo, y a quien enviasteis a tallar vuestras estatuas a los desiertos de Kush, hasta que murió de fiebres… o fue de veneno?
 
 —Sí; Horu y no otro, ¡que Seth se lo lleve y se lo quede! —gruñó el faraón.
 
@@ -533,3 +533,75 @@ Menes tomó la efigie en la mano y leyó el cartucho grabado bajo su pecho.
 —Si hay aquí entre nosotros —dijo al cabo— una que mucho después de mi tiempo reinó como reina en Egipto, una que se llamaba Ma-Me, que se acerque.
 
 Entonces, desde donde estaba, se deslizó Ma-Mee y ocupó su lugar frente a Smith.
+
+—Di, oh, reina —preguntó Menes—, ¿sabes algo de este asunto?
+
+—Conozco esa mano; era mi propia mano —respondió ella—. Conozco ese anillo; era mi anillo. Conozco esa imagen de bronce; era mi imagen. Miradme y juzgad por vosotros mismos si es así. La modeló cierto escultor, hijo de un hijo de rey, que se llamaba Horu, el primero de los escultores y el artista principal de mi corte. Ahí está ante vosotros, vestido con ropas extrañas. Horu, o el doble de Horu, el que talló la imagen cuando yo reinaba en Egipto, es quien ha encontrado la imagen y el hombre que tenéis delante; o acaso su doble, vaciado en el mismo molde.
+
+El faraón Menes se volvió hacia el mago Jaemuaset y dijo:
+
+—¿Son así estas cosas, oh, vidente?
+
+—Son así —respondió Jaemuaset—. Este habitante de la tierra es el que, hace mucho tiempo, fue el escultor Horu. Pero ¿de qué sirve eso? Él, de nuevo hombre vivo, es un violador de los muertos sagrados. Digo, por tanto, que debe ejecutarse sentencia sobre su carne, de modo que, cuando llegue aquí la luz mañana, también él sea reunido de nuevo con los muertos.
+
+Menes inclinó la cabeza sobre el pecho y reflexionó. Smith no dijo nada. Toda aquella representación le parecía tan curiosa que no deseaba interferir en su desarrollo. Si aquellos fantasmas querían hacerlo uno de los suyos, que lo hicieran. No tenía lazos en la tierra, y ahora que sabía con plena certeza que había una vida más allá de esta vida terrena, estaba perfectamente dispuesto a explorar sus misterios. Así que cruzó los brazos sobre el pecho y aguardó la sentencia.
+
+Pero Ma-Mee no aguardó. Alzó la mano con tanta rapidez que los brazaletes tintinearon en sus muñecas, y habló con audacia.
+
+—Real Jaemuaset, príncipe y mago —dijo—, escucha a quien, como tú, fue heredera de Egipto siglos antes de que tú nacieras; a quien, además, gobernó las Dos Tierras, y no tan mal, cosa que, príncipe, nunca te cupo en suerte. ¡Respóndeme! ¿Se concentra toda la sabiduría en tu pecho? ¡Respóndeme! ¿Solo tú conoces los misterios de la Vida y de la Muerte? ¡Respóndeme! ¿Te enseñó tu dios Amón que la venganza va antes que la misericordia? ¡Respóndeme! ¿Te enseñó que hay que juzgar a los hombres sin oírlos? ¿Que hay que enviarlos por la violencia a Osiris antes de su hora, separándolos así de los muertos a quienes amaron y obligándolos a volver a vivir de nuevo en esta Tierra malvada?
+
+»Escuchad: cuando la última luna estaba próxima a su plenitud, mi espíritu se hallaba sentado en mi tumba, en el cementerio de las reinas. Mi espíritu vio a este hombre entrar en mi tumba, y lo que hizo allí. Con la cabeza inclinada contempló mis huesos, que un ladrón del sacerdocio había robado y quemado a los veinte años de su sepultura, en la que él mismo había tomado parte. ¿Y qué hizo este hombre con aquellos huesos, él, que un día fue Horu? Os digo que los escondió allí, en la tumba, donde pensó que nadie podría volver a encontrarlos. ¿Quién fue, entonces, el ladrón y el profanador? ¿El que robó y quemó mis huesos, o el que los enterró con reverencia? Además, encontró las joyas que el sacerdote de tu hermandad había dejado caer en su huida, cuando lo ahogó el humo de la carne y las especias que ardían, y con ellas la mano que aquel malvado había arrancado del cuerpo de mi majestad. ¿Qué hizo entonces este hombre? Tomó las joyas. ¿Habríais preferido que las dejara para que las robara algún campesino? ¿Y la mano? Os digo que besó aquella pobre mano muerta que un día había sido parte del cuerpo de mi majestad, y que ahora la guarda como una santa reliquia. Mi espíritu le vio hacer estas cosas y me dio cuenta de ellas. Te pregunto, por tanto, príncipe, os pregunto a todos, realezas de Egipto: ¿debe morir este hombre por tales actos?
+
+Jaemuaset, el abogado de la venganza, se encogió de hombros y sonrió con intención, pero la asamblea de reyes y reinas dio una respuesta atronadora, que fue:
+
+—¡No!
+
+Ma-Mee miró a Menes para que dictara sentencia. Antes de que pudiera hablar, el faraón de cejas oscuras que la había llamado esposa avanzó a grandes zancadas y se dirigió a ellos.
+
+—Su Majestad, heredera de Egipto, esposa real, señora de las Dos Tierras, ha hablado —exclamó—. Ahora dejadme hablar a mí, que fui el esposo de Su Majestad. Si este hombre fue un día Horu el escultor, no lo sé. Si así fue, fue también un malhechor que, por decreto mío, murió desterrado en la tierra de Kush. Sea cual sea la verdad en ese punto, admite que violó la tumba de Su Majestad y robó lo que los antiguos ladrones habían dejado. Su Majestad dice también, y él no lo niega, que se atrevió a besarle la mano, y para un hombre que besa la mano de una reina casada de Egipto el castigo es la muerte. Reclamo que este hombre muera para el mundo antes de su hora, para que en un día venidero pueda volver a vivir y a sufrir en el mundo. Juzga, oh, Menes.
+
+Menes alzó la cabeza y habló, diciendo:
+
+—Repíteme, oh, faraón, la ley según la cual un hombre vivo ha de morir por besar una mano muerta. En mi tiempo, y en el de los que me precedieron, no había tal ley en Egipto. Si un hombre vivo, que no fuera su esposo ni de su linaje, besaba la mano viva de una reina casada de Egipto, salvo en ceremonia, entonces quizá se le podía exigir que muriera. Quizá por una razón así se exigió un día a cierto Horu que muriera. Pero en la tumba no hay matrimonio, y por tanto, aunque la hubiera encontrado viva dentro de la tumba y le hubiera besado la mano, o incluso los labios, ¿por qué había de morir por el crimen del amor?
+
+»Escuchadme todos; esta es mi sentencia en este asunto. Que el alma del sacerdote que violó primero la tumba de la real Ma-Mee sea perseguida y entregada a las fauces del Devorador, para que conozca los últimos abismos de la Muerte, si así lo declaran los dioses. Pero que este hombre se vaya de entre nosotros sin daño, puesto que lo que hizo lo hizo con reverente ignorancia y porque Hathor, diosa del amor, lo guiaba desde antiguo. El amor gobierna este mundo en el que nos reunimos esta noche, con todos los mundos de donde nos hemos congregado o adonde todavía hemos de ir. ¿Quién puede desafiar su poder? ¿Quién puede negarse a sus ritos? ¡Y ahora, a Tebas!
+
+Se oyó un estruendo como de mil alas, y todos desaparecieron.
+
+No, no todos, porque Smith seguía de pie ante los colosos cubiertos y los escalones vacíos, y a su lado, gloriosa, sobrenatural, resplandecía la visión de Ma-Mee.
+
+—También yo he de irme —susurró—, pero antes de irme, una palabra contigo, que un día fuiste escultor en Egipto. Entonces me amabas, y ese amor te costó la vida, a ti, que una vez te atreviste a besar esta mano mía que de nuevo has besado en aquella tumba. Porque yo fui esposa del faraón solo de nombre; entiéndeme bien, solo de nombre; pues ese título de madre real que me dieron no es más que una mentira grabada. Horu, nunca fui esposa, y cuando tú moriste, te seguí deprisa a la tumba. ¡Oh, tú lo olvidas, pero yo lo recuerdo! Recuerdo muchas cosas. Crees que el sacerdote ladrón rompió esta figura mía que encontraste en la arena, fuera de mi tumba. No es así. La rompí yo, porque, con gran osadía, habías escrito en ella «Amada», no «de Horus el dios», como debías haber hecho, sino «de Horu el hombre». Así que cuando llegó la hora de enterrarme, el faraón, que lo sabía todo, sacó la imagen de entre mis vendas y la arrojó lejos. Recuerdo también la fundición de aquella imagen, y cómo arrojaste al crisol, con el bronce, una cadena de oro que yo te había dado, diciendo que solo el oro era digno de darme forma. Y este sello que llevo… fuiste tú quien lo talló. Tómalo, tómalo, Horu, y en su lugar devuélveme el que llevas en la mano, el anillo de Bes que también yo llevé. Tómalo y llévalo siempre hasta que vuelvas a morir, y que vaya contigo a la tumba como un día fue a la tumba conmigo.
+
+»Ahora escucha. Cuando Ra, el gran sol, se alce de nuevo y despiertes, pensarás que has soñado un sueño. Pensarás que en ese sueño viste y hablaste con una dama de Egipto que murió hace más de tres mil años, pero cuya belleza, tallada en piedra y en bronce, ha hechizado hoy tu corazón. Sea así; pero sabe, oh, hombre que un día te llamaste Horu, que tales sueños son muchas veces sombra de la verdad. Sabe que esta gloria que resplandece ante ti es mía en verdad en la tierra que está a la vez lejos y cerca, la tierra donde moro eternamente, y que lo que es mío ha sido, es y será tuyo para siempre. Los dioses pueden cambiar sus reinos y sus nombres; los hombres pueden vivir y morir, y vivir de nuevo para morir otra vez; los imperios pueden caer, y quienes los gobernaron convertirse en polvo olvidado. Pero el amor verdadero perdura, inmortal como las almas en que fue concebido, y de él, para ti y para mí, terminada la noche del dolor y de la separación, en el alba que se acerca, nacerán el esplendor y la paz de la unión. Hasta esa hora predestinada no me busques más, aunque yo esté siempre cerca de ti, como siempre lo he estado. Hasta esa hora bienaventurada, Horu, adiós.
+
+Se inclinó hacia él; sus dulces labios le rozaron la frente; el perfume de su aliento y de sus cabellos lo envolvió; la luz de sus ojos maravillosos le escrutó el alma misma y leyó la respuesta que allí estaba escrita.
+
+Él tendió los brazos para estrecharla y, ¡he aquí!, había desaparecido.
+
+Fue un Smith muy aterido y muy entumecido el que despertó a la mañana siguiente y se encontró exactamente donde se había acostado, a saber, en un suelo de cemento, bajo la quilla de una barca funeraria, en la sala central del Museo de El Cairo. Salió tiritando de su refugio y miró la sala, y la encontró tan vacía como la tarde anterior. No había rastro ni señal del faraón Menes ni de todos aquellos reyes y reinas con los que había soñado tan vívidamente.
+
+Reflexionando sobre las extrañas fantasías que el cansancio y los nervios excitados pueden evocar en la mente durante el sueño, Smith se dirigió a las grandes puertas y aguardó en la sombra, rezando fervorosamente para que, aunque fuera el día santo de los mahometanos, alguien visitara el Museo para comprobar que todo estaba en orden.
+
+Y, en efecto, alguien lo hizo, y antes de que llevara allí un minuto: un vigilante que hacía su ronda. Abrió con descuido, mirando por encima del hombro a un milano que peleaba con dos cuervos que anidaban. En un instante Smith, que no tenía ganas de quedarse a contestar preguntas, se escabulló por su lado y se deslizó por el pórtico de monumento en monumento, como una serpiente entre los peñascos, sin salir de la sombra, en dirección a la verja.
+
+El guarda lo vio y lanzó un alarido de miedo; luego, como no es bueno mirar a un *afrit* que aparece de donde ningún mortal podría estar, volvió la cabeza. Cuando volvió a mirar, Smith había cruzado ya la verja y se había mezclado con la multitud de la calle.
+
+El sol resultaba muy agradable para quien era consciente de haber cogido un enfriamiento de la peor especie egipcia por el largo contacto con un suelo de piedra húmedo. Smith siguió andando bajo su luz hacia el hotel (era el Shepheard's, a más de una milla de distancia), inventando por el camino una historia para el conserje sobre cómo había ido a cenar al Mena House, junto a las pirámides, había perdido el último tranvía y había pasado allí la noche.
+
+Mientras se ocupaba en ello, su mano izquierda chocó con bastante fuerza contra la esquina de la caja de puros que llevaba en el bolsillo, la que contenía la reliquia de la reina Ma-Mee. El dolor le hizo mirarse los dedos para ver si se había hecho daño, y entonces vio en uno de ellos el anillo que llevaba. ¡Sin duda, sin duda no era el mismo que le había dado el director general! Aquel anillo llevaba grabada la imagen del dios Bes. ¡En este estaba tallado el cartucho de Su Majestad Ma-Mee! Y él había soñado… ¡oh, había soñado…!
+
+Todavía hoy se pregunta Smith si, con las prisas del momento, se equivocó en cuanto a cuál de aquellos anillos le había dado el director general como parte de su porción del botín de la tumba real que descubrió en el Valle de las Reinas. Más tarde Smith escribió para preguntarlo, pero el director general solo recordaba que le había dado uno de los dos anillos, y le aseguró que el que llevaba la inscripción «Bes Ank, Ank Bes» estaba con las demás joyas de Ma-Mee en la sala del oro del Museo.
+
+Smith se pregunta también si alguna otra figura de bronce de un antiguo personaje real egipcio presenta un porcentaje de oro tan alto como el que, al analizarla, resultó tener la imagen rota de Ma-Mee. Porque ¿no le había parecido que ella le contaba una historia sobre la fundición de una cadena de oro cuando se vació aquella efigie?
+
+¿Fue todo solo un sueño, o fue… algo más? Eso pregunta a la Nada de día y de noche.
+
+Pero, esté cerca o lejos, no llega respuesta alguna de la reina Ma-Mee, cuyos orgullosos títulos eran: «Su Majestad el Dios Bueno, la justificada morada en Osiris; hija de Amón, heredera real, hermana real, esposa real, madre real; señora de las Dos Tierras; portadora de la doble corona, de la corona blanca, de la corona roja; dulce flor del amor, hermosa eternamente».
+
+Así pues, como todos nosotros, Smith habrá de esperar para conocer la verdad acerca de muchas cosas, y en particular acerca de cuál de aquellos dos círculos de oro antiguo le dio el director general allá en El Cairo.
+
+¡Parece una nimiedad y, sin embargo, para él vale más que todos los mundos!
+
+Para asombro de sus colegas en la investigación de antigüedades, Smith no ha vuelto nunca a Egipto. Les explica que su salud está del todo restablecida y que ya no necesita aquel cambio anual a un clima más templado.
+
+Ahora bien, ¿cuál de los dos anillos reales devolvió el director general a Smith en la mano momificada de la difunta Majestad Ma-Mee?
