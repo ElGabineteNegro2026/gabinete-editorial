@@ -77,3 +77,7 @@
 ## Pendiente
 - Lectura de corrección completa (texto ya cotejado con corrector ortográfico; falta lectura humana o pasada final).
 - ISBN gratuito de KDP al dar de alta el libro (envío previsto en septiembre de 2027).
+
+
+## Calendario (30-11-2026, decisión del responsable: 2 novedades por semana)
+- **Envío a KDP: semana del 13-19 de diciembre de 2026 (antes, septiembre de 2027).** Ver `informes/2026-11-30_calendario.md`.

@@ -8,3 +8,7 @@
 ## Pendiente
 - Traducción propia del francés (fr.wikisource, texto validado). Volumen dentro de Límite Abisal: CONSULTA.
 - CONSULTA: orden de producción y fecha de lanzamiento; numeración; precio (la ficha lleva propuesta); inicio de la traducción completa.
+
+
+## Calendario (30-11-2026, decisión del responsable: 2 novedades por semana)
+- **Envío a KDP: semana del 27 de diciembre de 2026 - 2 de enero de 2027. Se inicia la traducción tras las momias.** Ver `informes/2026-11-30_calendario.md`.

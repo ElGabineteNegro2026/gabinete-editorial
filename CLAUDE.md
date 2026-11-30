@@ -246,3 +246,7 @@ Ejemplo: `proyectos/lo-que-yace-eternamente/kdp.md`.
 - Los borradores cuentan para el límite de creación.
 - Las actualizaciones de títulos ya enviados (resubidas, ISBN, página de reseña…) no cuentan.
 - Planifica los lanzamientos e indica en cada informe en qué semana debe enviarse cada libro.
+- **Ritmo de publicación: 2 novedades por semana** (decisión del responsable, 30-11-2026), en todas las colecciones y en
+  la línea en inglés. Nada de planificar a largo plazo (Halloween del año siguiente, etc.): cada título aprobado entra en
+  la primera semana libre. Calendario vigente en `informes/2026-11-30_calendario.md`. Propón cada semana candidatos
+  suficientes para mantener el ritmo (al menos 4).

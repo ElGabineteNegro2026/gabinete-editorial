@@ -2,7 +2,7 @@
 
 Preparada por el Editor Jefe el 30-11-2026. **Mercado principal: Amazon.com**; secundarios: Reino Unido, Canadá y
 Australia. Libro en inglés, n.º 2 de **Black Cabinet Classics**. Introducción, precio y autor principal aprobados por el
-responsable el 30-11-2026. Lanzamiento previsto: **septiembre de 2027** (Halloween).
+responsable el 30-11-2026. Envío previsto: **semana del 13 al 19 de diciembre de 2026** (ritmo de 2 novedades por semana, 30-11-2026).
 
 Todos los autores murieron antes de 1946 y todos los textos son anteriores a 1931: dominio público en todos los mercados
 de KDP salvo, por prudencia, México y Colombia.

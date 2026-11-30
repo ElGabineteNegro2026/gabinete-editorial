@@ -104,3 +104,7 @@
   - los precios: 16,99 $ la tapa blanda y 4,99 $ el ebook (resto de mercados, según `kdp.md`);
   - **Lovecraft** como autor principal en KDP.
 - **Fase: listo para KDP salvo ISBN.** Envío: semana del 3 al 9 de enero de 2027 (no antes, por Wells).
+
+
+## Calendario (30-11-2026, decisión del responsable: 2 novedades por semana)
+- **Envío a KDP: semana del 6-12 de diciembre de 2026 (adelantado desde enero). Wells (†1946) no es DP en España hasta el 1-1-2027: enviar sin España (ni México ni Colombia) y añadir España en enero (CONSULTA).** Ver `informes/2026-11-30_calendario.md`.

@@ -178,3 +178,7 @@ Fuentes descargadas de Project Gutenberg en `fuente/`:
 ## Decisiones del responsable (30-11-2026)
 - ISBN de la tapa dura: **en trámite** (créditos con «En trámite» hasta que llegue; entonces, regenerar el interior).
 - **Envío a KDP: semana del 20 al 26 de diciembre de 2026.** La tapa dura tiene cupo propio; el ebook ocupa uno de los 2 huecos de esa semana.
+
+
+## Calendario (30-11-2026, decisión del responsable: 2 novedades por semana)
+- **Envío a KDP: semana del 6-12 de diciembre de 2026 (adelantado desde el 20-26 de diciembre).** Ver `informes/2026-11-30_calendario.md`.

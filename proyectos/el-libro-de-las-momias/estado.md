@@ -8,3 +8,7 @@
 ## Pendiente
 - Traducción propia del inglés; objetivo Navidad de 2027 (noviembre).
 - CONSULTA: orden de producción y fecha de lanzamiento; numeración; precio (la ficha lleva propuesta); inicio de la traducción completa.
+
+
+## Calendario (30-11-2026, decisión del responsable: 2 novedades por semana)
+- **Envío a KDP: semana del 13-19 de diciembre de 2026. Se inicia ya la traducción.** Ver `informes/2026-11-30_calendario.md`.

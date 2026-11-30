@@ -1,0 +1,14 @@
+coleccion = "camara-sellada"
+titulo = "El huésped de Drácula"
+subtitulo = "y otros relatos sobrenaturales"
+autor = "Bram Stoker"
+volumen = "x"                      # CONSULTA: número de volumen en Cámara Sellada
+isbn = "En trámite"
+creditos_obra = [
+  "Contenido y títulos originales:",
+  "«El huésped de Drácula» (Dracula’s Guest, 1914) · «El entierro de las ratas» (The Burial of the Rats, 1914) · «El sueño de las manos rojas» (A Dream of Red Hands, 1894) · «En el valle de la sombra» (In the Valley of the Shadow, 1907) · «La casa del juez» (The Judge’s House, 1891) · «La squaw» (The Squaw, 1893)",
+]
+traduccion = "Traducción: El Gabinete Negro"   # CONSULTA: confirmar que la traducción del manuscrito es de la casa
+
+[cubierta]
+papel = "crema"
