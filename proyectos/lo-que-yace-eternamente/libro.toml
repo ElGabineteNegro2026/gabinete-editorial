@@ -3,7 +3,8 @@ titulo = "Lo que yace eternamente"     # aprobado el 24-11-2026
 subtitulo = "Lovecraft esencial: los Mitos de Cthulhu en nueve relatos y novelas"
 autor = "H. P. Lovecraft"
 volumen = "Edición especial"           # aprobado el 24-11-2026
-isbn = "En trámite"
+isbn = "9798147407332"        # tapa blanda (ISBN gratuito de KDP, dado por el responsable el 30-11-2026)
+isbn_ebook = ""               # el ISBN de KDP no vale para el ebook
 creditos_obra = [
   "Contenido y títulos originales:",
   "«Dagón» (Dagon, The Vagrant, 1919) · «El templo» (The Temple, Weird Tales, 1925) · «La ciudad sin nombre» (The Nameless City, The Wolverine, 1921) · «La casa maldita» (The Shunned House, 1937; escrito en 1924) · «La llamada de Cthulhu» (The Call of Cthulhu, Weird Tales, 1928) · El caso de Charles Dexter Ward (The Case of Charles Dexter Ward, Weird Tales, 1941; escrito en 1927) · El horror de Dunwich (The Dunwich Horror, Weird Tales, 1929) · En las montañas de la locura (At the Mountains of Madness, Astounding Stories, 1936) · La sombra sobre Innsmouth (The Shadow over Innsmouth, 1936)",

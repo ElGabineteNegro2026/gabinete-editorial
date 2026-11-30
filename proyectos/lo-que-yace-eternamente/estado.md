@@ -2,7 +2,7 @@
 
 *(Proyecto llamado antes «Los Mitos de Cthulhu» / «Lovecraft esencial»; carpeta renombrada el 24-11-2026 de `proyectos/los-mitos-de-cthulhu/`.)*
 
-**Fase:** **listo para KDP salvo ISBN** (24-11-2026)
+**Fase:** **listo para KDP** (ISBN 9798147407332 desde el 30-11-2026)
 
 ## Decisiones del responsable
 - 23-11-2026: aprueba el omnibus (ficha `candidatos/2026-11-23_omnibus-lovecraft.md`) y lo pone en producción el 24-11-2026 a las 4:05. Objetivo: Navidad.
@@ -137,3 +137,12 @@
 
 ## Cupo de KDP (24-11-2026)
 - El cupo de esta semana se ha agotado con *El peligro azul* y *813*. **Envío: semana del 29-11 al 5-12**, junto con *Noche de difuntos*. No crear el borrador en KDP antes del domingo 29.
+
+## ISBN (30-11-2026)
+- El responsable da el ISBN de la tapa blanda: **9798147407332** (ISBN gratuito de KDP). En `libro.toml`:
+  `isbn = "9798147407332"` e `isbn_ebook = ""` (el ISBN de KDP no vale para el ebook).
+- Interior regenerado: sigue en **532 páginas**; créditos comprobados («ISBN: 9798147407332»); fuentes incrustadas.
+  DOCX y EPUB regenerados, sin ISBN.
+- La cubierta no cambia (no lleva ISBN; mismo número de páginas): 13,580 × 9,250 in.
+- **Fase: listo para KDP.** Subir `interior/lo-que-yace-eternamente_interior_6x9.pdf` y
+  `cubierta/lo-que-yace-eternamente_cubierta_kdp.pdf`.
