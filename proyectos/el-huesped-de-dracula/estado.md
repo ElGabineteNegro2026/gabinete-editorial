@@ -24,3 +24,12 @@
 
 ## Calendario (30-11-2026)
 - **Envío a KDP: semana del 20 al 26 de diciembre de 2026.** Ver `informes/2026-11-30_calendario.md`.
+
+## Cubierta (30-11-2026)
+- 2 ilustraciones generadas con la API de OpenAI (2 imágenes de pago), ampliadas ×2 en local. Créditos en `cubierta/CREDITOS.md`.
+- Compuestas en el estilo de Cámara Sellada con `scripts/cubierta.py`: **12,510 × 9,250 in** (104 páginas, crema, lomo 6,60 mm).
+  - Propuesta 1 (viajero con farol ante la tumba, la mujer dormida sobre ella, el lobo entre los pinos):
+    `cubierta/el-huesped-de-dracula_cubierta_kdp.pdf` y `…_portada_ebook.jpg`.
+  - Propuesta 2 (cementerio del pueblo abandonado con campanario, la luna, el lobo en la ladera):
+    `cubierta/el-huesped-de-dracula_cubierta_kdp_p1.pdf` y `…_portada_ebook_p1.jpg`.
+- El volumen aparece como «X» hasta que el responsable fije el número. CONSULTA: elegir propuesta.
