@@ -1,6 +1,6 @@
 # Older Than the Church — antología en inglés (folk horror)
 
-**Fase:** maquetado (primera maqueta, 354 págs.; 30-11-2026). Producción desde el 24-11-2026.
+**Fase:** cubierta (definitiva el 30-11-2026); interior en primera maqueta, 354 págs.
 
 ## Decisiones del responsable
 - 23-11-2026: aprueba la n.º 2 del plan de la línea en inglés (`candidatos/2026-11-23_plan-linea-ingles.md`) y la pone en producción el 24-11-2026 a las 4:05.
@@ -57,3 +57,12 @@
   - Resolución de la ilustración en el recuadro: ≈ 200 ppp (1024 px en 5,1 in). KDP la acepta, pero para imprenta
     convendría ampliarla (≥ 1536 px de ancho): CONSULTA (nueva generación a mayor tamaño o ampliación).
 - CONSULTA: elegir la propuesta definitiva (1 o 2).
+
+## Cubierta definitiva (30-11-2026)
+- Decisión del responsable (30-11-2026): **propuesta 1**, ampliada por el Editor Jefe (sin nueva generación).
+- Ampliación local ×2 (Lanczos + enfoque suave): `cubierta/ilustracion_20261130_1121_1_x2.png`, 2048 × 3072 px → ≈ 400 ppp
+  en el recuadro. Revisada a 300 ppp: trazo limpio, sin artefactos.
+- **Definitiva**: `cubierta/older-than-the-church_cubierta_kdp.pdf` (13,135 × 9,250 in, 354 páginas, crema) y
+  `cubierta/older-than-the-church_portada_ebook.jpg` (1600 × 2560). Las `_p1` y `_p2` quedan como propuestas (la 2, descartada).
+- EPUB regenerado con la portada. Si cambia el número de páginas, volver a ejecutar
+  `componer_cubierta.py cubierta/ilustracion_20261130_1121_1_x2.png "" 0.02`.
