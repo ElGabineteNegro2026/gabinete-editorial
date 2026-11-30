@@ -198,3 +198,12 @@ Fuentes descargadas de Project Gutenberg en `fuente/`:
 - 1-12-2026: dos láminas sustituidas por **ilustraciones generadas con OpenAI** (2 de las 6 aprobadas): 06, la loba blanca
   junto a la tumba abierta (antes Grasset), y 13, Gabriel-Ernest junto al remanso con el reflejo de un lobo (antes Doré).
   Grises, ampliadas ×2. Sigue en 288 páginas. Créditos en `laminas/CREDITOS.md`. **En KDP: declarar imágenes generadas por IA.**
+
+## Cubierta con las medidas de KDP (1-12-2026)
+- El responsable entrega la plantilla de KDP: **tapa dura, 288 páginas, papel crema** (no blanco: todas las colecciones van en
+  crema), **14,484 × 10,417 in, lomo 0,909 in**.
+- La estimación anterior suponía que el lomo original medía 1,011 in, y era erróneo. En KDP, ancho total = lomo + 13,575 in;
+  el diseño de 266 páginas tenía un lomo de 0,854 in. Corregido `cubierta/ajustar_lomo.py`.
+- Cubierta regenerada: `cubierta/el-libro-de-los-licantropos_cubierta_tapa_dura.pdf`, **14,484 × 10,417 in exactos**, solo imagen.
+  Comprobado sobre las guías de la plantilla: el marco del lomo dentro de los pliegues; nada en bisagras ni vuelta.
+- **Fase: listo para KDP salvo ISBN** (en trámite). En KDP: papel crema; declarar imágenes generadas por IA (cubierta y 2 láminas).

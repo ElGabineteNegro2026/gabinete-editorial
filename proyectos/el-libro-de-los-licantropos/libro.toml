@@ -16,8 +16,9 @@ capitulos_en_impar = false
 # plantilla de KDP) → cubierta/responsable_cubierta_completa.jpg y …_cubierta_tapa_dura.pdf (14,429 × 10,417 in).
 # No regenerar con cubierta.py: los datos de abajo quedan solo como referencia de las propuestas A y B.
 # 1-12-2026: con láminas, 288 páginas → cubierta adaptada con cubierta/ajustar_lomo.py (lomo ensanchado),
-# medidas PROVISIONALES estimadas (pendientes de la calculadora de KDP): 14,479 × 10,417 in, lomo 1,061 in.
-ancho_total_in = 14.479   # PROVISIONAL (288 págs.)
+# medidas DEFINITIVAS de la plantilla de KDP (1-12-2026): 14,484 × 10,417 in, lomo 0,909 in, 288 págs., papel crema.
+ancho_total_in = 14.484
+lomo_in = 0.909
 alto_total_in = 10.417
 ilustracion = "cubierta/cranach_werwolf_1512.jpg"
 grabado = true
@@ -26,7 +27,7 @@ titulo_portada = "EL LIBRO DE LOS|LICÁNTROPOS"
 subtitulo_portada = "Historias de hombres lobo|de Petronio a Saki"
 autor_portada = "Petronio · Marie de France · Marryat · Crowe|Erckmann-Chatrian · Stenbock · Bierce · Saki"
 autor_lomo = "Hombres|lobo"
-papel = "blanco"
+papel = "crema"   # todas las colecciones en crema, también Archivo Arcano (responsable, 1-12-2026)
 paginas = 288
 gancho = "Hay algo en el bosque que no termina de ser un animal"
 sinopsis = "Un soldado que se desnuda en un cementerio a la luz de la luna. Un caballero bretón al que su esposa roba la ropa. Un pastor de trece años que confiesa ante el Parlamento de Burdeos. Una madrastra hermosa que sale de noche en camisón y vuelve con las manos sucias. Una vieja que aúlla en la nieve de la Selva Negra. Un muchacho que toma el sol desnudo junto al río y que, cuando le preguntan de qué se alimenta, responde con toda naturalidad.\n\nTrece textos, de la Roma de Nerón a la Inglaterra eduardiana, reúnen la gran tradición literaria del hombre lobo: leyendas medievales, actas de los procesos de licantropía, cuentos góticos victorianos y relatos de Marryat, Erckmann-Chatrian, Bierce y Saki, en nueva traducción de El Gabinete Negro, con prólogo y apéndice. Antes de la luna llena y de la bala de plata, el hombre lobo era el vecino, el marido, la esposa: alguien que guardaba un secreto."

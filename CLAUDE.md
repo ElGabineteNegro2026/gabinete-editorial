@@ -56,7 +56,8 @@ vienen en el sistema).
 ## Colecciones
 
 Todas comparten formato (**6 x 9 pulgadas, 15,24 x 22,86 cm**), tipografía de interior y estructura.
-**Archivo Arcano se edita en tapa dura** (KDP *case laminate*: papel blanco, entre 75 y 550 páginas);
+**Archivo Arcano se edita en tapa dura** (KDP *case laminate*, entre 75 y 550 páginas); **todas las colecciones, también
+Archivo Arcano, van en papel crema** (recordatorio del responsable, 1-12-2026);
 las demás, en tapa blanda. El campo `formato` de `colecciones/<slug>.json` lo indica.
 Cambian el manifiesto, algunos elementos preliminares, la forma de titular capítulos y la cubierta.
 
@@ -159,7 +160,7 @@ python3 scripts/cubierta.py proyectos/<slug>     # cubierta KDP (tapa blanda o d
   en `[cubierta]`. El ancho total debe coincidir al milésimo con el que indica KDP al subir la cubierta.
 - **Tapa dura** KDP 6 x 9 (Archivo Arcano): margen exterior de 0,709 in por los cuatro lados (vuelta de
   15 mm + 3 mm de sangrado), bisagras de 0,394 in a cada lado del lomo; el lomo de tapa dura **no** es el de
-  tapa blanda. La referencia de Drácula mide 15,07 × 10,42 in. Para cada libro, copia de la calculadora de
+  tapa blanda (en KDP, ancho total = lomo + 13,575 in). La referencia de Drácula mide 15,07 × 10,42 in. Para cada libro, copia de la calculadora de
   cubiertas de KDP (o de la plantilla que facilite el responsable) `ancho_total_in`, `alto_total_in` y
   `lomo_in` a la sección `[cubierta]` de `libro.toml`; sin esos datos el script hace una estimación y la
   marca como **provisional**, y así debe constar en el informe. Nada importante en la vuelta ni en las bisagras.

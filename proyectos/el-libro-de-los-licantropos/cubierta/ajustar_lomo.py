@@ -3,14 +3,16 @@
 
 Uso: python3.13 cubierta/ajustar_lomo.py <ancho_total_in> <lomo_in> [alto_total_in]
 Estira solo la franja del lomo (el texto del lomo se ensancha unas centésimas); portada y contracubierta no cambian.
-Original: cubierta/responsable_cubierta_completa.jpg = 14,429 × 10,417 in, lomo 1,011 in (266 págs.).
+Original: cubierta/responsable_cubierta_completa.jpg = 14,429 × 10,417 in (266 págs., crema). En tapa dura KDP,
+ancho total = lomo + 13,575 in (2 × 6 in + bisagras + vueltas), así que el lomo original mide 0,854 in.
 """
 import sys
 from pathlib import Path
 from PIL import Image
 AQUI = Path(__file__).resolve().parent
 DPI = 300
-W0_IN, LOMO0_IN = 14.429, 1.011
+W0_IN = 14.429
+LOMO0_IN = W0_IN - 13.575          # 0,854 in
 ancho_in, lomo_in = float(sys.argv[1]), float(sys.argv[2])
 alto_in = float(sys.argv[3]) if len(sys.argv) > 3 else 10.417
 im = Image.open(AQUI / "responsable_cubierta_completa.jpg").convert("RGB")
