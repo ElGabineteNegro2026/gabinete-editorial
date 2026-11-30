@@ -159,3 +159,10 @@
 - En curso: búsqueda de láminas de dominio público (hasta 6 generadas con OpenAI para los huecos).
 - Pendiente: plantilla de KDP de tapa dura (papel crema) con el número de páginas → cubierta adaptada; ISBN de la tapa dura; precio.
 - Prueba de extensión: con 9 láminas, unas **548 páginas**; el máximo de KDP en tapa dura es 550. Cabe, pero sin margen.
+- 1-12-2026: **9 láminas de dominio público** (créditos en `laminas/CREDITOS.md`; ninguna generada): Doré, Neuville
+  (*Veinte mil leguas*), David Roberts (Petra), Frank Cousins (casa de Salem), Denys de Montfort (*Le Poulpe colossal*),
+  Sibly (nigromancia), Turner (Stonehenge), Ponting (Antártida, 1911) y Stephen Parrish (Gloucester). Ningún ilustrador
+  de revistas pulp (casi todos murieron después de 1945).
+- Interior de tapa dura: `interior/lo-que-yace-eternamente_interior_tapa_dura_6x9.pdf`, **548 páginas** (máximo de KDP:
+  550); fuentes incrustadas; láminas revisadas frente a cada apertura.
+- Pendiente: plantilla de KDP (tapa dura, 548 págs., crema), ISBN de la tapa dura y precio.

@@ -38,3 +38,18 @@ encuadre = [0.5, 0.5]
 ilustracion = "cubierta/dore_destruccion_leviatan_1865.png"
 grabado = true
 encuadre = [0.45, 0.75]
+
+
+[tapa_dura]   # edición en tapa dura con láminas (decisión del responsable, 1-12-2026)
+isbn = "En trámite"
+laminas = [
+  ["DAGÓN", "laminas/01_dore-serpientes-marinas.jpg", "G. Doré, *Las serpientes del mar*, grabado para *La balada del viejo marinero*, 1876."],
+  ["EL TEMPLO", "laminas/02_neuville-atlantida.jpg", "A. de Neuville, *Las ruinas de la Atlántida*, grabado para *Veinte mil leguas de viaje submarino*, 1871."],
+  ["LA CIUDAD SIN NOMBRE", "laminas/03_roberts-petra.jpg", "D. Roberts, *Templos excavados en la roca de Petra*, litografía, 1849."],
+  ["LA CASA MALDITA", "laminas/04_cousins-casa-salem.jpg", "F. Cousins, *Casa colonial de Salem, Nueva Inglaterra*, fotografía, h. 1885."],
+  ["LA LLAMADA DE CTHULHU", "laminas/05_montfort-pulpo-colosal.jpg", "P. Denys de Montfort, *El pulpo colosal*, grabado, 1801."],
+  ["EL CASO DE CHARLES DEXTER WARD", "laminas/06_sibly-kelly-nigromancia.jpg", "E. Sibly, *Edward Kelley invoca el espíritu de un difunto*, grabado, 1806."],
+  ["EL HORROR DE DUNWICH", "laminas/07_turner-stonehenge.jpg", "J. M. W. Turner, *Tormenta sobre Stonehenge*, grabado de R. Wallis, 1829."],
+  ["EN LAS MONTAÑAS DE LA LOCURA", "laminas/08_ponting-castle-berg.jpg", "H. G. Ponting, *El iceberg del castillo*, Antártida, fotografía, 1911."],
+  ["LA SOMBRA SOBRE INNSMOUTH", "laminas/09_parrish-gloucester.jpg", "S. Parrish, *El puerto de Gloucester*, aguafuerte, 1882."],
+]
