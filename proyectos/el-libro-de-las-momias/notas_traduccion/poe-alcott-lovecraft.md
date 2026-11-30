@@ -28,23 +28,38 @@ Traducciones propias al español de España para *El libro de las momias* (Archi
 
 ## 2. Louisa May Alcott, «Lost in a Pyramid; or, The Mummy's Curse» (1869) → `texto/06_perdidos-en-una-piramide.md`
 
-**NO TRADUCIDO. No se ha podido conseguir el texto original desde este entorno.**
+Sección «Alcott». Traducido íntegro el 30-11-2026.
 
-- No está en en.wikisource: lo he buscado por título y por los nombres Forsyth, Evelyn, Niles y Jumal.
-- Gutenberg Australia lo tiene completo (https://gutenberg.net.au/ebooks06/0603041h.html), pero el proxy de
-  esta sesión bloquea ese dominio (403, y WebFetch tampoco lo resuelve). gutenberg.org devuelve 503.
-- En Internet Archive, la búsqueda de texto completo lo encuentra en antologías modernas: *The Uncollected Works
-  of Louisa May Alcott* (2001), *Dracula's Brethren* (2017), *The Book of Ghosts* (2009), *Penny Dreadfuls*
-  (2014) y *Louisa May Alcott: From Blood & Thunder to Hearth & Home* (1998). Todas son de préstamo
-  controlado, y su texto OCR no se puede descargar (0 palabras por /stream). No he intentado reconstruirlo con
-  fragmentos del buscador.
-- HathiTrust (403), fadedpage, gutenberg.ca y otros sitios no responden desde aquí.
-- **Para desbloquearlo**: que se permita `gutenberg.net.au` en la red de la sesión, o que el responsable deje el
-  texto inglés en `fuente/alcott_lost-in-a-pyramid.txt`. El relato tiene unas 3 000 palabras y bastaría con una
-  sesión corta para traducirlo.
-- **Dato para la nota de cabecera**: según las referencias consultadas (Wikipedia, Roger Luckhurst, *The Mummy's
-  Curse*), se publicó en enero de 1869 en *Frank Leslie's The New World*, firmado solo con las iniciales «L. M. A.»,
-  y no en *Frank Leslie's Popular Monthly*. Conviene comprobarlo antes de redactar la nota.
+- **Fuente**: Project Gutenberg Australia, eBook n.º 0603041h (julio de 2006, preparado por Richard Scott),
+  https://gutenberg.net.au/ebooks06/0603041h.html. Copia en `fuente/alcott_lost-in-a-pyramid.txt`. Se han
+  descartado la cabecera y el pie de Gutenberg y el rótulo «THE END». PGA no indica de qué edición impresa sale.
+  Primera publicación: *Frank Leslie's The New World*, enero de 1869, firmado «L. M. A.».
+- **Párrafos**: 84 en el original (desde «"And what are these, Paul?"» hasta «…such a fate as this.», sin contar
+  los rótulos «I» y «II») y 84 en la traducción. La carta del amigo de Niles (2 párrafos) va en un único bloque `>`
+  con una línea `>` vacía entre los dos párrafos. **Palabras**: unas 3 880 en inglés y unas 4 000 en español.
+- **Estructura**: se conservan las dos partes del original como `->**I**<-` y `->**II**<-`.
+- **Diálogo dentro del relato de Forsyth**: como en «El anillo de Thoth», el relato de Forsyth abre con raya y
+  sigue con comillas de seguir (`»`) al principio de cada párrafo. Las réplicas de Niles y del narrador dentro de
+  ese relato van entre comillas latinas (`»«…»`). Lo mismo vale para la nota de Niles («N. N.»).
+- **Carta**: sin comillas, en bloque sangrado; «DEAR SIR» → «Muy señor mío:». La indicación del sobre, «Haste»,
+  → «Urgente».
+- **Decisiones**:
+  - «the Cheops» → «la pirámide de Keops» (misma transcripción que en Lovecraft).
+  - «clue» → «hilo» (en el sentido del hilo de Ariadna; Niles va dejando una cuerda).
+  - «Madame la Momie» y «mechante» (sic, sin acento) se dejan en francés, en cursiva: *madame la Momie*, *méchante*.
+  - «Light of the Harem» → *Luz del Harén*, en cursiva, porque es el título del cuadro que pinta Forsyth. Alude a
+    «The Light of the Haram», el último relato de *Lalla Rookh* (1817), de Thomas Moore. El apéndice podría
+    explicarlo.
+  - «our blooming Eve» → «nuestra lozana Eve»: se deja el diminutivo inglés de Evelyn.
+  - «old cabinet» → «el viejo bargueño». «boudoir» → «gabinete».
+  - «hooded snake» → «serpiente encapuchada» (una cobra). «adder's tongue» → «lengua de víbora».
+  - En la carta, «till the leaves looked as if sprinkled with blood» → «hasta que los pétalos parecían salpicados
+    de sangre». *Leaves* se refiere aquí a los pétalos de la flor que Niles lleva en el ojal, no a las hojas de la
+    planta.
+  - El final se traduce literalmente: «el amor que sobrevivió incluso a un destino como este».
+- **Nota de cabecera**: dice que en 1869 la autora «triunfaba con la segunda parte de *Mujercitas*». La primera
+  parte apareció en octubre de 1868 y la segunda (*Good Wives*) en abril de 1869.
+- El original no tiene notas al pie.
 
 ## 3. H. P. Lovecraft (para Harry Houdini), «Imprisoned with the Pharaohs» (1924) → `texto/12_bajo-las-piramides.md`
 

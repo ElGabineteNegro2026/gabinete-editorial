@@ -1,6 +1,6 @@
 # El libro de las momias — antología · Archivo Arcano (tapa dura), vol. VI provisional
 
-**Fase:** texto (11 de 12 traducidos; Alcott en curso) → maquetado; prólogo, volumen y subtítulo aprobados (1-12-2026). Envío: 13-19 de diciembre.
+**Fase:** texto completo (12 de 12) → maquetado; prólogo, volumen y subtítulo aprobados (1-12-2026). Envío: 13-19 de diciembre.
 
 ## Decisiones del responsable
 - 30-11-2026: aprueba el título (ficha `candidatos/2026-11-30_el-libro-de-las-momias.md`).
@@ -34,7 +34,7 @@
 | 03 | Loudon, *The Mummy!*, vol. I, cap. IX | ≈ 6.500 | Internet Archive | hecho (el acompañante de Edric es el doctor Entwerfen, no el padre Morris) |
 | 04 | Poe, «Some Words with a Mummy» | ≈ 6.300 | en.wikisource | hecho |
 | 05 | Gautier, prólogo de *Le Roman de la momie* | ≈ 12.250 | fr.wikisource | hecho (más largo de lo previsto; posible corte en las descripciones del valle) |
-| 06 | Alcott, «Lost in a Pyramid» | ≈ 3.000 | **sin fuente**: no está en Wikisource; Gutenberg Australia lo tiene, pero el proxy de la sesión bloquea `gutenberg.net.au` | **pendiente** |
+| 06 | Alcott, «Lost in a Pyramid» | ≈ 4.000 | Project Gutenberg Australia, n.º 0603041h | hecho (1-12-2026) |
 | 07 | Grant Allen | ≈ 5.700 | Gutenberg vía Internet Archive | hecho |
 | 08 | Doyle, «The Ring of Thoth» | ≈ 6.900 | en.wikisource | hecho |
 | 09 | Doyle, «Lot No. 249» | ≈ 12.900 | en.wikisource | hecho |

@@ -60,7 +60,7 @@
 
 **Théophile Gautier, prólogo de *La novela de la momia*.** La escena del hallazgo de la tumba intacta, con su lord inglés y su sabio alemán, fue repetida por los novelistas durante un siglo, y por la realidad en 1922.
 
-**Louisa May Alcott, «Perdidos en una pirámide».** Uno de los primeros relatos en que aparece la maldición de la momia.
+**Louisa May Alcott, «Perdidos en una pirámide».** Uno de los primeros relatos en que aparece la maldición de la momia. Se publicó en enero de 1869 en *Frank Leslie’s The New World*, firmado solo «L. M. A.». El cuadro que pinta Forsyth, *Luz del Harén*, alude al poema oriental *Lalla Rookh* (1817) de Thomas Moore, muy leído entonces.
 
 **Grant Allen, «Mi Nochevieja entre las momias».** Una fantasía irónica sobre la resurrección periódica de los muertos de una pirámide.
 
