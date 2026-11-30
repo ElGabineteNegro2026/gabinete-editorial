@@ -37,6 +37,8 @@ def runs(texto):
     return out
 
 IMAGEN = re.compile(r"^!\[(.*)\]\((.+)\)$")
+# Lámina a página completa (Archivo Arcano): «@lamina ruta | pie» en cualquier línea del relato → página par frente a su apertura
+LAMINA = re.compile(r"^@lamina\s+([^|]+?)\s*(?:\|\s*(.*))?$")
 
 def bloques_de(lineas, base=RAIZ):
     """Convierte líneas Markdown (sin títulos) en bloques.
@@ -135,6 +137,12 @@ def lee_proyecto(dir_proy: Path):
                 actual = {"tipo": "capitulo", "titulo": l[3:].strip(), "impar": capitulos_impar, "bloques": []}
                 cuerpo.append(actual)
             else:
+                m = LAMINA.match(l.strip())
+                if m and actual is not None and actual["tipo"] == "capitulo":
+                    ruta = (dir_proy / m.group(1).strip()).resolve()
+                    if not ruta.exists(): sys.exit(f"Falta la lámina {ruta}")
+                    actual["lamina"] = {"imagen": str(ruta.relative_to(RAIZ)), "pie": runs((m.group(2) or "").strip())}
+                    continue
                 buf.append(l)
         vuelca()
     datos = {
@@ -218,7 +226,14 @@ def hace_docx(dir_proy, slug, meta, col, datos):
             elif "derecha" in b: p_runs(b["derecha"], WD_ALIGN_PARAGRAPH.RIGHT)
             elif "imagen" in b:
                 p = d.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-                p.add_run().add_picture(str(RAIZ / b["imagen"]), width=Cm(11))
+                ruta = RAIZ / b["imagen"]
+                try:
+                    p.add_run().add_picture(str(ruta), width=Cm(11))
+                except Exception:   # JPEG sin cabecera JFIF/Exif (p. ej. de Wikimedia): se normaliza con ImageMagick
+                    tmp = RAIZ / "build" / "img"; tmp.mkdir(parents=True, exist_ok=True)
+                    norm = tmp / (ruta.stem + "_docx.jpg")
+                    subprocess.run(["convert", str(ruta), "-colorspace", "sRGB", "-quality", "92", str(norm)], check=True)
+                    p.add_run().add_picture(str(norm), width=Cm(11))
                 if b["pie"]: p_runs(b["pie"], WD_ALIGN_PARAGRAPH.CENTER)
             else: p_runs(b["p"])
     def salto():
@@ -273,6 +288,8 @@ def hace_docx(dir_proy, slug, meta, col, datos):
             if s["subtitulo"]: centrado(s["subtitulo"], 14, True)
         else:
             d.add_heading(s["titulo"], level=2)
+            if s.get("lamina"):
+                bloques([{"imagen": s["lamina"]["imagen"], "pie": s["lamina"]["pie"]}])
             bloques(s["bloques"])
     # Apéndice
     d.add_heading(datos["textos"]["apendice"], level=2)

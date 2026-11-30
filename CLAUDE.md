@@ -89,6 +89,19 @@ Los textos de manifiesto y apéndice de cada colección están en `colecciones/<
    + página «Una petición del Gabinete» (reseña honesta, sin incentivos; `pagina_resena = false` en `libro.toml` la quita)
 9. Índice
 
+### Ilustraciones interiores de Archivo Arcano (decisión del responsable, 30-11-2026)
+
+Los libros de **Archivo Arcano** llevan ilustraciones o grabados relacionados con el contenido, como rasgo de valor
+de la colección: grabados y estampas históricos de dominio público (artista muerto antes de 1946, con preferencia por
+las ilustraciones originales de cada texto) o, cuando no los haya, ilustraciones generadas para la edición con la API
+de OpenAI (de pago: número de imágenes aprobado por el responsable).
+- **Lámina a página completa**: línea `@lamina ruta | pie` dentro del relato (ruta relativa al proyecto, p. ej.
+  `laminas/01_cranach.jpg`; pie con autor, obra, técnica y año). Va en la página **par**, sin folio, frente a la
+  apertura del relato en la impar. En el DOCX/EPUB sale tras el título.
+- **Viñeta dentro del texto**: `![pie](ruta)` en una línea propia.
+- Imágenes en `proyectos/<slug>/laminas/`, a ≥ 300 ppp en 10 × 16 cm (≈ 1200 × 1900 px); créditos en
+  `laminas/CREDITOS.md`. Las láminas suman páginas: recalcular el lomo y la cubierta de tapa dura.
+
 ### Especificaciones del interior (imprenta)
 
 - Página 6 x 9 in; márgenes interior 2,1 cm, exterior 1,9 cm, superior 2 cm, inferior 2,5 cm (cumplen el

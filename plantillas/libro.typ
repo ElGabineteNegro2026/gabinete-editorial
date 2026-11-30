@@ -32,7 +32,9 @@
     let p = here().page()
     // (o la marca de fin está en lo alto de esta misma página: la sección anterior era una página aislada, p. ej. el manifiesto)
     let blanca = query(<ini>).any(m => m.location().page() == p + 1) and query(<fs>).any(m => m.location().page() == p - 1 or (m.location().page() == p and m.location().position().y < 2cm + 1pt))
-    if not blanca { align(center, text(size: 9pt, str(p))) }
+    // Sin folio tampoco en las láminas (ilustraciones a página completa, Archivo Arcano)
+    let lamina = query(<lam>).any(m => m.location().page() == p)
+    if not blanca and not lamina { align(center, text(size: 9pt, str(p))) }
   },
 )
 
@@ -176,7 +178,23 @@
       align(center, text(font: sans, size: 11pt, s.subtitulo))
     }
   } else {
-    if s.at("impar", default: false) or previo == "parte" { a-impar() } else { pagebreak(weak: true) }
+    let lam = s.at("lamina", default: none)
+    if lam != none {
+      // Lámina a página completa en la par, frente a la apertura del relato en la impar
+      [#metadata("fs") <fs>]
+      pagebreak(to: "even", weak: true)
+      [#metadata("ini") <ini>]
+      [#metadata("lam") <lam>]
+      block(height: 100%, width: 100%, align(center + horizon, layout(size => {
+        // La imagen ocupa el ancho de la caja salvo que sea demasiado alta; el pie va justo debajo
+        let tope = if lam.pie.len() > 0 { size.height * 0.9 } else { size.height }
+        let im = image("/" + lam.imagen, width: size.width)
+        if measure(im, width: size.width).height > tope { im = image("/" + lam.imagen, height: tope) }
+        im
+        if lam.pie.len() > 0 { v(0.4em); text(size: 8.5pt, style: "italic", par(justify: false, runs(lam.pie))) }
+      })))
+      pagebreak()
+    } else if s.at("impar", default: false) or previo == "parte" { a-impar() } else { pagebreak(weak: true) }
     v(1cm)
     heading(level: 2, s.titulo)
     for b in s.bloques { bloque(b) }
