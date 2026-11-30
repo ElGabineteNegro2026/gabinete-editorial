@@ -1,4 +1,5 @@
 ## LA TUMBA INTACTA
+@lamina laminas/05-alt_barbier-lord-doctor.jpg | George Barbier, *El lord y el doctor*, xilografía, 1929.
 
 -->*Théophile Gautier, Le Roman de la momie (1857-1858), prólogo*
 

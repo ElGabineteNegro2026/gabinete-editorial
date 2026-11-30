@@ -1,4 +1,5 @@
 ## BAJO LAS PIRÁMIDES
+@lamina laminas/12_weird-tales-1924.jpg | Ilustración para «Bajo las pirámides» («Imprisoned with the Pharaohs»), *Weird Tales*, 1924.
 
 -->*H. P. Lovecraft para Harry Houdini, «Imprisoned with the Pharaohs» (1924)*
 

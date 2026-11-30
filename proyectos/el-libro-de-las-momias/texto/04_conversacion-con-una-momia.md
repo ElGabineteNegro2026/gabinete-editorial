@@ -1,4 +1,5 @@
 ## CONVERSACIÓN CON UNA MOMIA
+@lamina laminas/04_wogel-poe.jpg | Abot, según Wögel, *Conversación con una momia*, aguafuerte, 1884.
 
 -->*Edgar Allan Poe, «Some Words with a Mummy» (1845)*
 

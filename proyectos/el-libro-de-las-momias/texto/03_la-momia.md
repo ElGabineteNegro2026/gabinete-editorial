@@ -1,4 +1,5 @@
 ## LA MOMIA
+@lamina laminas/03_description-entrada-gran-piramide.jpg | F.-C. Cécile, *La Gran Pirámide al amanecer*, grabado para la *Description de l’Égypte*, 1809.
 
 -->*Jane Webb Loudon, The Mummy! A Tale of the Twenty-Second Century (1827), vol. I, cap. IX*
 

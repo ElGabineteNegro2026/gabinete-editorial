@@ -1,4 +1,5 @@
 ## DOCUMENTOS DEL ARCHIVO (II)
+@lamina laminas/02_guanches-1766.jpg | *Sepulturas de los guanches, o momias de Tenerife*, aguafuerte, Venecia, 1766.
 
 ->**Los «xaxos» de Tenerife**<-
 

@@ -1,4 +1,5 @@
 ## PERDIDOS EN UNA PIRÁMIDE, O LA MALDICIÓN DE LA MOMIA
+@lamina laminas/06_description-galeria-gran-piramide.jpg | F.-C. Cécile, *La Gran Galería de la Gran Pirámide*, grabado para la *Description de l’Égypte*, 1809.
 
 -->*Louisa May Alcott, «Lost in a Pyramid; or, The Mummy's Curse» (1869)*
 

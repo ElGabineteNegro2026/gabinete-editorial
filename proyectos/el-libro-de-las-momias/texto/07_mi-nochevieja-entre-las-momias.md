@@ -1,4 +1,5 @@
 ## MI NOCHEVIEJA ENTRE LAS MOMIAS
+@lamina laminas/07_roberts-nilo-dahshur.jpg | David Roberts, *El Nilo, con las pirámides de Dahshur y Saqqara al fondo*, litografía, 1846.
 
 -->*Grant Allen, «My New Year's Eve Among the Mummies» (1878)*
 

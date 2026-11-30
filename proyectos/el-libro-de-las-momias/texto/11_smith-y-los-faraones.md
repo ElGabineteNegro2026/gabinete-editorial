@@ -1,4 +1,5 @@
 ## SMITH Y LOS FARAONES
+@lamina laminas/11_elliot-smith-dama.jpg | *Momia de una reina del Imperio Nuevo, Museo de El Cairo*, fotografía, 1912.
 
 -->*H. Rider Haggard, «Smith and the Pharaohs» (1912-1913)*
 

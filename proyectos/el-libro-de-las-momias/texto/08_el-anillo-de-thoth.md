@@ -1,4 +1,5 @@
 ## EL ANILLO DE THOTH
+@lamina laminas/08_description-cabeza-momia.jpg | *Cabeza de momia de mujer, Tebas*, grabado para la *Description de l’Égypte*, 1809.
 
 -->*Arthur Conan Doyle, «The Ring of Thoth» (1890)*
 

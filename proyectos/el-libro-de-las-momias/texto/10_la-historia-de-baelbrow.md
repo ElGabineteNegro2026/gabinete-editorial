@@ -1,4 +1,5 @@
 ## LA HISTORIA DE BAELBROW
+@lamina laminas/10_minns-baelbrow.jpg | B. E. Minns, ilustración para «La historia de Baelbrow», 1898.
 
 -->*E. y H. Heron, «The Story of Baelbrow» (1898)*
 
