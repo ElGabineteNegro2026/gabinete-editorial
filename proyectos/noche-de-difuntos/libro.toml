@@ -39,3 +39,20 @@ encuadre = [0.62, 0.5]
 ilustracion = "cubierta/fuseli_pesadilla_grabado_lamina.jpg"
 grabado = true
 recorte_grabado = 0.01
+
+
+[tapa_dura]   # edición en tapa dura con láminas (decisión del responsable, 1-12-2026)
+isbn = "En trámite"
+laminas = [
+  ["EL HOMBRE DE ARENA", "laminas/01_hoffmann-hombre-de-arena.jpg", "E. T. A. Hoffmann, *Coppelius en casa de Nathanael*, dibujo a pluma del autor, h. 1816."],
+  ["LA CASA VACÍA", "laminas/02_britten-casa-desierta.jpg", "W. E. F. Britten, *La casa desierta*, fotograbado, 1901."],
+  ["LA LEYENDA DE SLEEPY HOLLOW", "laminas/03_darley-sleepy-hollow.jpg", "F. O. C. Darley, *El jinete sin cabeza persigue a Ichabod Crane*, 1850."],
+  ["¿QUÉ FUE ESO?", "laminas/05_fussli-pesadilla.jpg", "Según J. H. Füssli, *La pesadilla*, grabado, 1791."],
+  ["LA CASA Y EL CEREBRO", "laminas/06_redon-casa-encantada.jpg", "Odilon Redon, *Vi un resplandor amplio y pálido*, litografía para *La casa encantada*, 1896."],
+  ["EL MONTE DE LAS ÁNIMAS", "laminas/08_dore-juicio-final.jpg", "Gustave Doré, *Los muertos se levantan*, grabado para *La leyenda del judío errante*, 1856."],
+  ["MAESE PÉREZ EL ORGANISTA", "laminas/09_dore-catedral-sevilla.jpg", "Gustave Doré, *Interior de la catedral de Sevilla*, grabado para *L'Espagne*, 1874."],
+  ["CARMILLA", "laminas/10_friston-carmilla.jpg", "D. H. Friston, ilustración para *Carmilla*, *The Dark Blue*, 1872."],
+  ["EL HORLA", "laminas/13_julian-damazy-horla.jpg", "W. Julian-Damazy, ilustración para *El Horla*, grabado de G. Lemoine, h. 1908."],
+  ["LA MUERTE DE HALPIN FRAYSER", "laminas/14_dore-selva-oscura.jpg", "Gustave Doré, *La selva oscura*, grabado para el *Infierno*, 1861."],
+  ["EL PAPEL AMARILLO", "laminas/16_hatfield-papel-amarillo.jpg", "J. H. Hatfield, ilustración para «El papel amarillo», *New England Magazine*, 1892."],
+]

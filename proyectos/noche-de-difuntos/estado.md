@@ -115,3 +115,11 @@
   láminas y el ISBN de la sección `[tapa_dura]` de `libro.toml`.
 - En curso: búsqueda de láminas de dominio público (hasta 6 generadas con OpenAI para los huecos).
 - Pendiente: plantilla de KDP de tapa dura (papel crema) con el número de páginas → cubierta adaptada; ISBN de la tapa dura; precio.
+- 1-12-2026: **11 láminas de dominio público** (créditos en `laminas/CREDITOS.md`), 6 de ellas originales o de época del
+  propio texto: dibujo de Hoffmann para «El hombre de arena», Darley (Sleepy Hollow, 1850), Redon (*La Maison hantée*, 1896,
+  para Bulwer-Lytton), Friston (*Carmilla*, 1872), Julian-Damazy (*El Horla*, h. 1908) y Hatfield («The Yellow Wall-Paper»,
+  1892); además Britten, Füssli y tres Doré.
+- **6 huecos** (La habitación perdida, Los ojos verdes, La sombra en la esquina, La mano, La ventana tapiada, La cosa maldita),
+  con prompts en `laminas/CREDITOS.md`. **CONSULTA**: aprobar 6 imágenes generadas con OpenAI para estos dos omnibus (la
+  aprobación de «hasta 6» era para *El libro de las momias*).
+- Interior de tapa dura provisional, con 11 láminas: **418 páginas** (con las 17, unas 430); fuentes incrustadas.
