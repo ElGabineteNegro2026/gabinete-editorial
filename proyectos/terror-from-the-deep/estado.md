@@ -1,6 +1,6 @@
 # Terror from the Deep — antología en inglés (horror marino)
 
-**Fase:** aprobado → texto (producción desde el 24-11-2026)
+**Fase:** **listo para KDP salvo ISBN** (26-11-2026); envío la semana del 3 al 9 de enero de 2027.
 
 ## Decisiones del responsable
 - 23-11-2026: aprueba la n.º 1 del plan de la línea en inglés (`candidatos/2026-11-23_plan-linea-ingles.md`) y la pone en producción el 24-11-2026 a las 4:05.

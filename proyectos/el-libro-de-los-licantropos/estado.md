@@ -1,6 +1,6 @@
 # El libro de los licántropos — antología · Archivo Arcano vol. V (tapa dura)
 
-**Fase:** texto (traducción en curso), reanudado el 24-11-2026
+**Fase:** **listo para KDP salvo ISBN** (24-11-2026); lanzamiento a finales de diciembre de 2026, por confirmar.
 
 ## Decisiones del responsable
 - 16-11-2026: aprueba la antología como siguiente volumen de Archivo Arcano, con la selección propuesta en `candidatos/2026-11-16_el-libro-de-los-licantropos.md`.

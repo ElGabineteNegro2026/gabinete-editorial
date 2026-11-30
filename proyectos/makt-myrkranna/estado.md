@@ -1,6 +1,6 @@
 # Makt myrkranna — Bram Stoker / Valdimar Ásmundsson · Límite Abisal, vol. XIX
 
-**Fase:** **listo para KDP** (17-11-2026; lanzamiento esta semana)
+**Fase:** **publicado** (tienda id 1300); resubida con página de reseña preparada (23-11-2026).
 
 ## Decisiones del responsable
 - 17-11-2026: entrega el manuscrito maquetado en Word (`MAKTMYRKRANNA_El_Gabinete_Negro_6x9_editable_final.doc`), con prólogo de «El Editor», apéndice, vol. XIX e ISBN 9798143163683 (ISBN gratuito de KDP, tapa blanda), y la portada definitiva (`cubierta/portada_responsable.jpg`). Pide revisar la maquetación, generar Word y PDF para KDP y diseñar la cubierta completa a partir de la portada.
