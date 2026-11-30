@@ -195,3 +195,6 @@ Fuentes descargadas de Project Gutenberg en `fuente/`:
   **14,479 × 10,417 in, lomo 1,061 in, PROVISIONAL** (estimación: lomo ≈ páginas × 0,002252 + 0,412 in, que reproduce el
   14,429 de 266 páginas). **CONSULTA urgente**: copiar de la calculadora de KDP (tapa dura, 288 págs., papel blanco) el ancho
   total y el lomo, y ejecutar `python3.13 cubierta/ajustar_lomo.py <ancho> <lomo>`.
+- 1-12-2026: dos láminas sustituidas por **ilustraciones generadas con OpenAI** (2 de las 6 aprobadas): 06, la loba blanca
+  junto a la tumba abierta (antes Grasset), y 13, Gabriel-Ernest junto al remanso con el reflejo de un lobo (antes Doré).
+  Grises, ampliadas ×2. Sigue en 288 páginas. Créditos en `laminas/CREDITOS.md`. **En KDP: declarar imágenes generadas por IA.**

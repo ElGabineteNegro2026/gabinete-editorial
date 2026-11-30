@@ -1,5 +1,5 @@
 ## GABRIEL-ERNEST
-@lamina laminas/13_dore-lobo.jpg | Gustave Doré, *Caperucita Roja*, grabado, 1862.
+@lamina laminas/13_gabriel-ernest_generada.jpg | *Gabriel-Ernest*, ilustración generada para esta edición.
 
 -->*Saki (H. H. Munro), Reginald in Russia (1910)*
 

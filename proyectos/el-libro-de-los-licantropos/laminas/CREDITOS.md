@@ -38,3 +38,13 @@ Wikimedia Commons el 30-11-2026 y normalizadas a JPEG con cabecera JFIF y 300 pp
   Si se consigue un escaneo bueno (Project Gutenberg n.º 46234, hoy en mantenimiento), sería la opción preferente.
 - Descartadas por resolución: *Die Emeis* de Geiler von Kaysersberg (1517, 681 px), frontispicio de *The Book of
   Were-Wolves* de Baring-Gould (1865, 713 px; el PDF de Google está borroso), Maurice Sand, *Les Lupins* (1858, 968 px).
+
+## Ilustraciones generadas para esta edición (1-12-2026)
+Generadas con la API de imágenes de OpenAI (`gpt-image-2`, 1024 × 1536, calidad alta) dentro del cupo aprobado por el
+responsable (hasta 6 por libro); pasadas a grises y ampliadas ×2 en local. Prompts en `PROMPTS_generadas.md`. En KDP, las
+imágenes del libro se declaran generadas por IA.
+| Nº | Archivo | Sustituye a | Pie |
+|---|---|---|---|
+| 06 | `06_loba-harz_generada.jpg` | Grasset (no ilustraba el relato) | *La loba blanca*, ilustración generada para esta edición. |
+| 13 | `13_gabriel-ernest_generada.jpg` | Doré, *Caperucita* | *Gabriel-Ernest*, ilustración generada para esta edición. |
+Cupo usado: 2 de 6 (un intento de la 13 fue rechazado por el filtro de OpenAI sin generar imagen).

@@ -1,5 +1,5 @@
 ## LA LOBA BLANCA DE LAS MONTAÑAS DEL HARZ
-@lamina laminas/06_grasset.jpg | Eugène Grasset, *Tres mujeres y tres lobos*, litografía, h. 1900.
+@lamina laminas/06_loba-harz_generada.jpg | *La loba blanca*, ilustración generada para esta edición.
 
 -->*Frederick Marryat, The Phantom Ship (1839), cap. XXXIX*
 
