@@ -44,3 +44,16 @@
 - Lectura de corrección completa y ficha `kdp.md`.
 - Lanzamiento previsto: septiembre de 2027 (Halloween). Todos los textos son anteriores a 1931 y sus autores murieron
   antes de 1946: derechos mundiales.
+
+## Cubierta (30-11-2026)
+- Decisiones del responsable (30-11-2026): **color rojo óxido** (#9b3d23); **generar 2 propuestas** de ilustración con
+  la API de OpenAI (saldo recargado).
+- Generadas 2 ilustraciones (`gpt-image-2`, 1024 × 1536; coste: 2 imágenes en calidad alta). Créditos en `cubierta/CREDITOS.md`.
+- Cubierta compuesta por el Editor Jefe con `cubierta/componer_cubierta.py`, en el diseño de serie del n.º 1: banda
+  superior, Oswald y Cormorant Garamond (OFL), fondo hueso con grano. Barras de KDP: hueco libre abajo a la derecha de la contra.
+  - Propuesta 1: `cubierta/older-than-the-church_cubierta_kdp_p1.pdf` / `.jpg` y `…_portada_ebook_p1.jpg`.
+  - Propuesta 2: `cubierta/older-than-the-church_cubierta_kdp_p2.pdf` / `.jpg` y `…_portada_ebook_p2.jpg`.
+  - Medida: **13,135 × 9,250 in** (354 páginas, crema, lomo 22,48 mm). PDF solo de imagen (sin fuentes que incrustar).
+  - Resolución de la ilustración en el recuadro: ≈ 200 ppp (1024 px en 5,1 in). KDP la acepta, pero para imprenta
+    convendría ampliarla (≥ 1536 px de ancho): CONSULTA (nueva generación a mayor tamaño o ampliación).
+- CONSULTA: elegir la propuesta definitiva (1 o 2).
