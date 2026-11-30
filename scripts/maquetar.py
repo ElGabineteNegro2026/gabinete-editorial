@@ -166,9 +166,9 @@ def lee_proyecto(dir_proy: Path):
 
 # ---------------------------------------------------------------- PDF (Typst)
 
-def hace_pdf(dir_proy, slug, json_path):
+def hace_pdf(dir_proy, slug, json_path, sufijo=""):
     import typst
-    out = dir_proy / "interior" / f"{slug}_interior_6x9.pdf"
+    out = dir_proy / "interior" / f"{slug}_interior{sufijo}_6x9.pdf"
     out.parent.mkdir(exist_ok=True)
     def compila(extra):
         typst.compile(str(RAIZ / "plantillas" / "libro.typ"), output=str(out), root=str(RAIZ),
@@ -334,15 +334,29 @@ def main():
     solo = sys.argv[sys.argv.index("--solo") + 1] if "--solo" in sys.argv else None
     slug = dir_proy.name
     meta, col, datos = lee_proyecto(dir_proy)
+    tapa_dura = "--tapa-dura" in sys.argv
+    if tapa_dura:
+        # Edición en tapa dura de un libro de tapa blanda: mismo texto + láminas de [tapa_dura] e ISBN propio.
+        # Solo genera el PDF interior_tapa_dura; la tapa blanda y el ebook no cambian.
+        td = meta.get("tapa_dura", {})
+        datos["isbn"] = td.get("isbn", "En trámite")
+        caps = [s for s in datos["cuerpo"] if s["tipo"] in ("capitulo", "parte")]   # primera coincidencia por título
+        for titulo, ruta, pie in td.get("laminas", []):
+            c = next((x for x in caps if x["titulo"] == titulo), None)
+            if c is None: sys.exit(f"[tapa_dura] lámina para un capítulo que no existe: {titulo}")
+            r = (dir_proy / ruta).resolve()
+            if not r.exists(): sys.exit(f"Falta la lámina {r}")
+            c["lamina"] = {"imagen": str(r.relative_to(RAIZ)), "pie": runs(pie)}
+        solo = "pdf"
     build = dir_proy / "build"; build.mkdir(exist_ok=True)
-    jp = build / "libro.json"
+    jp = build / ("libro_tapa_dura.json" if tapa_dura else "libro.json")
     jp.write_text(json.dumps(datos, ensure_ascii=False, indent=1), encoding="utf-8")
     capitulos = sum(1 for s in datos["cuerpo"] if s["tipo"] == "capitulo")
     palabras = sum(len(r[0].split()) for s in datos["cuerpo"] if s["tipo"] == "capitulo"
                    for b in s["bloques"] for k in ("p", "cita", "centrado", "derecha") if k in b for r in b[k])
     print(f"{datos['titulo']} — {col['nombre']} — {capitulos} capítulos, {palabras} palabras")
     if solo in (None, "pdf"):
-        hace_pdf(dir_proy, slug, jp)
+        hace_pdf(dir_proy, slug, jp, "_tapa_dura" if tapa_dura else "")
     if solo in (None, "docx", "epub"):
         dx = hace_docx(dir_proy, slug, meta, col, datos)
         if solo in (None, "epub"):

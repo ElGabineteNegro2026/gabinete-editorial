@@ -156,10 +156,27 @@
   })
 }
 
+// Lámina a página completa (Archivo Arcano y ediciones en tapa dura): página par, sin folio, frente a la apertura
+#let lamina-pagina(lam) = {
+  [#metadata("fs") <fs>]
+  pagebreak(to: "even", weak: true)
+  [#metadata("ini") <ini>]
+  [#metadata("lam") <lam>]
+  block(height: 100%, width: 100%, align(center + horizon, layout(size => {
+    let tope = if lam.pie.len() > 0 { size.height * 0.9 } else { size.height }
+    let im = image("/" + lam.imagen, width: size.width)
+    if measure(im, width: size.width).height > tope { im = image("/" + lam.imagen, height: tope) }
+    im
+    if lam.pie.len() > 0 { v(0.4em); text(size: 8.5pt, style: "italic", par(justify: false, runs(lam.pie))) }
+  })))
+  pagebreak()
+}
+
 // ======================= CUERPO =======================
 #let previo = none
 #for s in L.cuerpo {
   if s.tipo == "parte" {
+    if s.at("lamina", default: none) != none { lamina-pagina(s.lamina) }
     // Si va justo tras la página de título interior, comparte página con ella (como en Belfegor)
     if previo == "titulo-obra" { v(1.5cm) } else { a-impar(); v(4.5cm) }
     heading(level: 1, s.titulo)
@@ -180,20 +197,7 @@
   } else {
     let lam = s.at("lamina", default: none)
     if lam != none {
-      // Lámina a página completa en la par, frente a la apertura del relato en la impar
-      [#metadata("fs") <fs>]
-      pagebreak(to: "even", weak: true)
-      [#metadata("ini") <ini>]
-      [#metadata("lam") <lam>]
-      block(height: 100%, width: 100%, align(center + horizon, layout(size => {
-        // La imagen ocupa el ancho de la caja salvo que sea demasiado alta; el pie va justo debajo
-        let tope = if lam.pie.len() > 0 { size.height * 0.9 } else { size.height }
-        let im = image("/" + lam.imagen, width: size.width)
-        if measure(im, width: size.width).height > tope { im = image("/" + lam.imagen, height: tope) }
-        im
-        if lam.pie.len() > 0 { v(0.4em); text(size: 8.5pt, style: "italic", par(justify: false, runs(lam.pie))) }
-      })))
-      pagebreak()
+      lamina-pagina(lam)
     } else if s.at("impar", default: false) or previo == "parte" { a-impar() } else { pagebreak(weak: true) }
     v(1cm)
     heading(level: 2, s.titulo)
