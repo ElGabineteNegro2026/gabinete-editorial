@@ -157,3 +157,19 @@ el hombre lobo era el vecino, el marido, la esposa: alguien que guardaba un secr
 **Cuidado al comunicar.** Las traducciones son nuevas, hechas con IA y revisadas por personas. Basta con decir
 «nueva traducción de El Gabinete Negro». La ilustración de cubierta la hizo el responsable con ChatGPT: no
 atribuirla a un artista.
+
+## Terror from the Deep — *Classic Tales of Sea Monsters and Oceanic Horror*
+
+- **Autores:** Poe, Doyle, Crawford, Wells, Chambers, Hodgson, Cobb, Robertson, Lovecraft y Buchan.
+- **Colección:** Black Cabinet Classics n.º 1, la nueva línea en inglés (para Amazon.com y Amazon.co.uk sobre todo).
+- **Fecha prevista:** envío a KDP la semana del 3 al 9 de enero de 2027 (no antes: lleva a H. G. Wells, en dominio
+  público en España desde el 1-1-2027).
+- **Precio:** 16,99 $ tapa blanda (290 páginas); 4,99 $ ebook.
+- **Sinopsis breve:** quince relatos clásicos del mar y de lo que vive bajo él, de Poe a Lovecraft, en edición anotada:
+  introducción, una nota para cada relato y cronología.
+- **Ganchos para redes:**
+  1. «The deep has never belonged to us.» Quince historias de un siglo de horror oceánico, de 1833 a 1928.
+  2. Antes de Cthulhu: el monstruo marino según Poe, Conan Doyle y H. G. Wells.
+  3. Nace Black Cabinet Classics: El Gabinete Negro, ahora también en inglés.
+- **Portada:** `proyectos/terror-from-the-deep/cubierta/terror-from-the-deep_portada_ebook.jpg`
+

@@ -1,0 +1,17 @@
+coleccion = "black-cabinet-classics"   # línea en inglés
+idioma = "en"
+titulo = "Older Than the Church"
+subtitulo = "Classic Folk Horror Stories of Pagan Rites, Haunted Villages and Ancient Gods"
+autor = "Hawthorne, Hardy, Kipling, M. R. James, Lovecraft and others"
+volumen = "2"                      # n.º 2 de Black Cabinet Classics (25-11-2026)
+isbn = "Pending"
+creditos_obra = [
+  "Contents and first publication:",
+  "Nathaniel Hawthorne: “Young Goodman Brown” (1835) · E. Nesbit: “Man-Size in Marble” (1887) · Thomas Hardy: “The Withered Arm” (1888) · Rudyard Kipling: “The Mark of the Beast” (1890) · Vernon Lee: “Dionea” (1890) · John Buchan: “No-Man’s-Land” (1899), “The Grove of Ashtaroth” (1910) · M. R. James: “Count Magnus” (1904), “A Warning to the Curious” (1925) · E. F. Benson: “The Man Who Went Too Far” (1904), “Negotium Perambulans…” (1922) · Saki: “Sredni Vashtar” (1911), “The Music on the Hill” (1911) · Edith Wharton: “Kerfol” (1916) · H. P. Lovecraft: “The Picture in the House” (1921), “The Festival” (1925), “The Dunwich Horror” (1929)",
+]
+traduccion = "Introduction and notes: El Gabinete Negro"
+capitulos_en_impar = false
+
+[cubierta]
+# Pendiente: diseño en la línea de Black Cabinet Classics (fondo hueso, linograbado a dos tintas, ocre o rojo óxido).
+papel = "crema"
