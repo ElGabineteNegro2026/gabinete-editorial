@@ -1,0 +1,14 @@
+coleccion = "archivo-arcano"
+titulo = "El libro de las momias"
+subtitulo = "Relatos de momias y maldiciones del antiguo Egipto, de Poe a Lovecraft"   # propuesta de la ficha (CONSULTA)
+autor = "Poe, Alcott, Conan Doyle, Rider Haggard, Lovecraft y otros"
+volumen = "VI"                     # provisional (ficha del 30-11-2026): CONSULTA
+isbn = "En trámite"
+creditos_obra = [
+  "Contenido y títulos originales: se completa al cerrar el sumario.",
+]
+traduccion = "Traducción: El Gabinete Negro (los documentos españoles, con la ortografía actualizada)"
+capitulos_en_impar = false
+
+[cubierta]
+# Tapa dura (case laminate, papel blanco). Pendiente: medidas de la calculadora de KDP y cubierta.
