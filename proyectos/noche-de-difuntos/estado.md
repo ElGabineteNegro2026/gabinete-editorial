@@ -98,3 +98,9 @@
 - Interior regenerado: sigue en **404 páginas**; créditos comprobados; fuentes incrustadas. DOCX y EPUB regenerados, sin ISBN.
 - La cubierta no cambia: 13,260 × 9,250 in.
 - **Fase: listo para KDP.** Subir `interior/noche-de-difuntos_interior_6x9.pdf` y `cubierta/noche-de-difuntos_cubierta_kdp.pdf`.
+
+## Firma del prólogo (30-11-2026, aviso del responsable)
+- «— El Editor / El Gabinete Negro» quedaba sola en la p. 9. Corregido en la plantilla (`plantillas/libro.typ`): el
+  último párrafo del prólogo va siempre unido a la firma. Ahora la p. 9 lleva el último párrafo y la firma.
+- Sigue en **404 páginas** (la cubierta no cambia); fuentes incrustadas. DOCX y EPUB regenerados.
+- Comprobados los demás interiores: en ninguno queda la firma sola.

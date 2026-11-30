@@ -145,9 +145,13 @@
 #if L.prologo != none and L.prologo.len() > 0 {
   a-impar()
   heading(level: 2, C.prologo_titulo)
-  for b in L.prologo { bloque(b) }
-  v(1.2cm)
-  align(right, par(justify: false)[#T.firma \ El Gabinete Negro])
+  for b in L.prologo.slice(0, -1) { bloque(b) }
+  // El último bloque va unido a la firma: «— El Editor» nunca queda sola en una página.
+  block(breakable: false, width: 100%, {
+    bloque(L.prologo.last())
+    v(1.2cm)
+    align(right, par(justify: false)[#T.firma \ El Gabinete Negro])
+  })
 }
 
 // ======================= CUERPO =======================
