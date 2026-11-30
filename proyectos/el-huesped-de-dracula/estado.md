@@ -1,6 +1,6 @@
 # El huésped de Drácula y otros relatos sobrenaturales — Bram Stoker · Cámara Sellada
 
-**Fase:** maquetado (30-11-2026); cubierta en marcha.
+**Fase:** **listo para KDP salvo ISBN** (30-11-2026); envío la semana del 20 al 26 de diciembre.
 
 ## Decisiones del responsable
 - 30-11-2026: entrega el manuscrito en Word (`fuente/El_huesped_de_Dracula_6x9.doc`, no se sube al repositorio) y lo
@@ -33,3 +33,17 @@
   - Propuesta 2 (cementerio del pueblo abandonado con campanario, la luna, el lobo en la ladera):
     `cubierta/el-huesped-de-dracula_cubierta_kdp_p1.pdf` y `…_portada_ebook_p1.jpg`.
 - El volumen aparece como «X» hasta que el responsable fije el número. CONSULTA: elegir propuesta.
+
+## Decisiones del responsable (30-11-2026)
+- **Traducción de la casa** → créditos «Traducción: El Gabinete Negro».
+- **Volumen XVII** de Cámara Sellada.
+- **Prólogo aprobado.**
+- **Precio**: 12,99 € tapa blanda y 2,99 € ebook.
+- **Cubierta definitiva: propuesta 2** (cementerio del pueblo abandonado). La 1 queda como `_p1`, descartada.
+
+## Hecho tras las decisiones (30-11-2026)
+- Interior regenerado con «Volumen XVII»: 104 páginas, fuentes incrustadas. DOCX y EPUB (con portada) regenerados.
+- Cubierta definitiva: `cubierta/el-huesped-de-dracula_cubierta_kdp.pdf` (12,510 × 9,250 in, «VOL.XVII») y
+  `cubierta/el-huesped-de-dracula_portada_ebook.jpg`.
+- Ficha KDP: `kdp.md`. Entrada en `novedades/para-redes.md`.
+- **Fase: listo para KDP salvo ISBN** (y lectura de corrección recomendable: el manuscrito tenía al menos una frase rota).

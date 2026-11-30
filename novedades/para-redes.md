@@ -173,3 +173,18 @@ atribuirla a un artista.
   3. Nace Black Cabinet Classics: El Gabinete Negro, ahora también en inglés.
 - **Portada:** `proyectos/terror-from-the-deep/cubierta/terror-from-the-deep_portada_ebook.jpg`
 
+
+## El huésped de Drácula — *y otros relatos sobrenaturales*
+
+- **Autor:** Bram Stoker.
+- **Colección:** Cámara Sellada, vol. XVII.
+- **Fecha prevista:** envío a KDP la semana del 20 al 26 de diciembre de 2026.
+- **Precio:** 12,99 € tapa blanda (104 páginas); 2,99 € ebook (IVA incluido).
+- **Sinopsis breve:** noche de Walpurgis en las afueras de Múnich: un viajero inglés encuentra, en mitad de la nieve,
+  una tumba atravesada por una estaca de hierro. Seis relatos del creador de *Drácula*, con el capítulo suprimido de su
+  gran novela, «La casa del juez» y «La squaw».
+- **Ganchos para redes:**
+  1. El capítulo que Bram Stoker arrancó de *Drácula*.
+  2. «¡Walpurgis Nacht!»: la noche en que nadie en Baviera sale al camino.
+  3. Un juez que ahorcaba sin piedad, una gata que no olvida, una tumba en la nieve: Stoker más allá del conde.
+- **Portada:** `proyectos/el-huesped-de-dracula/cubierta/el-huesped-de-dracula_portada_ebook.jpg`

@@ -3,8 +3,8 @@
 Preparada por el Editor Jefe el 26-11-2026. **Mercado principal: Amazon.com**; secundarios: Reino Unido, Canadá y
 Australia. Libro en inglés, n.º 1 de **Black Cabinet Classics**. Nombre de la línea, precios y autor principal aprobados por el responsable el 26-11-2026.
 
-**No publicar antes del 1-1-2027**: H. G. Wells (†1946) no entra en dominio público en España hasta ese día.
-Primer envío posible: semana del 3 al 9 de enero de 2027 (el cupo se reinicia el domingo 3).
+**Envío: semana del 6 al 12 de diciembre de 2026, en todos los territorios** (decisión del responsable, 30-11-2026).
+Aviso registrado: H. G. Wells (†1946) no entra en dominio público en España hasta el 1-1-2027.
 
 ---
 
@@ -95,7 +95,7 @@ Alternativa: «Fiction › Horror › Occult» o «Literary Collections › Anth
 | Acabado | **Mate** |
 | Manuscrito | `interior/terror-from-the-deep_interior_6x9.pdf` (**290 páginas**) |
 | Cubierta | `cubierta/terror-from-the-deep_cubierta_kdp.pdf`: **12,975 × 9,25 in**, 300 ppp, sin fuentes |
-| Territorios | **Todos salvo México y Colombia** (en México el plazo llega a 100 años *post mortem* y en Colombia es de 80, así que algunos autores podrían seguir protegidos allí; mejor excluirlos, como prevé el plan de la línea en inglés) |
+| Territorios | **Todos** (decisión del responsable, 30-11-2026) |
 | Precio (aprobado) | Amazon.com **16,99 $** · Reino Unido **12,99 £** · Amazon.de, .fr, .es, .it, .nl **15,99 €** · Canadá **22,99 CAD** · Australia **26,99 AUD** |
 | Distribución ampliada | No |
 

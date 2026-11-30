@@ -2,17 +2,17 @@ coleccion = "camara-sellada"
 titulo = "El huésped de Drácula"
 subtitulo = "y otros relatos sobrenaturales"
 autor = "Bram Stoker"
-volumen = "x"                      # CONSULTA: número de volumen en Cámara Sellada
+volumen = "XVII"                   # aprobado por el responsable el 30-11-2026
 isbn = "En trámite"
 creditos_obra = [
   "Contenido y títulos originales:",
   "«El huésped de Drácula» (Dracula’s Guest, 1914) · «El entierro de las ratas» (The Burial of the Rats, 1914) · «El sueño de las manos rojas» (A Dream of Red Hands, 1894) · «En el valle de la sombra» (In the Valley of the Shadow, 1907) · «La casa del juez» (The Judge’s House, 1891) · «La squaw» (The Squaw, 1893)",
 ]
-traduccion = "Traducción: El Gabinete Negro"   # CONSULTA: confirmar que la traducción del manuscrito es de la casa
+traduccion = "Traducción: El Gabinete Negro"   # traducción de la casa (confirmado el 30-11-2026)
 
 [cubierta]
 papel = "crema"
-ilustracion = "cubierta/ilustracion_20261130_1540_1_x2.png"   # propuesta 1 (OpenAI, 30-11-2026; ampliada ×2)
+ilustracion = "cubierta/ilustracion_20261130_1540_2_x2.png"   # DEFINITIVA: propuesta 2 (OpenAI, 30-11-2026; ampliada ×2), elegida el 30-11-2026
 encuadre = [0.5, 0.5]
 titulo_portada = "EL HUÉSPED|DE DRÁCULA"
 subtitulo_portada = "y otros relatos sobrenaturales"
@@ -22,5 +22,5 @@ sinopsis = "Noche de Walpurgis en las afueras de Múnich. Un viajero inglés des
 cita = "«¡Walpurgis Nacht!»"
 cita_autor = "«El huésped de Drácula»"
 
-[cubierta.variantes.1]   # propuesta 2
-ilustracion = "cubierta/ilustracion_20261130_1540_2_x2.png"
+[cubierta.variantes.1]   # propuesta 1, descartada
+ilustracion = "cubierta/ilustracion_20261130_1540_1_x2.png"

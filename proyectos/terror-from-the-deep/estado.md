@@ -1,6 +1,6 @@
 # Terror from the Deep — antología en inglés (horror marino)
 
-**Fase:** **listo para KDP salvo ISBN** (26-11-2026); envío la semana del 3 al 9 de enero de 2027.
+**Fase:** **listo para KDP salvo ISBN**; envío la semana del 6 al 12 de diciembre de 2026 (todos los territorios).
 
 ## Decisiones del responsable
 - 23-11-2026: aprueba la n.º 1 del plan de la línea en inglés (`candidatos/2026-11-23_plan-linea-ingles.md`) y la pone en producción el 24-11-2026 a las 4:05.
@@ -108,3 +108,8 @@
 
 ## Calendario (30-11-2026, decisión del responsable: 2 novedades por semana)
 - **Envío a KDP: semana del 6-12 de diciembre de 2026 (adelantado desde enero). Wells (†1946) no es DP en España hasta el 1-1-2027: enviar sin España (ni México ni Colombia) y añadir España en enero (CONSULTA).** Ver `informes/2026-11-30_calendario.md`.
+
+## Decisión del responsable (30-11-2026)
+- **Envío la semana del 6 al 12 de diciembre de 2026, con todos los países** (incluidos España, México y Colombia).
+  Queda registrado el aviso del Editor Jefe: H. G. Wells (†13-8-1946) entra en dominio público en España el 1-1-2027.
+- `kdp.md` actualizado (territorios: todos).
