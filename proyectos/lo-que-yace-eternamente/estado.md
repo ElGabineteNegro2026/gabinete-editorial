@@ -150,3 +150,12 @@
 
 ## Publicación (30-11-2026)
 - El responsable lo ha subido a KDP. **ASIN: B0HTBNNZQK.** ISBN de la tapa blanda: 9798147407332.
+
+## Edición en tapa dura con láminas (decisión del responsable, 1-12-2026)
+- Se añade una **edición en tapa dura** con una lámina a página completa por texto (como Archivo Arcano). Es un formato
+  nuevo del mismo título: **no cuenta para el cupo de KDP** (confirmado por el responsable). La tapa blanda y el ebook no cambian.
+- Interior: `python3 scripts/maquetar.py proyectos/<slug> --tapa-dura` → `interior/<slug>_interior_tapa_dura_6x9.pdf`, con las
+  láminas y el ISBN de la sección `[tapa_dura]` de `libro.toml`.
+- En curso: búsqueda de láminas de dominio público (hasta 6 generadas con OpenAI para los huecos).
+- Pendiente: plantilla de KDP de tapa dura (papel crema) con el número de páginas → cubierta adaptada; ISBN de la tapa dura; precio.
+- Prueba de extensión: con 9 láminas, unas **548 páginas**; el máximo de KDP en tapa dura es 550. Cabe, pero sin margen.
