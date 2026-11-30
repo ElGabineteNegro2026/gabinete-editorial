@@ -63,9 +63,9 @@ Altas desde el 23-11-2026 (6): *Belfegor, el fantasma del Louvre* y *La resucita
 - Cursos: «Cómo escribir relatos de horror cósmico»
 
 ## Anunciados (aún no en la tienda)
-- *Lo que yace eternamente* (Lovecraft, omnibus de Límite Abisal) y *Noche de difuntos* (antología de Cámara Sellada):
-  listos para KDP; envío previsto la semana del 29-11 al 5-12-2026.
-- *El libro de los licántropos* (Archivo Arcano, tapa dura): listo salvo ISBN; finales de diciembre de 2026.
+- *Lo que yace eternamente* (ASIN B0HTBNNZQK) y *Noche de difuntos* (ASIN B0HTC54NYS): enviados a KDP el 30-11-2026;
+  a la venta hacia el 4-5 de diciembre.
+- *El libro de los licántropos* (Archivo Arcano, tapa dura): ISBN en trámite; envío la semana del 20 al 26 de diciembre de 2026.
 - *Terror from the Deep* (Black Cabinet Classics n.º 1): envío la semana del 3 al 9 de enero de 2027.
 
 ## Derechos

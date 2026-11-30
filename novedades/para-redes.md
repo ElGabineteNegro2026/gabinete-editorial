@@ -90,7 +90,7 @@ presas): la sinopsis y la contracubierta se detienen en el misterio a propósito
 
 - **Autor:** H. P. Lovecraft.
 - **Colección:** Límite Abisal, edición especial (omnibus).
-- **Fecha prevista:** envío a KDP la semana del 29-11 al 5-12-2026 (cupo semanal de KDP); a la venta hacia el 4-5 de diciembre, como regalo de Navidad.
+- **Fecha:** **enviado a KDP el 30-11-2026**; a la venta hacia el 4-5 de diciembre, como regalo de Navidad. ASIN: B0HTBNNZQK. ISBN de la tapa blanda: 9798147407332.
 - **Precio:** 21,95 € tapa blanda (532 páginas); 6,99 € ebook (IVA incluido).
 - **Portada:** `novedades/portadas/lo-que-yace-eternamente_portada.jpg`
   (definitiva).
@@ -116,7 +116,7 @@ y unificadas. Tampoco son las «obras completas».
 
 - **Autores:** Hoffmann, Irving, O’Brien, Bulwer-Lytton, Bécquer, Le Fanu, Braddon, Maupassant, Bierce y Gilman.
 - **Colección:** Cámara Sellada, edición especial (antología).
-- **Fecha prevista:** envío a KDP la semana del 29-11 al 5-12-2026 (confirmado); a la venta hacia el 4-5 de diciembre, como regalo de Navidad. Su gran temporada será la de difuntos y Halloween de 2027.
+- **Fecha:** **enviado a KDP el 30-11-2026**; a la venta hacia el 4-5 de diciembre, como regalo de Navidad. ASIN: B0HTC54NYS. ISBN de la tapa blanda: 9798147405963. Su gran temporada será la de difuntos y Halloween de 2027.
 - **Precio:** 19,95 € tapa blanda (404 páginas); 5,99 € ebook (IVA incluido).
 - **Portada:** `novedades/portadas/noche-de-difuntos_portada.jpg`.
 
@@ -138,7 +138,7 @@ traducción nueva.
 - **Autores:** Petronio, Marie de France, Baring-Gould, Menzies, Marryat, Crowe, Erckmann-Chatrian, Stenbock, Field,
   Bierce, Beaugrand y Saki.
 - **Colección:** Archivo Arcano, vol. V (**tapa dura**).
-- **Fecha prevista:** finales de diciembre de 2026, **por confirmar**.
+- **Fecha prevista:** envío a KDP la semana del 20 al 26 de diciembre de 2026 (confirmado por el responsable el 30-11-2026); ISBN en trámite.
 - **Precio:** 24,95 € la tapa dura (266 páginas); 5,99 € el ebook (IVA incluido).
 - **Portada:** `novedades/portadas/el-libro-de-los-licantropos_portada.jpg`. La cubierta completa está en `proyectos/el-libro-de-los-licantropos/cubierta/el-libro-de-los-licantropos_cubierta_tapa_dura.jpg`.
 

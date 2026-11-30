@@ -1,6 +1,6 @@
 # La cámara sellada — antología gótica · Cámara Sellada (volumen especial)
 
-**Fase:** **listo para KDP** (ISBN 9798147405963 desde el 30-11-2026); se envía la semana del 29-11
+**Fase:** **enviado a KDP / publicado** (30-11-2026). ASIN B0HTC54NYS; ISBN 9798147405963.
 
 ## Decisiones del responsable
 - 23-11-2026: aprueba la antología (ficha `candidatos/2026-11-23_antologia-gotica-camara-sellada.md`) y la pone en producción el 24-11-2026 a las 4:05.
@@ -104,3 +104,6 @@
   último párrafo del prólogo va siempre unido a la firma. Ahora la p. 9 lleva el último párrafo y la firma.
 - Sigue en **404 páginas** (la cubierta no cambia); fuentes incrustadas. DOCX y EPUB regenerados.
 - Comprobados los demás interiores: en ninguno queda la firma sola.
+
+## Publicación (30-11-2026)
+- El responsable lo ha subido a KDP. **ASIN: B0HTC54NYS.** ISBN de la tapa blanda: 9798147405963.

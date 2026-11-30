@@ -1,6 +1,6 @@
 # The Witch's Mark: Classic Tales of Witches and Witchcraft — antología (Black Cabinet Classics)
 
-> **CONSULTA: propuesta, no entra en el plan sin aprobación del responsable.** Propuesto el 30-11-2026 (encargo
+> **APROBADO por el responsable el 30-11-2026** (proyecto `proyectos/the-witchs-mark/`). Antes: CONSULTA: propuesta. Propuesto el 30-11-2026 (encargo
 > del 20-11-2026, punto 2: línea en inglés). No forma parte de las seis propuestas de
 > `candidatos/2026-11-23_plan-linea-ingles.md` y no repite ningún texto de *Terror from the Deep* ni de *Older Than
 > the Church*. Pendiente de decisión del responsable.

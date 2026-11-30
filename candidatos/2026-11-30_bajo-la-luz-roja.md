@@ -1,6 +1,6 @@
 # Bajo la luz roja. Cuentos crueles — Maurice Level
 
-> **CONSULTA: propuesta, no entra en el plan sin aprobación del responsable.** Propuesto el 30-11-2026 (encargo
+> **APROBADO por el responsable el 30-11-2026** (proyecto `proyectos/bajo-la-luz-roja/`). Antes: CONSULTA: propuesta. Propuesto el 30-11-2026 (encargo
 > del 20-11-2026, punto 3: inéditos y traducción propia). Pendiente de decisión del responsable.
 
 - **Autor**: Maurice Level (seudónimo de Jules-Marie Level; París, 29-8-1875 – París, 15-4-1926). Médico de

@@ -94,3 +94,7 @@
 - 23-11-2026: el responsable aprueba la página de reseña para todos los libros. Este ya está subido sin ella:
   se añadirá cuando el responsable decida resubirlo (`pagina_resena = false` → quitar la línea, maquetar y
   regenerar la cubierta).
+
+
+## Página de reseña: no se resube (30-11-2026)
+- Decisión del responsable: **no se vuelve a subir** con la página de reseña. El repositorio queda como la versión publicada (`pagina_resena = false`).

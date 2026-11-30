@@ -13,5 +13,5 @@ traduccion = "Introduction and notes: El Gabinete Negro"
 capitulos_en_impar = false
 
 [cubierta]
-# Pendiente: diseño en la línea de Black Cabinet Classics (fondo hueso, linograbado a dos tintas, ocre o rojo óxido).
+# DEFINITIVA (30-11-2026): propuesta 1, compuesta con cubierta/componer_cubierta.py (no con scripts/cubierta.py).
 papel = "crema"

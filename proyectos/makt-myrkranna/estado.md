@@ -51,3 +51,7 @@ Texto pasado a `texto/*.md` (fuente original guardada fuera del repositorio). Co
 - Cubierta regenerada con las mismas medidas (12,715 × 9,250 in). DOCX y EPUB regenerados.
 - Para volver a subirlo a KDP basta con sustituir el interior (`interior/makt-myrkranna_interior_6x9.pdf`);
   la cubierta no cambia de tamaño.
+
+
+## Página de reseña: no se resube (30-11-2026)
+- Decisión del responsable: **no se vuelve a subir** con la página de reseña. El repositorio queda como la versión publicada (`pagina_resena = false`).

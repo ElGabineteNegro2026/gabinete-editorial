@@ -1,6 +1,6 @@
 # La niebla del 26 de octubre y otras historias singulares — Maurice Renard
 
-> **CONSULTA: propuesta, no entra en el plan sin aprobación del responsable.** Propuesto el 30-11-2026 (encargo
+> **APROBADO por el responsable el 30-11-2026** (proyecto `proyectos/la-niebla-del-26-de-octubre/`). Antes: CONSULTA: propuesta. Propuesto el 30-11-2026 (encargo
 > del 20-11-2026, punto 3: inéditos y traducción propia). Pendiente de decisión del responsable.
 
 - **Autor**: Maurice Renard (Châlons-sur-Marne, 28-2-1875 – París, 18-11-1939). El autor de *El peligro azul*

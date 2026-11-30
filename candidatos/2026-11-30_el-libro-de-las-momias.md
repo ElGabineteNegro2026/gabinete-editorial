@@ -1,6 +1,6 @@
 # El libro de las momias — antología (Archivo Arcano, tapa dura)
 
-> **CONSULTA: propuesta, no entra en el plan sin aprobación del responsable.** Propuesto el 30-11-2026 (encargo
+> **APROBADO por el responsable el 30-11-2026** (proyecto `proyectos/el-libro-de-las-momias/`). Antes: CONSULTA: propuesta. Propuesto el 30-11-2026 (encargo
 > del 20-11-2026, punto 5: Archivo Arcano en tapa dura para Navidad). Pendiente de decisión del responsable.
 
 - **Autores**: varios, todos fallecidos antes de 1946 (ver tabla).

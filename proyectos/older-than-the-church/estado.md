@@ -1,6 +1,6 @@
 # Older Than the Church — antología en inglés (folk horror)
 
-**Fase:** cubierta (definitiva el 30-11-2026); interior en primera maqueta, 354 págs.
+**Fase:** revisión (cubierta definitiva, ficha KDP y decisiones del 30-11-2026); 354 págs. Pendiente: corrección final e ISBN.
 
 ## Decisiones del responsable
 - 23-11-2026: aprueba la n.º 2 del plan de la línea en inglés (`candidatos/2026-11-23_plan-linea-ingles.md`) y la pone en producción el 24-11-2026 a las 4:05.
@@ -66,3 +66,14 @@
   `cubierta/older-than-the-church_portada_ebook.jpg` (1600 × 2560). Las `_p1` y `_p2` quedan como propuestas (la 2, descartada).
 - EPUB regenerado con la portada. Si cambia el número de páginas, volver a ejecutar
   `componer_cubierta.py cubierta/ilustracion_20261130_1121_1_x2.png "" 0.02`.
+
+## Decisiones del responsable (30-11-2026)
+- **Introducción aprobada.**
+- **Grant Allen, «Pallinghurst Barrow», fuera**: el libro queda en 17 relatos.
+- **Precio**: 16,99 $ la tapa blanda y 4,99 $ el ebook (resto de mercados, según `kdp.md`).
+- **Autor principal en KDP**: H. P. Lovecraft.
+- Ficha KDP preparada: `kdp.md`.
+
+## Pendiente
+- Lectura de corrección completa (texto ya cotejado con corrector ortográfico; falta lectura humana o pasada final).
+- ISBN gratuito de KDP al dar de alta el libro (envío previsto en septiembre de 2027).

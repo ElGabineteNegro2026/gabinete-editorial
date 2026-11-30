@@ -1,6 +1,6 @@
 # El libro de los licántropos — antología · Archivo Arcano vol. V (tapa dura)
 
-**Fase:** **listo para KDP salvo ISBN** (24-11-2026); lanzamiento a finales de diciembre de 2026, por confirmar.
+**Fase:** **listo para KDP salvo ISBN** (en trámite); envío la semana del 20 al 26 de diciembre de 2026.
 
 ## Decisiones del responsable
 - 16-11-2026: aprueba la antología como siguiente volumen de Archivo Arcano, con la selección propuesta en `candidatos/2026-11-16_el-libro-de-los-licantropos.md`.
@@ -173,3 +173,8 @@ Fuentes descargadas de Project Gutenberg en `fuente/`:
   los 2 huecos semanales de ebook.
 
 **Fase: listo para KDP salvo ISBN** (ISBN gratuito de KDP para la tapa dura; después, regenerar el interior).
+
+
+## Decisiones del responsable (30-11-2026)
+- ISBN de la tapa dura: **en trámite** (créditos con «En trámite» hasta que llegue; entonces, regenerar el interior).
+- **Envío a KDP: semana del 20 al 26 de diciembre de 2026.** La tapa dura tiene cupo propio; el ebook ocupa uno de los 2 huecos de esa semana.

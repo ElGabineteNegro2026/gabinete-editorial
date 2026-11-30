@@ -2,7 +2,7 @@
 
 *(Proyecto llamado antes «Los Mitos de Cthulhu» / «Lovecraft esencial»; carpeta renombrada el 24-11-2026 de `proyectos/los-mitos-de-cthulhu/`.)*
 
-**Fase:** **listo para KDP** (ISBN 9798147407332 desde el 30-11-2026)
+**Fase:** **enviado a KDP / publicado** (30-11-2026). ASIN B0HTBNNZQK; ISBN 9798147407332.
 
 ## Decisiones del responsable
 - 23-11-2026: aprueba el omnibus (ficha `candidatos/2026-11-23_omnibus-lovecraft.md`) y lo pone en producción el 24-11-2026 a las 4:05. Objetivo: Navidad.
@@ -146,3 +146,7 @@
 - La cubierta no cambia (no lleva ISBN; mismo número de páginas): 13,580 × 9,250 in.
 - **Fase: listo para KDP.** Subir `interior/lo-que-yace-eternamente_interior_6x9.pdf` y
   `cubierta/lo-que-yace-eternamente_cubierta_kdp.pdf`.
+
+
+## Publicación (30-11-2026)
+- El responsable lo ha subido a KDP. **ASIN: B0HTBNNZQK.** ISBN de la tapa blanda: 9798147407332.

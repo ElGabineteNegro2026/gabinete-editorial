@@ -1,0 +1,10 @@
+# Bajo la luz roja. Cuentos crueles — Maurice Level · Cámara Sellada
+
+**Fase:** aprobado (30-11-2026)
+
+## Decisiones del responsable
+- 30-11-2026: aprueba el título (ficha `candidatos/2026-11-30_bajo-la-luz-roja.md`).
+
+## Pendiente
+- Traducción propia del francés. Falta el texto fuente: no está en Wikisource y Gutenberg (n.º 14071) no se puede descargar desde aquí; buscar en Gallica.
+- CONSULTA: orden de producción y fecha de lanzamiento; numeración; precio (la ficha lleva propuesta); inicio de la traducción completa.

@@ -92,3 +92,7 @@
   - DOCX y EPUB regenerados.
   - Para añadir la página de reseña en una resubida (no cuenta para el cupo de KDP): quitar esa línea de
     `libro.toml`, maquetar y regenerar la cubierta (446 páginas, 13,365 in).
+
+
+## Página de reseña: no se resube (30-11-2026)
+- Decisión del responsable: **no se vuelve a subir** con la página de reseña. El repositorio queda como la versión publicada (`pagina_resena = false`).

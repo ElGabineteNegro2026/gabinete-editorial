@@ -5,6 +5,7 @@ autor = "Bram Stoker"
 volumen = "XIX"
 isbn = "9798143163683"        # tapa blanda (ISBN gratuito de KDP, del manuscrito del responsable)
 isbn_ebook = ""               # el ISBN de KDP no vale para el ebook; sin ISBN en DOCX/EPUB
+pagina_resena = false        # publicado sin página de reseña; no se resube (decisión del responsable, 30-11-2026)
 creditos_obra = [
   "Título original: Makt myrkranna",
   "Primera publicación: 1901",
