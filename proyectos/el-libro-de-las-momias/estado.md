@@ -52,3 +52,11 @@
 - **Láminas** también para este libro (hasta 6 imágenes generadas con OpenAI, como en *Licántropos*): búsqueda en curso.
 - Permite `gutenberg.net.au`: texto de Alcott descargado (Project Gutenberg Australia, n.º 0603041h); traducción en curso.
 - Papel **crema** (todas las colecciones). Tapa dura: medidas de la plantilla de KDP cuando se cierre el número de páginas.
+
+## Láminas (1-12-2026)
+- 12 láminas, una por texto (créditos en `laminas/CREDITOS.md`): 9 de dominio público —entre ellas las ilustraciones
+  originales de «Lot No. 249» (Smedley, *Harper's* 1892), «The Story of Baelbrow» (Minns, 1898), «Imprisoned with the
+  Pharaohs» (*Weird Tales* 1924), Poe (Abot según Wögel, 1884) y Gautier (Barbier, 1929)— y **3 generadas con OpenAI**
+  (01 embalsamadores, 08 Louvre, 11 museo de El Cairo; cupo usado 3 de 6). Todas en grises.
+- Interior con láminas: **290 páginas**; fuentes incrustadas. DOCX y EPUB regenerados.
+- Pendiente: plantilla de KDP (tapa dura, 290 págs., crema) → cubierta; ficha `kdp.md`; lectura de corrección; precio.

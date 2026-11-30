@@ -1,4 +1,5 @@
 ## DOCUMENTOS DEL ARCHIVO (I)
+@lamina laminas/01_embalsamadores_generada.jpg | *Los embalsamadores*, ilustración generada para esta edición.
 
 ->**El arte de embalsamar**<-
 

@@ -90,3 +90,14 @@ con calidad suficiente).
 > sarcophagi and display cases; in front of them stands a young, beautiful queen with a vulture crown. Soft
 > unearthly light, solemn and dreamlike mood, no violence, no nudity.
 > Black and white 19th-century wood engraving book illustration, fine cross-hatching, no colour, no text.
+
+## Decisiones del Editor Jefe e ilustraciones generadas (1-12-2026)
+- **05**: se usa **05-alt, Barbier** (los protagonistas del prólogo, sin desnudo). Rochegrosse queda en reserva.
+- Generadas con la API de imágenes de OpenAI (`gpt-image-2`, 1024 × 1536, calidad alta), pasadas a grises y ampliadas ×2;
+  prompts en `PROMPTS_generadas.md`. Cupo usado: **3 de 6**. En KDP se declaran imágenes generadas por IA.
+| Nº | Archivo | Sustituye a | Pie |
+|---|---|---|---|
+| 01 | `01_embalsamadores_generada.jpg` | (hueco) | *Los embalsamadores*, ilustración generada para esta edición. |
+| 08 | `08_louvre_generada.jpg` | cabeza de momia de la *Description* | *La sala egipcia del Louvre*, ilustración generada para esta edición. |
+| 11 | `11_museo-cairo_generada.jpg` | fotografía de Elliot Smith | *La asamblea de los faraones*, ilustración generada para esta edición. |
+- Pendiente de verificar: fechas de «Wögel» (04) y del grabador Gasperini (05-alt).
