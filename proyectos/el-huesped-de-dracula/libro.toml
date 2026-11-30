@@ -12,3 +12,12 @@ traduccion = "Traducción: El Gabinete Negro"   # CONSULTA: confirmar que la tra
 
 [cubierta]
 papel = "crema"
+ilustracion = "cubierta/ILUSTRACION_1.png"   # se completa al llegar las propuestas
+encuadre = [0.5, 0.5]
+titulo_portada = "EL HUÉSPED|DE DRÁCULA"
+subtitulo_portada = "y otros relatos sobrenaturales"
+autor_portada = "Bram Stoker"
+paginas = 0
+sinopsis = "Noche de Walpurgis en las afueras de Múnich. Un viajero inglés desoye las súplicas de su cochero, baja a pie hacia un pueblo abandonado y, en mitad de la tormenta de nieve, encuentra una tumba de mármol atravesada por una estaca de hierro. Alguien, en un castillo lejano, le estaba esperando.\n\nSeis relatos de Bram Stoker, el creador de *Drácula*: el episodio suprimido de su gran novela, los traperos de París, un hombre perseguido por un sueño, una casa donde vivió un juez que ahorcaba sin piedad y una gata negra que no olvida. En la Cámara Sellada, el horror no grita: susurra."
+cita = "«¡Walpurgis Nacht!»"
+cita_autor = "«El huésped de Drácula»"
