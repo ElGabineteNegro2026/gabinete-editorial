@@ -3,7 +3,8 @@ titulo = "El libro de los licántropos"
 subtitulo = "Historias de hombres lobo, de Petronio a Saki"   # aprobado el 24-11-2026
 autor = "Petronio, Marie de France, Marryat, Bierce, Saki y otros"
 volumen = "V"
-isbn = "En trámite"
+isbn = "9798147558003"        # tapa dura (ISBN gratuito de KDP, dado por el responsable el 1-12-2026)
+isbn_ebook = ""               # el ISBN de KDP no vale para el ebook
 creditos_obra = [
   "Contenido y títulos originales:",
   "Petronio: «El soldado lobo» (Satyricon, LXI-LXII, siglo I) · Marie de France: «Bisclavret» (Lais, hacia 1170-1190) · Sabine Baring-Gould: «Documentos del archivo (I) y (II)» (The Book of Were-Wolves, caps. VI y VII, 1865) · Sutherland Menzies: «Hugues, el hombre lobo» (Hugues, the Wer-Wolf, 1838) · Frederick Marryat: «La loba blanca de las montañas del Harz» (The Phantom Ship, cap. XXXIX, 1839) · Catherine Crowe: «La mujer loba de Auvernia» (A Story of a Weir-Wolf, 1846) · Erckmann-Chatrian: Hugo el lobo (Hugues-le-loup, 1859) · Eric Stenbock: «La otra orilla» (The Other Side: A Breton Legend, 1893) · Eugene Field: «El hombre lobo» (The Werewolf, 1896) · Ambrose Bierce: «Los ojos de la pantera» (The Eyes of the Panther, 1897) · Honoré Beaugrand: «Correr el lobo» (Le Loup-garou, 1900) · Saki: «Gabriel-Ernest» (1909)",
