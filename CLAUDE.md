@@ -202,8 +202,9 @@ Claude no genera imágenes salvo con Higgsfield (vía 3, aprobada el 17-11-2026)
    amplíala (`upscale_image`) y dilo en el informe.
 
 - Sin texto dentro de la ilustración: título, autor y ornamentos los compone `scripts/cubierta.py`.
-- `scripts/ilustracion.py` (API de imágenes de OpenAI, `gpt-image-2`) queda disponible pero **es de pago y
-  la cuenta no tiene saldo**: no lo uses salvo que el responsable diga que lo ha recargado.
+- `scripts/ilustracion.py` (API de imágenes de OpenAI, `gpt-image-2`): **el responsable ha recargado saldo
+  (30-11-2026)**; conexión comprobada. Es de pago: genera solo lo que pida el responsable (libro y número de
+  propuestas) y anota en el informe cuántas imágenes se han generado.
 - **No uses Canva** (ni su generador de imágenes) para ilustraciones: el responsable lo descartó (14-11-2026).
 - Entrega 2-3 propuestas de cubierta por libro (distintos grabados o encuadres); la definitiva la elige el responsable.
 

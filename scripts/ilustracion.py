@@ -25,6 +25,8 @@ ESTILO = {
                       "blood-red accents, castles, manuscripts, wax seals, red velvet, full moon, bats, highly detailed",
     "archivo-lupin": "cinematic Belle Epoque Paris night scene, deep petrol blue palette with warm candle highlights, "
                      "elegant gentleman thief in top hat seen from behind, mansions, safes, marble busts",
+    "black-cabinet-classics": "bold modern linocut / woodcut print, strong carved lines and flat areas, only two inks "
+                              "(black and one flat accent colour) on warm bone-white paper, no gradients, no photorealism",
 }
 TAMANOS = {"vertical": "1024x1536", "horizontal": "1536x1024", "cuadrado": "1024x1024"}
 
