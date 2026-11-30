@@ -1,4 +1,5 @@
 ## EL SOLDADO LOBO
+@lamina laminas/01_cranach.jpg | Lucas Cranach el Viejo, *El hombre lobo*, xilografía, h. 1512.
 
 -->*Petronio, Satiricón, LXI-LXII (siglo I)*
 

@@ -1,4 +1,5 @@
 ## BISCLAVRET
+@lamina laminas/02_goltzius.jpg | Taller de Hendrick Goltzius, *Licaón convertido en lobo*, grabado, 1589.
 
 -->*Marie de France, Lais (hacia 1170)*
 

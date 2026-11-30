@@ -1,4 +1,5 @@
 ## DOCUMENTOS DEL ARCHIVO (II)
+@lamina laminas/04_wickiana-ginebra.jpg | *El hombre lobo de Ginebra*, dibujo a pluma de la colección Wick, 1580.
 
 ->**Jean Grenier**<-
 

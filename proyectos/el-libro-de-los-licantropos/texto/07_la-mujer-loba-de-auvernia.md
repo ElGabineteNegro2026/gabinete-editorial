@@ -1,4 +1,5 @@
 ## LA MUJER LOBA DE AUVERNIA
+@lamina laminas/07_gevaudan.jpg | Johann Martin Will, *La bestia del Gévaudan*, grabado, 1764.
 
 -->*Catherine Crowe, «A Story of a Weir-Wolf» (1846)*
 

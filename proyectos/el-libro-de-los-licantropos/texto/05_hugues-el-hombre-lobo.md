@@ -1,4 +1,5 @@
 ## HUGUES, EL HOMBRE LOBO
+@lamina laminas/05_william-werewolf.jpg | *Guillermo y el hombre lobo*, frontispicio de la edición de 1832, xilografía.
 
 -->*Sutherland Menzies, The Lady's Magazine and Museum (1838)*
 

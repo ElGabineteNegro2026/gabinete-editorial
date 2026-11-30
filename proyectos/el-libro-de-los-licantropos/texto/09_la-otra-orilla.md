@@ -1,4 +1,5 @@
 ## LA OTRA ORILLA
+@lamina laminas/09_rops-werwolf.jpg | Félicien Rops, *El hombre lobo*, aguafuerte, siglo XIX.
 
 -->*Eric Stenbock, The Spirit Lamp (1893)*
 

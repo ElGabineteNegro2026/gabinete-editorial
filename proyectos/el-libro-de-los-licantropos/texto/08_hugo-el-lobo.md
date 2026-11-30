@@ -1,4 +1,5 @@
 ## HUGO EL LOBO
+@lamina laminas/08_bayard-nideck.jpg | Émile Bayard, ilustración para *Hugo el Lobo*, grabado, 1867.
 
 -->*Erckmann-Chatrian, Hugues-le-loup (1859)*
 

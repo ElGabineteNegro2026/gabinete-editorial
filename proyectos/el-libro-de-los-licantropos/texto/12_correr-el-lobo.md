@@ -1,4 +1,5 @@
 ## CORRER EL LOBO
+@lamina laminas/12_sandham-delivrance.jpg | Henry Sandham, *La liberación*, ilustración para «Correr el lobo», 1900.
 
 -->*Honoré Beaugrand, La chasse-galerie (1900)*
 

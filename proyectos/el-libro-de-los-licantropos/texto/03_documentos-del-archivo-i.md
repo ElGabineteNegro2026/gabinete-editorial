@@ -1,4 +1,5 @@
 ## DOCUMENTOS DEL ARCHIVO (I)
+@lamina laminas/03_stubbe-peeter.jpg | Anónimo, *Vida y muerte de Peter Stubbe, hombre lobo*, xilografía, 1590.
 
 ->**Los procesos del Franco Condado**<-
 

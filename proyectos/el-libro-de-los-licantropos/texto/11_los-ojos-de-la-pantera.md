@@ -1,4 +1,5 @@
 ## LOS OJOS DE LA PANTERA
+@lamina laminas/11_dore-pantera.jpg | Gustave Doré, *Dante y la fiera*, grabado para el *Infierno*, 1861.
 
 -->*Ambrose Bierce (1897)*
 

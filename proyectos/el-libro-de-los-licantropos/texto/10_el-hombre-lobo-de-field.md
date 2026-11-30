@@ -1,4 +1,5 @@
 ## EL HOMBRE LOBO
+@lamina laminas/10_neuses.jpg | *El hombre lobo de Neuses*, hoja volante alemana, grabado, h. 1685.
 
 -->*Eugene Field, Second Book of Tales (1896)*
 

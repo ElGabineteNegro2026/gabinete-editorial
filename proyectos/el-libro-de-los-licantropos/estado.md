@@ -182,3 +182,16 @@ Fuentes descargadas de Project Gutenberg en `fuente/`:
 
 ## Calendario (30-11-2026, decisión del responsable: 2 novedades por semana)
 - **Envío a KDP: semana del 6-12 de diciembre de 2026 (adelantado desde el 20-26 de diciembre).** Ver `informes/2026-11-30_calendario.md`.
+
+## Láminas (30-11 / 1-12-2026; decisión del responsable: «con láminas desde ya», hasta 6 imágenes generadas)
+- 13 láminas, una por texto, en `laminas/` (créditos completos en `laminas/CREDITOS.md`): Cranach, Goltzius, panfleto de
+  Stubbe Peeter (1590), colección Wick (1580), frontispicio de *William and the Werwolf* (1832), Grasset, Will (Gévaudan,
+  1764), **Bayard para *Hugues-le-loup* (Hetzel, 1867, ilustración original)**, Rops, hoja volante de Neuses (h. 1685),
+  Doré (*Infierno*), **Sandham para *La chasse-galerie* (1900, original)** y Doré (*Caperucita*). Todas de dominio público.
+  - Pasadas a escala de grises (el interior es en blanco y negro); Cranach, recortado sin los números de inventario.
+  - Aviso de resolución: la 12 (Sandham) queda a ≈ 195 ppp; no hay copia mejor.
+- Insertadas con `@lamina` (página par, sin folio, frente a la apertura). Interior: **288 páginas** (antes 266); fuentes incrustadas.
+- **Cubierta**: el diseño del responsable se ha adaptado con `cubierta/ajustar_lomo.py` (solo se ensancha la franja del lomo):
+  **14,479 × 10,417 in, lomo 1,061 in, PROVISIONAL** (estimación: lomo ≈ páginas × 0,002252 + 0,412 in, que reproduce el
+  14,429 de 266 páginas). **CONSULTA urgente**: copiar de la calculadora de KDP (tapa dura, 288 págs., papel blanco) el ancho
+  total y el lomo, y ejecutar `python3.13 cubierta/ajustar_lomo.py <ancho> <lomo>`.
