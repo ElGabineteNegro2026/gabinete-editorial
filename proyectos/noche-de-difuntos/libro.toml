@@ -3,7 +3,8 @@ titulo = "Noche de difuntos"            # aprobado el 24-11-2026
 subtitulo = "Antología esencial del relato gótico y de fantasmas"
 autor = "Hoffmann, Irving, Bécquer, Le Fanu, Maupassant, Bierce y otros"
 volumen = "Edición especial"           # aprobado el 24-11-2026
-isbn = "En trámite"
+isbn = "9798147405963"        # tapa blanda (ISBN gratuito de KDP, dado por el responsable el 30-11-2026)
+isbn_ebook = ""               # el ISBN de KDP no vale para el ebook
 creditos_obra = [
   "Contenido y títulos originales:",
   "E. T. A. Hoffmann: «El hombre de arena» (Der Sandmann, 1816) y «La casa vacía» (Das öde Haus, 1817) · Washington Irving: «La leyenda de Sleepy Hollow» (The Legend of Sleepy Hollow, 1820) · Fitz-James O’Brien: «La habitación perdida» (The Lost Room, 1858) y «¿Qué fue eso?» (What Was It?, 1859) · Edward Bulwer-Lytton: «La casa y el cerebro» (The Haunted and the Haunters; or, The House and the Brain, 1859) · Gustavo Adolfo Bécquer: «Los ojos verdes», «El monte de las ánimas» y «Maese Pérez el organista» (1861) · J. Sheridan Le Fanu: Carmilla (1872) · Mary Elizabeth Braddon: «La sombra en la esquina» (The Shadow in the Corner, 1879) · Guy de Maupassant: «La mano» (La Main, 1883) y «El Horla» (Le Horla, 1887) · Ambrose Bierce: «La muerte de Halpin Frayser» (The Death of Halpin Frayser, 1891), «La ventana tapiada» (The Boarded Window, 1891) y «La cosa maldita» (The Damned Thing, 1893) · Charlotte Perkins Gilman: «El papel amarillo» (The Yellow Wall-Paper, 1892)",

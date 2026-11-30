@@ -1,6 +1,6 @@
 # La cámara sellada — antología gótica · Cámara Sellada (volumen especial)
 
-**Fase:** **listo para KDP salvo ISBN**; se envía la semana del 29-11 (24-11-2026)
+**Fase:** **listo para KDP** (ISBN 9798147405963 desde el 30-11-2026); se envía la semana del 29-11
 
 ## Decisiones del responsable
 - 23-11-2026: aprueba la antología (ficha `candidatos/2026-11-23_antologia-gotica-camara-sellada.md`) y la pone en producción el 24-11-2026 a las 4:05.
@@ -91,3 +91,10 @@
 
 ## Ficha KDP (24-11-2026)
 - `kdp.md`: autor principal Bécquer, con los demás autores como colaboradores; descripción, categorías, palabras clave, precios, declaración de IA y posicionamiento.
+
+## ISBN (30-11-2026)
+- El responsable da el ISBN de la tapa blanda: **9798147405963** (ISBN gratuito de KDP). En `libro.toml`:
+  `isbn = "9798147405963"` e `isbn_ebook = ""` (el ISBN de KDP no vale para el ebook).
+- Interior regenerado: sigue en **404 páginas**; créditos comprobados; fuentes incrustadas. DOCX y EPUB regenerados, sin ISBN.
+- La cubierta no cambia: 13,260 × 9,250 in.
+- **Fase: listo para KDP.** Subir `interior/noche-de-difuntos_interior_6x9.pdf` y `cubierta/noche-de-difuntos_cubierta_kdp.pdf`.
