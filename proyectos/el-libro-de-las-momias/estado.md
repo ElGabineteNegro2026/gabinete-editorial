@@ -64,3 +64,11 @@
 ## Precio (1-12-2026)
 - **Aprobado**: 24,95 € la tapa dura y 5,99 € el ebook.
 - Pendiente: plantilla de KDP (tapa dura, 290 págs., crema) y decidir quién hace la cubierta.
+
+## Cubierta definitiva (1-12-2026)
+- Diseño completo del responsable con ChatGPT, a partir del prompt del Editor Jefe: 14,489 × 10,417 in a 300 ppp (290 págs., crema).
+- Retocada por el Editor Jefe: trozo duplicado en la zona del código de barras eliminado y esquina del marco reconstruida;
+  filetes que faltaban en el marco del lomo completados. Detalle en `cubierta/CREDITOS.md`.
+- `cubierta/el-libro-de-las-momias_cubierta_tapa_dura.pdf` (solo imagen, medida exacta) y portada de ebook; EPUB regenerado con portada.
+- Aviso: el marco dorado de la portada queda a unos 2 mm del corte (como en *Licántropos*); ningún texto en riesgo.
+- Pendiente: confirmar la medida con la plantilla de KDP al crear el libro (esperada: 14,489 in para 290 págs.), ISBN, ficha `kdp.md`.
