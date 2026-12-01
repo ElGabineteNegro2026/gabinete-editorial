@@ -60,3 +60,7 @@
   (01 embalsamadores, 08 Louvre, 11 museo de El Cairo; cupo usado 3 de 6). Todas en grises.
 - Interior con láminas: **290 páginas**; fuentes incrustadas. DOCX y EPUB regenerados.
 - Pendiente: plantilla de KDP (tapa dura, 290 págs., crema) → cubierta; ficha `kdp.md`; lectura de corrección; precio.
+
+## Precio (1-12-2026)
+- **Aprobado**: 24,95 € la tapa dura y 5,99 € el ebook.
+- Pendiente: plantilla de KDP (tapa dura, 290 págs., crema) y decidir quién hace la cubierta.

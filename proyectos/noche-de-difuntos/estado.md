@@ -132,3 +132,4 @@
   del ebook no cambia.
 - Interior: `interior/noche-de-difuntos_interior_tapa_dura_6x9.pdf` (418 páginas).
 - Lista salvo ISBN; se crea en KDP cuando se reabra el cupo.
+- 1-12-2026: el responsable decide **no generar** las 6 láminas que faltaban: la tapa dura queda con 11 láminas (418 páginas).
