@@ -347,16 +347,21 @@ def main():
         ppp_ef = PPP * portada.height / (ALTO + 2 * SANGRADO)
         print(f"Portada dada: {portada.width} x {portada.height} px → {ppp_ef:.0f} ppp efectivos en imprenta"
               + ("  (AVISO: < 300 ppp; pedir un original mayor)" if ppp_ef < 290 else ""))
+    # --tapa-dura: edición en tapa dura de un libro de tapa blanda (mismo diseño; medidas de [tapa_dura] en libro.toml)
+    ed_tapa_dura = "--tapa-dura" in sys.argv
+    if ed_tapa_dura:
+        td = meta.get("tapa_dura", {})
+        cub = {**cub, **{k: td[k] for k in ("ancho_total_in", "alto_total_in", "lomo_in", "paginas") if k in td}}
     paginas = cub.get("paginas", 0)
     if not paginas:
-        pdf = dir_proy / "interior" / f"{slug}_interior_6x9.pdf"
+        pdf = dir_proy / "interior" / f"{slug}_interior{'_tapa_dura' if ed_tapa_dura else ''}_6x9.pdf"
         paginas = int(re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", str(pdf)], capture_output=True, text=True).stdout).group(1))
-    tapa_dura = C.get("formato") == "tapa-dura"
+    tapa_dura = C.get("formato") == "tapa-dura" or ed_tapa_dura
     provisional = False
     if tapa_dura:
         # KDP tapa dura (case laminate): margen exterior = vuelta 15 mm + sangrado 3 mm (0,709 in),
         # bisagras de 0,394 in a cada lado del lomo; el lomo de tapa dura lo da la calculadora de KDP.
-        papel = "blanco"  # KDP solo ofrece papel blanco en tapa dura
+        papel = cub.get("papel", "crema")  # todas las colecciones en crema, también en tapa dura (responsable, 1-12-2026)
         EXT = cub.get("vuelta_in", 0.709) * PPP
         BIS = cub.get("bisagra_in", 0.394) * PPP
         if cub.get("lomo_in"):
@@ -375,7 +380,13 @@ def main():
     if tapa_dura and cub.get("ancho_total_in"):           # medidas exactas de la plantilla de KDP
         W_in, H_in = cub["ancho_total_in"], cub["alto_total_in"]
         W, H = math.ceil(W_in * PPP - 1e-6), math.ceil(H_in * PPP - 1e-6)
-        lomo = W - 2 * EXT - 2 * ANCHO - 2 * BIS
+        if cub.get("lomo_in"):
+            # En la plantilla de KDP, ancho total = lomo + 13,575 in: el hueco entre lomo y tapa es de ≈ 0,079 in por lado
+            # (la «bisagra» de 0,394 in de la plantilla cae DENTRO de la tapa: no poner nada importante ahí).
+            lomo = cub["lomo_in"] * PPP
+            BIS = (W - 2 * EXT - 2 * ANCHO - lomo) / 2
+        else:
+            lomo = W - 2 * EXT - 2 * ANCHO - 2 * BIS
     est = C["cubierta"]
     lienzo = Image.new("RGB", (W, H), hexa(est["fondo"])); d = ImageDraw.Draw(lienzo)
     x_contra = EXT; x_lomo = EXT + ANCHO + BIS; x_portada = x_lomo + lomo + BIS
@@ -430,7 +441,8 @@ def main():
     for yy in (y0, y0 + ALTO): dg.line((0, yy, W, yy), fill="#ff00ff", width=3)
     dg.rectangle(caja_barras, outline="#ff00ff", width=3)   # zona del código de barras (solo en la vista previa)
     guia.thumbnail((2400, 2400)); guia.save(out / f"{slug}_cubierta_{sufijo}{sufv}.jpg", quality=88)
-    (portada_dada(portada, 1600, 2560) if portada is not None else componer(col, L, C, ilu, 1600, 2560)).save(out / f"{slug}_portada_ebook{sufv}.jpg", quality=92)
+    if not ed_tapa_dura:   # la portada del ebook es la de la edición de tapa blanda
+        (portada_dada(portada, 1600, 2560) if portada is not None else componer(col, L, C, ilu, 1600, 2560)).save(out / f"{slug}_portada_ebook{sufv}.jpg", quality=92)
     aviso = "  ¡LOMO PROVISIONAL! Copia ancho_total_in, alto_total_in y lomo_in de la calculadora de KDP." if provisional else ""
     print(f"Cubierta {'tapa dura' if tapa_dura else 'tapa blanda'}: {paginas} págs, papel {papel}, "
           f"lomo {lomo / MM:.2f} mm, total {W_in:.3f} x {H_in:.3f} in ({W / MM:.1f} x {H / MM:.1f} mm){aviso}")

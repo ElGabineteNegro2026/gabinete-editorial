@@ -189,3 +189,22 @@ puede retirar libros por declaraciones falsas.
 7. **KU.** Hacer seguimiento de las páginas leídas (KENP) en el informe de KDP: es el indicador principal del ebook.
 8. **Revisión a los 30 días.** Comprobar posición en las 3 categorías y búsquedas por las 7 palabras clave, y
    ajustar las dos más débiles.
+
+
+---
+
+## 9. Edición en tapa dura con láminas (1-12-2026)
+
+Formato nuevo del mismo título: se añade en KDP desde la ficha del libro («Crear tapa dura»); **no cuenta para el cupo**
+(confirmado por el responsable). Los detalles, la descripción, las categorías y las palabras clave son los de la tapa blanda;
+en la descripción puede añadirse: «Edición en tapa dura ilustrada, con una lámina de época frente a cada texto».
+
+| Campo | Valor |
+|---|---|
+| ISBN | 9798147764626 |
+| Tinta y papel | Blanco y negro, **papel crema** |
+| Tamaño | 6 × 9 in · tapa dura laminada (*case laminate*) · acabado mate |
+| Manuscrito | `interior/lo-que-yace-eternamente_interior_tapa_dura_6x9.pdf` (548 páginas) |
+| Cubierta | `cubierta/lo-que-yace-eternamente_cubierta_tapa_dura.pdf`: **15.134 × 10,417 in**, lomo 1.559 in |
+| Precio (aprobado) | **29,95 €** en Amazon.es y resto de mercados en euros; equivalentes en el resto de mercados |
+| IA | Las láminas son grabados y fotografías de dominio público (créditos en `laminas/CREDITOS.md`); declarar la IA de la cubierta como en la tapa blanda. |

@@ -123,3 +123,12 @@
   con prompts en `laminas/CREDITOS.md`. **CONSULTA**: aprobar 6 imágenes generadas con OpenAI para estos dos omnibus (la
   aprobación de «hasta 6» era para *El libro de las momias*).
 - Interior de tapa dura provisional, con 11 láminas: **418 páginas** (con las 17, unas 430); fuentes incrustadas.
+
+## Tapa dura: plantilla de KDP, ISBN y precio (1-12-2026)
+- Plantilla de KDP: **418 páginas, papel crema, 14.809 × 10,417 in, lomo 1.234 in**. ISBN de la tapa dura: pendiente (el responsable no puede crearlo esta semana: cupo de subidas de KDP cerrado).
+- **Precio aprobado: 27,95 €** (tapa dura).
+- Cubierta: `python3.13 scripts/cubierta.py proyectos/noche-de-difuntos --tapa-dura` → `cubierta/noche-de-difuntos_cubierta_tapa_dura.pdf`, mismo
+  diseño que la tapa blanda, a la medida exacta de la plantilla; comprobada sobre las guías (lomo, bisagras, vuelta). La portada
+  del ebook no cambia.
+- Interior: `interior/noche-de-difuntos_interior_tapa_dura_6x9.pdf` (418 páginas).
+- Lista salvo ISBN; se crea en KDP cuando se reabra el cupo.

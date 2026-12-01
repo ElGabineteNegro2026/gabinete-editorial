@@ -43,6 +43,10 @@ recorte_grabado = 0.01
 
 [tapa_dura]   # edición en tapa dura con láminas (decisión del responsable, 1-12-2026)
 isbn = "En trámite"
+ancho_total_in = 14.809   # plantilla de KDP (418 págs., crema), 1-12-2026
+alto_total_in = 10.417
+lomo_in = 1.234
+paginas = 418
 laminas = [
   ["EL HOMBRE DE ARENA", "laminas/01_hoffmann-hombre-de-arena.jpg", "E. T. A. Hoffmann, *Coppelius en casa de Nathanael*, dibujo a pluma del autor, h. 1816."],
   ["LA CASA VACÍA", "laminas/02_britten-casa-desierta.jpg", "W. E. F. Britten, *La casa desierta*, fotograbado, 1901."],

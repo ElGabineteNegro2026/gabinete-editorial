@@ -166,3 +166,12 @@
 - Interior de tapa dura: `interior/lo-que-yace-eternamente_interior_tapa_dura_6x9.pdf`, **548 páginas** (máximo de KDP:
   550); fuentes incrustadas; láminas revisadas frente a cada apertura.
 - Pendiente: plantilla de KDP (tapa dura, 548 págs., crema), ISBN de la tapa dura y precio.
+
+## Tapa dura: plantilla de KDP, ISBN y precio (1-12-2026)
+- Plantilla de KDP: **548 páginas, papel crema, 15.134 × 10,417 in, lomo 1.559 in**. ISBN de la tapa dura: 9798147764626.
+- **Precio aprobado: 29,95 €** (tapa dura).
+- Cubierta: `python3.13 scripts/cubierta.py proyectos/lo-que-yace-eternamente --tapa-dura` → `cubierta/lo-que-yace-eternamente_cubierta_tapa_dura.pdf`, mismo
+  diseño que la tapa blanda, a la medida exacta de la plantilla; comprobada sobre las guías (lomo, bisagras, vuelta). La portada
+  del ebook no cambia.
+- Interior: `interior/lo-que-yace-eternamente_interior_tapa_dura_6x9.pdf` (548 páginas).
+- **Lista para KDP** (ISBN 9798147764626).

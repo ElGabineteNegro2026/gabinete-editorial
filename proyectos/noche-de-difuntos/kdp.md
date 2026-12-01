@@ -145,3 +145,22 @@ Revisión: a los 30 y a los 90 días. En septiembre de 2027, cambiar la n.º 7 p
    en *Noche de difuntos*, la antología esencial de la colección».
 4. Campaña de difuntos y Halloween de 2027 en redes: el título está hecho para esa temporada.
 5. Revisión de categorías y palabras clave a los 30 y a los 90 días.
+
+
+---
+
+## 9. Edición en tapa dura con láminas (1-12-2026)
+
+Formato nuevo del mismo título: se añade en KDP desde la ficha del libro («Crear tapa dura»); **no cuenta para el cupo**
+(confirmado por el responsable). Los detalles, la descripción, las categorías y las palabras clave son los de la tapa blanda;
+en la descripción puede añadirse: «Edición en tapa dura ilustrada, con una lámina de época frente a cada texto».
+
+| Campo | Valor |
+|---|---|
+| ISBN | pendiente (el responsable no puede crearlo esta semana: cupo de subidas de KDP cerrado) |
+| Tinta y papel | Blanco y negro, **papel crema** |
+| Tamaño | 6 × 9 in · tapa dura laminada (*case laminate*) · acabado mate |
+| Manuscrito | `interior/noche-de-difuntos_interior_tapa_dura_6x9.pdf` (418 páginas) |
+| Cubierta | `cubierta/noche-de-difuntos_cubierta_tapa_dura.pdf`: **14.809 × 10,417 in**, lomo 1.234 in |
+| Precio (aprobado) | **27,95 €** en Amazon.es y resto de mercados en euros; equivalentes en el resto de mercados |
+| IA | Las láminas son grabados y fotografías de dominio público (créditos en `laminas/CREDITOS.md`); declarar la IA de la cubierta como en la tapa blanda. |
