@@ -101,12 +101,12 @@ Revisión: a los 30 y a los 90 días.
 
 | Campo | Valor |
 |---|---|
-| ISBN | ISBN gratuito de KDP. Pasárselo al Editor Jefe para ponerlo en los créditos y regenerar el interior. |
-| Tinta y papel | Blanco y negro, **papel blanco** (tapa dura de KDP: sin opción crema) |
+| ISBN | **9798147558003** (ya en los créditos) |
+| Tinta y papel | Blanco y negro, **papel crema** (todas las colecciones; responsable, 1-12-2026) |
 | Tamaño | 6 × 9 in, **sin sangrado** |
 | Acabado | **Mate** |
-| Manuscrito | `interior/el-libro-de-los-licantropos_interior_6x9.pdf` (**266 páginas**) |
-| Cubierta | `cubierta/el-libro-de-los-licantropos_cubierta_tapa_dura.pdf`: diseño del responsable, **14,429 × 10,417 in**, 300 ppp, sin fuentes. KDP debe pedir esa medida para tapa dura de 266 páginas en papel blanco. |
+| Manuscrito | `interior/el-libro-de-los-licantropos_interior_6x9.pdf` (**288 páginas**, con 13 láminas) |
+| Cubierta | `cubierta/el-libro-de-los-licantropos_cubierta_tapa_dura.pdf`: diseño del responsable con el lomo adaptado, **14,484 × 10,417 in** (plantilla de KDP: 288 págs., crema, lomo 0,909 in), 300 ppp, sin fuentes. |
 | Territorios | Todos |
 | Precio | **24,95 €** (aprobado) · Amazon.com **26,99 $** · Reino Unido **21,99 £** · resto de mercados en euros: **24,95 €** |
 
@@ -117,7 +117,7 @@ Revisión: a los 30 y a los 90 días.
 | Pregunta | Respuesta |
 |---|---|
 | Texto | **Sí: «algunas secciones, con edición extensa»**. El prólogo, el apéndice y las notas introductorias los redactó el Editor Jefe (Claude, IA de Anthropic). |
-| Imágenes | **Sí**: la cubierta la hizo el responsable con ChatGPT (OpenAI). |
+| Imágenes | **Sí**: la cubierta la hizo el responsable con ChatGPT (OpenAI), y 2 de las 13 láminas interiores se generaron con OpenAI (las demás son grabados de dominio público). |
 | Traducción | **Sí, todo el libro, con edición extensa**: las tradujeron Claude (y Manus *Hugo el lobo*), y después las revisaron personas (confirmado por el responsable, 24-11-2026). KDP considera «generado por IA» lo que creó la IA aunque luego se haya editado. |
 
 **Riesgo con la política de dominio público.** KDP admite como contenido diferenciado una traducción propia de

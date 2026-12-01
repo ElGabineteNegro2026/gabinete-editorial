@@ -188,3 +188,17 @@ atribuirla a un artista.
   2. «¡Walpurgis Nacht!»: la noche en que nadie en Baviera sale al camino.
   3. Un juez que ahorcaba sin piedad, una gata que no olvida, una tumba en la nieve: Stoker más allá del conde.
 - **Portada:** `proyectos/el-huesped-de-dracula/cubierta/el-huesped-de-dracula_portada_ebook.jpg`
+
+## El libro de las momias — *Relatos de momias y maldiciones del antiguo Egipto, de Poe a Lovecraft*
+
+- **Autores:** Heródoto, Espinosa, Loudon, Poe, Gautier, Alcott, Grant Allen, Conan Doyle, los Heron, Rider Haggard y Lovecraft/Houdini.
+- **Colección:** Archivo Arcano, vol. VI (**tapa dura ilustrada**, con una lámina por texto).
+- **Fecha prevista:** envío a KDP la semana del 13 al 19 de diciembre de 2026.
+- **Precio:** 24,95 € tapa dura (290 páginas); 5,99 € ebook.
+- **Sinopsis breve:** doce textos, de Heródoto a Lovecraft, sobre las momias y sus maldiciones, con doce láminas: grabados
+  de la *Description de l'Égypte*, David Roberts e ilustraciones originales de los relatos.
+- **Ganchos para redes:**
+  1. En 1869 la autora de *Mujercitas* escribió una de las primeras maldiciones de la momia.
+  2. Lovecraft escribió para Houdini un relato bajo la Esfinge.
+  3. En Tenerife también se momificaba a los muertos: así lo contaba un fraile en 1594.
+- **Portada:** `proyectos/el-libro-de-las-momias/cubierta/el-libro-de-las-momias_portada_ebook.jpg`

@@ -1,6 +1,6 @@
 # El libro de las momias — antología · Archivo Arcano (tapa dura), vol. VI provisional
 
-**Fase:** texto completo (12 de 12) → maquetado; prólogo, volumen y subtítulo aprobados (1-12-2026). Envío: 13-19 de diciembre.
+**Fase:** **listo para KDP salvo ISBN** (1-12-2026); envío la semana del 13 al 19 de diciembre de 2026.
 
 ## Decisiones del responsable
 - 30-11-2026: aprueba el título (ficha `candidatos/2026-11-30_el-libro-de-las-momias.md`).
@@ -72,3 +72,7 @@
 - `cubierta/el-libro-de-las-momias_cubierta_tapa_dura.pdf` (solo imagen, medida exacta) y portada de ebook; EPUB regenerado con portada.
 - Aviso: el marco dorado de la portada queda a unos 2 mm del corte (como en *Licántropos*); ningún texto en riesgo.
 - Pendiente: confirmar la medida con la plantilla de KDP al crear el libro (esperada: 14,489 in para 290 págs.), ISBN, ficha `kdp.md`.
+- 1-12-2026: el responsable elige **la versión retocada por el Editor Jefe** (opción 1) como cubierta definitiva.
+- Ficha KDP: `kdp.md`. CONSULTA: autor principal en KDP (propuesta: Arthur Conan Doyle; alternativa: Lovecraft) y
+  confirmar si las traducciones han tenido revisión humana (declaración de IA).
+- **Fase: listo para KDP salvo ISBN**, a falta de esas dos respuestas. Envío: semana del 13 al 19 de diciembre.
