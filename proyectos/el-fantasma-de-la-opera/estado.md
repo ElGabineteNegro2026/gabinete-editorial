@@ -8,3 +8,8 @@
 ## Pendiente (CONSULTA)
 - Envío: 17-23 de enero de 2027 (propuesta: solo tapa dura). Numeración del volumen y precio: 27,95 € tapa dura, CONSULTA.
 - Traducción propia del francés (fr.wikisource), ≈ 85.000 palabras; láminas de Castaigne (en grises).
+
+## Decisiones del responsable (2-12-2026, 2.ª)
+- **Archivo Arcano, vol. VIII** (aprobado).
+- **Formato: solo tapa dura, sin ebook** (aprobado).
+- **Precio: 27,95 € tapa dura** (aprobado).

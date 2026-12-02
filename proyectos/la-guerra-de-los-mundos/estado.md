@@ -8,3 +8,8 @@
 ## Pendiente (CONSULTA)
 - Envío: 10-16 de enero de 2027 (propuesta: solo tapa dura, sin ebook, para no ocupar el cupo de ebooks). Numeración del volumen y precio: 24,95-27,95 € tapa dura, CONSULTA.
 - Traducción propia del inglés (en.wikisource), ≈ 60.000 palabras; ilustraciones de Goble de *Pearson's* como láminas.
+
+## Decisiones del responsable (2-12-2026, 2.ª)
+- **Archivo Arcano, vol. VII** (aprobado).
+- **Formato: solo tapa dura, sin ebook** (aprobado).
+- **Precio: 27,95 € tapa dura** (aprobado).

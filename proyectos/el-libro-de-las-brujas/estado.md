@@ -10,3 +10,8 @@
 - Precio: 24,95 € / 5,99 € (como los vols. V y VI), CONSULTA.
 
 - 2-12-2026: con *La guerra de los mundos* y *El fantasma de la Ópera* antes, la numeración propuesta pasa a ser **vol. IX** (CONSULTA).
+
+## Decisiones del responsable (2-12-2026, 2.ª)
+- **Archivo Arcano, vol. IX** (aprobado).
+- **Formato: tapa dura + ebook** (aprobado).
+- **Precio: 24,95 € tapa dura / 5,99 € ebook** (aprobado).

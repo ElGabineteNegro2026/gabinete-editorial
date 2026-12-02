@@ -30,7 +30,7 @@ conviene aprobar candidatos con antelación (cada semana propondré al menos 4).
 
 Precios aprobados el 2-12-2026: *La niebla del 26 de octubre*, 17,95 €; *Bajo la luz roja*, 14,95 €.
 
-### Archivo Arcano en tapa dura (aprobado el 2-12-2026; semanas y numeración propuestas, CONSULTA)
+### Archivo Arcano en tapa dura (aprobado el 2-12-2026: semanas, numeración, formatos y precios)
 | Semana | Título | Vol. propuesto | Formato propuesto |
 |---|---|---|---|
 | 10-16 ene. | *La guerra de los mundos* (ilustraciones de Goble) | VII | solo tapa dura (no ocupa cupo de ebook) |
