@@ -98,3 +98,6 @@
 
 ## Página de reseña: no se resube (30-11-2026)
 - Decisión del responsable: **no se vuelve a subir** con la página de reseña. El repositorio queda como la versión publicada (`pagina_resena = false`).
+
+## PVP (2-12-2026)
+- Decisión del responsable: **PVP de la tapa blanda 16,49 €**, igual en la tienda web y en Amazon.es (Ley 10/2007 del precio fijo). Sustituye al precio aprobado antes.
