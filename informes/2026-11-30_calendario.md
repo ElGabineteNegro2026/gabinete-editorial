@@ -18,3 +18,14 @@ paralelo con las cubiertas y fichas KDP. A partir del 3 de enero hacen falta **2
 conviene aprobar candidatos con antelación (cada semana propondré al menos 4).
 
 — Editor Jefe
+
+## Enero de 2027 (aprobado por el responsable el 2-12-2026)
+
+| Semana de KDP | Novedad 1 | Novedad 2 | Formatos |
+|---|---|---|---|
+| 3-9 ene. | *El tapón de cristal* (Archivo Lupin V) | *Pale Visitors* (BCC 4) | 2 tapas blandas + 2 ebooks |
+| 10-16 ene. | *La mujer alta. Cuentos de terror españoles del siglo XIX* (Cámara Sellada) | *El huevo de cristal* (Wells, Límite Abisal) | 2 + 2 |
+| 17-23 ene. | *El ojo invisible* (Erckmann-Chatrian, Cámara Sellada) | *The Ghost Pirates* (BCC 5) | 2 + 2 |
+| 24-30 ene. | *El libro de las brujas* (Archivo Arcano VII) | *Las confidencias de Arsène Lupin* (Archivo Lupin VI) | 1 tapa dura + 1 tapa blanda + 2 ebooks |
+
+Precios aprobados el 2-12-2026: *La niebla del 26 de octubre*, 17,95 €; *Bajo la luz roja*, 14,95 €.
