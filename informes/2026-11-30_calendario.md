@@ -29,3 +29,11 @@ conviene aprobar candidatos con antelación (cada semana propondré al menos 4).
 | 24-30 ene. | *El libro de las brujas* (Archivo Arcano VII) | *Las confidencias de Arsène Lupin* (Archivo Lupin VI) | 1 tapa dura + 1 tapa blanda + 2 ebooks |
 
 Precios aprobados el 2-12-2026: *La niebla del 26 de octubre*, 17,95 €; *Bajo la luz roja*, 14,95 €.
+
+### Archivo Arcano en tapa dura (aprobado el 2-12-2026; semanas y numeración propuestas, CONSULTA)
+| Semana | Título | Vol. propuesto | Formato propuesto |
+|---|---|---|---|
+| 10-16 ene. | *La guerra de los mundos* (ilustraciones de Goble) | VII | solo tapa dura (no ocupa cupo de ebook) |
+| 17-23 ene. | *El fantasma de la Ópera* (láminas de Castaigne) | VIII | solo tapa dura |
+| 24-30 ene. | *El libro de las brujas* | IX | tapa dura + ebook |
+| febrero | *El libro de los pactos con el diablo* | X | tapa dura + ebook |
