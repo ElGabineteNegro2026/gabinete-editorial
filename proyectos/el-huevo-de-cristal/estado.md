@@ -8,3 +8,6 @@
 ## Pendiente
 - Traducción propia del inglés (en.wikisource), ≈ 60.000-70.000 palabras → ≈ 220 págs. Sin repetir «In the Abyss» ni «The Sea Raiders» si no se quiere solapar con *Terror from the Deep* (en inglés: no solapa en español).
 - Precio: 15,95 € / 3,99 €, CONSULTA.
+
+## Precio (2-12-2026)
+- **Aprobado**: 15,95 € tapa blanda y 3,99 € ebook.

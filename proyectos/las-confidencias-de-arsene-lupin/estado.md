@@ -8,3 +8,6 @@
 ## Pendiente
 - Traducción propia del francés (fr.wikisource), ≈ 60.000 palabras → ≈ 200 págs.
 - Precio: 13,95 € / 2,99 €, CONSULTA.
+
+## Precio (2-12-2026)
+- **Aprobado**: 14,95 € tapa blanda y 2,99 € ebook.

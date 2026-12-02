@@ -8,3 +8,6 @@
 ## Pendiente
 - Traducción propia del francés (fr.wikisource), ≈ 75.000 palabras → ≈ 240 págs.
 - Precio: 13,95 € tapa blanda / 2,99 € ebook (como los Dossiers I-III), CONSULTA.
+
+## Precio (2-12-2026)
+- **Aprobado**: 16,49 € tapa blanda y 2,99 € ebook.

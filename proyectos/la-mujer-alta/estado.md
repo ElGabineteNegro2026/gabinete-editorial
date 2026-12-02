@@ -8,3 +8,6 @@
 ## Pendiente
 - Texto original en español (es.wikisource), solo limpieza y ortografía actualizada; selección, prólogo y apéndice propios. Esfuerzo muy bajo.
 - Precio: 14,95 € / 3,99 €, CONSULTA.
+
+## Precio (2-12-2026)
+- **Aprobado**: 14,95 € tapa blanda y 2,99 € ebook.
