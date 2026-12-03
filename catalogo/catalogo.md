@@ -1,12 +1,14 @@
-# Catálogo publicado (tienda, 30-11-2026)
+# Catálogo publicado (tienda, 3-12-2026)
 
 Se actualiza en cada revisión semanal desde la API de la tienda.
-Fuente: `https://elgabinetenegro.com/wp-json/wc/store/v1/products?per_page=100` (54 productos, 44 libros).
-Altas desde el 23-11-2026 (6): *Belfegor, el fantasma del Louvre* y *La resucitada y otros relatos de lo sobrenatural*
-(Cámara Sellada); *El mar de las tinieblas: Relatos de horror marítimo*, *El que susurra en la oscuridad* y *El peligro azul*
-(Límite Abisal); *813* (Archivo Lupin nº 4, a 16,49 €). Sin bajas.
+Fuente: `https://elgabinetenegro.com/wp-json/wc/store/v1/products?per_page=100` (57 productos, 47 libros).
+Altas desde el 30-11-2026 (3): *Lo que yace eternamente: Lovecraft esencial* (Límite Abisal, 21,95 €), *Noche de difuntos:
+Antología esencial del relato gótico y de fantasmas* (Cámara Sellada, 19,95 €) y *El libro de los licántropos: Historias de
+hombres lobo, de Petronio a Saki* (Archivo Arcano, 24,95 €; en la tienda antes de su envío a KDP, previsto del 6 al 12 de
+diciembre). Sin bajas.
 
-## Colección Archivo Arcano (4)
+## Colección Archivo Arcano (5)
+- El libro de los licántropos: Historias de hombres lobo, de Petronio a Saki — 24,95 € (alta 12-2026)
 - Drácula: Los manuscritos perdidos — 29,49 €
 - El libro de las casas encantadas — 34,49 €
 - El libro de los cultos prohibidos — 29,95 €
@@ -18,7 +20,8 @@ Altas desde el 23-11-2026 (6): *Belfegor, el fantasma del Louvre* y *La resucita
 - Arsène Lupin y la Aguja Hueca (El Archivo Lupin nº 3) — 13,95 €
 - Arsène Lupin, caballero ladrón (El Archivo Lupin) — 13,95 €
 
-## Colección Cámara Sellada (16)
+## Colección Cámara Sellada (17)
+- Noche de difuntos: Antología esencial del relato gótico y de fantasmas — 19,95 € (alta 12-2026)
 - Belfegor, el fantasma del Louvre — 15,49 €
 - Carmilla — 8,99 €
 - EL EXTRAÑO CASO DEL DR. JEKYLL Y MR. HYDE — 7,99 €
@@ -36,7 +39,8 @@ Altas desde el 23-11-2026 (6): *Belfegor, el fantasma del Louvre* y *La resucita
 - Otra vuelta de tuerca — 9,99 €
 - ¿Qué fue eso? y otros relatos sobrenaturales — 11,13 €
 
-## Colección Límite Abisal (20)
+## Colección Límite Abisal (21)
+- Lo que yace eternamente: Lovecraft esencial — 21,95 € (alta 12-2026)
 - El caso de Charles Dexter Ward — 13,69 €
 - El gran dios Pan — 7,99 €
 - El horror de Dunwich — 7,95 €
@@ -62,11 +66,13 @@ Altas desde el 23-11-2026 (6): *Belfegor, el fantasma del Louvre* y *La resucita
 - Objetos del Gabinete: 3 cuadernos, 1 incienso, 5 velas
 - Cursos: «Cómo escribir relatos de horror cósmico»
 
-## Anunciados (aún no en la tienda)
-- *Lo que yace eternamente* (ASIN B0HTBNNZQK) y *Noche de difuntos* (ASIN B0HTC54NYS): enviados a KDP el 30-11-2026;
-  a la venta hacia el 4-5 de diciembre.
-- *El libro de los licántropos* (Archivo Arcano, tapa dura): ISBN en trámite; envío la semana del 20 al 26 de diciembre de 2026.
-- *Terror from the Deep* (Black Cabinet Classics n.º 1): envío la semana del 3 al 9 de enero de 2027.
+## Anunciados y próximos envíos a KDP
+- *Lo que yace eternamente* (ASIN B0HTBNNZQK) y *Noche de difuntos* (ASIN B0HTC54NYS): ya en la tienda (arriba).
+  Sus ediciones en tapa dura con láminas, pendientes de cupo de KDP.
+- *El libro de los licántropos*: ya en la tienda; envío a KDP la semana del 6 al 12 de diciembre (ISBN 9798147558003).
+- *El libro de las momias* y *Older Than the Church*: semana del 13 al 19 de diciembre.
+- *El huésped de Drácula* y *The Witch's Mark*: semana del 20 al 26 de diciembre.
+- *Terror from the Deep* (Black Cabinet Classics n.º 1): envío la semana del 6 al 12 de diciembre (todos los territorios).
 
 ## Derechos
 - 16-11-2026: el responsable confirma que tiene las licencias de Machen, Blackwood, Clark Ashton Smith y F. B. Long (aviso del informe del 16-11).
