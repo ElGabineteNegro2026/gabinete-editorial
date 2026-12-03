@@ -1,4 +1,3 @@
-# BORRADOR (3-12-2026) · CONSULTA: pendiente de aprobación del responsable. Las líneas que empiezan por «#» no se imprimen.
 
 Durante casi veinte años, los lectores de *Le Journal*, uno de los grandes diarios de París, encontraron en sus páginas, entre la crónica política y los anuncios de corsés, un cuento breve firmado por Maurice Level. Lo leían de pie en el tranvía, en la terraza de un café, en el pescante de un coche de punto. Duraba lo que dura un trayecto. Y cuando el lector levantaba la vista del periódico, la calle ya no era exactamente la misma: alguien había quedado ciego, alguien había matado por veinte francos, alguien había descubierto, demasiado tarde, que la mujer a la que velaba seguía viva.
 

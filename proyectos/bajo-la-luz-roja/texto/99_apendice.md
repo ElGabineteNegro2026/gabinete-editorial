@@ -1,4 +1,3 @@
-# BORRADOR (3-12-2026). Las líneas que empiezan por «#» no se imprimen.
 
 **I. MAURICE LEVEL**
 
