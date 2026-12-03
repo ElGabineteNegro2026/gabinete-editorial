@@ -1,7 +1,7 @@
 # Notas de traducción — Maurice Renard (1875-1939)
 
 Traducción propia del francés, 3-12-2026. Autor en dominio público en España desde el 1-1-2020 (†18-11-1939).
-Fuentes: fr.wikisource (textos validados), ver `fuente/FUENTES.md`. Traducción íntegra de los diez relatos, sin cortes.
+Fuentes: fr.wikisource (textos validados), ver `fuente/FUENTES.md`. Traducción íntegra de los once relatos, sin cortes («El viaje inmóvil», añadido el 3-12-2026 por decisión del responsable).
 
 ## Criterios generales
 
@@ -61,9 +61,33 @@ Fuentes: fr.wikisource (textos validados), ver `fuente/FUENTES.md`. Traducción 
 - «roi Dufas d’Écosse» → «rey Duff de Escocia» (Duff, rey de Alba, muerto según la leyenda por un hechizo de cera).
 - Palmos, brazas florentinas, ducados, florines, doblas («pistoles»), *quattrini*: se mantienen.
 - Los insultos antijudíos de Cesare y los estereotipos del personaje de Tubal son del original y de su época; se
-  traducen sin suavizar ni añadir. Valorar una línea en el apéndice si el responsable lo cree oportuno (CONSULTA).
+  traducen sin suavizar ni añadir. El responsable aprobó (3-12-2026) una nota de contexto en el apéndice: añadida.
 
-## 06 · «La cita» (Le Rendez-vous, 1909)
+## 06 · «El viaje inmóvil» (Le Voyage immobile, 1909)
+
+- Relato que daba título al libro de 1909; va el primero del grupo de 1909, como en el original. Fuente:
+  `fuente/11_voyage_immobile.txt` (14.450 palabras fr. → 14.880 es.).
+- Gaétan de Vineuse-Paradol habla en argot de golfo (*eh ben*, *comment qu'ça va*, *vot'*, *i'sont*): se rinde con un
+  registro vulgar español moderado («usté», «na», «pescao», «tenío», «potra», «peluco», «el capi», «a la porra»), sin
+  recargar. El chiste de las iniciales C. A. («Cachottier Anglais») → «¿Callao Anglosajón?».
+- La jerigonza del falso americano (solo hasta el almuerzo; luego el narrador dice que la corrige): «le piou pétite
+  convéniabilitey» → «la más pekeña conveniabilitey»; «racontation» → «contación»; «saouper» → «supar»; «Je suis
+  hongre… j'ai un faim splendide» → «Estoy *hungry*… tengo una hambre… ¡espléndida!» (se pierde el juego *hungry* /
+  *hongre*, «caballo castrado»).
+- Ethel insulta cariñosamente a su hermano por su oficio: «marchand de ficelle» → «tratante en cordel»; «débitant de
+  grelins» → «vendedor de maromas»; «Le caissier montre le bout de son oreille» → «¡Se le ve el plumero de cajero!».
+- *Aérofixe* → *Aerofijo* (cursiva como nombre de la nave); «aérofixe» común → «aerofijo»; «auto-immobile» →
+  «auto-inmóvil», con la cursiva del original en «*in*móvil».
+- Cifras: se conservan en guarismos, como en el original (lecturas de instrumentos, coordenadas, tonelaje), con la
+  norma española (1250, 40 000, 1666,666…). El narrador dice haber pasado las medidas a unidades francesas.
+- «Renard» en la lista de inventores: Charles Renard, aeronauta (explicado en el apéndice).
+- Los comentarios despectivos de Clarke sobre el criado negro Jim («el negro», «el moreno», «zulú», «deshollinador»,
+  «¡qué raza más sucia!») son del original; se traducen sin suavizar. Nota en el apéndice.
+- Carta final en cursiva, con los nombres de barco y los énfasis en redonda (inversión del original). Señas centradas.
+- «gommeux» → «pisaverde»; «théorème des aires» → «teorema de las áreas»; «Valley et Siousca» y «désert de l'Alascha»
+  → «Valley y Siousca» (sic), «desierto de Alashan».
+
+## 07 · «La cita» (Le Rendez-vous, 1909)
 
 - Carta: «Monsieur» → «señor»; «Monsieur le Procureur de la République» → «Señor fiscal de la República».
 - «navet» = «aquarelle» en argot de taller → «nabo» y «acuarela» (se deja la equivalencia tal cual; el lector la
@@ -73,24 +97,24 @@ Fuentes: fr.wikisource (textos validados), ver `fuente/FUENTES.md`. Traducción 
 - «tenait en son bec un fromage» (La Fontaine) → «tenía en el pico un queso».
 - «*tuberculeurs*» (neologismo) → «*tuberculizadores*».
 
-## 07 · «El singular destino de Bouvancourt» (La Singulière Destinée de Bouvancourt, 1909)
+## 08 · «El singular destino de Bouvancourt» (La Singulière Destinée de Bouvancourt, 1909)
 
 - Mismo personaje y narrador (Sambreuil) que en el 04. En el libro va después, aunque se escribió antes.
 - «lambrequin» → «guardamalleta»; «vues fondantes» → «vistas disolventes».
 - Las notas de Bouvancourt en la pizarra van en cursiva, como en el original.
 
-## 08 · «La muerte y la caracola» (La Mort et le Coquillage, 1909)
+## 09 · «La muerte y la caracola» (La Mort et le Coquillage, 1909)
 
 - Epígrafe de Henri de Régnier (†1936, dominio público), incompleto en el original; se traduce.
 - «goules marines» → «vampiros marinos» (*goule* = gul, demonio necrófago; DUDA: «gules marinos»).
 
-## 09 · «Castillo encantado» (Château hanté, 1921)
+## 10 · «Castillo encantado» (Château hanté, 1921)
 
 - Parlamento del duque en francés antiguo de fantasía → castellano de sabor arcaizante («mucho me pesa», «holgorios»).
 - «*Éviradnus !*» se deja (poema de Victor Hugo); explicado en el apéndice.
 - «haubergerie» (sic) → «bardas».
 
-## 10 · «El rumor en la montaña» (La Rumeur dans la montagne, 1921)
+## 11 · «El rumor en la montaña» (La Rumeur dans la montagne, 1921)
 
 - «palustres» en la cita del libro de viajes es errata por «balustres» → «balaustres».
 - La relación de viajes se compone como cita sangrada en cursiva, con *tympanum* en redonda (inversión del original).
@@ -99,4 +123,4 @@ Fuentes: fr.wikisource (textos validados), ver `fuente/FUENTES.md`. Traducción 
 
 - Lectura de corrección completa y cotejo párrafo a párrafo (los relatos de 1909 y 1921 están en Wikisource con
   saltos de línea de la edición, por lo que el recuento automático de párrafos no sirve).
-- «Le Voyage immobile» (≈ 14.400 palabras, opcional en la ficha): descargado, sin traducir.
+- «El viaje inmóvil»: traducido el 3-12-2026; pendiente de la misma lectura de corrección que los demás.

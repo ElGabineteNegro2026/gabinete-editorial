@@ -20,4 +20,4 @@ Los `.html` y `.txt` no se suben al repositorio (`.gitignore`), como en los dem�
 
 Ediciones de base: *Le Voyage immobile, suivi d'autres histoires singulières* (Mercure de France, 1909);
 *Monsieur d'Outremort et autres histoires singulières* (Louis-Michaud, 1913); *L'Homme truqué, suivi de Château hanté
-et de La Rumeur dans la montagne* (Crès, 1921). `11_voyage_immobile` (relato opcional) está descargado pero no traducido.
+et de La Rumeur dans la montagne* (Crès, 1921). `11_voyage_immobile` se tradujo el 3-12-2026 (`texto/06_el-viaje-inmovil.md`; los números de `fuente/` ya no coinciden con los de `texto/`).

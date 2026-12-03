@@ -1,12 +1,15 @@
 # La niebla del 26 de octubre y otras historias singulares — Maurice Renard · Límite Abisal
 
-**Fase:** texto traducido completo (borrador) y **maquetado provisional** (3-12-2026). Pendientes: lectura de corrección,
-aprobación del prólogo, volumen, cubierta y ficha KDP. Envío a KDP: **semana del 27-12-2026 al 2-1-2027**.
+**Fase:** texto traducido completo, once relatos (borrador), y **maquetado** (3-12-2026, 286 págs.). Pendientes: lectura
+de corrección, cubierta (nueva, con la API de OpenAI) y ficha KDP. Envío a KDP: **semana del 27-12-2026 al 2-1-2027**.
 
 ## Decisiones del responsable
 - 30-11-2026: aprueba el título (ficha `candidatos/2026-11-30_la-niebla-del-26-de-octubre.md`).
 - 30-11-2026: envío a KDP la semana del 27-12-2026 al 2-1-2027 (`informes/2026-11-30_calendario.md`).
 - 2-12-2026: precio aprobado: **17,95 €** tapa blanda.
+- 3-12-2026: prólogo aprobado; volumen **XXI** de Límite Abisal; traducir e incluir «Le Voyage immobile»; nota de
+  contexto en el apéndice sobre los estereotipos antijudíos de «La gloria del Comacchio»; cubierta de John Martin no
+  aprobada (ver «Decisiones del responsable (3-12-2026)» al final). **Aplicado** lo que toca al interior (ver abajo).
 
 ## Traducción (3-12-2026)
 Fuente: fr.wikisource (textos validados), descargada por la API: `fuente/` (`.html` + `.txt` con URL de origen; no se
@@ -19,18 +22,29 @@ suben) y `fuente/FUENTES.md`. Notas y dudas: `notas_traduccion/renard.md`.
 | 03 | «La cantante» (La Cantatrice, 1913) | 5.770 | 5.870 | traducido íntegro |
 | 04 | «El hombre de cuerpo sutil» (L’Homme au corps subtil, 1913) | 7.220 | 7.330 | traducido íntegro |
 | 05 | «La gloria del Comacchio» (La Gloire du Comacchio, 1913) | 12.150 | 11.980 | traducido íntegro |
-| 06 | «La cita» (Le Rendez-vous, 1909) | 10.890 | 10.670 | traducido íntegro |
-| 07 | «El singular destino de Bouvancourt» (1909) | 4.550 | 4.500 | traducido íntegro |
-| 08 | «La muerte y la caracola» (La Mort et le Coquillage, 1909) | 1.300 | 1.320 | traducido íntegro |
-| 09 | «Castillo encantado» (Château hanté, 1921) | 6.000 | 6.110 | traducido íntegro |
-| 10 | «El rumor en la montaña» (La Rumeur dans la montagne, 1921) | 5.530 | 5.590 | traducido íntegro |
-| — | *Opcional*: «Le Voyage immobile» (1909) | 14.460 | — | descargado, **no traducido** (CONSULTA) |
+| 06 | «El viaje inmóvil» (Le Voyage immobile, 1909) | 14.450 | 14.880 | traducido íntegro (3-12-2026) |
+| 07 | «La cita» (Le Rendez-vous, 1909) | 10.890 | 10.670 | traducido íntegro |
+| 08 | «El singular destino de Bouvancourt» (1909) | 4.550 | 4.500 | traducido íntegro |
+| 09 | «La muerte y la caracola» (La Mort et le Coquillage, 1909) | 1.300 | 1.320 | traducido íntegro |
+| 10 | «Castillo encantado» (Château hanté, 1921) | 6.000 | 6.110 | traducido íntegro |
+| 11 | «El rumor en la montaña» (La Rumeur dans la montagne, 1921) | 5.530 | 5.590 | traducido íntegro |
 
-Total traducido: **≈ 69.200 palabras** (relatos) + prólogo (≈ 1.250) + apéndice (≈ 1.400).
+Total traducido: **≈ 84.100 palabras** (relatos) + prólogo (≈ 1.290) + apéndice (≈ 1.700).
+
+- «El viaje inmóvil» (3-12-2026): va el primero del grupo de 1909, como en su libro (del que era el relato titular),
+  entre «La gloria del Comacchio» y «La cita»: contrasta el relato más risueño con los dos más sombríos. Ficheros 06-10
+  renumerados a 07-11 con `git mv`. Créditos de `libro.toml`, apéndice (los tres libros + nota propia) y prólogo
+  actualizados. Notas en `notas_traduccion/renard.md`.
+- Prólogo (aprobado): único cambio, un párrafo de dos frases sobre «El viaje inmóvil» en la enumeración de relatos
+  («Hay un náufrago que cae del cielo…»), tras el del Comacchio; sin él, el relato más largo del libro quedaba sin
+  mención. El resto, intacto («tres piezas más breves que cierran el volumen» sigue siendo cierto).
+- Apéndice: «Los diez relatos» → «Los once relatos»; «El viaje inmóvil» entre los relatos de 1909; apartado
+  **EL VIAJE INMÓVIL** (aviación de 1908-1909, monorraíl de Brennan, Roebling, Charles Renard, y una frase sobre los
+  comentarios del narrador sobre el criado negro Jim); **nota de contexto** al final de LA GLORIA DEL COMACCHIO.
 
 - Orden del libro: el de la ficha, salvo que los dos relatos de Bouvancourt quedan en orden biográfico (04 su hazaña,
   07 su muerte), aunque en libro aparecieron al revés (1913 y 1909).
-- `texto/00_prologo.md`: **BORRADOR** de prólogo firmado por «El Editor» (≈ 1.250 palabras). **Necesita aprobación.**
+- `texto/00_prologo.md`: prólogo firmado por «El Editor» (≈ 1.290 palabras), **aprobado el 3-12-2026**.
 - `texto/99_apendice.md`: apéndice explicativo (Renard y el *merveilleux scientifique*, los tres libros, una nota por
   relato, la edición), ≈ 1.400 palabras, apartados en versales como en *El peligro azul*.
 
@@ -43,6 +57,17 @@ Total traducido: **≈ 69.200 palabras** (relatos) + prólogo (≈ 1.250) + apé
   «La cantante», «La cita», cita sangrada de «El rumor…», apéndice, página de cierre e índice.
 - `ebook/la-niebla-del-26-de-octubre_kindle_create.docx` y `ebook/la-niebla-del-26-de-octubre.epub` (sin portada).
 - Lomo tapa blanda, crema: 240 × 0,0025 = 0,600 in. Con «Le Voyage immobile» serían ≈ 290 páginas.
+
+## Maquetación con «El viaje inmóvil» (3-12-2026)
+- Volumen XXI en `libro.toml`: créditos «Volumen XXI»; portadilla «Colección Límite Abisal · XXI».
+- `interior/…_interior_6x9.pdf`: **286 páginas** (par; antes 240), fuentes incrustadas, sin «did not converge».
+  «El viaje inmóvil», págs. 143-188; «La cita» pasa a la 189; apéndice desde la 279; índice en la 286.
+- Revisados a baja resolución: portadilla, créditos, apertura de «El viaje inmóvil», diálogo de Gaétan, carta final en
+  cursiva, apéndice (nota nueva del Comacchio y apartado nuevo) e índice. DOCX y EPUB regenerados (11 capítulos).
+- Observación (script, no corregida): Typst deja a veces una raya de apertura de inciso al final de línea (10 casos en
+  el libro, p. ej. apéndice, pág. 282). Es cosa de `plantillas/libro.typ`, no del texto.
+- **Cubierta desfasada**: la propuesta de John Martin se hizo con 240 págs. Con 286: lomo 286 × 0,0025 = **0,715 in**;
+  ancho total 12,965 × 9,250 in. La sinopsis de `[cubierta]` dice «diez historias»: debe decir **once**.
 
 ## Cubierta, 3-12-2026
 Propuesta **única** (instrucción del responsable del 3-12-2026: como máximo una propuesta por título).
@@ -60,19 +85,19 @@ Propuesta **única** (instrucción del responsable del 3-12-2026: como máximo u
 - Lectura de corrección completa (ortografía, coherencia de nombres, cotejo de pasajes dudosos con el francés).
 - Cubierta: elección por el responsable (propuesta única, ver «Cubierta, 3-12-2026»); luego `kdp.md` y entrada en
   `novedades/para-redes.md`.
-- Revisar la sinopsis de contracubierta de `libro.toml` (redactada tras la lectura completa).
+- Revisar la sinopsis de contracubierta de `libro.toml` («diez historias» → «once»; quizá una línea sobre «El viaje
+  inmóvil»).
 - Comprobar en BNE / base ISBN que ningún relato tiene traducción española previa (la ficha lo deja en certeza media).
 
 ## Consultas al responsable
-1. **Prólogo** (`texto/00_prologo.md`): borrador para aprobar o corregir.
-2. **Volumen**: en `libro.toml` figura «por asignar». Propuesta: **XXI** (el último numerado de Límite Abisal es
-   *El peligro azul*, XX; *Lo que yace eternamente* es «Edición especial»).
+1. ~~Prólogo~~: aprobado el 3-12-2026 (con el párrafo añadido sobre «El viaje inmóvil»: confirmar).
+2. ~~Volumen~~: XXI, aprobado el 3-12-2026.
 3. **Título en portadilla**: ahora «La niebla del 26 de octubre» + segunda línea «y otras historias singulares».
    ¿Se añade subtítulo de búsqueda para KDP (*Relatos de horror científico… del autor de El peligro azul y Las manos de Orlac*)?
-4. **«Le Voyage immobile»** (opcional, ≈ 14.500 palabras, +50 páginas): ¿se incluye? Llegaría a tiempo para el envío.
+4. ~~«Le Voyage immobile»~~: se incluye (3-12-2026); traducido.
 5. **ISBN**: «En trámite» (¿ISBN gratuito de KDP para tapa blanda, como en otros títulos?).
-6. «La gloria del Comacchio»: estereotipos antijudíos propios del original (el usurero brujo Tubal). Se traducen sin
-   cambios; ¿se añade una línea de contexto en el apéndice?
+6. ~~Nota sobre el Comacchio~~: añadida al apéndice (3-12-2026). Se ha extendido una frase a «El viaje inmóvil»
+   (comentarios racistas del narrador sobre el criado Jim): confirmar.
 
 ## Decisiones del responsable (3-12-2026)
 - **Prólogo aprobado**. Volumen **XXI** de Límite Abisal.

@@ -34,6 +34,8 @@ Hay un físico de provincias, el bondadoso Bouvancourt, que aparece en dos relat
 
 Hay un escultor del Renacimiento, feo, pobre y genial, dispuesto a todo por la gloria. Su historia, ambientada en la Ferrara de los Este, entre envenenadores, cortesanos y brujos, es la más cruel del volumen y la más próxima a la novela gótica. Renard la encabeza con un epígrafe tomado de un manual de geometría: «Y recíprocamente». El lector entenderá por qué al final.
 
+Hay un náufrago que cae del cielo en mitad del Atlántico y que, a cambio de su rescate, cuenta la vuelta al mundo más extraña que se ha hecho nunca: sin moverse del sitio. Es la pieza más risueña del libro; conviene leerla hasta la última línea.
+
 Hay una carta de suicida dirigida al fiscal de la República, escrita contra el reloj por un hombre que ha cometido el peor de los abusos y que espera, a las cuatro y media de la tarde, una visita. Es el relato más sombrío del libro, y el que más se acerca a lo que hoy llamaríamos horror. Renard lo escribió en 1908. Lo que ocurre en sus últimas páginas no tiene nada que envidiar a Poe ni a Lovecraft.
 
 Y hay, en fin, tres piezas más breves que cierran el volumen como cierra una sinfonía su último movimiento: una caracola que guarda una música que nadie debería oír, un baile de disfraces en un castillo con fama de encantado y un pintor que, en una montaña, escucha el eco de una ciudad que no figura en ningún mapa.

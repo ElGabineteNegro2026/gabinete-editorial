@@ -1,4 +1,4 @@
-Los diez relatos de este volumen proceden de tres libros que Maurice Renard publicó en París entre 1909 y 1921. Los hemos reunido por primera vez bajo un título común y en un orden propio, que no sigue la cronología, sino el ritmo de la lectura: de la gran visión prehistórica de la niebla al eco de una ciudad imposible.
+Los once relatos de este volumen proceden de tres libros que Maurice Renard publicó en París entre 1909 y 1921. Los hemos reunido por primera vez bajo un título común y en un orden propio, que no sigue la cronología, sino el ritmo de la lectura: de la gran visión prehistórica de la niebla al eco de una ciudad imposible.
 
 **MAURICE RENARD Y LO MARAVILLOSO CIENTÍFICO**
 
@@ -16,7 +16,7 @@ Renard murió convencido de que su obra no había recibido la atención que mere
 
 **TRES LIBROS**
 
-*Le Voyage immobile, suivi d’autres histoires singulières* (Mercure de France, 1909) reunía siete relatos. De él proceden «La cita», «El singular destino de Bouvancourt» y «La muerte y la caracola».
+*Le Voyage immobile, suivi d’autres histoires singulières* (Mercure de France, 1909) reunía siete relatos. De él proceden «El viaje inmóvil», que daba título al libro, «La cita», «El singular destino de Bouvancourt» y «La muerte y la caracola».
 
 *Monsieur d’Outremort et autres histoires singulières* (Louis-Michaud, 1913) contenía cinco relatos, que reproducimos íntegros: «Un gentilhombre físico, el señor d’Outremort», «La cantante», «El hombre de cuerpo sutil», «La niebla del 26 de octubre» y «La gloria del Comacchio».
 
@@ -49,6 +49,14 @@ Las quemaduras, la caída del pelo y las úlceras que sufre Bouvancourt son las 
 Ferrara, a finales del siglo XVI, en los últimos años de la casa de Este. El duque Alfonso II, sus tres matrimonios sin descendencia (el tercero, con Margarita Gonzaga, en 1579), la reclusión de Torquato Tasso en el hospital de Santa Anna y la privanza del poeta Giovan Battista Pigna son históricos. El *Perseo* de Benvenuto Cellini y la *Judit* de Donatello siguen en Florencia, en la Loggia dei Lanzi y en el Palazzo Vecchio. Cesare Bordone, Baccio della Tacca, Tubal y la *Andrómeda* son invención de Renard.
 
 El hechizo por medio de figuras de cera, el *envoûtement*, es una de las prácticas mágicas más antiguas y mejor documentadas de Europa. Renard imagina simplemente que funciona en los dos sentidos.
+
+Una advertencia. Tubal está construido con los tópicos antijudíos —el usurero, el brujo, el avaro de aspecto inquietante— que la literatura europea de la época manejaba con toda naturalidad, y Cesare le dirige insultos de la misma procedencia. Publicamos el relato íntegro, sin suavizarlo, como documento de su tiempo. Esta editorial no comparte esos prejuicios.
+
+**EL VIAJE INMÓVIL**
+
+El relato que daba título al libro de 1909 es el más risueño del volumen y, a la vez, una broma muy seria. Pertenece a los años en que los dirigibles y los primeros aeroplanos llenaban los periódicos: Wilbur Wright voló en Le Mans en el verano de 1908, y un año después Louis Blériot cruzó el canal de la Mancha. El monorraíl de giroscopios del ingeniero irlandés Louis Brennan, que se mantenía en pie sobre un solo carril, se había presentado en Londres en 1907. La fábrica de cables Roebling de Trenton, la de los cables del puente de Brooklyn, existía de verdad; los Corbett, como el lector comprobará, no. Entre los sabios a los que los Corbett se adelantan figura un tal Renard: es Charles Renard, el aeronauta militar que en 1884 dirigió el globo *La France*, y quizá también un guiño del autor.
+
+La idea central —quedarse quieto para que el mundo pase por debajo— tiene la apariencia de la física más elemental; el final del relato dirá cuánto hay que creer de ella. Los comentarios despectivos del narrador sobre el criado negro, Jim, son, como los de «La gloria del Comacchio», propios de su época, y se reproducen sin cambios.
 
 **LA CITA**
 
