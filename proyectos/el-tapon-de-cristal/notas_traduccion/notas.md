@@ -45,3 +45,9 @@ Traducción propia del francés para el Archivo Lupin (Dossier V), iniciada el 3
   volumes précédents», tras «Victoire») omitida: Victoire, la nodriza de Lupin, es personaje conocido de la serie.
   «Bon voyage, monsieur Dumollet» (canción popular) → «Buen viaje, señor Dumollet». «Baignoire» → «palco de
   platea». «Le Bois» → «el Bois» (de Boulogne). Teatros con nombre francés (Renaissance, Gymnase, Vaudeville).
+- **IV. El jefe de los enemigos** (cap04): completo. Original 4.827. «féerie» → «comedia de magia»; *Les Pilules
+  du Diable* y *Le Pied de mouton* → *Las píldoras del diablo* y *La pata de cabra* (la versión española de
+  Grimaldi, célebre comedia de magia derivada de *Le Pied de mouton*). «Passez, muscade» → «¡Visto y no visto!».
+  «jouer au bon vinaigre» (juego infantil) → «dar un paseo a caballito» (Lupin lleva al niño a la espalda).
+- **V. Los Veintisiete** (cap05): completo. Original 6.837. «Garde des Sceaux» → «ministro de Justicia». «papier pelure» → «papel cebolla». El separador ⁂ del original → `***`. El relato de Clarisse dentro del diálogo (carta y escena de la papelera) va con «»» de continuación.
+- **VI. La pena de muerte** (cap06): completo. Original 7.059. «Bibi Daubrecq» → «este menda, el amigo Daubrecq»; «pastilles Géraudel» (marca de pastillas para la tos) conservada; «hospitalité écossaise» (alusión a *La Dame blanche*) traducida literalmente; «cour d'assises» → «tribunal»; «avocat général» → «fiscal»; «secrétaire» del abogado → «pasante»; «1º/2º» → «Primero/segundo».
