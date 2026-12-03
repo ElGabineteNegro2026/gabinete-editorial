@@ -13,11 +13,9 @@ capitulos_en_impar = false
 
 [cubierta]
 papel = "crema"
-ilustracion = "cubierta/vallotton_asesinato_1893_montreal.jpg"   # propuesta A: Vallotton, «L'Assassinat» (xilografía, 1893)
-grabado = true
-recorte_grabado = [0.03, 0.05, 0.03, 0.11]
-encuadre = [0.64, 0.5]
-invertir_grabado = true
+ilustracion = "cubierta/ilustracion_20261203_1753_1_x2.png"   # propuesta única (OpenAI, 3-12-2026; ampliada ×2)
+grabado = false
+encuadre = [0.5, 0.5]
 titulo_portada = "BAJO LA|LUZ ROJA"
 subtitulo_portada = "Cuentos crueles"
 autor_portada = "Maurice Level"
@@ -25,17 +23,3 @@ paginas = 0
 sinopsis = "Un viudo revela, a la luz roja de su cuarto oscuro, la fotografía que hizo a su mujer en el lecho de muerte. Un desertor encuentra el cielo en un trozo de espejo. Un anciano vive solo con un reloj sin agujas. Un vagabundo no puede gastar la moneda de oro que ha encontrado en el camino, porque nadie cree que sea suya.\n\nVeintiséis cuentos de Maurice Level, el maestro francés del *conte cruel* y autor del Grand Guignol, a quien sus contemporáneos compararon con Poe y con Maupassant. Sin fantasmas ni monstruos: solo el miedo, la culpa y la crueldad de la gente corriente, en cuartos cerrados, celdas y hospitales. En la Cámara Sellada, el horror no grita: susurra."
 cita = "«¡No estaba muerta!… ¡Los ojos se han movido!…»"
 cita_autor = "«Bajo la luz roja»"
-
-[cubierta.variantes.1]   # propuesta B: Redon, «La Vieille: Que crains-tu? Un large trou noir!» (litografía, 1896)
-ilustracion = "cubierta/redon_agujero_negro_1896.jpg"
-grabado = true
-recorte_grabado = [0.1, 0.3, 0.1, 0.12]
-invertir_grabado = false
-encuadre = [0.62, 0.5]
-
-[cubierta.variantes.2]   # propuesta C: Méaulle según H. Meyer, crimen nocturno a la luz de la linterna (xilografía, 1891)
-ilustracion = "cubierta/meaulle_crimen_nocturno_1891.jpg"
-grabado = true
-recorte_grabado = [0.02, 0.01, 0.02, 0.01]
-invertir_grabado = false
-encuadre = [0.3, 0.5]

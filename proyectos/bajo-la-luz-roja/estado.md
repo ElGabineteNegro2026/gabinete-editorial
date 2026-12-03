@@ -161,3 +161,9 @@ de la propuesta A; si se elige otra, se rehace).
 - Se publica el **libro completo de 1910** (26 cuentos). **Títulos adaptados aceptados**.
 - **Precios aprobados**: 14,95 € tapa blanda y 4,99 € ebook (KDP Select).
 - **Cubierta no aprobada** (las tres de grabado): debe generarse con la API de OpenAI (1 imagen).
+
+## Cubierta nueva (3-12-2026)
+- Propuesta única generada con la API de OpenAI (1 imagen): el viudo en el cuarto oscuro, a la luz de la linterna roja.
+- `cubierta/bajo-la-luz-roja_cubierta_kdp.pdf` (**12,680 × 9,250 in**, 172 págs., crema) y `cubierta/bajo-la-luz-roja_portada_ebook.jpg`.
+  Revisada visualmente. Retiradas las propuestas con grabado. EPUB regenerado con la portada nueva.
+- CONSULTA: aprobar la cubierta. Pendiente: `kdp.md` (en preparación) e ISBN.
