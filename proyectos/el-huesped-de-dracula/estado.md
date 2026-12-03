@@ -102,3 +102,6 @@ Lectura completa del texto en español (prólogo, 6 relatos, apéndice). **≈ 3
 
 ## Cubierta recompuesta (3-12-2026)
 - Con 106 páginas: lomo 6,73 mm, **12,515 × 9,250 in** (papel crema). Misma propuesta definitiva; revisada visualmente.
+
+## Decisión del responsable (3-12-2026)
+- **La traducción es de la casa** (respuesta a la consulta sobre el origen): se mantiene «Traducción: El Gabinete Negro». Fase: listo salvo ISBN.

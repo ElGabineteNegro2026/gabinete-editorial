@@ -116,3 +116,6 @@ cabecera y notas; cotejo con Wikisource de los pasajes dudosos). **≈ 90 cambio
    segura es la del libro *The Room in the Tower* (1912).
 3. El texto de «Dionea» (Gutenberg) parece de una edición americana («parlor», «neighboring»), aunque la nota de la edición cita
    *Hauntings* (1890). Se deja así; se puede matizar la nota.
+
+## Decisión del responsable (3-12-2026)
+- **Los relatos van en estricto orden cronológico** (de primera publicación).

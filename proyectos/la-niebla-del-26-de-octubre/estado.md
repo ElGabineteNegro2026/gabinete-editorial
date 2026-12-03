@@ -73,3 +73,9 @@ Propuesta **única** (instrucción del responsable del 3-12-2026: como máximo u
 5. **ISBN**: «En trámite» (¿ISBN gratuito de KDP para tapa blanda, como en otros títulos?).
 6. «La gloria del Comacchio»: estereotipos antijudíos propios del original (el usurero brujo Tubal). Se traducen sin
    cambios; ¿se añade una línea de contexto en el apéndice?
+
+## Decisiones del responsable (3-12-2026)
+- **Prólogo aprobado**. Volumen **XXI** de Límite Abisal.
+- **Traducir «Le Voyage immobile»** e incluirlo.
+- **Añadir al apéndice la nota** sobre los estereotipos antijudíos de «La gloria del Comacchio».
+- **Cubierta no aprobada** (grabado de John Martin): debe generarse con la API de OpenAI (1 imagen).

@@ -79,3 +79,11 @@ Párrafos cotejados con la fuente en VII-XIII: coinciden (XI: dirección del tel
   legible sobre la farola, como detalle menor. Sinopsis: cambiada la última frase («un adversario a su altura» no está en
   la novela) por «Y nunca una empresa le había costado tanto a Arsène Lupin».
 - CONSULTA: aprobar la cubierta.
+
+## Decisiones del responsable (3-12-2026)
+- **Prólogo y apéndice aprobados**.
+- **Nombres de pila en francés** (Gilbert, Clarisse, Victoire…). Norma general: nunca más hispanizados.
+- Texto del folletín de *Le Journal*: aprobado **si es correcto** → cotejo con la edición de Lafitte en curso.
+- Se mantiene la línea «Traducción: El Gabinete Negro» en créditos.
+- **Cubierta aprobada** (definitiva).
+- Pendiente: cotejo folletín/libro, lectura de corrección, `kdp.md`, ISBN. Envío: 3-9 ene.

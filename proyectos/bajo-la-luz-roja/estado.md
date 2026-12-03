@@ -155,3 +155,9 @@ de la propuesta A; si se elige otra, se rehace).
   cuando se aprueben.
 - Ficha `kdp.md` y entrada en `novedades/para-redes.md`.
 - «Primera traducción al español»: sigue sin confirmar.
+
+## Decisiones del responsable (3-12-2026)
+- **Prólogo aprobado**. Volumen **XVIII** de Cámara Sellada.
+- Se publica el **libro completo de 1910** (26 cuentos). **Títulos adaptados aceptados**.
+- **Precios aprobados**: 14,95 € tapa blanda y 4,99 € ebook (KDP Select).
+- **Cubierta no aprobada** (las tres de grabado): debe generarse con la API de OpenAI (1 imagen).

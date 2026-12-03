@@ -80,3 +80,11 @@
 - `cubierta/the-witchs-mark_cubierta_kdp.pdf` (**12,885 × 9,250 in**, 254 págs., crema, lomo 0,635 in) y
   `cubierta/the-witchs-mark_portada_ebook.jpg`. Revisada visualmente: textos legibles, lomo centrado, zona del código libre.
 - CONSULTA: aprobar la cubierta (y con ella el color violeta).
+
+## Decisiones del responsable (3-12-2026)
+- Se publica con **9 textos y 254 páginas** (sin Hogg ni Freeman).
+- Precio aprobado: **14,99 $ tapa blanda y 4,99 $ ebook**.
+- **Introducción y notas aprobadas**. Se mantiene **«Jumbee»** con su nota editorial.
+- Autor principal en KDP: **M. R. James**.
+- **Cubierta violeta aprobada** (definitiva).
+- Pendiente: ficha `kdp.md` e ISBN → listo para KDP. Envío: 20-26 dic.
