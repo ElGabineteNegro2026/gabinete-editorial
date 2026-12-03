@@ -205,6 +205,20 @@ atribuirla a un artista.
   3. Un juez que ahorcaba sin piedad, una gata que no olvida, una tumba en la nieve: Stoker más allá del conde.
 - **Portada:** `proyectos/el-huesped-de-dracula/cubierta/el-huesped-de-dracula_portada_ebook.jpg`
 
+## The Witch's Mark — *Classic Tales of Witches and Witchcraft*
+
+- **Autores:** Burns, Gogol, Barham, Hawthorne, Gaskell, Stevenson, M. R. James y Whitehead.
+- **Colección:** Black Cabinet Classics n.º 3 (línea en inglés).
+- **Fecha prevista:** envío a KDP la semana del 20 al 26 de diciembre de 2026.
+- **Precio:** propuesta 14,99 $ tapa blanda (254 páginas); 4,99 $ ebook (pendiente de aprobación).
+- **Sinopsis breve:** nueve relatos y poemas clásicos de brujas y brujería, de Escocia a Ucrania y de Salem a las Antillas,
+  en edición anotada: introducción, una nota para cada texto, cronología de los procesos y glosario de escocés.
+- **Ganchos para redes:**
+  1. «The fires went out. The stories did not.»
+  2. Del aquelarre de Alloway Kirk (Burns) a las runas de M. R. James: un siglo de brujas en la literatura.
+  3. Salem, 1692: una huérfana inglesa que canta las baladas de su tierra es acusada de bruja (Gaskell).
+- **Portada (pendiente de aprobación; no publicar aún):** `proyectos/the-witchs-mark/cubierta/the-witchs-mark_portada_ebook.jpg`
+
 ## El libro de las momias — *Relatos de momias y maldiciones del antiguo Egipto, de Poe a Lovecraft*
 
 - **Autores:** Heródoto, Espinosa, Loudon, Poe, Gautier, Alcott, Grant Allen, Conan Doyle, los Heron, Rider Haggard y Lovecraft/Houdini.
