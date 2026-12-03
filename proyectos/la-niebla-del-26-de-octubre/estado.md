@@ -104,3 +104,10 @@ Propuesta **única** (instrucción del responsable del 3-12-2026: como máximo u
 - **Traducir «Le Voyage immobile»** e incluirlo.
 - **Añadir al apéndice la nota** sobre los estereotipos antijudíos de «La gloria del Comacchio».
 - **Cubierta no aprobada** (grabado de John Martin): debe generarse con la API de OpenAI (1 imagen).
+
+## Cubierta nueva (3-12-2026)
+- Propuesta única generada con la API de OpenAI (1 imagen): dos sabios al borde de la niebla, paisaje prehistórico y pterodáctilo.
+- `cubierta/la-niebla-del-26-de-octubre_cubierta_kdp.pdf` (**12,965 × 9,250 in**, 286 págs., crema, lomo 0,715 in) y portada de ebook.
+  Revisada visualmente; sinopsis corregida («once historias»). Retirado el grabado de John Martin. EPUB regenerado.
+- CONSULTA: aprobar la cubierta; aprobar el párrafo añadido al prólogo sobre «El viaje inmóvil» y la frase del apéndice sobre Jim.
+- `kdp.md` al día (286 págs.).

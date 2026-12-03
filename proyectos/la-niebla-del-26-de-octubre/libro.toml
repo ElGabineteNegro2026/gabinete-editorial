@@ -13,16 +13,15 @@ traduccion = "Traducción: El Gabinete Negro"
 capitulos_en_impar = false
 
 [cubierta]
-# Propuesta única (3-12-2026): John Martin, «The Country of the Iguanodon» (1837), dominio público; ver cubierta/CREDITOS.md.
+# Propuesta única (3-12-2026): ilustración generada con la API de OpenAI; ver cubierta/CREDITOS.md.
 # Precio aprobado: 17,95 € tapa blanda.
-ilustracion = "cubierta/martin_pais_del_iguanodon_1837.jpg"
-grabado = true
-recorte_grabado = 0.01
-encuadre = [0.45, 0.5]
+ilustracion = "cubierta/ilustracion_20261203_1802_1_x2.png"   # propuesta única (OpenAI, 3-12-2026; ampliada ×2)
+grabado = false
+encuadre = [0.5, 0.4]
 titulo_portada = "LA NIEBLA|DEL 26 DE OCTUBRE"
 subtitulo_portada = "y otras historias singulares"
 papel = "crema"
 paginas = 0
-sinopsis = "Dos sabios suben una tarde de 1907 a una colina de Champaña. Cuando la niebla se levanta, el paisaje ya no es el de su siglo, y algo con alas grita sobre sus cabezas.\n\nUn físico de provincias consigue que un hombre atraviese la materia como la luz atraviesa el cristal. Un marqués de apellido sepulcral prepara su venganza con la ayuda de sus antepasados. En Montecarlo, una voz que no es humana canta junto al mar. Y un hombre escribe al fiscal de la República la carta de su suicidio, porque a las cuatro y media de la tarde espera una visita.\n\nMaurice Renard, el autor de *El peligro azul* y *Las manos de Orlac*, maestro de lo «maravilloso científico», reúne en estas diez historias singulares la ciencia, el espanto y la melancolía. Traducidas ahora al español."
+sinopsis = "Dos sabios suben una tarde de 1907 a una colina de Champaña. Cuando la niebla se levanta, el paisaje ya no es el de su siglo, y algo con alas grita sobre sus cabezas.\n\nUn físico de provincias consigue que un hombre atraviese la materia como la luz atraviesa el cristal. Un marqués de apellido sepulcral prepara su venganza con la ayuda de sus antepasados. En Montecarlo, una voz que no es humana canta junto al mar. Y un hombre escribe al fiscal de la República la carta de su suicidio, porque a las cuatro y media de la tarde espera una visita.\n\nMaurice Renard, el autor de *El peligro azul* y *Las manos de Orlac*, maestro de lo «maravilloso científico», reúne en estas once historias singulares la ciencia, el espanto y la melancolía. Traducidas ahora al español."
 cita = "«No hay que decírselo a los hombres»."
 cita_autor = "Maurice Renard"

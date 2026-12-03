@@ -5,10 +5,8 @@ Límite Abisal, **vol. XXI**. Traducción propia del francés de once relatos de
 volumen y precio de la tapa blanda aprobados por el responsable (2 y 3-12-2026).
 **Envío: semana de KDP del 27 de diciembre de 2026 al 2 de enero de 2027.** No crear el borrador antes del domingo 27.
 
-**Pendiente antes de subir**: traducción de «Le Voyage immobile» (título español provisional: «El viaje inmóvil»),
-nota del apéndice sobre «La gloria del Comacchio», lectura de corrección, maqueta definitiva (**≈ 290 páginas, por
-confirmar**), cubierta nueva con la API de OpenAI e ISBN. Al cerrarlos, actualizar en esta ficha el número de páginas,
-la medida de la cubierta y la lista de relatos.
+**Pendiente antes de subir**: aprobación de la cubierta (generada con la API de OpenAI, 3-12-2026), lectura de
+corrección e ISBN. Maqueta: 286 páginas, con «El viaje inmóvil».
 
 ---
 
@@ -102,8 +100,8 @@ Alternativa: «Literatura y ficción › Terror › Ocultismo y sobrenatural». 
 | Tinta y papel | Blanco y negro, **papel crema** |
 | Tamaño | 6 × 9 in, **sin sangrado** |
 | Acabado | **Mate**, como el resto de la colección |
-| Manuscrito | `interior/la-niebla-del-26-de-octubre_interior_6x9.pdf` (**≈ 290 páginas, por confirmar**; hoy 240, sin «El viaje inmóvil») |
-| Cubierta | `cubierta/la-niebla-del-26-de-octubre_cubierta_kdp.pdf` (**se está rehaciendo** con la API de OpenAI). Con 290 páginas en crema, el lomo sería 0,725 in y KDP pediría **≈ 12,975 × 9,250 in**; anotar aquí la medida exacta al regenerarla. |
+| Manuscrito | `interior/la-niebla-del-26-de-octubre_interior_6x9.pdf` (**286 páginas**, con «El viaje inmóvil») |
+| Cubierta | `cubierta/la-niebla-del-26-de-octubre_cubierta_kdp.pdf` (generada con la API de OpenAI, pendiente de aprobación): KDP debe pedir **12,965 × 9,250 in** (lomo 0,715 in, 286 págs. en crema). Si pide otra medida, no subirla y avisar al Editor Jefe. |
 | Territorios | Todos |
 | Precio (aprobado) | **17,95 €** (Amazon.es, IVA incluido; el mismo PVP en la tienda web, por la ley del precio fijo) · Amazon.com **18,99 $** · Reino Unido **15,49 £** · resto de mercados en euros: **17,95 €** |
 | Distribución ampliada | No |
