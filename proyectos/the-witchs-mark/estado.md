@@ -73,3 +73,10 @@
   Carlito). Sin avisos. Revisadas a baja resolución la apertura y el final de «Lois», Thrawn Janet, Notes e índice.
 - La consulta (1) del bloque anterior queda así: ¿se publica con 9 textos y 254 págs., o se espera a Hogg y Freeman?
   Precio propuesto con 254 págs.: 14,99 $ / 4,99 $ (CONSULTA).
+
+## Cubierta (3-12-2026)
+- **Una propuesta** (norma del responsable, 3-12-2026: 1 por título): ilustración generada con la API de OpenAI (1 imagen),
+  linograbado violeta belladona (#5a2d5e) y negro sobre hueso, diseño de serie de los n.º 1 y 2.
+- `cubierta/the-witchs-mark_cubierta_kdp.pdf` (**12,885 × 9,250 in**, 254 págs., crema, lomo 0,635 in) y
+  `cubierta/the-witchs-mark_portada_ebook.jpg`. Revisada visualmente: textos legibles, lomo centrado, zona del código libre.
+- CONSULTA: aprobar la cubierta (y con ella el color violeta).
