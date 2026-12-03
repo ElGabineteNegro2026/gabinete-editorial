@@ -70,3 +70,12 @@ Párrafos cotejados con la fuente en VII-XIII: coinciden (XI: dirección del tel
 - Apéndice: dos ajustes en el borrador: (1) «la confesión de haber encontrado un adversario a su altura» no está en el
   texto; se cambia por la confesión real del cap. XIII («ninguna empresa le había dado nunca tanto trabajo»); (2) «las dos
   notas se han integrado» → la primera se integra y la segunda se omite (como consta en las notas de traducción).
+
+## Cubierta (3-12-2026)
+- **Una propuesta** (norma del responsable, 3-12-2026: 1 por título): ilustración generada con la API de OpenAI (1 imagen):
+  Lupin de espaldas, con chistera, alza el tapón de cristal a la luz de una farola junto al Sena. Composición de la colección.
+- `cubierta/el-tapon-de-cristal_cubierta_kdp.pdf` (**12,925 × 9,250 in**, 270 págs., crema, lomo 17,14 mm) y
+  `cubierta/el-tapon-de-cristal_portada_ebook.jpg`. Revisada visualmente; «DOSSIER V» (arriba a la izquierda) queda poco
+  legible sobre la farola, como detalle menor. Sinopsis: cambiada la última frase («un adversario a su altura» no está en
+  la novela) por «Y nunca una empresa le había costado tanto a Arsène Lupin».
+- CONSULTA: aprobar la cubierta.

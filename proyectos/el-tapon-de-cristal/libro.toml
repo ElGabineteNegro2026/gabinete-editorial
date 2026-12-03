@@ -8,10 +8,10 @@ traduccion = "Traducción: El Gabinete Negro"
 capitulos_en_impar = false
 
 [cubierta]
-# ilustracion = ""     # sin ilustración aún (propuestas pendientes)
+ilustracion = "cubierta/ilustracion_20261203_1223_1_x2.png"   # propuesta única (OpenAI, 3-12-2026; ampliada ×2)
 grabado = false
 dossier = "V"
 papel = "crema"
-sinopsis = "Enghien, una noche de septiembre. Lo que debía ser un robo sin historia en la villa del diputado Daubrecq termina con un criado apuñalado, dos cómplices de Arsène Lupin en manos de la policía y, en el bolsillo del caballero ladrón, un objeto insignificante: un tapón de cristal.\n\nA la mañana siguiente, el tapón ha desaparecido. Gilbert, el más joven y el más querido de los hombres de Lupin, es acusado de un crimen que no ha cometido y la sombra de la guillotina se cierne sobre él.\n\nPara salvarlo, Lupin tendrá que enfrentarse al diputado Daubrecq, un chantajista sin escrúpulos que tiene en un puño a media Francia gracias a una lista de nombres comprometidos en un escándalo financiero: la lista de los Veintisiete. Y por primera vez, Lupin encuentra un adversario a su altura."
+sinopsis = "Enghien, una noche de septiembre. Lo que debía ser un robo sin historia en la villa del diputado Daubrecq termina con un criado apuñalado, dos cómplices de Arsène Lupin en manos de la policía y, en el bolsillo del caballero ladrón, un objeto insignificante: un tapón de cristal.\n\nA la mañana siguiente, el tapón ha desaparecido. Gilbert, el más joven y el más querido de los hombres de Lupin, es acusado de un crimen que no ha cometido y la sombra de la guillotina se cierne sobre él.\n\nPara salvarlo, Lupin tendrá que enfrentarse al diputado Daubrecq, un chantajista sin escrúpulos que tiene en un puño a media Francia gracias a una lista de nombres comprometidos en un escándalo financiero: la lista de los Veintisiete. Y nunca una empresa le había costado tanto a Arsène Lupin."
 cita = "No se mata. Antes se deja uno matar."
 cita_autor = "Arsène Lupin"
