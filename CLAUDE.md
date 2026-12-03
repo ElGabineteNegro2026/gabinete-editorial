@@ -264,3 +264,14 @@ Ejemplo: `proyectos/lo-que-yace-eternamente/kdp.md`.
   la línea en inglés. Nada de planificar a largo plazo (Halloween del año siguiente, etc.): cada título aprobado entra en
   la primera semana libre. Calendario vigente en `informes/2026-11-30_calendario.md`. Propón cada semana candidatos
   suficientes para mantener el ritmo (al menos 4).
+
+## Coordinación con los demás agentes (desde el 3-12-2026)
+
+Repositorio común y **privado**: `ElGabineteNegro2026/gabinete-coordinacion` (organigrama, traspasos, calendario, datos
+de títulos, decisiones y consultas; ver su README). Lo comercial y lo económico va allí, nunca en este repositorio público.
+- **Cada semana**: lee `decisiones.md`, `consultas.md` y `traspasos/*-a-editor.md`; actualiza `calendario.md` y
+  `titulos.csv`; deja lo necesario en `traspasos/editor-a-comercial.md` y `editor-a-redes.md`; tus consultas, como EJ-n.
+- Si el repositorio está vacío, crea la estructura inicial (README con organigrama y rutina, decisiones, consultas,
+  calendario, titulos.csv, traspasos/).
+- El Director Comercial dirige a Ads y a Redes en lo comercial; los contenidos (sinopsis, ganchos, portadas) siguen
+  saliendo del Editor Jefe (`novedades/para-redes.md`).
