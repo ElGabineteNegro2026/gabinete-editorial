@@ -33,7 +33,7 @@ de KDP salvo, por prudencia, México y Colombia.
 
 ```html
 <p><b>The old gods never left the village.</b></p>
-<p>An <b>annotated anthology of classic folk horror stories</b>: seventeen tales of pagan rites, standing stones, cunning folk, cursed relics and gods older than the church, from <b>Nathaniel Hawthorne</b> to <b>H. P. Lovecraft</b>, arranged in the order they were written.</p>
+<p>An <b>annotated anthology of classic folk horror stories</b>: seventeen tales of pagan rites, standing stones, cunning folk, cursed relics and gods older than the church, from <b>Nathaniel Hawthorne</b> to <b>H. P. Lovecraft</b>, arranged broadly in the order they were written.</p>
 <p>A young Puritan keeps an appointment in the forest outside Salem. A milkmaid dreams of her rival, and the rival’s arm begins to wither. Two marble knights leave their tomb on All Saints’ Eve. A boy makes a god of the ferret in the tool-shed. A crown lies buried on the Suffolk coast, and someone is still guarding it. On a hill above Dunwich, the whippoorwills are waiting.</p>
 <h4>Inside this volume</h4>
 <ul>

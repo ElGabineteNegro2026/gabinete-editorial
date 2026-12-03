@@ -12,7 +12,7 @@ It was not with the least idea of living up to the character my friend Lanrivain
 
 I followed Lanrivain’s directions with the hesitation occasioned by the usual difficulty of remembering whether he had said the first turn to the right and second to the left, or the contrary. If I had met a peasant I should certainly have asked, and probably been sent astray; but I had the desert landscape to myself, and so stumbled on the right turn and walked across the heath till I came to an avenue. It was so unlike any other avenue I have ever seen that I instantly knew it must be the avenue. The grey-trunked trees sprang up straight to a great height and then interwove their pale-grey branches in a long tunnel through which the autumn light fell faintly. I know most trees by name, but I haven’t to this day been able to decide what those trees were. They had the tall curve of elms, the tenuity of poplars, the ashen colour of olives under a rainy sky; and they stretched ahead of me for half a mile or more without a break in their arch. If ever I saw an avenue that unmistakably led to something, it was the avenue at Kerfol. My heart beat a little as I began to walk down it.
 
-Presently the trees ended and I came to a fortified gate in a long wall. Between me and the wall was an open space of grass, with other grey avenues radiating from it. Behind the wall were tall slate roofs mossed with silver, a chapel belfry, the top of a keep. A moat filled with wild shrubs and brambles surrounded the place; the drawbridge had been replaced by a stone arch, and the portcullis by an iron gate. I stood for a long time on the hither side of the moat, gazing about me, and letting the influence of the place sink in. I said to myself: “If I wait long enough, the guardian will turn up and show me the tombs—“ and I rather hoped he wouldn’t turn up too soon.
+Presently the trees ended and I came to a fortified gate in a long wall. Between me and the wall was an open space of grass, with other grey avenues radiating from it. Behind the wall were tall slate roofs mossed with silver, a chapel belfry, the top of a keep. A moat filled with wild shrubs and brambles surrounded the place; the drawbridge had been replaced by a stone arch, and the portcullis by an iron gate. I stood for a long time on the hither side of the moat, gazing about me, and letting the influence of the place sink in. I said to myself: “If I wait long enough, the guardian will turn up and show me the tombs—” and I rather hoped he wouldn’t turn up too soon.
 
 I sat down on a stone and lit a cigarette. As soon as I had done it, it struck me as a puerile and portentous thing to do, with that great blind house looking down at me, and all the empty avenues converging on me. It may have been the depth of the silence that made me so conscious of my gesture. The squeak of my match sounded as loud as the scraping of a brake, and I almost fancied I heard it fall when I tossed it onto the grass. But there was more than that: a sense of irrelevance, of littleness, of futile bravado, in sitting there puffing my cigarette-smoke into the face of such a past.
 
@@ -42,7 +42,7 @@ But that evening, when Lanrivain and the solicitor were closeted in the study, M
 
 “I haven’t decided yet. The fact is, I couldn’t get into the house,” I said, as if I had simply postponed my decision, and meant to go back for another look.
 
-“You couldn’t get in? Why, what happened? The family are mad to sell the place, and the old guardian has orders—“
+“You couldn’t get in? Why, what happened? The family are mad to sell the place, and the old guardian has orders—”
 
 “Very likely. But the old guardian wasn’t there.”
 
@@ -60,7 +60,7 @@ Madame de Lanrivain let the embroidery slip to her knee and folded her hands on 
 
 “Saw them? I saw nothing else!”
 
-“How many?” She dropped her voice a little. “I’ve always wondered—“
+“How many?” She dropped her voice a little. “I’ve always wondered—”
 
 I looked at her with surprise: I had supposed the place to be familiar to her. “Have you never been to Kerfol?” I asked.
 
@@ -76,7 +76,7 @@ Madame de Lanrivain cleared her throat and produced a reassuring smile. “Didn�
 
 “Yes—but those dogs?”
 
-“Well, those dogs are the ghosts of Kerfol. At least, the peasants say there’s one day in the year when a lot of dogs appear there; and that day the keeper and his daughter go off to Morlaix and get drunk. The women in Brittany drink dreadfully.” She stooped to match a silk; then she lifted her charming inquisitive Parisian face. “Did you really see a lot of dogs? There isn’t one at Kerfol.” she said.
+“Well, those dogs are the ghosts of Kerfol. At least, the peasants say there’s one day in the year when a lot of dogs appear there; and that day the keeper and his daughter go off to Morlaix and get drunk. The women in Brittany drink dreadfully.” She stooped to match a silk; then she lifted her charming inquisitive Parisian face. “Did you really see a lot of dogs? There isn’t one at Kerfol,” she said.
 
 ->**II**<-
 
@@ -186,7 +186,7 @@ At length the Judge who had previously shown a certain kindness to her said (lea
 
 “Who then? Can you tell us?”
 
-“Yes, I can tell you. The dogs—“ At that point she was carried out of the court in a swoon.
+“Yes, I can tell you. The dogs—” At that point she was carried out of the court in a swoon.
 
 It was evident that her lawyer tried to get her to abandon this line of defense. Possibly her explanation, whatever it was, had seemed convincing when she poured it out to him in the heat of their first private colloquy; but now that it was exposed to the cold daylight of judicial scrutiny, and the banter of the town, he was thoroughly ashamed of it, and would have sacrificed her without a scruple to save his professional reputation. But the obstinate Judge—who perhaps, after all, was more inquisitive than kindly—evidently wanted to hear the story out, and she was ordered, the next day, to continue her deposition.
 

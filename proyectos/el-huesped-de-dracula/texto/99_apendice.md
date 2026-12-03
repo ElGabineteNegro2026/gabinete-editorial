@@ -32,9 +32,9 @@
 
 **II. LOS RELATOS**
 
-**«El huésped de Drácula».** Según el prefacio de Florence Stoker, es un episodio que el autor suprimió de *Drácula* por la extensión del libro. El narrador, que sin duda es Jonathan Harker, nunca dice su nombre. La tumba que encuentra pertenece a una condesa de Gratz, en Estiria, la misma región de *Carmilla*: es probable que Stoker rindiera aquí homenaje a Le Fanu.
+**«El huésped de Drácula».** Según el prefacio de Florence Stoker, es un episodio que el autor suprimió de *Drácula* por la extensión del libro. El narrador, que casi con seguridad es Jonathan Harker, nunca dice su nombre. La tumba que encuentra pertenece a una condesa de Gratz, en Estiria, la misma región de *Carmilla*: es probable que Stoker rindiera aquí homenaje a Le Fanu.
 
-**«El entierro de las ratas».** Escrito a partir de los recuerdos de un viaje a París, describe el mundo de los traperos que vivían de los desperdicios en las afueras de la ciudad. Es más un relato de terror físico y de persecución que de lo sobrenatural.
+**«El entierro de las ratas».** Ambientado en el París de 1850, describe el mundo de los traperos que vivían de los desperdicios en las afueras de la ciudad. Es más un relato de terror físico y de persecución que de lo sobrenatural.
 
 **«El sueño de las manos rojas».** Uno de los relatos más morales de Stoker, sobre la culpa, el remordimiento y la posibilidad del perdón.
 

@@ -44,7 +44,7 @@ Darcy took his hand.
 
 “Ah, I have a lot to tell you,” said Frank.
 
-“Lots that you will hardly believe, but I shall convince you——“
+“Lots that you will hardly believe, but I shall convince you——”
 
 He broke off suddenly, and held up his hand.
 
@@ -228,7 +228,7 @@ Frank busied himself for a little after the other had gone, moving the table bac
 
 “Look at me,” he said, and Darcy looked.
 
-“The birds are sleeping in the brake,” said Frank softly, “and the winds are asleep. The sea sleeps, and the tides are but the heaving of its breast. The stars swing slow, rocked in the great cradle of the Heavens, and——“
+“The birds are sleeping in the brake,” said Frank softly, “and the winds are asleep. The sea sleeps, and the tides are but the heaving of its breast. The stars swing slow, rocked in the great cradle of the Heavens, and——”
 
 He stopped suddenly, gently blew out Darcy’s candle, and left him sleeping.
 

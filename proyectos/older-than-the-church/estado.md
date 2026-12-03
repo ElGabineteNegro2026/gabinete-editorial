@@ -81,3 +81,38 @@
 
 ## Calendario (30-11-2026, decisión del responsable: 2 novedades por semana)
 - **Envío a KDP: semana del 13-19 de diciembre de 2026 (antes, septiembre de 2027).** Ver `informes/2026-11-30_calendario.md`.
+
+## Corrección final (3-12-2026)
+Pasada completa de corrección sobre `texto/*.md` (revisión automática de todo el texto: comillas por párrafo, cursivas,
+guiones de corte, espacios, palabras duplicadas, palabras desconocidas, párrafos partidos; lectura de introducción, notas de
+cabecera y notas; cotejo con Wikisource de los pasajes dudosos). **≈ 90 cambios**; ortografía histórica y dialecto intactos.
+- **Comillas** (≈ 40): comillas de cierre convertidas en apertura tras raya o cursiva (`——“` → `——”`, `tenebris*“` →
+  `tenebris*”`) en Nesbit, Buchan, Benson (2 relatos), Saki, Wharton, Lovecraft («Picture») y M. R. James; aperturas anidadas
+  `‘”` → `‘“` (Hardy, Kipling, «Count Magnus»); cierres `——‘` → `——’`; «‘im», «‘ud» → «’im», «’ud»; Hardy «in ‘13» → «’13»;
+  comilla de cierre equivocada o ausente («A Warning to the Curious», «The Dunwich Horror»).
+- **Guiones de corte de línea** (Hardy, 11): «three- fourths», «well- nigh», «bed- chamber», «mail- coach», «Port- Bredy»…
+- **Erratas**: «New New Year» (Kipling); «Have not not yet seen» (James; errata de la 1.ª edición, corregida en las posteriores);
+  «IIth chapter of Ist Kings» → «11th… 1st», «manad» → «maenad», punto final ausente (Buchan, «Ashtaroth»); «Kerfol.” she said»
+  → «Kerfol,” she said» (Wharton); «with him, Or did» → «. Or did» (James); «*Necronomicon *»; «Dlaus Wormius» → «Olaus» y
+  «thoirgh» → «though» (erratas de *Weird Tales* que reproduce Wikisource); «involuntarily,» → «.» (Hardy).
+- **Vernon Lee** (copia de Gutenberg sin acentos): «Montemiro» → «Montemirto» (fecha de la primera carta), Tannhäuser, Dupré,
+  *enchantées*, *protégé(e)* (7).
+- **Uniformidad**: rayas sin espacios en Hawthorne (5, como en el resto del libro); «… .» → «…» (9).
+- **Notas y datos**: «No-Man’s-Land» no transcurre en los Borders (el pastor dice que su familia era «de los remotos Borders»;
+  la acción está en las colinas de Galloway: Cairnsmore, los Rhynns) → «hills of south-western Scotland» en la nota de
+  cabecera y en las notas; *The Novel of the Black Seal* → «“The Novel of the Black Seal”, an episode of *The Three Impostors*
+  (1895)»; «Wharton’s *Kerfol* (1916)» → *Xingu and Other Stories* (1916); *Mosses from an Old Manse* (1846). Introducción:
+  «arranged in the order in which they appeared» → «arranged, broadly, in the order…» («The Festival», *Weird Tales*, enero de
+  1925, es anterior a «A Warning to the Curious», *London Mercury*, agosto de 1925); el término *folk horror* «around 1970» →
+  «in the early 1970s» (*The Wicker Man* es de 1973). Resto de fechas, revistas y datos de la cronología: correctos.
+- **Maqueta**: **354 páginas, sin cambios** (la cubierta de 13,135 × 9,250 in sigue valiendo); fuentes incrustadas; sin avisos de
+  convergencia. DOCX y EPUB (con portada) regenerados.
+
+### CONSULTAS para el responsable
+1. Orden de «A Warning to the Curious» (15) y «The Festival» (16): se ha matizado la introducción («broadly»); la alternativa es
+   intercambiarlos. `kdp.md` dice «arranged in the order they were written», que tampoco es exacto: propuesta «arranged in order of
+   first publication» si se intercambian, o «in roughly chronological order».
+2. «The Man Who Went Too Far», «First published in 1904»: no he podido verificar la primera publicación en revista; la fecha
+   segura es la del libro *The Room in the Tower* (1912).
+3. El texto de «Dionea» (Gutenberg) parece de una edición americana («parlor», «neighboring»), aunque la nota de la edición cita
+   *Hauntings* (1890). Se deja así; se puede matizar la nota.

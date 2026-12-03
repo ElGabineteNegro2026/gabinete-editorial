@@ -192,7 +192,7 @@ I must have lain for hours waiting in that spectral place, my eyes riveted on th
 
 Then suddenly from the shadows came Lawson. He was stark-naked, and he wore, bound across his brow, the half-moon of alabaster. He had something, too, in his hand,—something which glittered.
 
-He ran round the tower, crooning to himself, and flinging wild arms to the skies. Sometimes the crooning changed to a shrill cry of passion, such as a manad may have uttered in the train of Bacchus. I could make out no words, but the sound told its own tale. He was absorbed in some infernal ecstasy. And as he ran, he drew his right hand across his breast and arms, and I saw that it held a knife.
+He ran round the tower, crooning to himself, and flinging wild arms to the skies. Sometimes the crooning changed to a shrill cry of passion, such as a maenad may have uttered in the train of Bacchus. I could make out no words, but the sound told its own tale. He was absorbed in some infernal ecstasy. And as he ran, he drew his right hand across his breast and arms, and I saw that it held a knife.
 
 I grew sick with disgust,—not terror, but honest physical loathing. Lawson, gashing his fat body, affected me with an overpowering repugnance. I wanted to go forward and stop him, and I wanted, too, to be a hundred miles away. And the result was that I stayed still. I believe my own will held me there, but I doubt if in any case I could have moved my legs.
 
@@ -202,7 +202,7 @@ And then it all ended. A cock crew, and the homely noises of earth were renewed.
 
 My wits and common-sense came back to me with my bodily strength. I got my friend on my back, and staggered with him towards the house. I was afraid in real earnest now, and what frightened me most was the thought that I had not been afraid sooner. I had come very near the “abomination of the Zidonians.”
 
-At the door I found the scared valet waiting. He had apparently done this sort of thing before
+At the door I found the scared valet waiting. He had apparently done this sort of thing before.
 
 “Your master has been sleep-walking and has had a fall,” I said. “We must get him to bed at once.”
 
@@ -212,7 +212,7 @@ We bathed the wounds as he lay in a deep stupor, and I dressed them as well as I
 
 I had business on hand which would not wait. By seven, Jobson, who had been sent for, was waiting for me in the library. I knew by his grim face that here I had a very good substitute for a prophet of the Lord.
 
-“You were right,” I said. “I have read the IIth chapter of Ist Kings, and I have spent such a night as I pray God I shall never spend again.
+“You were right,” I said. “I have read the 11th chapter of 1st Kings, and I have spent such a night as I pray God I shall never spend again.
 
 “I thought you would,” he replied. “I’ve had the same experience myself.”
 

@@ -6,7 +6,7 @@
 
 ->**I. A Lorn Milkmaid**<-
 
-It was an eighty-cow dairy, and the troop of milkers, regular and supernumerary, were all at work; for, though the time of year was as yet but early April, the feed lay entirely in water-meadows, and the cows were ‘in full pail.’ The hour was about six in the evening, and three- fourths of the large, red, rectangular animals having been finished off, there was opportunity for a little conversation.
+It was an eighty-cow dairy, and the troop of milkers, regular and supernumerary, were all at work; for, though the time of year was as yet but early April, the feed lay entirely in water-meadows, and the cows were ‘in full pail.’ The hour was about six in the evening, and three-fourths of the large, red, rectangular animals having been finished off, there was opportunity for a little conversation.
 
 ‘He do bring home his bride to-morrow, I hear. They’ve come as far as Anglebury to-day.’
 
@@ -30,7 +30,7 @@ Nothing more was said publicly about Farmer Lodge’s wedding, but the first wom
 
 ‘O no,’ said the second. ‘He ha’n’t spoke to Rhoda Brook for years.’
 
-When the milking was done they washed their pails and hung them on a many- forked stand made of the peeled limb of an oak-tree, set upright in the earth, and resembling a colossal antlered horn. The majority then dispersed in various directions homeward. The thin woman who had not spoken was joined by a boy of twelve or thereabout, and the twain went away up the field also.
+When the milking was done they washed their pails and hung them on a many-forked stand made of the peeled limb of an oak-tree, set upright in the earth, and resembling a colossal antlered horn. The majority then dispersed in various directions homeward. The thin woman who had not spoken was joined by a boy of twelve or thereabout, and the twain went away up the field also.
 
 Their course lay apart from that of the others, to a lonely spot high above the water-meads, and not far from the border of Egdon Heath, whose dark countenance was visible in the distance as they drew nigh to their home.
 
@@ -54,7 +54,7 @@ The boy again promised, inattentively this time, his mother not observing that h
 
 ->**II. The Young Wife**<-
 
-The road from Anglebury to Holmstoke is in general level; but there is one place where a sharp ascent breaks its monotony. Farmers homeward- bound from the former market-town, who trot all the rest of the way, walk their horses up this short incline.
+The road from Anglebury to Holmstoke is in general level; but there is one place where a sharp ascent breaks its monotony. Farmers homeward-bound from the former market-town, who trot all the rest of the way, walk their horses up this short incline.
 
 The next evening, while the sun was yet bright, a handsome new gig, with a lemon-coloured body and red wheels, was spinning westward along the level highway at the heels of a powerful mare. The driver was a yeoman in the prime of life, cleanly shaven like an actor, his face being toned to that bluish-vermilion hue which so often graces a thriving farmer’s features when returning home after successful dealings in the town. Beside him sat a woman, many years his junior—almost, indeed, a girl. Her face too was fresh in colour, but it was of a totally different quality—soft and evanescent, like the light under a heap of rose-petals.
 
@@ -212,7 +212,7 @@ She had named the night and the hour of Rhoda’s spectral encounter, and Brook 
 
 ->**IV. A Suggestion**<-
 
-The summer drew on, and Rhoda Brook almost dreaded to meet Mrs. Lodge again, notwithstanding that her feeling for the young wife amounted well- nigh to affection. Something in her own individuality seemed to convict Rhoda of crime. Yet a fatality sometimes would direct the steps of the latter to the outskirts of Holmstoke whenever she left her house for any other purpose than her daily work; and hence it happened that their next encounter was out of doors. Rhoda could not avoid the subject which had so mystified her, and after the first few words she stammered, ‘I hope your—arm is well again, ma’am?’ She had perceived with consternation that Gertrude Lodge carried her left arm stiffly.
+The summer drew on, and Rhoda Brook almost dreaded to meet Mrs. Lodge again, notwithstanding that her feeling for the young wife amounted well-nigh to affection. Something in her own individuality seemed to convict Rhoda of crime. Yet a fatality sometimes would direct the steps of the latter to the outskirts of Holmstoke whenever she left her house for any other purpose than her daily work; and hence it happened that their next encounter was out of doors. Rhoda could not avoid the subject which had so mystified her, and after the first few words she stammered, ‘I hope your—arm is well again, ma’am?’ She had perceived with consternation that Gertrude Lodge carried her left arm stiffly.
 
 ‘No; it is not quite well. Indeed it is no better at all; it is rather worse. It pains me dreadfully sometimes.’
 
@@ -242,7 +242,7 @@ Rhoda shivered. ‘That’s fancy,’ she said hurriedly. ‘I wouldn’t mind i
 
 And so the milkwoman’s mind was chained anew to the subject by a horrid sort of spell as she returned home. The sense of having been guilty of an act of malignity increased, affect as she might to ridicule her superstition. In her secret heart Rhoda did not altogether object to a slight diminution of her successor’s beauty, by whatever means it had come about; but she did not wish to inflict upon her physical pain. For though this pretty young woman had rendered impossible any reparation which Lodge might have made Rhoda for his past conduct, everything like resentment at the unconscious usurpation had quite passed away from the elder’s mind.
 
-If the sweet and kindly Gertrude Lodge only knew of the scene in the bed- chamber, what would she think? Not to inform her of it seemed treachery in the presence of her friendliness; but tell she could not of her own accord—neither could she devise a remedy.
+If the sweet and kindly Gertrude Lodge only knew of the scene in the bed-chamber, what would she think? Not to inform her of it seemed treachery in the presence of her friendliness; but tell she could not of her own accord—neither could she devise a remedy.
 
 She mused upon the matter the greater part of the night; and the next day, after the morning milking, set out to obtain another glimpse of Gertrude Lodge if she could, being held to her by a gruesome fascination. By watching the house from a distance the milkmaid was presently able to discern the farmer’s wife in a ride she was taking alone—probably to join her husband in some distant field. Mrs. Lodge perceived her, and cantered in her direction.
 
@@ -268,7 +268,7 @@ Rhoda noticed that Mrs. Lodge held the reins with some difficulty.
 
 Rhoda looked relieved, and Mrs. Lodge rode on. The milkwoman had inwardly seen, from the moment she heard of her having been mentioned as a reference for this man, that there must exist a sarcastic feeling among the work-folk that a sorceress would know the whereabouts of the exorcist. They suspected her, then. A short time ago this would have given no concern to a woman of her common-sense. But she had a haunting reason to be superstitious now; and she had been seized with sudden dread that this Conjuror Trendle might name her as the malignant influence which was blasting the fair person of Gertrude, and so lead her friend to hate her for ever, and to treat her as some fiend in human shape.
 
-But all was not over. Two days after, a shadow intruded into the window- pattern thrown on Rhoda Brook’s floor by the afternoon sun. The woman opened the door at once, almost breathlessly.
+But all was not over. Two days after, a shadow intruded into the window-pattern thrown on Rhoda Brook’s floor by the afternoon sun. The woman opened the door at once, almost breathlessly.
 
 ‘Are you alone?’ said Gertrude. She seemed to be no less harassed and anxious than Brook herself.
 
@@ -288,7 +288,7 @@ Mrs. Lodge urged, and Rhoda finally assented, though with much misgiving. Sad as
 
 By the next afternoon Rhoda would have done anything to escape this inquiry. But she had promised to go. Moreover, there was a horrid fascination at times in becoming instrumental in throwing such possible light on her own character as would reveal her to be something greater in the occult world than she had ever herself suspected.
 
-She started just before the time of day mentioned between them, and half- an-hour’s brisk walking brought her to the south-eastern extension of the Egdon tract of country, where the fir plantation was. A slight figure, cloaked and veiled, was already there. Rhoda recognized, almost with a shudder, that Mrs. Lodge bore her left arm in a sling.
+She started just before the time of day mentioned between them, and half-an-hour’s brisk walking brought her to the south-eastern extension of the Egdon tract of country, where the fir plantation was. A slight figure, cloaked and veiled, was already there. Rhoda recognized, almost with a shudder, that Mrs. Lodge bore her left arm in a sling.
 
 They hardly spoke to each other, and immediately set out on their climb into the interior of this solemn country, which stood high above the rich alluvial soil they had left half-an-hour before. It was a long walk; thick clouds made the atmosphere dark, though it was as yet only early afternoon; and the wind howled dismally over the hills of the heath—not improbably the same heath which had witnessed the agony of the Wessex King Ina, presented to after-ages as Lear. Gertrude Lodge talked most, Rhoda replying with monosyllabic preoccupation. She had a strange dislike to walking on the side of her companion where hung the afflicted arm, moving round to the other when inadvertently near it. Much heather had been brushed by their feet when they descended upon a cart-track, beside which stood the house of the man they sought.
 
@@ -334,7 +334,7 @@ The once blithe-hearted and enlightened Gertrude was changing into an irritable,
 
 ‘Damned if you won’t poison yourself with these apothecary messes and witch mixtures some time or other,’ said her husband, when his eye chanced to fall upon the multitudinous array.
 
-She did not reply, but turned her sad, soft glance upon him in such heart- swollen reproach that he looked sorry for his words, and added, ‘I only meant it for your good, you know, Gertrude.’
+She did not reply, but turned her sad, soft glance upon him in such heart-swollen reproach that he looked sorry for his words, and added, ‘I only meant it for your good, you know, Gertrude.’
 
 ‘I’ll clear out the whole lot, and destroy them,’ said she huskily, ‘and try such remedies no more!’
 
@@ -346,7 +346,7 @@ She was now five-and-twenty; but she seemed older.
 
 ‘Six years of marriage, and only a few months of love,’ she sometimes whispered to herself. And then she thought of the apparent cause, and said, with a tragic glance at her withering limb, ‘If I could only again be as I was when he first saw me!’
 
-She obediently destroyed her nostrums and charms; but there remained a hankering wish to try something else—some other sort of cure altogether. She had never revisited Trendle since she had been conducted to the house of the solitary by Rhoda against her will; but it now suddenly occurred to Gertrude that she would, in a last desperate effort at deliverance from this seeming curse, again seek out the man, if he yet lived. He was entitled to a certain credence, for the indistinct form he had raised in the glass had undoubtedly resembled the only woman in the world who—as she now knew, though not then—could have a reason for bearing her ill- will. The visit should be paid.
+She obediently destroyed her nostrums and charms; but there remained a hankering wish to try something else—some other sort of cure altogether. She had never revisited Trendle since she had been conducted to the house of the solitary by Rhoda against her will; but it now suddenly occurred to Gertrude that she would, in a last desperate effort at deliverance from this seeming curse, again seek out the man, if he yet lived. He was entitled to a certain credence, for the indistinct form he had raised in the glass had undoubtedly resembled the only woman in the world who—as she now knew, though not then—could have a reason for bearing her ill-will. The visit should be paid.
 
 This time she went alone, though she nearly got lost on the heath, and roamed a considerable distance out of her way. Trendle’s house was reached at last, however: he was not indoors, and instead of waiting at the cottage, she went to where his bent figure was pointed out to her at work a long way off. Trendle remembered her, and laying down the handful of furze-roots which he was gathering and throwing into a heap, he offered to accompany her in her homeward direction, as the distance was considerable and the days were short. So they walked together, his head bowed nearly to the earth, and his form of a colour with it.
 
@@ -372,7 +372,7 @@ She started a little at the image he had raised.
 
 ‘How can that do good?’
 
-‘It will turn the blood and change the constitution. But, as I say, to do it is hard. You must get into jail, and wait for him when he’s brought off the gallows. Lots have done it, though perhaps not such pretty women as you. I used to send dozens for skin complaints. But that was in former times. The last I sent was in ‘13—near twenty years ago.’
+‘It will turn the blood and change the constitution. But, as I say, to do it is hard. You must get into jail, and wait for him when he’s brought off the gallows. Lots have done it, though perhaps not such pretty women as you. I used to send dozens for skin complaints. But that was in former times. The last I sent was in ’13—near twenty years ago.’
 
 He had no more to tell her; and, when he had put her into a straight track homeward, turned and left her, refusing all money as at first.
 
@@ -438,7 +438,7 @@ While she stood hesitating the door opened, and an old man came forth shading a 
 
 ‘To speak to you a minute.’
 
-The candle-light, such as it was, fell upon her imploring, pale, upturned face, and Davies (as the hangman was called) backed down the ladder. ‘I was just going to bed,’ he said; ‘”Early to bed and early to rise,” but I don’t mind stopping a minute for such a one as you. Come into house.’ He reopened the door, and preceded her to the room within.
+The candle-light, such as it was, fell upon her imploring, pale, upturned face, and Davies (as the hangman was called) backed down the ladder. ‘I was just going to bed,’ he said; ‘“Early to bed and early to rise,” but I don’t mind stopping a minute for such a one as you. Come into house.’ He reopened the door, and preceded her to the room within.
 
 The implements of his daily work, which was that of a jobbing gardener, stood in a corner, and seeing probably that she looked rural, he said, ‘If you want me to undertake country work I can’t come, for I never leave Casterbridge for gentle nor simple—not I. My real calling is officer of justice,’ he added formally.
 
@@ -448,9 +448,9 @@ The implements of his daily work, which was that of a jobbing gardener, stood in
 
 ‘No. What time is the execution?’
 
-‘The same as usual—twelve o’clock, or as soon after as the London mail- coach gets in. We always wait for that, in case of a reprieve.’
+‘The same as usual—twelve o’clock, or as soon after as the London mail-coach gets in. We always wait for that, in case of a reprieve.’
 
-‘O—a reprieve—I hope not!’ she said involuntarily,
+‘O—a reprieve—I hope not!’ she said involuntarily.
 
 ‘Well,—hee, hee!—as a matter of business, so do I! But still, if ever a young fellow deserved to be let off, this one does; only just turned eighteen, and only present by chance when the rick was fired. Howsomever, there’s not much risk of it, as they are obliged to make an example of him, there having been so much destruction of property that way lately.’
 
@@ -518,6 +518,6 @@ The mere sight of the twain had been enough to suggest to her that the dead youn
 
 Gertrude’s case was so serious that it was deemed advisable to call to her the surgeon who was at hand. She was taken out of the jail into the town; but she never reached home alive. Her delicate vitality, sapped perhaps by the paralyzed arm, collapsed under the double shock that followed the severe strain, physical and mental, to which she had subjected herself during the previous twenty-four hours. Her blood had been ‘turned’ indeed—too far. Her death took place in the town three days after.
 
-Her husband was never seen in Casterbridge again; once only in the old market-place at Anglebury, which he had so much frequented, and very seldom in public anywhere. Burdened at first with moodiness and remorse, he eventually changed for the better, and appeared as a chastened and thoughtful man. Soon after attending the funeral of his poor young wife he took steps towards giving up the farms in Holmstoke and the adjoining parish, and, having sold every head of his stock, he went away to Port- Bredy, at the other end of the county, living there in solitary lodgings till his death two years later of a painless decline. It was then found that he had bequeathed the whole of his not inconsiderable property to a reformatory for boys, subject to the payment of a small annuity to Rhoda Brook, if she could be found to claim it.
+Her husband was never seen in Casterbridge again; once only in the old market-place at Anglebury, which he had so much frequented, and very seldom in public anywhere. Burdened at first with moodiness and remorse, he eventually changed for the better, and appeared as a chastened and thoughtful man. Soon after attending the funeral of his poor young wife he took steps towards giving up the farms in Holmstoke and the adjoining parish, and, having sold every head of his stock, he went away to Port-Bredy, at the other end of the county, living there in solitary lodgings till his death two years later of a painless decline. It was then found that he had bequeathed the whole of his not inconsiderable property to a reformatory for boys, subject to the payment of a small annuity to Rhoda Brook, if she could be found to claim it.
 
 For some time she could not be found; but eventually she reappeared in her old parish,—absolutely refusing, however, to have anything to do with the provision made for her. Her monotonous milking at the dairy was resumed, and followed for many long years, till her form became bent, and her once abundant dark hair white and worn away at the forehead—perhaps by long pressure against the cows. Here, sometimes, those who knew her experiences would stand and observe her, and wonder what sombre thoughts were beating inside that impassive, wrinkled brow, to the rhythm of the alternating milk-streams.

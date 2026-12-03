@@ -22,7 +22,7 @@ We had three months of married happiness, and did not have a single quarrel. One
 
 “What has she done?” I inquired, immensely relieved.
 
-“She says she must go before the end of the month, and she says her niece is ill; she’s gone down to see her now, but I don’t believe that’s the reason, because her niece is always ill. I believe some one has been setting her against us. Her manner was so queer——“
+“She says she must go before the end of the month, and she says her niece is ill; she’s gone down to see her now, but I don’t believe that’s the reason, because her niece is always ill. I believe some one has been setting her against us. Her manner was so queer——”
 
 “Never mind, Pussy,” I said; “whatever you do, don’t cry, or I shall have to cry too, to keep you in countenance, and then you’ll never respect your man again!”
 
@@ -46,7 +46,7 @@ Mrs. Dorman had come back from the village, and I at once invited her to a *têt
 
 “Have you any fault to find, Mrs. Dorman?”
 
-“None at all, sir; you and your lady have always been most kind, I’m sure——“
+“None at all, sir; you and your lady have always been most kind, I’m sure——”
 
 “Well, what is it? Are your wages not high enough?”
 
@@ -90,11 +90,11 @@ Which was partly true.
 
 “I mean them two bodies, drawed out man-size in marble,” she returned, and I had to admit that her description was a thousand times more graphic than mine, to say nothing of a certain weird force and uncanniness about the phrase “drawed out man-size in marble.”
 
-“They do say, as on All Saints’ Eve them two bodies sits up on their slabs, and gets off of them, and then walks down the aisle, *in their marble*“—(another good phrase, Mrs. Dorman)—“and as the church clock strikes eleven they walks out of the church door, and over the graves, and along the bier-balk, and if it’s a wet night there’s the marks of their feet in the morning.”
+“They do say, as on All Saints’ Eve them two bodies sits up on their slabs, and gets off of them, and then walks down the aisle, *in their marble*”—(another good phrase, Mrs. Dorman)—“and as the church clock strikes eleven they walks out of the church door, and over the graves, and along the bier-balk, and if it’s a wet night there’s the marks of their feet in the morning.”
 
 “And where do they go?” I asked, rather fascinated.
 
-“They comes back here to their home, sir, and if any one meets them——“
+“They comes back here to their home, sir, and if any one meets them——”
 
 “Well, what then?” I asked.
 
