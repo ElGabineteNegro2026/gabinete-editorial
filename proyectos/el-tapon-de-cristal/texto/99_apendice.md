@@ -60,13 +60,13 @@ Otros escenarios son inventados. La torre de los Dos Amantes, en lo alto de la f
 
 Cierra, en cierto modo, el ciclo de las grandes aventuras anteriores a la guerra y anuncia las siguientes, más sombrías y más íntimas. Es también una de las pocas obras de la serie en que Lupin se equivoca durante tanto tiempo y en que el lector asiste, casi página a página, a sus fracasos.
 
-Leblanc lo sabía. Por eso, en un momento de la novela, pone en boca de su personaje una confesión impensable en los primeros volúmenes: la de haber encontrado, por fin, un adversario a su altura.
+Leblanc lo sabía. Por eso, al cerrar el expediente, pone en boca de su personaje una confesión impensable en los primeros volúmenes: ninguna empresa le había dado nunca tanto trabajo.
 
 Maurice Leblanc nació en Ruan en 1864 y murió en Perpiñán en 1941. Su obra está en dominio público en España.
 
 **ESTA TRADUCCIÓN**
 
-La traducción es nueva y se ha hecho para el Archivo Lupin a partir del texto publicado en *Le Journal* en 1912, transcrito y validado por los colaboradores de Wikisource en francés. Las dos notas a pie de página del original, que remiten a volúmenes anteriores de la serie, se han integrado en el texto.
+La traducción es nueva y se ha hecho para el Archivo Lupin a partir del texto publicado en *Le Journal* en 1912, transcrito y validado por los colaboradores de Wikisource en francés. De las dos notas a pie de página del original, que remiten a volúmenes anteriores de la serie, la primera se ha integrado en el texto y la segunda, que no añade información, se ha omitido.
 
 **EL FRASCO SIGUE CERRADO**
 

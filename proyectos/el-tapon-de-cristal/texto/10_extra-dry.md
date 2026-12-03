@@ -144,7 +144,7 @@ Tras colgar el auricular, se volvió hacia Clarisse:
 
 El tal Jacob sacó del bolsillo interior de la chaqueta una libreta, la hojeó y leyó, con el tono que se adopta para leer un informe, las páginas siguientes:
 
-«*Miércoles por la noche.* — Siete y cuarto. Estación de Lyon. Espero a los señores Grognard y Le Ballu. Llegan con un tercer personaje al que aún no conozco, pero que no puede ser otro que el señor Nicole. Por diez francos, he tomado prestados el blusón y la gorra de un mozo. He abordado a esos señores y les he dicho de parte de una señora "que se iban a Montecarlo". Después he telefoneado al mozo del hotel Franklin. Todos los despachos enviados a su dueño y reexpedidos por dicho dueño serán leídos por dicho mozo y, si es preciso, interceptados.
+«*Miércoles por la noche.* — Siete y cuarto. Estación de Lyon. Espero a los señores Grognard y Le Ballu. Llegan con un tercer personaje al que aún no conozco, pero que no puede ser otro que el señor Nicole. Por diez francos, he tomado prestados el blusón y la gorra de un mozo. He abordado a esos señores y les he dicho de parte de una señora “que se iban a Montecarlo”. Después he telefoneado al mozo del hotel Franklin. Todos los despachos enviados a su dueño y reexpedidos por dicho dueño serán leídos por dicho mozo y, si es preciso, interceptados.
 
 »*Jueves.* — Montecarlo. Esos tres señores registran los hoteles.
 

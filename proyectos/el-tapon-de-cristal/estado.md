@@ -1,6 +1,6 @@
 # El tapón de cristal · Archivo Lupin, Dossier V
 
-**Fase:** texto (traducción en curso, 3-12-2026)
+**Fase:** maquetado (traducción completa; 1.ª maqueta, 3-12-2026)
 
 ## Decisiones del responsable
 - 2-12-2026: aprueba el título (ficha `candidatos/2026-12-02_el-tapon-de-cristal.md`) como novedad de enero. Envío a KDP: semana del 3-9 de enero de 2027.
@@ -32,24 +32,25 @@
 | 4 | Le chef des ennemis → El jefe de los enemigos | 4.827 | `texto/04_el-jefe-de-los-enemigos.md` | 4.566 | traducido |
 | 5 | Les Vingt-Sept → Los Veintisiete | 6.837 | `texto/05_los-veintisiete.md` | 6.447 | traducido |
 | 6 | La peine de mort → La pena de muerte | 7.059 | `texto/06_la-pena-de-muerte.md` | 6.625 | traducido |
-| 7 | Le profil de Napoléon → *El perfil de Napoleón* (provisional) | 5.416 | — | — | pendiente |
-| 8 | La tour des Deux-Amants → *La torre de los Dos Amantes* (provisional) | 4.884 | — | — | pendiente |
-| 9 | Dans les ténèbres → *En las tinieblas* (provisional) | 5.457 | — | — | pendiente |
-| 10 | Extra-dry ? → *¿Extra-dry?* (provisional) | 4.560 | — | — | pendiente |
-| 11 | La Croix de Lorraine → *La cruz de Lorena* (provisional) | 6.272 | — | — | pendiente |
-| 12 | L’échafaud → *El cadalso* (provisional) | 4.387 | — | — | pendiente |
-| 13 | La dernière bataille → *La última batalla* (provisional) | 7.440 | — | — | pendiente |
-| | **Total** | **73.220** | | **32.958** | 6/13 |
+| 7 | Le profil de Napoléon → El perfil de Napoleón | 5.416 | `texto/07_el-perfil-de-napoleon.md` | 5.294 | traducido |
+| 8 | La tour des Deux-Amants → La torre de los Dos Amantes | 4.884 | `texto/08_la-torre-de-los-dos-amantes.md` | 4.592 | traducido |
+| 9 | Dans les ténèbres → En las tinieblas | 5.457 | `texto/09_en-las-tinieblas.md` | 5.186 | traducido |
+| 10 | Extra-dry ? → ¿Extra-dry? | 4.560 | `texto/10_extra-dry.md` | 4.380 | traducido |
+| 11 | La Croix de Lorraine → La cruz de Lorena | 6.272 | `texto/11_la-cruz-de-lorena.md` | 5.923 | traducido |
+| 12 | L’échafaud → El cadalso | 4.387 | `texto/12_el-cadalso.md` | 4.258 | traducido |
+| 13 | La dernière bataille → La última batalla | 7.440 | `texto/13_la-ultima-batalla.md` | 7.053 | traducido |
+| | **Total** | **73.220** | | **69.644** | 13/13 |
 
 Palabras fr contadas por espacios (incluyen rayas); el texto francés tiene ≈ 67.600 palabras.
-Prólogo (borrador): 1,116 palabras · Apéndice (borrador): 1,245 palabras.
-Maqueta de prueba con lo traducido: **136 páginas** (`interior/el-tapon-de-cristal_interior_6x9.pdf`); fuentes
-incrustadas, sin avisos. Revisados (3-12, con 4 caps.) emblema, portadilla, créditos, manifiesto, prólogo, apertura del cap. I,
-apéndice, página de reseña e índice. Proyección para la novela completa (≈ 64.000 palabras en español): ≈ 270-280 págs.
+Prólogo (borrador): 1.116 palabras · Apéndice (borrador): 1.253 palabras.
+**1.ª maqueta completa (3-12-2026): 270 páginas** (`interior/el-tapon-de-cristal_interior_6x9.pdf`, par), 69.608 palabras
+según `maquetar.py`; las 5 fuentes incrustadas (`pdffonts`), sin avisos de «did not converge». Revisadas a baja resolución
+las aperturas de los caps. VII y X, el final del XIII, el apéndice y el índice. DOCX y EPUB regenerados.
+Párrafos cotejados con la fuente en VII-XIII: coinciden (XI: dirección del telegrama en una línea; XIII: se omiten
+«fin» y las dos notas del folletín, ya tratadas). Para la cubierta: `paginas = 270` → lomo crema 270 × 0,0025 = 0,675 in.
 
 ## Pendiente
-- Traducir los capítulos marcados como pendientes (en orden, con `fuente/capNN.txt`) y revisar la traducción
-  completa (unidad de nombres y tratamientos; ver `notas_traduccion/notas.md`).
+- Revisión de conjunto de la traducción (lectura seguida; unidad de nombres y tratamientos; ver `notas_traduccion/notas.md`).
 - Cotejar, si se consigue, con la edición en libro (Lafitte, 1912): Gutenberg o Gallica.
 - Maqueta definitiva, DOCX/EPUB, cubierta (2-3 propuestas, papel crema, Dossier V), ficha KDP (`kdp.md`) y
   `novedades/para-redes.md`.
@@ -63,3 +64,9 @@ apéndice, página de reseña e índice. Proyección para la novela completa (�
    se coteja con la edición Lafitte antes de cerrar?
 4. **Créditos**: se incluye «Traducción: El Gabinete Negro» (en *813* se omitió la línea de traducción por ser
    la del responsable). ¿Se mantiene?
+
+## Revisión de prólogo y apéndice frente a los caps. VII-XIII (3-12-2026)
+- Prólogo: sin contradicciones y sin destripar el final (no revela el ojo de cristal, la muerte de Daubrecq ni el indulto).
+- Apéndice: dos ajustes en el borrador: (1) «la confesión de haber encontrado un adversario a su altura» no está en el
+  texto; se cambia por la confesión real del cap. XIII («ninguna empresa le había dado nunca tanto trabajo»); (2) «las dos
+  notas se han integrado» → la primera se integra y la segunda se omite (como consta en las notas de traducción).
