@@ -87,3 +87,11 @@ Párrafos cotejados con la fuente en VII-XIII: coinciden (XI: dirección del tel
 - Se mantiene la línea «Traducción: El Gabinete Negro» en créditos.
 - **Cubierta aprobada** (definitiva).
 - Pendiente: cotejo folletín/libro, lectura de corrección, `kdp.md`, ISBN. Envío: 3-9 ene.
+
+## Cotejo folletín / libro (3-12-2026)
+- Edición en libro de Lafitte (Internet Archive, reimpresión ilustrada por Nemecek, h. 1918-1920) y texto BEQ, cotejados con el
+  folletín de *Le Journal*: mismos 13 capítulos, mismos títulos y desenlace; coincidencia del 98-99 %. **El texto es correcto**;
+  se han seguido las correcciones del libro (13 cambios menores; cap. XII, los reos van a pie; cap. IX, suprimido un pasaje de
+  unas 250 palabras). Detalle: `fuente/COTEJO_LIBRO_FOLLETIN.md`.
+- Apéndice: la nota sobre el texto de base menciona ahora el cotejo con la edición de Lafitte (cambio mínimo, por exactitud).
+- Interior regenerado: **268 páginas**. Cubierta recompuesta: **12,920 × 9,250 in** (lomo 0,670 in). DOCX y EPUB regenerados.

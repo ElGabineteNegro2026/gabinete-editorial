@@ -594,8 +594,6 @@ A toda prisa, Prasville salió de su despacho. Al encontrarse con un cabo de la 
 
 Volvió a su despacho, se sentó y, en un impreso especial, escribió un nombre.
 
-—Tome, cabo. Voy a avisar al jefe de la Sûreté.
-
 El cabo pareció atónito.
 
 —Pero el señor secretario general me ha hablado de un tal Nicole.

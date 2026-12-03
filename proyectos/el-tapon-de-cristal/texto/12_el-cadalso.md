@@ -206,19 +206,11 @@ Y añadió esta frase, que nadie podía comprender salvo Prasville:
 
 —Seguramente prefiere embolsarse los beneficios del tapón de cristal.
 
-Bajaron las escaleras. Se detuvieron en la secretaría para las formalidades de rigor. Cruzaron los patios.
+Bajaron las escaleras. Se detuvieron en la secretaría para las formalidades de rigor. Cruzaron los patios. Etapa interminable, espantosa…
 
 Y de pronto, en el marco del portón abierto, el día lívido, la lluvia, la calle, las siluetas de las casas y, a lo lejos, rumores que se estremecían en el silencio espantoso…
 
-Delante del vestíbulo de la prisión aguardaba el furgón, el furgón de la muerte que pronto transportaría las dos cabezas cortadas.
-
-Ayudados por los ayudantes, Vaucheray y Gilbert subieron los escalones del vehículo. Y se partió a lo largo de los muros.
-
-Etapa interminable, espantosa… ¡y demasiado corta, sin embargo!, porque en la esquina del bulevar el furgón se detuvo.
-
-Se había acabado. Se había llegado a la meta. Se tocaba el infierno. A duras penas los hicieron bajar a los dos.
-
-Caminaron.
+Se caminó a lo largo del muro, hasta la esquina del bulevar.
 
 Unos pasos más… Vaucheray retrocedió. ¡Había visto!
 

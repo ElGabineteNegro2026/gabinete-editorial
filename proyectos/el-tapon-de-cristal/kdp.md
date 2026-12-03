@@ -85,8 +85,8 @@ Elegir en el selector las rutas más parecidas y las mismas que en *813*, en tap
 | Tinta y papel | Blanco y negro, **papel crema** |
 | Tamaño | 6 × 9 in, **sin sangrado** |
 | Acabado | **Mate**, como los demás Dossiers |
-| Manuscrito | `interior/el-tapon-de-cristal_interior_6x9.pdf` (**270 páginas**; si el cotejo con la edición Lafitte cambia el número de páginas, regenerar la cubierta) |
-| Cubierta | `cubierta/el-tapon-de-cristal_cubierta_kdp.pdf` (aprobada): KDP debe pedir **12,925 × 9,250 in** (lomo 0,675 in). Si pide otra medida, no subirla y avisar al Editor Jefe. |
+| Manuscrito | `interior/el-tapon-de-cristal_interior_6x9.pdf` (**268 páginas**, tras el cotejo con la edición Lafitte) |
+| Cubierta | `cubierta/el-tapon-de-cristal_cubierta_kdp.pdf` (aprobada): KDP debe pedir **12,920 × 9,250 in** (lomo 0,670 in). Si pide otra medida, no subirla y avisar al Editor Jefe. |
 | Territorios | Todos |
 | Precio (aprobado) | **16,49 €** (Amazon.es, IVA incluido; el mismo PVP en la tienda web, por la ley del precio fijo) · Amazon.com **17,99 $** · Reino Unido **14,49 £** · resto de mercados en euros: **16,49 €** |
 | Distribución ampliada | No |

@@ -214,7 +214,7 @@ Y, sentado muy cerca de ella, articuló con claridad:
 
 Él se arrimó a ella y, en voz baja, le dijo:
 
-—Clarisse, no es tu alma lo que te pido… Es otra cosa… Hace más de veinte años que toda mi vida gira alrededor de ese deseo. Eres la única mujer que he amado… Detéstame… Abomíname, me da igual… pero no me rechaces… ¿Esperar? ¿Esperar todavía un mes?… No, Clarisse, hace demasiados años que espero…
+—Clarisse, no es tu alma lo que te pido… Hace más de veinte años que toda mi vida gira alrededor de este amor. Eres la única mujer que he amado… Detéstame… Abomíname, me da igual… pero no me rechaces… ¿Esperar? ¿Esperar todavía un mes?… No, Clarisse, hace demasiados años que espero…
 
 Se atrevió a tocarle la mano. Clarisse tuvo tal gesto de asco que a él le entró la rabia y exclamó:
 

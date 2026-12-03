@@ -66,7 +66,7 @@ Maurice Leblanc nació en Ruan en 1864 y murió en Perpiñán en 1941. Su obra e
 
 **ESTA TRADUCCIÓN**
 
-La traducción es nueva y se ha hecho para el Archivo Lupin a partir del texto publicado en *Le Journal* en 1912, transcrito y validado por los colaboradores de Wikisource en francés. De las dos notas a pie de página del original, que remiten a volúmenes anteriores de la serie, la primera se ha integrado en el texto y la segunda, que no añade información, se ha omitido.
+La traducción es nueva y se ha hecho para el Archivo Lupin a partir del texto publicado en *Le Journal* en 1912 (transcripción de Wikisource en francés), cotejado con la edición en libro de Pierre Lafitte, cuyas correcciones y supresiones se han seguido. De las dos notas a pie de página del original, que remiten a volúmenes anteriores de la serie, la primera se ha integrado en el texto y la segunda, que no añade información, se ha omitido.
 
 **EL FRASCO SIGUE CERRADO**
 

@@ -2,7 +2,7 @@
 
 Las dos barcas se balanceaban en la sombra, amarradas al pequeño muelle que asomaba del jardín. A través de la espesa bruma se distinguían aquí y allá, en las orillas del lago, algunas ventanas iluminadas. Enfrente, el casino de Enghien chorreaba luz, aunque ya se estaba en los últimos días de septiembre. Unas cuantas estrellas asomaban entre las nubes. Una brisa ligera rizaba la superficie del agua.
 
-Arsène Lupin salió del quiosco en que fumaba un cigarro y, inclinándose desde el extremo del muelle, llamó:
+Arsène Lupin salió del quiosco en que fumaba un cigarrillo y, inclinándose desde el extremo del muelle, llamó:
 
 —¿Grognard? ¿Le Ballu?… ¿Estáis ahí?
 
@@ -168,7 +168,7 @@ Cuando iba a subir de nuevo, volvió a oír el mismo rumor de palabras y, aguzan
 
 —¡Socorro!… ¡Al asesino!… ¡Socorro!… Me van a matar… ¡Que avisen al comisario!…
 
-—¡Completamente chiflado, el buen hombre! —murmuró Lupin—. ¡Caramba! Molestar a la policía a las nueve de la noche… ¡qué falta de educación!…
+—¡Completamente chiflado, el buen hombre! —murmuró Lupin—. ¡Caramba! Molestar a la policía a las nueve de la noche… ¡qué indiscreción!…
 
 Volvió al trabajo. Le llevó más tiempo del que había pensado, porque en los armarios aparecían bibelots de valor que habría sido descortés desdeñar y, por otra parte, Vaucheray y Gilbert ponían en sus pesquisas una minuciosidad que lo desconcertaba.
 
@@ -232,7 +232,7 @@ Gilbert farfulló:
 
 Pálido de cólera, Lupin lo agarró.
 
-—Ha sido Vaucheray… ¡y tú también, granuja!, puesto que estabas allí y lo has dejado hacer… ¡Sangre! ¡Sangre! Sabéis muy bien que no la quiero. Es la regla de mi casa. No se mata. Antes se deja uno matar. ¡Ah, peor para vosotros, muchachos! Pagaréis los platos rotos, si llega el caso. Y salen caros… ¡Ojo con la guillotina!
+—Ha sido Vaucheray… ¡y tú también, granuja!, puesto que estabas allí y lo has dejado hacer… ¡Sangre! ¡Sangre! Sabéis muy bien que no la quiero. Antes se deja uno matar. ¡Ah, peor para vosotros, muchachos! Pagaréis los platos rotos, si llega el caso. Y salen caros… ¡Ojo con la guillotina!
 
 La vista del cadáver lo trastornaba y, sacudiendo con brutalidad a Gilbert, le preguntó:
 

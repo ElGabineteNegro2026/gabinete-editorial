@@ -26,25 +26,7 @@ Lupin no cesaba de repetirse, con la íntima creencia de que así podía influir
 
 Y se pasaba jornadas enteras sin moverse para no desarreglar el vendaje ni aumentar, por poco que fuera, la sobreexcitación de sus nervios.
 
-Se esforzaba también en no pensar más en Daubrecq. Pero la imagen de su formidable adversario lo obsesionaba, y reconstruía las fases de la evasión, el descenso del acantilado… Un día, sobresaltado por un recuerdo terrible, exclamó:
-
-—¡La lista! ¡La lista de los Veintisiete! Daubrecq ha debido de recuperarla… o d’Albufex… ¡Estaba sobre la mesa!
-
-Clarisse lo tranquilizó:
-
-—Nadie ha podido recuperarla —afirmó—. Ese mismo día, Grognard estaba en París con una nota mía para Prasville, en la que le suplicaba que redoblase la vigilancia alrededor de la casa del *square* Lamartine, para que nadie pudiera entrar en ella, sobre todo d’Albufex…
-
-—Pero ¿y Daubrecq?
-
-—Está herido. No ha podido volver a su casa.
-
-—¡Ah, bien! —dijo él—… Está bien… Pero también usted ha resultado herida…
-
-—Un simple rasguño, en el hombro.
-
-Lupin se quedó más tranquilo después de aquellas revelaciones. Sin embargo, lo perseguían ideas tenaces que no podía ni ahuyentar de su cerebro ni expresar en frases. Sobre todo, pensaba incansablemente en aquel nombre, «Marie», que el sufrimiento le había arrancado a Daubrecq. ¿A qué se refería aquel nombre? ¿Era el título de uno de los libros de la biblioteca, o una parte de ese título? ¿Y el libro designado proporcionaría la clave del misterio? ¿Era la palabra de una caja fuerte? ¿Era un conjunto de letras inscritas en alguna parte, en una pared, en un papel, en un panel de madera, en la cartela de un cuadro, en una factura?
-
-Preguntas obsesivas a las que le era imposible dar respuesta y que lo agotaban…
+Se esforzaba también en no pensar más en Daubrecq. Pero la imagen de su formidable adversario lo obsesionaba.
 
 Una mañana, Arsène Lupin se despertó más despejado. La herida estaba cerrada y la temperatura era casi normal. Un médico amigo suyo, que venía a diario desde París, le prometió que podría levantarse dos días después. Y ese mismo día, en ausencia de sus cómplices y de la señora Mergy, que se habían marchado los tres dos días antes en busca de informes, se hizo acercar a la ventana abierta.
 
@@ -218,7 +200,7 @@ Al día siguiente estuvo bastante débil. Pero el otro, que era miércoles, como
 
 —Entonces, salga lo que salga. Subo con usted a su auto. A mediodía estamos en París.
 
-Lo que decidía a Lupin a partir en el acto era, primero, una carta de Clarisse concebida en estos términos: «He encontrado el rastro de Daubrecq…». Y era también la lectura de un telegrama que anunciaba la detención del marqués d’Albufex, comprometido en el asunto del canal.
+Lo que decidía a Lupin a partir en el acto era, primero, una carta de Clarisse concebida en estos términos: «He encontrado el rastro de Daubrecq…». Y era también la lectura de un telegrama, publicado por los periódicos de Amiens, que anunciaba la detención del marqués d’Albufex, comprometido en el asunto del canal.
 
 Daubrecq se vengaba.
 

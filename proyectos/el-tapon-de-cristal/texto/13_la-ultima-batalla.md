@@ -600,7 +600,7 @@ Extraña evasión, cuyos menores detalles siguen siendo inexplicables y que, tan
 
 —¿Y qué ha sido de Gilbert?
 
-—Cultiva sus tierras en lo más hondo de Argelia, con su verdadero nombre, con su único nombre, Antoine Mergy. Se ha casado con una inglesa, y tienen un hijo al que ha querido llamar Arsène. A menudo recibo de él cartas buenas, alegres y afectuosas. Mire, hoy mismo, otra. Lea: «Jefe, si supiera usted lo bueno que es ser un hombre honrado, levantarse por la mañana con una larga jornada de trabajo por delante y acostarse por la noche molido de cansancio. Pero usted ya lo sabe, ¿verdad? Arsène Lupin tiene su manera de ser un hombre honrado, una manera algo especial, no muy católica. Pero, ¡bah!, en el Juicio Final el libro de sus buenas acciones estará tan lleno que pasarán la esponja sobre lo demás. Le quiero mucho, jefe». El buen muchacho —añadió Lupin, muy pensativo.
+—Cultiva sus tierras en lo más hondo de Argelia, con su verdadero nombre, con su único nombre, Antoine Mergy. Se ha casado con una inglesa, y tienen un hijo al que ha querido llamar Arsène. A menudo recibo de él cartas buenas, alegres y afectuosas. Mire, hoy mismo, otra. Lea: «Jefe, si supiera usted lo bueno que es ser un hombre honrado, levantarse por la mañana con una larga jornada de trabajo por delante y acostarse por la noche molido de cansancio. Pero usted ya lo sabe, ¿verdad? Arsène Lupin tiene su manera, algo especial, no muy católica. Pero, ¡bah!, en el Juicio Final el libro de sus buenas acciones estará tan lleno que pasarán la esponja sobre lo demás. Le quiero mucho, jefe». El buen muchacho —añadió Lupin, muy pensativo.
 
 —¿Y la señora Mergy?
 
@@ -632,11 +632,7 @@ Comprendí que la herida era más profunda de lo que confesaba, y le dije:
 
 —Pero desde entonces, ¿la ha olvidado?
 
-—¡Oh, desde luego! Pero me hicieron falta los consuelos de una italiana, de dos americanas, de tres rusas, de una gran duquesa alemana y de una china.
-
-—¿Y además?
-
-—Y además, para poner entre ella y yo una barrera infranqueable, me he casado.
+—¡Oh, desde luego! ¡Pero a duras penas! Y para poner entre nosotros una barrera infranqueable, me he casado.
 
 —¡Vamos, hombre! ¿Está usted casado, usted, Lupin?
 
@@ -664,7 +660,7 @@ Pero, desde las primeras palabras, se detuvo, como si de pronto su relato hubier
 
 —¿Y entonces?
 
-—Pues le juro que la mujer a la que estreché contra mí aquella noche y a la que besé en los labios… ¡Oh, no mucho tiempo, unos segundos!… ¡Qué más da! Le juro por Dios que no era solo una madre agradecida, ni una amiga que se deja enternecer, sino también una mujer, una mujer temblorosa y trastornada…
+—Pues le juro que la mujer a la que estreché contra mí… ¡Oh, no mucho tiempo, unos segundos!… ¡Qué más da! Le juro por Dios que no era solo una madre agradecida, ni una amiga que se deja enternecer, sino también una mujer, una mujer temblorosa y trastornada…
 
 Se rio con sorna:
 
