@@ -133,3 +133,13 @@
 - Interior: `interior/noche-de-difuntos_interior_tapa_dura_6x9.pdf` (418 páginas).
 - Lista salvo ISBN; se crea en KDP cuando se reabra el cupo.
 - 1-12-2026: el responsable decide **no generar** las 6 láminas que faltaban: la tapa dura queda con 11 láminas (418 páginas).
+
+## Revisión tipográfica de la portada (3-12-2026, encargo del responsable)
+- Título con jerarquía: «NOCHE» grande (Cinzel Bold) y «de difuntos» como subtítulo (Cormorant Garamond cursiva).
+- Autores fuera del recuadro, sobre el fondo oscuro, en un cuerpo mayor (legibles en miniatura); «EDICIÓN ESPECIAL»
+  más cerca y con menos espaciado. Opciones nuevas de `scripts/cubierta.py` para Cámara Sellada (`titulo_estilo =
+  "jerarquia"`, `autores_fuera = true`); el resto de la colección no cambia.
+- Regeneradas: tapa blanda `cubierta/noche-de-difuntos_cubierta_kdp.pdf` (13,260 × 9,250 in, sin cambio de medida),
+  **tapa dura** `cubierta/noche-de-difuntos_cubierta_tapa_dura.pdf` (14,809 × 10,417 in, plantilla de KDP), portada de
+  ebook y EPUB. Al estar publicado, la tapa blanda y el ebook se actualizan con una resubida (no cuenta para el cupo).
+- CONSULTA: aprobar la portada corregida.

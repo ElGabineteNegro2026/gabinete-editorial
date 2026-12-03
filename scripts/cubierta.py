@@ -175,17 +175,38 @@ def portada_camara_sellada(L, C, ilu, w, h):
         im.paste(arte, (int(bx), int(by)))
     for k, g in ((14, 3), (26, 1)):
         d.rectangle((bx+k*u, by+k*u, bx+bw-k*u, by+bh-k*u), outline=oro, width=max(1, int(g*u)))
-    ft = fuente("Cinzel.ttf", 98*u, "Bold"); y = by + 205*u
-    for l in L.get("titulo_portada", L["titulo"].upper()).split("|"):
-        d.text((w/2, y), l.strip(), font=ft, fill="#e2c99a", anchor="mm"); y += 105*u; ft = fuente("Cinzel.ttf", 66*u, "Bold")
+    cub = L   # L ya incluye los campos de [cubierta]
+    lineas_t = L.get("titulo_portada", L["titulo"].upper()).split("|")
+    if cub.get("titulo_estilo") == "jerarquia" and len(lineas_t) == 2:
+        # Jerarquía clara (3-12-2026): primera línea grande en Cinzel, segunda como subtítulo en Cormorant cursiva.
+        ft = fuente("Cinzel.ttf", 132*u, "Bold")
+        while d.textlength(lineas_t[0].strip(), font=ft) > bw * 0.80: ft = fuente("Cinzel.ttf", ft.size * 0.96, "Bold")
+        d.text((w/2, by + 215*u), lineas_t[0].strip(), font=ft, fill="#e2c99a", anchor="mm")
+        fs = fuente("CormorantGaramond-Italic.ttf", 84*u, "SemiBold Italic")
+        d.text((w/2, by + 330*u), lineas_t[1].strip(), font=fs, fill="#e2c99a", anchor="mm")
+    else:
+        ft = fuente("Cinzel.ttf", 98*u, "Bold"); y = by + 205*u
+        for l in lineas_t:
+            d.text((w/2, y), l.strip(), font=ft, fill="#e2c99a", anchor="mm"); y += 105*u; ft = fuente("Cinzel.ttf", 66*u, "Bold")
     lin_aut = L.get("autor_portada", L["autor"]).upper().split("|")   # `autor_portada` (con «|») para antologías
-    fa = fuente("Cinzel.ttf", 54*u if len(lin_aut) == 1 else 34*u, "SemiBold")
-    while max(d.textlength(la.strip(), font=fa) * 1.12 for la in lin_aut) > bw * 0.84 and fa.size > 12*u:   # que quepa en el marco
-        fa = fuente("Cinzel.ttf", fa.size * 0.95, "SemiBold")
-    for k, la in enumerate(lin_aut):
-        texto_espaciado(d, (w/2, by+bh-95*u - (len(lin_aut)-1-k)*48*u), la.strip(), fa, "#e2c99a", 0.1)
+    if cub.get("autores_fuera"):
+        # Autores fuera del recuadro, sobre el fondo oscuro (más contraste y legibles en miniatura).
+        fa = fuente("Cinzel.ttf", 36*u, "SemiBold")
+        while max(d.textlength(la.strip(), font=fa) * 1.10 for la in lin_aut) > w * 0.80 and fa.size > 12*u:
+            fa = fuente("Cinzel.ttf", fa.size * 0.95, "SemiBold")
+        for k, la in enumerate(lin_aut):
+            texto_espaciado(d, (w/2, by + bh + 62*u + k*50*u), la.strip(), fa, "#e2c99a", 0.08)
+        y_vol = by + bh + 62*u + len(lin_aut)*50*u + 70*u
+    else:
+        fa = fuente("Cinzel.ttf", 54*u if len(lin_aut) == 1 else 34*u, "SemiBold")
+        while max(d.textlength(la.strip(), font=fa) * 1.12 for la in lin_aut) > bw * 0.84 and fa.size > 12*u:   # que quepa en el marco
+            fa = fuente("Cinzel.ttf", fa.size * 0.95, "SemiBold")
+        for k, la in enumerate(lin_aut):
+            texto_espaciado(d, (w/2, by+bh-95*u - (len(lin_aut)-1-k)*48*u), la.strip(), fa, "#e2c99a", 0.1)
+        y_vol = 1795*u
     vol = f"VOL.{L['volumen']}" if re.fullmatch(r"[IVXLC]+", str(L["volumen"])) else str(L["volumen"]).upper()
-    texto_espaciado(d, (w/2, 1795*u), vol, fuente("CormorantGaramond.ttf", 40*u, "Medium"), "#f2ece0", 0.25)
+    esp = 0.16 if cub.get("autores_fuera") else 0.25
+    texto_espaciado(d, (w/2, y_vol), vol, fuente("CormorantGaramond.ttf", 40*u, "Medium"), "#f2ece0", esp)
     return im
 
 def portada_archivo_lupin(L, C, ilu, w, h):

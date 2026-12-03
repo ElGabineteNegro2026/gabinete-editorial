@@ -15,7 +15,9 @@ capitulos_en_impar = false
 [cubierta]
 ilustracion = "cubierta/responsable_pasillo_difuntos.png"   # definitiva: ilustración del responsable (ChatGPT, 24-11-2026)
 encuadre = [0.5, 0.5]
-titulo_portada = "NOCHE|DE DIFUNTOS"
+titulo_portada = "NOCHE|de difuntos"
+titulo_estilo = "jerarquia"   # 3-12-2026: «NOCHE» grande y «de difuntos» como subtítulo (revisión tipográfica)
+autores_fuera = true          # 3-12-2026: autores bajo el recuadro, sobre fondo oscuro
 autor_portada = "Hoffmann · Irving · Bécquer · Le Fanu|Braddon · Maupassant · Bierce · Gilman"
 autor_lomo = "Antología gótica"
 papel = "crema"

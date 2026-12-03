@@ -89,3 +89,4 @@
 - **Cubierta violeta aprobada** (definitiva).
 - Pendiente: ficha `kdp.md` e ISBN → listo para KDP. Envío: 20-26 dic.
 - Ficha `kdp.md` hecha (3-12-2026). **Fase: listo para KDP salvo ISBN.** Territorios: todos salvo México y Colombia (como el n.º 2), por confirmar.
+- 3-12-2026: territorios confirmados por el responsable: todos salvo México y Colombia.
