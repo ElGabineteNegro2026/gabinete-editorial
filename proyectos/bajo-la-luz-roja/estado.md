@@ -1,6 +1,6 @@
 # Bajo la luz roja. Cuentos crueles — Maurice Level · Cámara Sellada
 
-**Fase:** **maquetado (primera versión)** (3-12-2026). Traducción completa hecha; falta lectura de corrección y cubierta.
+**Fase:** **cubierta → revisión** (3-12-2026). Traducción corregida y cotejada con el francés; interior rehecho (172 págs.); 3 propuestas de cubierta a la espera de elección.
 
 ## Decisiones del responsable
 - 30-11-2026: aprueba el título (ficha `candidatos/2026-11-30_bajo-la-luz-roja.md`).
@@ -77,9 +77,81 @@ accesible desde aquí).
   Infierno»); no usarlo hasta comprobarlo.
 
 ## Pendiente
-- Lectura de corrección completa (cotejo con el francés).
-- Verificar dos datos del prólogo/apéndice: la adaptación de «Sous la lumière rouge» al Grand Guignol y la traducción
-  inglesa de A. E. Macklin (1920).
-- Cubierta: 2-3 propuestas (grabados de *Le Petit Journal* / *Le Petit Parisien* anteriores a 1914, o ilustración);
-  lomo con 172 págs. en crema ≈ 0,430 in.
+- (Hechos el 3-12-2026: lectura de corrección, verificación de datos, propuestas de cubierta; ver abajo).
 - Ficha `kdp.md` y entrada en `novedades/para-redes.md`.
+
+## Corrección y cubierta, 3-12-2026
+
+### Lectura de corrección (cotejo completo con el francés, los 26 cuentos)
+La traducción era fiel y limpia: no se han encontrado omisiones de párrafos ni contrasentidos graves. **43 correcciones
+puntuales** en 24 cuentos, sin tocar el estilo:
+- **Contrasentidos y calcos**: «las estrellas *acababan de brillar*» (*achevaient de briller*) → «se iban apagando» (6);
+  «El sol *acababa de bajar*» → «terminaba de bajar» (19); «*desinteresado*» (*désintéressé* = sin interés) → «sin
+  interés ya» (19); «¿*A que no* eres Pierre?» (sentido invertido) → «¿O es que no eres…?» (18); «*a paso de lobo*»
+  (*à pas de loup*) → «sin hacer ruido» / «de puntillas» (9, 12); «*a la vuelta del bosque*» (*au coin du bois*) → «en
+  despoblado» (20); «*En el fuego*» (*Au feu*) → «Bajo el fuego» (13); «*Entornó* los postigos» → «Entreabrió» (5);
+  «*A la buena de Dios*» (*à tout hasard*) → «Por si acaso» (5); «¡Arre! ¡*So*!» (*So* = alto) → «¡Eh!» (22); «volcar
+  el corazón / le volcó los ojos» (*chavirer*) → «trastornar» / «le extravió» (21); «¿Tenía que pagar caro…?» → «Todo
+  aquello iba a pagarlo caro» (21).
+- **Frases rotas**: «—¡Oh, Virgen santa, usted no ha querido esto, ¿verdad?…» (¡ sin cerrar; y a la Virgen se la
+  tutea) → «—¡Oh, Virgen santa! Tú no has querido esto…» (8); gerundio colgado del final de «El beso» → «Había
+  prestado…» (12); «tras echarse un trago al coleto y volviendo» → «y volver» (16); «*Tienen* que perdonarme» → «Tiene»
+  (12); «sin que *se* me vuelva a los ojos» (9); «el producto de su robo estaba fuera de *su* alcance» (ambiguo) → «a
+  salvo» (17).
+- **Erratas**: «Las *tentaba*» → «tanteaba» (14); «*zambullido*» → «picado» (25); «*plisaron* la sábana» → «arrugaron»
+  (15); «nervios de una hoja» → «nervaduras» (23).
+- **Ortotipografía**: revisadas por script comillas latinas, rayas, puntos suspensivos y signos de apertura en todos
+  los textos: sin comillas rectas, guiones de diálogo ni «...»; restituidos unos puntos suspensivos iniciales (7).
+- Notas sin cambio: «Cantó el gallo» mantiene el gallo rojo/blanco del original (CONSULTA menor sigue abierta).
+
+### Datos del prólogo y el apéndice
+- **«Sous la lumière rouge» en el Grand Guignol: confirmado**, pero como **drama** de Maurice Level y **Étienne Rey**
+  (1911 según la entrada de Rey en Wikipedia; 1912 y «en tres actos» según otras fuentes; el diccionario ARTCENA del
+  Grand-Guignol lo cita en su repertorio), con un desarrollo distinto del cuento (apertura de la tumba de la esposa).
+  Por eso se ha **corregido** el prólogo («algunos de sus cuentos pasaron a él *casi sin cambiar una palabra*» → «algunos
+  de sus argumentos acabaron en él; también el del cuento que abre…, que Level convirtió, con Étienne Rey, en un drama
+  del Grand Guignol») y el apéndice («El cuento más célebre…, adaptado» → «Uno de los cuentos más conocidos… lo llevó
+  con Étienne Rey a la escena del Grand Guignol en un drama del mismo título (hacia 1911), con un desarrollo
+  distinto»). Fecha exacta del estreno sin confirmar: por eso «hacia 1911».
+- **Traducción inglesa de Alys Eyre Macklin, 1920: confirmada** (*Crises: Tales of Mystery and Horror*, Londres,
+  Erskine Macdonald, 1920; en EE. UU. *Tales of Mystery and Horror*, Nueva York, McBride, 1920, 26 cuentos). El
+  apéndice lo precisa. **Macklin murió en 1929** (VIAF: «Macklin, Alys Eyre, 1875-1929»; otra fuente da 19-1-1929 y
+  nacimiento en 1866): su traducción está también en dominio público en España, aunque no se ha usado.
+- Corregido además «un antiguo convento» → «una antigua capilla» de la rue Chaptal (el apéndice ya decía capilla), y
+  en el apéndice «fundado en 1897» → «abrió sus puertas en 1897» (Méténier lo fundó en 1896).
+- Fuentes: es.wikipedia/en.wikipedia (Étienne Rey, Maurice Level, Grand Guignol), dictionnaire.artcena.fr,
+  revistas.usal.es (*1616. Anuario de Literatura Comparada*), viaf.org/viaf/149349857.
+
+### Propuestas de cubierta (créditos en `cubierta/CREDITOS.md`)
+Tapa blanda crema, 172 págs., lomo 10,92 mm (0,430 in), total 12,680 × 9,250 in. Revisadas a baja resolución:
+título y autor legibles, texto del lomo, zona del código de barras libre, nada importante cerca del corte.
+- **A (principal)**: Félix Vallotton, *L'Assassinat*, xilografía, 1893, en negativo (trazo dorado sobre negro): un
+  asesino inclinado sobre la cama, la mano con el cuchillo asomando. La más «Level»: un crimen doméstico, de noche.
+  `cubierta/bajo-la-luz-roja_cubierta_kdp.jpg` (+ `.pdf`), `cubierta/bajo-la-luz-roja_portada_ebook.jpg`.
+- **B**: Odilon Redon, *La Vieille: Que crains-tu? Un large trou noir!*, litografía, 1896: una figura velada y
+  espectral. `cubierta/bajo-la-luz-roja_cubierta_kdp_p1.jpg` (+ `.pdf`), `cubierta/bajo-la-luz-roja_portada_ebook_p1.jpg`.
+  El autor queda algo justo de contraste sobre el cabello claro; resolución justa (≈ 300 ppp).
+- **C**: Fortuné Méaulle según Henri Meyer, crimen nocturno a la luz de una linterna, xilografía, 1891: callejón bajo
+  un arco, el policía alumbra a la víctima. `cubierta/bajo-la-luz-roja_cubierta_kdp_p2.jpg` (+ `.pdf`),
+  `cubierta/bajo-la-luz-roja_portada_ebook_p2.jpg`. (Es un crimen de Londres; en la cubierta no se identifica).
+- Descartadas: Redon, *L'Œil comme un ballon bizarre* (el ojo queda tapado por el título) y *Sous l'aile d'ombre*
+  (demasiado fantástico); Vallotton, *La Nuit* (resolución insuficiente); el entierro de un guillotinado en Ivry de
+  *Le Petit Parisien* (1894), muy apropiado para «Mis ojos», pero sin datos seguros del dibujante.
+- `[cubierta]` de `libro.toml` lleva la A; B y C en `[cubierta.variantes.1]` y `[cubierta.variantes.2]` (con
+  `invertir_grabado = false`, porque las variantes heredan los campos de la principal).
+
+### Maqueta
+Rehecha tras la corrección: `interior/bajo-la-luz-roja_interior_6x9.pdf`, **172 páginas** (par, sin cambios), fuentes
+incrustadas (Caladea, Carlito), sin avisos de «did not converge». DOCX y EPUB regenerados (el EPUB lleva ya la portada
+de la propuesta A; si se elige otra, se rehace).
+
+### CONSULTAS (nuevas o que siguen abiertas)
+- **Cubierta definitiva**: A, B o C.
+- Prólogo (borrador firmado «El Editor»), volumen XVIII, selección completa de 1910, títulos («El derecho al bisturí»,
+  «¿Una partida de piquet?», «Careo»), gallo rojo/blanco y precio del ebook: siguen pendientes de respuesta.
+
+### Pendiente
+- Tras la elección de cubierta: rehacer EPUB si no es la A; quitar la línea «# BORRADOR» del prólogo y el apéndice
+  cuando se aprueben.
+- Ficha `kdp.md` y entrada en `novedades/para-redes.md`.
+- «Primera traducción al español»: sigue sin confirmar.

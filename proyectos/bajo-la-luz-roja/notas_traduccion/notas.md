@@ -59,3 +59,8 @@ Traducción completa de los 26 cuentos, en el orden de 1910, hecha el 3-12-2026 
 - Lectura de corrección completa (cotejo con el francés, en especial finales y diálogos).
 - Comprobar en una fuente fiable que «Sous la lumière rouge» se representó en el Grand Guignol (el prólogo y el apéndice
   lo afirman; se cree que en 1911, con Étienne Rey) y el dato de la traducción inglesa de A. E. Macklin (1920).
+
+## Corrección (3-12-2026)
+Hecha la lectura de corrección completa con cotejo del francés (43 correcciones puntuales; detalle en `estado.md`,
+«Corrección y cubierta, 3-12-2026»). Verificados los datos del Grand Guignol (drama de Level y Étienne Rey, hacia 1911;
+prólogo y apéndice ajustados) y de la traducción de Macklin (1920; Macklin †1929).
