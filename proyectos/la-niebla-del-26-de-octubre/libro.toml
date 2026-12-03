@@ -2,12 +2,12 @@ coleccion = "limite-abisal"
 titulo = "La niebla del 26 de octubre"
 subtitulo = "y otras historias singulares"   # PROVISIONAL: título aprobado el 30-11-2026; ¿segunda línea o subtítulo de búsqueda? (CONSULTA)
 autor = "Maurice Renard"
-volumen = "por asignar"        # CONSULTA: propuesta XXI (el último numerado de Límite Abisal es El peligro azul, XX)
+volumen = "XXI"                # aprobado por el responsable el 3-12-2026
 pagina_resena = false          # como en El peligro azul (página de reseña pendiente de aprobación)
 isbn = "En trámite"
 creditos_obra = [
   "Contenido y títulos originales:",
-  "«La niebla del 26 de octubre» (Le Brouillard du 26 octobre) · «Un gentilhombre físico, el señor d’Outremort» (Un gentilhomme physicien, M. d’Outremort) · «La cantante» (La Cantatrice) · «El hombre de cuerpo sutil» (L’Homme au corps subtil) · «La gloria del Comacchio» (La Gloire du Comacchio), en Monsieur d’Outremort et autres histoires singulières (Louis-Michaud, París, 1913) · «La cita» (Le Rendez-vous) · «El singular destino de Bouvancourt» (La Singulière Destinée de Bouvancourt) · «La muerte y la caracola» (La Mort et le Coquillage), en Le Voyage immobile, suivi d’autres histoires singulières (Mercure de France, París, 1909) · «Castillo encantado» (Château hanté) · «El rumor en la montaña» (La Rumeur dans la montagne), en L’Homme truqué, suivi de Château hanté et de La Rumeur dans la montagne (Crès, París, 1921)",
+  "«La niebla del 26 de octubre» (Le Brouillard du 26 octobre) · «Un gentilhombre físico, el señor d’Outremort» (Un gentilhomme physicien, M. d’Outremort) · «La cantante» (La Cantatrice) · «El hombre de cuerpo sutil» (L’Homme au corps subtil) · «La gloria del Comacchio» (La Gloire du Comacchio), en Monsieur d’Outremort et autres histoires singulières (Louis-Michaud, París, 1913) · «El viaje inmóvil» (Le Voyage immobile) · «La cita» (Le Rendez-vous) · «El singular destino de Bouvancourt» (La Singulière Destinée de Bouvancourt) · «La muerte y la caracola» (La Mort et le Coquillage), en Le Voyage immobile, suivi d’autres histoires singulières (Mercure de France, París, 1909) · «Castillo encantado» (Château hanté) · «El rumor en la montaña» (La Rumeur dans la montagne), en L’Homme truqué, suivi de Château hanté et de La Rumeur dans la montagne (Crès, París, 1921)",
 ]
 traduccion = "Traducción: El Gabinete Negro"
 capitulos_en_impar = false
