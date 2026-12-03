@@ -176,8 +176,7 @@ Y Marie se asustaba.
 
 —¡Calla!
 
-¡La reminiscencia, ya la tenía! Aquella ciudad mágica que acababa de construir mentalmente, aquellas cúpulas, aquellos minaretes, aquellas terrazas, aquella profusión serena de palacios y de columnas que centelleaban a través de un
- a niebla, ¡su visión había surgido en su infancia! ¡Se acordaba! ¡Se acordaba!
+¡La reminiscencia, ya la tenía! Aquella ciudad mágica que acababa de construir mentalmente, aquellas cúpulas, aquellos minaretes, aquellas terrazas, aquella profusión serena de palacios y de columnas que centelleaban a través de una niebla, ¡su visión había surgido en su infancia! ¡Se acordaba! ¡Se acordaba!
 
 Se acuerda. Tiene diez años. Está sentado en la silla de terciopelo granate que tiene una franja de tapicería. Mira, en el vacío, la ciudad maravillosa. Tiene un libro en las rodillas, y la historia fantástica está impresa en él. Un libro encuadernado en piel entera. Es una relación de viaje. ¡Ah, veamos!, ¿es un libro serio o una colección de cuentos? Imposible recordarlo… Es un mamotreto sacado de la biblioteca paterna, cuyo destino será arder a manos de los alemanes… El texto, al cabo de treinta y cinco años, lo ve todavía muy bien. ¿Cómo lo había olvidado? ¡Fue uno de los encantamientos de su infancia!
 

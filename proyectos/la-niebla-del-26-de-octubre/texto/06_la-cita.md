@@ -132,8 +132,7 @@ La desperté. Por suerte, todo marchó con normalidad. Bajo mis pases transversa
 
 —¡Pues claro que lo prometo! —respondí alegremente, con la garganta llena de risas nerviosas—. Mire, tenía usted razón: ¡estaba loco! Pero, para dejar de estarlo, basta con saber que uno lo está. Y me ha demostrado usted de un modo tan perentorio que lo estaba, señora, que, ¡voto a tal!, he dejado de estarlo en el minuto exacto en que usted me persuadía de ello. ¡Uf! ¡Qué bien sienta bromear un poco! ¡Ja, ja, ja, ja!… Ya estoy curado para mucho tiempo. ¡Olvidemos, caramba! ¡Olvidemos, ya lo creo! ¡Qué fea historia! ¡No hablemos nunca más de ella!…
 
-—¡Ah! —exclamó Gilette con acento de triunfo—. ¡Ah, por fin! ¡Así que sigue usted siendo el hombre honrado al que ya lloraba! ¡Qué pesadilla me ha hecho pasar, mi pobre amigo! ¡Y qué alivio también!… Pero —dijo, llevándose
- las manos a la cabeza—, perdóneme…; tantas sacudidas… Le pido permiso para despedirle, querido; de pronto me duele la cabeza de un modo atroz…
+—¡Ah! —exclamó Gilette con acento de triunfo—. ¡Ah, por fin! ¡Así que sigue usted siendo el hombre honrado al que ya lloraba! ¡Qué pesadilla me ha hecho pasar, mi pobre amigo! ¡Y qué alivio también!… Pero —dijo, llevándose las manos a la cabeza—, perdóneme…; tantas sacudidas… Le pido permiso para despedirle, querido; de pronto me duele la cabeza de un modo atroz…
 
 ***
 
@@ -373,8 +372,7 @@ Fue a la salida del cementerio de Montmartre, después de su muerte, cuando sent
 
 El extravío del viudo rozaba la demencia. Su hermoso estoicismo del principio había dejado paso a los furores del rencor. Maldecía el amor, la suerte y todo. Habría querido creer en Dios para hacerle culpable de su desamparo y blasfemar contra Él con conocimiento de causa.
 
-Conseguí, sin embargo, volver a ponerle en los dedos sus lápices y sus pinceles; tenerlo inclinado, de la mañana a la noche, sobre unos álbumes en los que pronto los retratos de Gilette se sucedieron página tras página; embrutecerlo de trabajo y de cansancio. Volvió a dar su curso del martes. Encorvado, amarillento, mudo, lanzando miradas temerosas de soslayo, ya no era el mismo, ¡ay!, pero, en fin, todavía era un hombre; y sin mí, ¿quién sabe?… Si no es la vida, es al menos la razón
- lo que le debe a mi solicitud.
+Conseguí, sin embargo, volver a ponerle en los dedos sus lápices y sus pinceles; tenerlo inclinado, de la mañana a la noche, sobre unos álbumes en los que pronto los retratos de Gilette se sucedieron página tras página; embrutecerlo de trabajo y de cansancio. Volvió a dar su curso del martes. Encorvado, amarillento, mudo, lanzando miradas temerosas de soslayo, ya no era el mismo, ¡ay!, pero, en fin, todavía era un hombre; y sin mí, ¿quién sabe?… Si no es la vida, es al menos la razón lo que le debe a mi solicitud.
 
 ¡Pero cuánto trabajo me dio al principio! El cementerio, además, no estaba lo bastante lejos de la isba. ¡Se llegaba tan pronto corriendo! Se cruzaba la plaza Blanche, se tomaba el bulevar, y enseguida, a la derecha, la avenida Rachel abría su corto callejón sin salida sobre la verja de la necrópolis. Tres días seguidos lo encontré allí, en la capillita de la familia Dupont-Lardin. En su última escapada había levantado la losa del panteón ¡y se disponía a bajar la escalera!… Obtuve de él la promesa de no volver más que una vez por semana y de dejar la losa en paz.
 

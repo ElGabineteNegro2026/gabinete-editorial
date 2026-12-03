@@ -194,8 +194,7 @@ El viejo Hauval —que sigue siendo director de la Ópera Dramática— se pein�
 
 »Reinaba la música.
 
-»Resonó el cuerno de Sigfrido. Borelli me agarró del hombro y
- me susurró:
+»Resonó el cuerno de Sigfrido. Borelli me agarró del hombro y me susurró:
 
 »—¡Qué bonito es esto! ¡Qué bonita es la trompa!… Esto es lo que yo llamo una pieza agradable, fácil de recordar…
 

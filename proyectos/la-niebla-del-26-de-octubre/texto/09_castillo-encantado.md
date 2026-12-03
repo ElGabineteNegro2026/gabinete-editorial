@@ -196,8 +196,7 @@ Por fin llegó, tras un largo día de verano, la noche, la gloriosa noche del ba
 
 ***
 
-Fui el primero en la Sala de Guardias. Para recibirme en el umbral de la gran puerta solo había unos criados disfrazados de reitres, muy divertidos con la mascarada. Cuatro mercenarios suizos, armados de partesanas, estaban en los peldaños que bajaban del vestíbulo a la sala. Desde aquel punto se dominaba la espaciosa nave como una visión del pasado. Las antorchas esparcían en ella un crepúsculo rojizo que dejaba las bóvedas en la oscuridad. El tablado de los ministriles se llenaba de jubones multicolores. Habían alineado las armaduras unas junto a otras a lo largo de las paredes,
- salvo la del rey. Espectadoras seculares, esperaban los acontecimientos, como muebles y como fantasmas.
+Fui el primero en la Sala de Guardias. Para recibirme en el umbral de la gran puerta solo había unos criados disfrazados de reitres, muy divertidos con la mascarada. Cuatro mercenarios suizos, armados de partesanas, estaban en los peldaños que bajaban del vestíbulo a la sala. Desde aquel punto se dominaba la espaciosa nave como una visión del pasado. Las antorchas esparcían en ella un crepúsculo rojizo que dejaba las bóvedas en la oscuridad. El tablado de los ministriles se llenaba de jubones multicolores. Habían alineado las armaduras unas junto a otras a lo largo de las paredes, salvo la del rey. Espectadoras seculares, esperaban los acontecimientos, como muebles y como fantasmas.
 
 Iba a adelantarme cuando la puerta baja del gabinete dio paso a una aparición de un carácter tan llamativo que murmuré «¡Carlos V!» antes de pensar «el señor de Castièvre».
 

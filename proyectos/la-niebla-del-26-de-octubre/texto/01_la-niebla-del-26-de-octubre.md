@@ -170,7 +170,7 @@ La luminosidad aumentaba con una especie de fluctuación fatigosa. Al mismo tiem
 
 —¡Venga a ver!
 
-Pero entonces una clamor estridente resonó en las profundidades insondables: un toque de trompeta, ronco y feroz, que hacía pensar en casas de fieras, en circos o en jardines zoológicos…
+Pero entonces un clamor estridente resonó en las profundidades insondables: un toque de trompeta, ronco y feroz, que hacía pensar en casas de fieras, en circos o en jardines zoológicos…
 
 Nos mirábamos palidecer el uno al otro, con los ojos dilatados, en los que se leía la misma conjetura imposible.
 
@@ -240,8 +240,7 @@ Pero se atenuaban a medida que el decorado ganaba en lucidez. Se precisaba en la
 
 —¡Las angiospermas! ¡Estamos en pleno periodo neozoico!
 
-En cuanto lo hubo dicho, el murmullo del río creció tanto que dimos media vuelta. Por aquel lado no se veía más que la niebla, y la arena roja desaparecía en ella en pendiente
- suave. El estruendo se calmó detrás del telón brumoso. Una ola espumosa acababa de brotar de él y, encaje chispeante, moría con gracia. La siguió una segunda ola, con un mugido de catarata. La arena se mojó, la espuma crepitó, revoloteaban salpicaduras…
+En cuanto lo hubo dicho, el murmullo del río creció tanto que dimos media vuelta. Por aquel lado no se veía más que la niebla, y la arena roja desaparecía en ella en pendiente suave. El estruendo se calmó detrás del telón brumoso. Una ola espumosa acababa de brotar de él y, encaje chispeante, moría con gracia. La siguió una segunda ola, con un mugido de catarata. La arena se mojó, la espuma crepitó, revoloteaban salpicaduras…
 
 —¡El mar! —balbucí—. ¡El mar que existía hace millones de años!
 
@@ -475,8 +474,7 @@ Pero Fleury-Moor habló según la sabiduría:
 
 —¡Querrá decir que se despiertan!
 
-Habría preferido no tener que rectificar.
- Como el murciélago común me repugna hasta la náusea, dejo imaginar la impresión que me causó aquella ciudad de vampiros, dotados, por su gigantismo, de una monstruosidad suplementaria.
+Habría preferido no tener que rectificar. Como el murciélago común me repugna hasta la náusea, dejo imaginar la impresión que me causó aquella ciudad de vampiros, dotados, por su gigantismo, de una monstruosidad suplementaria.
 
 Yo miraba la caverna, el palmeral y los murciélagos colgados, piriformes. Fleury-Moor miraba el mar y los murciélagos que volaban a lo lejos…
 

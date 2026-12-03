@@ -188,8 +188,7 @@ Morand, que esperaba la peripecia, se guardó su instrumento de persuasión.
 
 Bouvancourt se dirigió hacia un cortinón. Antes de apartarlo sobre un umbral misterioso, se detuvo y dijo:
 
-—¿Me jura usted que es Morand
-?
+—¿Me jura usted que es Morand?
 
 La pregunta hizo sentir al asesino el ascendiente que ejercía su fama infame y cuánta razón había tenido al darse a conocer. El orgullo le calentó las sienes.
 

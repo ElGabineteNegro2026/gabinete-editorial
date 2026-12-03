@@ -362,8 +362,7 @@ Su vehemencia no se agotaba. La idea de su derrota, virulenta, hacía fermentar 
 
 —¡Ah, el buen hombre! —deploró el judío—. Me acuerdo de él…
 
-—Piensa, Tubal, en todos
- los que han perecido de un modo singular desde entonces! ¡Cuántos poderosos aniquilados! El cardenal Gian Francesco Toria, confaloniero de la Santa Iglesia romana; Gismondo Poleoni, el *condottiero*; ¡y tantos, y tantos!…
+—Piensa, Tubal, en todos los que han perecido de un modo singular desde entonces! ¡Cuántos poderosos aniquilados! El cardenal Gian Francesco Toria, confaloniero de la Santa Iglesia romana; Gismondo Poleoni, el *condottiero*; ¡y tantos, y tantos!…
 
 —¡Oh! —protestó Tubal—. Este año no me parece que se haya muerto la gente con mucho celo…
 
@@ -631,8 +630,7 @@ Cesare, sin una palabra, seguía mirándole de un modo terrible. El instante est
 
 Volvieron a subir.
 
-Cesare, pensativo, fue al hueco de la ventana y se apoyó en él. Ya no había día. Los muebles de la habitación apenas se distinguían. La calle serpenteaba
- desierta y turbia.
+Cesare, pensativo, fue al hueco de la ventana y se apoyó en él. Ya no había día. Los muebles de la habitación apenas se distinguían. La calle serpenteaba desierta y turbia.
 
 —¿Tratamos? —dijo el judío.
 
