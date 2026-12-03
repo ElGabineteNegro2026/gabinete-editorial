@@ -1,4 +1,5 @@
 ## EL AHORCAMIENTO DE ALFRED WADHAM
+@lamina laminas/08_wadham.jpg | Ilustración de la primera edición de este volumen (El Gabinete Negro).
 -->*E. F. Benson (1929)*
 
 > *Relato tardío de Benson, aparecido en* Weird Tales *en agosto de 1929. Un sacerdote atado por el secreto de confesión, un inocente en el patíbulo y una aparición que acude una y otra vez a la casa del confesor: el encantamiento como tentación, y la pregunta de quién envía en realidad a los muertos.*

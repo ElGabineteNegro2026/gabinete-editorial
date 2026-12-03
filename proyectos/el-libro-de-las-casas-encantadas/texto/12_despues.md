@@ -1,4 +1,5 @@
 ## DESPUÉS
+@lamina laminas/12_despues.jpg | Ilustración de la primera edición de este volumen (El Gabinete Negro).
 -->*Edith Wharton (1910)*
 
 > *Edith Wharton (1862-1937) publicó «Afterward» en* The Century Magazine *en enero de 1910 y lo recogió ese mismo año en* Tales of Men and Ghosts*. Un matrimonio americano compra una vieja casa en Dorset con la condición, medio en broma, de que tenga fantasma. Lo tiene; pero allí nadie sabe que lo ha visto hasta mucho después.*

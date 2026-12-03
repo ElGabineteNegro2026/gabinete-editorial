@@ -1,4 +1,5 @@
 ## EL COBRADOR DEL AUTOBÚS
+@lamina laminas/07_conductor.jpg | Ilustración de la primera edición de este volumen (El Gabinete Negro).
 -->*E. F. Benson (1906)*
 
 > *Publicado en 1906 y recogido en* The Room in the Tower and Other Stories *(1912), es quizá el más célebre de los relatos breves de Benson. Aquí la casa no es una mansión jacobea, sino una casita moderna de Londres, y el aviso llega desde la ventana de un dormitorio corriente: prueba de que lo sobrenatural no necesita decorado.*

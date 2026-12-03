@@ -1,4 +1,5 @@
 ## LAS RATAS EN LAS PAREDES
+@lamina laminas/06_ratas.jpg | Ilustración de la primera edición de este volumen (El Gabinete Negro).
 -->*H. P. Lovecraft (1924)*
 
 > *Publicado en* Weird Tales *en marzo de 1924, es uno de los relatos mayores de Lovecraft antes del ciclo de Cthulhu: un priorato inglés restaurado piedra a piedra por el último de su linaje, y bajo sus cimientos una herencia que ninguna restauración puede borrar. La casa encantada como pozo de la memoria familiar.*

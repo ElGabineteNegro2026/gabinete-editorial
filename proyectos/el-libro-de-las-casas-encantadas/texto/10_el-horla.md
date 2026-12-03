@@ -1,4 +1,5 @@
 ## EL HORLA
+@lamina laminas/10_horla.jpg | Ilustración de la primera edición de este volumen (El Gabinete Negro).
 -->*Guy de Maupassant (1887)*
 
 > *Maupassant (1850-1893) publicó una primera versión de este relato en 1886 y la rehízo al año siguiente en forma de diario, que es la que aquí se traduce. Un hombre anota, día tras día, cómo un ser invisible se adueña de su casa a orillas del Sena, y de él. Es la casa encantada vista desde dentro de la cabeza de su dueño.*
