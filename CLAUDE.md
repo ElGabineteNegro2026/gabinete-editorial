@@ -271,6 +271,9 @@ Repositorio común y **privado**: `ElGabineteNegro2026/gabinete-coordinacion` (o
 de títulos, decisiones y consultas; ver su README). Lo comercial y lo económico va allí, nunca en este repositorio público.
 - **Cada semana**: lee `decisiones.md`, `consultas.md` y `traspasos/*-a-editor.md`; actualiza `calendario.md` y
   `titulos.csv`; deja lo necesario en `traspasos/editor-a-comercial.md` y `editor-a-redes.md`; tus consultas, como EJ-n.
+- **Instalación pendiente (3-12-2026)**: si en la raíz de `gabinete-coordinacion` está `gabinete-coordinacion_inicial.zip`,
+  descomprímelo, mueve el contenido de su carpeta `gabinete-coordinacion/` a la raíz, borra el ZIP y haz commit
+  `[EJ] Estructura inicial` y push.
 - Si el repositorio está vacío, crea la estructura inicial (README con organigrama y rutina, decisiones, consultas,
   calendario, titulos.csv, traspasos/).
 - El Director Comercial dirige a Ads y a Redes en lo comercial; los contenidos (sinopsis, ganchos, portadas) siguen
