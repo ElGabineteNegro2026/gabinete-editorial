@@ -41,7 +41,7 @@ plantillas/ebook.css      estilos del EPUB
 plantillas/libro.ejemplo.toml   metadatos de ejemplo de un proyecto
 scripts/maquetar.py       texto → PDF de imprenta + DOCX para Kindle Create + EPUB
 scripts/cubierta.py       cubierta completa KDP (tapa blanda o dura, lomo calculado) + portada ebook
-scripts/ilustracion.py    ilustraciones con la API de OpenAI (de pago; desactivado mientras no haya saldo)
+scripts/ilustracion.py    ilustraciones con la API de OpenAI (de pago; 1 imagen por título)
 fuentes/                  tipografías libres (OFL): Caladea, Carlito, Cinzel, Cormorant Garamond, Bodoni Moda
 catalogo/                 notas sobre el catálogo publicado
 candidatos/               fichas AAAA-MM-DD_slug.md
@@ -217,10 +217,12 @@ Claude no genera imágenes salvo con Higgsfield (vía 3, aprobada el 17-11-2026)
 
 - Sin texto dentro de la ilustración: título, autor y ornamentos los compone `scripts/cubierta.py`.
 - `scripts/ilustracion.py` (API de imágenes de OpenAI, `gpt-image-2`): **el responsable ha recargado saldo
-  (30-11-2026)**; conexión comprobada. Es de pago: genera solo lo que pida el responsable (libro y número de
-  propuestas) y anota en el informe cuántas imágenes se han generado.
+  (30-11-2026)**; conexión comprobada. **Se usa para portadas, ilustraciones y láminas** (recordatorio del responsable,
+  3-12-2026). Es de pago: **una sola imagen por título** para la cubierta (`--n 1`), salvo que el responsable pida más,
+  y anota en el informe cuántas imágenes se han generado.
 - **No uses Canva** (ni su generador de imágenes) para ilustraciones: el responsable lo descartó (14-11-2026).
-- Entrega 2-3 propuestas de cubierta por libro (distintos grabados o encuadres); la definitiva la elige el responsable.
+- **Una sola propuesta de cubierta por título** (decisión del responsable, 3-12-2026, para no gastar de más); la
+  aprueba o pide cambios el responsable.
 
 ## Investigación de candidatos
 
