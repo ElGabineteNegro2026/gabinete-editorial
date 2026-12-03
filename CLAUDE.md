@@ -116,6 +116,8 @@ de OpenAI (de pago: número de imágenes aprobado por el responsable).
   siempre si `capitulos_en_impar = true`). Número total de páginas par.
 - Ortotipografía: comillas latinas « » (y “ ” dentro), raya — en diálogos e incisos, puntos suspensivos …,
   cursiva para títulos de obras, extranjerismos y énfasis. Nada de guiones `-` ni `--` en diálogos.
+- **Traducciones: los nombres de pila de los personajes se dejan en su lengua original** (Gilbert, Clarisse…);
+  nunca se hispanizan (decisión del responsable, 3-12-2026).
 
 ### Formato del texto (`proyectos/<slug>/texto/*.md`)
 
@@ -221,8 +223,9 @@ Claude no genera imágenes salvo con Higgsfield (vía 3, aprobada el 17-11-2026)
   3-12-2026). Es de pago: **una sola imagen por título** para la cubierta (`--n 1`), salvo que el responsable pida más,
   y anota en el informe cuántas imágenes se han generado.
 - **No uses Canva** (ni su generador de imágenes) para ilustraciones: el responsable lo descartó (14-11-2026).
-- **Una sola propuesta de cubierta por título** (decisión del responsable, 3-12-2026, para no gastar de más); la
-  aprueba o pide cambios el responsable.
+- **Las cubiertas se generan con la API de OpenAI** (`scripts/ilustracion.py`), **una sola propuesta por título**
+  (decisiones del responsable, 3-12-2026: rechazó las cubiertas con grabado de Renard y Level). Los grabados de dominio
+  público quedan para láminas e ilustraciones interiores. La cubierta la aprueba o pide cambios el responsable.
 
 ## Investigación de candidatos
 
