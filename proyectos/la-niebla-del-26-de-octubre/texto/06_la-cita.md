@@ -133,3 +133,244 @@ La desperté. Por suerte, todo marchó con normalidad. Bajo mis pases transversa
 —¡Pues claro que lo prometo! —respondí alegremente, con la garganta llena de risas nerviosas—. Mire, tenía usted razón: ¡estaba loco! Pero, para dejar de estarlo, basta con saber que uno lo está. Y me ha demostrado usted de un modo tan perentorio que lo estaba, señora, que, ¡voto a tal!, he dejado de estarlo en el minuto exacto en que usted me persuadía de ello. ¡Uf! ¡Qué bien sienta bromear un poco! ¡Ja, ja, ja, ja!… Ya estoy curado para mucho tiempo. ¡Olvidemos, caramba! ¡Olvidemos, ya lo creo! ¡Qué fea historia! ¡No hablemos nunca más de ella!…
 
 —¡Ah! —exclamó Gilette con acento de triunfo—. ¡Ah, por fin! ¡Así que sigue usted siendo el hombre honrado al que ya lloraba! ¡Qué pesadilla me ha hecho pasar, mi pobre amigo! ¡Y qué alivio también!… Pero —dijo, llevándose
+ las manos a la cabeza—, perdóneme…; tantas sacudidas… Le pido permiso para despedirle, querido; de pronto me duele la cabeza de un modo atroz…
+
+***
+
+Viví la semana siguiente en un estado de sobreexcitación deplorable. No sé qué terrores me agarraban a veces por el cuello y me estrangulaban; luego eran alegrías locas y esperanzas morbosas, que me sacudían con una mala hilaridad. ¿Vendría? Esa fue, durante ocho días, la única pregunta que me hice. ¿Vendría? Científicamente no podía dudarlo; pero los habitantes de la isba llevaban una existencia tan apacible y tan alegre que habría hecho vacilar a Dios en su convicción. La mía estaba casi aniquilada por momentos. Hipnotizador de ocasión, especie de aprendiz de brujo, había jugado como un niño vicioso con algo demasiado inmenso, demasiado sagrado, demasiado misterioso… Y ahora estaba confundido por mi obra espantosa, hasta el punto de desconocer sus efectos más naturales. La despreocupación de Gilette constituía, sin embargo, una prueba de mi éxito; pero yo no veía en ella más que un testimonio de lo contrario, y me empeñaba en vano en descubrir, en el fondo de sus ojos puros, la segunda intención que había insinuado en ellos. No sorprendía nada; nada más que Guillaume, con sus ojos de marido detrás de sus gafas de miope. La necesidad de saber a qué atenerme me obsesionaba. Establecí, para aquella semana crítica, un calendario semejante a los que confeccionan los soldados para la duración de su servicio, y, del mismo modo que ellos tachan los días uno por uno, yo taché las horas una por una.
+
+Al final de su letanía se presentó el martes. Era el primero de octubre.
+
+Por si acaso, convertí mi habitación en un verdadero invernadero, lleno de floraciones preciosas y de follajes escogidos. Y cuando llegó el momento, bajé a apostarme bajo la bóveda del portal para guiar a Gilette, si venía, y llevarla a mi segundo piso sin que tuviera que equivocarse.
+
+Cada vez creía menos que viniera; y me consolaba como podía evocando toda la humillación de semejante éxito. Por lo demás, suponiendo que estuviera allí dentro de un rato, ¿qué sería? Una simuladora, un maniquí al que yo había dado cuerda… ¿Qué placer podía dispensar un autómata de esa clase?…
+
+Pero cuando la vi de lejos, taconeando sobre el empedrado con sus tacones pícaros y decididos, recogiendo con arte coqueto el vuelo de la falda, tan blanca y sonrosada y rubia, tan ligera a pesar de sus pieles y tan graciosa pese a su prisa, ¡tan viva, en fin!, ¡vaya!, ¡ya no pensaba mucho en un autómata! Su andar desenvuelto no tenía nada de entrecortado, se lo aseguro. Se acercó. Sus ojos se reían de la escapada. No eran ojos de sonámbula. Al pasar junto a mí se puso el manguito delante de la boca y murmuró: «¡Entre deprisa! ¡Qué imprudencia!». Y corrió alegremente hacia la escalera.
+
+¡Señor! ¡Se habría dicho la primavera disfrazada de invierno!
+
+La alcancé de un salto y la precedí llevándola de la mano. Su perfume subía delante de nosotros, en efluvios de huertos en flor y de jardines que renacen, que llenaban la vieja caja de la escalera.
+
+En el umbral, Gilette me envolvió con toda su flexibilidad enloquecedora, hundió apasionadamente la mirada en mis ojos y luego, a través de un beso con el que creí desfallecer, susurró balbuciendo de emoción:
+
+—¡Por fin, amor mío! ¡Por fin! ¡Por fin!…
+
+Y el deseo hacía bizquear un poco sus pupilas lascivas.
+
+Nos deslizamos hacia la habitación, enlazados.
+
+Aquí me detengo. Aunque acumulara todos los superlativos para describir todos los máximos y todos los apogeos, ¿sabría usted más?… El tiempo pasó como un soplo edénico. Apenas unas cuantas veleidades de reflexión, unos cuantos intentos de análisis turbaron mi bienaventurada felicidad. Pero cada vez que me interrogaba a propósito de Gilette, tenía que reconocer la naturalidad de la que daban fe sus actos y su lenguaje. Hay cosas que no se pueden falsificar. Además, manifestó impresiones que yo no le había ordenado sentir. Solo aquel día su joven cuerpo luminoso despertaba a las primeras delicias. Adoptaba con ello aires sorprendidos y desordenados; y ella, encantadora, admiraba que se asombrara tan profundamente y que se agitara con desprecio de sí misma, de un modo poco modesto, que a la vez la hacía ruborizarse y desfallecer.
+
+Pero —¡qué contrario es el espíritu del hombre!— ¿no se me ocurrió, bruscamente, creer en un exceso de naturalidad? ¡La comedia, pardiez! ¡Había sido *fingiendo* dormirse como la había representado! ¡Ah, pequeña víbora! ¡Pequeña farsante! Había querido reservarse la mejor parte y el papel más bonito; guardarse, por si acaso estallaba un escándalo, la excusa absolutoria de la sugestión. Sí, señor, esa fue mi idea. Curioso, ¿eh? Ante la enormidad de mi crimen, me negaba a darle crédito, ¡y no quería admitir mi victoria ante su carácter mágico y su talla colosal!
+
+Gilette se encargó de devolverme a la realidad. De pronto se sobresaltó y dijo con voz seca:
+
+—Es la hora. Lo siento. Tengo que irme.
+
+Y se levantó. Intenté retenerla por un extremo de cinta; pero hizo, para soltarse, un movimiento tan rígido que la cinta me quedó en la mano con un jirón de encaje. Y observé en aquella retirada una fatalidad impulsiva que forzó mi respeto y mi credulidad.
+
+La ayudé a vestirse.
+
+Sus despedidas fueron tiernas y desoladas. Repetía llorando:
+
+—¡Ocho días! ¡Ocho días sin vernos! ¿Cómo podré esperar tanto tiempo?… Pero ¿qué hacer? ¡No podemos hacer nada! ¡Adiós! Hasta el martes… Adiós…
+
+Su queja ablandaba mi firmeza. Aquella semana de soledad que había que atravesar me pareció un desierto que cruzar, interminable y tenebroso. Al mirar a Gilette bajar la escalera, sentí una angustia mortal, como si hubiera sido la escalera misma del Infierno.
+
+Se volvió en el último peldaño y me lanzó con una sonrisa desconsolada:
+
+—¡El martes! ¡Hasta el martes, sobre todo!…
+
+Luego, tras contemplar largamente mi dolor inclinado hacia su partida:
+
+—¡Pobre querido!… ¡Es la hora! ¡Es la hora! —dijo—. ¡Adiós!
+
+Se escapó.
+
+Respiré, hasta el último atisbo, los alientos de abril en los que se demoraba su presencia. Y empezó su ausencia… Una ausencia terrible y singular, en la que Gilette se exiliaba de la señora Dupont-Lardin; en la que la que me amaba salía de la otra y se iba a lo desconocido, más lejos que todo: ¡a ninguna parte!
+
+No dejaba yo, sin embargo, de estar inquieto por las consecuencias de nuestra cita; temía que hubiera dejado algún vestigio confuso en la memoria de Gilette; y al día siguiente llamé a la puerta de la isba.
+
+Recibí la acogida de costumbre: cordial y sin cumplidos. Guillaume, con todo, se mostró preocupado. «Su mujer —decía— tenía unas ojeras y unas facciones tan cansadas que no presagiaban nada bueno. La había encontrado así al volver del curso, la víspera por la noche». Y la señora Dupont-Lardin se dignó confiarme que se sentía cansada y lánguida, y no conseguía descubrir la razón.
+
+Al quedarme un momento a solas con ella, aproveché la casualidad para preguntarle, con aire de magistrado bufo:
+
+—¿Qué hizo usted ayer de cinco a siete?
+
+—¿Ayer?
+
+—¡Pues sí! —continué en tono de broma—. Vine a presentarle mis respetos y no estaba usted. ¿Quién me privó del espectáculo de sus gracias? ¿El modisto? ¿La sombrerera? ¿O el adulterio?
+
+La señora Dupont-Lardin se echó a reír.
+
+—¡Insolente! Es usted demasiado curioso —me respondió—. Como castigo, ¡no sabrá nada!
+
+Había dicho estas palabras en un tono muy alegre. Pero enseguida se le puso la frente pensativa y cayó en un ensueño obstinado del que no pude distraerla. Comprendí que intentaba recordar en qué había empleado su tiempo de cinco a siete, y que no lo conseguía.
+
+Después de eso volví a casa, tranquilo y sin haber prolongado mi visita, porque me era particularmente desagradable hacer tertulia con una Gilette indiferente, la extraña que, la semana anterior, me había despachado, reprendido, humillado, y que no consideraba en mi persona más que a un patán puesto en su sitio.
+
+El martes siguiente, mi enamorada, fiel a su consigna, resurgió de la nada y me trajo aquel paraíso semanal que yo me había asegurado delicioso y puntual.
+
+*Acabo de consultar el reloj… Las cuatro menos cinco… ¡Solo treinta y cinco minutos de vida!… ¡Ah! ¿Por qué no habré escrito antes esta carta? ¡Querría tanto recogerme un poco!…*
+
+Así que… *¡Ah, ya no sé… ya no sé!…*
+
+. . . . . . . . . . . . . . . . . . . .
+
+Así que esto ocurría a principios de octubre. Y las semanas de tinieblas siguieron a los martes deslumbrantes.
+
+La gente de la isba me veía cada vez menos. Se me reprochó aquella frialdad. La señora Dupont-Lardin me dio a entender amablemente que mi delicadeza era demasiado reservada. «Hacía días que había olvidado mi desliz, y le gustaría charlar, como antes, con Guillaume y con su viejo amigo». ¡Ya lo creo! Yo también habría querido tratarla más, pero enamorada, voluptuosa, ¡y no displicente! Y deploraba ahora los escrúpulos que me habían impedido sugerirle el amor puro y simple, sin intermitencias, y la resolución de huir conmigo… Y maldecía el miedo con que me hacía temblar el sueño de la hipnosis y que me impedía volver a dormir a Gilette para dictarle una ley nueva.
+
+¡Ah, aquel espanto ante el médium en catalepsia! El trato periódico con una magnetizada no lograba vencerlo. Me estremecía la idea de que un día sobrevendría fatalmente algún acontecimiento que me obligaría a volver a sumir a aquella mujer en el trance y a intimarle tal o cual contraorden. Y si me ocurría sondear el misterio psíquico, ¡oh, entonces!, en aquella sombra temible donde el pensamiento camina a tientas, entre aquellos engranajes inciertos y formidables que había tenido la audacia de poner en marcha, ¡todo me espantaba! Para obtener de ellos resultados conocidos, había puesto en movimiento las maquinarias más enigmáticas; y ahora temía que el juego secreto de aquellos engranajes provocase desenlaces imprevistos y engendrase consecuencias irreparables.
+
+Y la rareza de los efectos que había suscitado no era como para tranquilizarme respecto de los que pudieran producirse. Una cara terrible del hipnotismo es la fatalidad inexorable de sus fenómenos. La obediencia del sujeto a las órdenes del magnetizador tiene algo de matemático, de ciego, que impresiona más allá de toda expresión. Varias veces, empujado por el genio de los escalofríos perversos, me di el infame espectáculo de Gilette reducida al estado de cosa imantada:
+
+Un martes, en el momento de las despedidas, le dije:
+
+—Quédate conmigo. No te vayas más.
+
+Y me planté delante de la puerta abierta, con los brazos en cruz.
+
+Su rostro se contrajo dolorosamente. No dijo una palabra para intentar ablandarme. Ni siquiera intentó escurrirse bajo uno de mis brazos. Pasó, simplemente, impetuosa y arisca, como un atleta hercúleo, fuerte de pronto con una fuerza irresistible venida no se sabe de dónde. El choque me derribó.
+
+Otro martes —habiendo premeditado esta segunda prueba— fui a su casa un poco antes de las cinco. Fue la visita clásica del «viejo amigo». Charlamos de frivolidades. Pero Gilette, sin más ceremonias y de pronto, rompió nuestro mezquino dúo y llamó a su doncella.
+
+—Deme deprisa el sombrero y la chaqueta —le dijo. Luego, volviéndose hacia mí—: Me perdonará… Un recado indispensable. Estoy absolutamente obligada a salir… Hasta pronto, ¿eh?… No, no me acompañe: ¡me voy al diablo!
+
+Sin saber lo bien que lo decía, así fue como me abandonó para ir a reunirse conmigo.
+
+¡Ah, qué extraña amante tenía! A veces, señor, pensando que era mi voluntad, la mía, la que la gobernaba, sentía la abominable sensación de poseerme a mí mismo.
+
+Y, sin embargo, ¿es el amor otra cosa? En cada miserable pareja de amantes, ¿no está siempre uno dominado, sugestionado por el otro? Y cuando, de los dos, es al hombre al que se fascina, ¿no le parece a usted monstruoso, como si entonces la mujer usurpara las prerrogativas del macho? ¿Eh?… En suma, nuestros amores, los de Gilette y míos, no eran más que una transposición, al dominio experimental, de lo que ocurre en la naturaleza. No he hecho más que reproducir artificialmente un fenómeno de la naturaleza, y mi crimen se confunde con un experimento de laboratorio. ¡Quizá ni siquiera sería un crimen si lo hubiera cometido en nombre de la humanidad! ¿Qué es, a fin de cuentas? Seroterapia psicológica, y nada más. He inoculado la pasión, igual que se inyecta un virus. Dios hace los tísicos como hace los enamorados; en la primera ocupación, multitud de *tuberculizadores* de ratas y de cobayas lo sustituyen con ventaja; yo lo he suplido en la segunda.
+
+¿Suplido? ¡Vamos, hombre! Lo he parodiado como puede hacerlo un hombre. ¡Lo he remedado burlescamente! Y no tardé en reconocer la inferioridad de mi trabajo frente al suyo.
+
+La salud de Gilette se debilitó. Semana tras semana seguí su declive, muy lento, pero indiscutible. Siempre airosa y radiante cuando venía a mí, supe por Guillaume, durante una aparición que hice en la isba, de las largas meditaciones injustificadas y de las tristezas sin causa que la tenían, horas enteras, sentada y encorvada, en un mutismo salvaje. Aquel día Guillaume me había suplicado que volviera a menudo, que los alegrara…
+
+No hice nada. Estaba perplejo.
+
+Una mañana, hacia Navidad, Guillaume se presentó ante mí, causándome una viva aprensión. ¡Habían consultado al célebre doctor B… sobre el estado de la señora Dupont-Lardin!…
+
+Pero B… se había pronunciado sin rodeos: la señora Dupont-Lardin padecía una neurastenia aguda.
+
+Ante este anuncio, mis temores se disiparon.
+
+—¿Y bien? —repliqué—. ¡La neurastenia se trata! ¡Y se cura!
+
+—Ya lo sé, ya lo sé. El médico ha recetado sellos, vinos, inyecciones, duchas. Eso va solo. Pero la principal medicación… ¿Lo creerías? ¡Gilette no la quiere! Se niega a someterse a ella.
+
+—¿En qué consiste…?
+
+—¡Ah! ¡Y no es nada, sin embargo! Consiste en pasar dos meses al sol, en un país de verdor y de recreo, a la orilla del mar. Paseos. Reposo. Distracciones…
+
+—Sí. ¿Y no quiere?
+
+—Dice que no puede; que le es imposible salir de París. Y cuando le pregunto por qué: «No lo sé —responde—, pero es imposible». ¡Y vuelve a meditar, con los ojos encendidos, las mejillas en llamas, la cabeza apoyada en los puños, con aire de perseguir la solución de un problema indescifrable!… El médico pretende ver en esa obstinación una prueba más de la neurastenia… Escucha, viejo —prosiguió Guillaume—, ayúdame, te lo suplico. Intentemos convencerla entre los dos. ¡Ha seguido tus consejos tantas veces!… Su madre tiene una villa cerca de Saint-Raphaël; que Gilette pase allí dos meses, y será la curación, la vida… Si no…
+
+Hizo un gran gesto infantil, descorazonado; sorbió, tosió y acabó por romper en sollozos.
+
+—¿Qué? —exclamé.
+
+—El médico… no garantiza nada…
+
+La emoción hizo temblar mi respuesta:
+
+—¡Puedes contar conmigo, Guillaume! La convenceremos, te lo prometo. Has hecho bien en venir. Pero no hay que dejarla sola. ¡Hasta luego, mi buen amigo! ¡Anda! Te sigo. Ya voy.
+
+Cuando el buen muchacho se marchó, enjugándose alternativamente los ojos y las gafas, intenté reunir mis ideas en desbandada:
+
+Sin el permiso de su «director de almas», Gilette no querría embarcarse para el Mediodía. Pero, como su vida dependía de ello, a toda costa partiría. Así pues, me incumbía el deber de dormirla y concederle, si no la libertad, al menos unas semanas de respiro. La operación se efectuaría en mi casa, cómodamente, el martes siguiente. Me quedaban tres días para simular, en presencia del marido, las conminaciones apremiantes que justificarían a sus ojos semejante cambio de humor.
+
+Mi programa se cumplió punto por punto.
+
+El treinta y uno de diciembre, haciendo de tripas corazón, llamé sobre Gilette el horrendo sopor.
+
+Una hermosa tentación se ofrecía a mi conciencia: decirle: «Se acabó. No vendrás nunca más. Recobra tu independencia».
+
+¡Ese era el remedio infalible, las palabras mágicas! No las pronuncié. La amaba demasiado. Prefería mi placer a su felicidad. Y he aquí, en su forma concisa, madurada, la decisión que le notifiqué y que, de paso, corregía los defectos de la orden anterior:
+
+—Dejarás pasar nueve martes sin venir. El décimo, a las cinco, estarás aquí. Desde entonces, todos los martes, cita en las condiciones de antes. Solo que, si da la casualidad de que estoy cerca de ti, no vayas a buscarme a otra parte, y ven a encontrarme dondequiera que esté.
+
+Esa misma noche anunciaba a Guillaume su determinación de ir a hacer compañía a su madre durante dos meses, ya que él deseaba tan ardientemente aquel veraneo.
+
+Guillaume exultó. No sabía cómo agradecérselo al abogado de su causa… Una cosa, sin embargo, le apenaba. Retenido por la exposición anual de sus obras, no podía salir de París antes del día quince…
+
+Pero se tuvo el buen juicio de no andar con vacilaciones. Se tomaron las decisiones: Gilette partiría sin demora, y él se reuniría con ella en Saint-Raphaël.
+
+***
+
+El primero de enero, a las nueve, el *Côte d’Azur Rapide* se llevó a la señora Dupont-Lardin.
+
+Era la primera vez que Guillaume se separaba de su mujer. Concibió por ello mucha melancolía y, temiendo la desolación de las veladas solitarias, me instó a cenar todos los días en la isba. Más entristecido que él por una separación más larga, acepté su oferta de buena gana. Al menos de ese modo tendría noticias de Gilette y alguien me hablaría de ella. Eso me ayudaría a soportar las jornadas eternas, y sobre todo los martes, aquellos nueve martes que avanzaban despacito desde el fondo del porvenir, martes de ayuno y de abstinencia, vacíos y negros ahora como los demás días, como todas esas noches que todos los días me parecían formar…
+
+El primero de ellos caía el siete de enero.
+
+¡El martes siete de enero de mil novecientos ocho!… Habría pensado que sería una de esas fechas cualesquiera y sin interés, lúgubres sin duda, pero cuyo aniversario no recuerda nada que haga llorar… ¡Fue un día terrible, señor! ¡Y sé de más de uno que sollozará, el siete de enero, todos los años de su pobre vida!…
+
+Eran más o menos las diez de la noche. Iba a despedirme de Guillaume. Por la mañana había recibido de Gilette una esquela impregnada de una serenidad sonriente y, para celebrar lo que él llamaba «el restablecimiento de su querida enferma», había querido festejarlo con champán.
+
+Aquella pequeña orgía había disipado mi *spleen*, acentuado su optimismo, e intercambiábamos, a fe mía, ocurrencias bastante pícaras, cuando le entregaron un telegrama.
+
+Lo recorrió con los ojos. Le vi palidecer, sentarse pesadamente para no caer… Al mismo tiempo me pareció que mi sangre se convertía en agua fría, y sentí mi lividez como un enlucido helado…
+
+Guillaume respiraba como un hombre sin aliento.
+
+—¿Una desgracia? —dije con una voz que se estrangulaba.
+
+Se puso a menear la cabeza y balbució:
+
+—Una… gran… gran desgracia… Mi mujer… muy enferma… Me ruegan que vaya… allí… sin demora… sin demora…
+
+Se levantó de una pieza y añadió:
+
+—¡Ha muerto! Estoy seguro. Ya se conocen esos telegramas de precauciones y miramientos: «Venga sin demora» quiere decir «Llegará demasiado tarde»… ¡Vamos! Hay que partir.
+
+Ahora me doy cuenta de que su calma era más espantosa que una desesperación con lágrimas y gritos. Pero me costaba tanto dominar mi propio pánico que no podía advertirlo, ni medir cuánto se elevaba su dolor, grande y puro, por encima de mi espanto.
+
+Sin embargo, ¿no podía ser que se engañara? ¿Por qué no iba a decir el telegrama toda la verdad? Intenté convencerle de ello y persuadirme a mí mismo. Vanos esfuerzos. Guillaume partió en plena noche con su fúnebre certeza, y yo me quedé solo frente a la mía y a la convicción de que era un asesino.
+
+Hasta el alba recorrí mi habitación, cubriendo leguas y leguas, en un vaivén de lanzadera sin hilo, que se agita en vacío y no puede tejer nada. Por mucho que razonara, no podía establecer nada, salvo suposiciones inútiles. Pero, ¡señor!, la única evidencia que se imponía a mi espíritu lo torturaba: Gilette, sana hasta entonces, había sido víctima de un accidente grave el mismo día de nuestras citas y —según la hora del telegrama— hacia el final de la tarde, es decir, en los momentos que solía pasar conmigo.
+
+¿Había borrado mal, en las tablas de su alma, la orden primitiva que la obligaba a venir a mi casa de cinco a siete? ¿Se trataba de un accidente morboso? ¿De una catástrofe mental? ¿O bien, en una precipitación sonámbula, habría rodado bajo algún coche? ¿La habría arrollado un tren?
+
+A todas estas conjeturas oponía mil y mil objeciones. Se libraba en mi cabeza una áspera batalla de argumentos; diferentes voces lanzaban en ella los apóstrofes de mi razón, de mi conciencia y de mi egoísmo. Creí oír su altercado.
+
+Y aquello duró hasta la mañana.
+
+La claridad del sol me devolvió la confianza. La duda igualó poco a poco las buenas probabilidades y los malos riesgos. Hacia la tarde ya ni siquiera creía en la muerte de Gilette.
+
+A las nueve, un telegrama:
+
+*Todo ha terminado.*
+
+*Guillaume.*
+
+Ninguna explicación. Ningún detalle. Ningún consuelo. «Todo ha terminado». No sabía ni la hora exacta ni las circunstancias del suceso. Y no me atrevía a telegrafiar para obtener el relato…
+
+Entonces empezó de nuevo el suplicio de la última noche. Y esta vez se alzaron dos auroras sin iluminar mi vida interior. Me pregunté, con una obstinación persecutoria: *¿Cómo ha ocurrido?* Y si mi conciencia, interrogada, no sabía más que confundirme, mis recuerdos, preguntados, no respondían nada que valiera. No me cansé de repetir en todos los tonos lo que había prescrito a Gilette; de dar vueltas en todos los sentidos a mis fórmulas imperativas; ninguna ambigüedad se reveló en ellas para indicarme la solución del misterio. De hora en hora, sin embargo, mi falta se afirmaba ante mi juicio. De qué modo era yo culpable de aquella calamidad es cosa que siempre se me escapó; pero que fuera su autor, de eso ya no dudé al cabo de tres jornadas de angustia y de insomnio. «¡Tú la has matado!». Me lo gritaba, señor. «¡Tú la has matado! ¡Tú la has matado!». Y desde entonces no consigo hacerme callar.
+
+Junto al ataúd que había traído consigo, Guillaume, sin embargo, me contó el final de Gilette. Me habló de la absurda crisis de apendicitis, sobrevenida como un rayo; de la necesidad de una operación inmediata, en caliente, en las condiciones más deficientes; y de la muerte bajo el cloroformo, a las dos de la madrugada. Me dijo todo eso, que habría debido aliviarme el corazón… ¿Y bien? ¿Sabe usted lo que pensé? «¡Tú la has matado! ¡Tú la has matado!»…
+
+Ya no era tiempo, ¿comprende? Era una idea fija. «¡Tú la has matado!».
+
+¡Pero no, no he sido yo! ¡Soy inocente!
+
+¡Vamos, hombre! Bien sabes, en el fondo, que eres tú quien la ha matado… ¡La has matado, te digo! ¡Ja, ja!
+
+¡Chis!
+
+Tú la has…
+
+¡Silencio de una vez!
+
+… ¡Matado!…
+
+¡Oh! ¡Maldición!
+
+. . . . . . . . . . . . . . . . . . . .
+
+Fue a la salida del cementerio de Montmartre, después de su muerte, cuando sentí la primera atracción del suicidio. El estado en que veía a Guillaume me impidió sucumbir a ella. Abandonarle en el dolor me pareció desertar de un puesto de confianza. Comprendí mis deberes de consolador y me impuse la tarea de cumplirlos antes de desaparecer.
+
+El extravío del viudo rozaba la demencia. Su hermoso estoicismo del principio había dejado paso a los furores del rencor. Maldecía el amor, la suerte y todo. Habría querido creer en Dios para hacerle culpable de su desamparo y blasfemar contra Él con conocimiento de causa.
+
+Conseguí, sin embargo, volver a ponerle en los dedos sus lápices y sus pinceles; tenerlo inclinado, de la mañana a la noche, sobre unos álbumes en los que pronto los retratos de Gilette se sucedieron página tras página; embrutecerlo de trabajo y de cansancio. Volvió a dar su curso del martes. Encorvado, amarillento, mudo, lanzando miradas temerosas de soslayo, ya no era el mismo, ¡ay!, pero, en fin, todavía era un hombre; y sin mí, ¿quién sabe?… Si no es la vida, es al menos la razón
