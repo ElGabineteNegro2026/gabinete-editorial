@@ -13,8 +13,13 @@ traduccion = "Traducción: El Gabinete Negro"
 capitulos_en_impar = false
 
 [cubierta]
-# Sin ilustración todavía (grabados de dominio público a buscar: Riou para Figuier, Doré…). Precio aprobado: 17,95 € tapa blanda.
-titulo_portada = "LA NIEBLA DEL|26 DE OCTUBRE"
+# Propuesta única (3-12-2026): John Martin, «The Country of the Iguanodon» (1837), dominio público; ver cubierta/CREDITOS.md.
+# Precio aprobado: 17,95 € tapa blanda.
+ilustracion = "cubierta/martin_pais_del_iguanodon_1837.jpg"
+grabado = true
+recorte_grabado = 0.01
+encuadre = [0.45, 0.5]
+titulo_portada = "LA NIEBLA|DEL 26 DE OCTUBRE"
 subtitulo_portada = "y otras historias singulares"
 papel = "crema"
 paginas = 0

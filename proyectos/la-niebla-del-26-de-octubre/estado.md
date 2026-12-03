@@ -44,10 +44,22 @@ Total traducido: **≈ 69.200 palabras** (relatos) + prólogo (≈ 1.250) + apé
 - `ebook/la-niebla-del-26-de-octubre_kindle_create.docx` y `ebook/la-niebla-del-26-de-octubre.epub` (sin portada).
 - Lomo tapa blanda, crema: 240 × 0,0025 = 0,600 in. Con «Le Voyage immobile» serían ≈ 290 páginas.
 
+## Cubierta, 3-12-2026
+Propuesta **única** (instrucción del responsable del 3-12-2026: como máximo una propuesta por título).
+- Ilustración: John Martin (1789-1854), *The Country of the Iguanodon*, acuarela, 1837 (dominio público), teñida a la
+  paleta de Límite Abisal: `cubierta/martin_pais_del_iguanodon_1837.jpg` (3840 × 2706 px; créditos y URL en
+  `cubierta/CREDITOS.md`). Paisaje del tiempo profundo en bruma, sol pálido sobre el mar y saurios en lucha.
+- `cubierta/la-niebla-del-26-de-octubre_cubierta_kdp.pdf` (+ `.jpg` de vista previa con guías) y
+  `cubierta/la-niebla-del-26-de-octubre_portada_ebook.jpg` (1600 × 2560 px).
+- Medidas: tapa blanda, 240 págs., crema: lomo 240 × 0,0025 = 0,600 in (15,24 mm); total **12,850 × 9,250 in**
+  (326,4 × 234,9 mm). Título en el lomo; zona del código de barras libre; texto a > 0,25 in del corte.
+- La portada muestra «por asignar» bajo «Colección Límite Abisal» hasta que se fije el volumen (propuesta XXI).
+- EPUB regenerado con portada; el PDF interior sigue en 240 páginas.
+
 ## Pendiente
 - Lectura de corrección completa (ortografía, coherencia de nombres, cotejo de pasajes dudosos con el francés).
-- Cubierta: buscar 2-3 grabados de dominio público (Riou para Figuier, *La Terre avant le déluge*, 1863; nieblas de
-  Doré) y componer propuestas; luego `kdp.md` y entrada en `novedades/para-redes.md`.
+- Cubierta: elección por el responsable (propuesta única, ver «Cubierta, 3-12-2026»); luego `kdp.md` y entrada en
+  `novedades/para-redes.md`.
 - Revisar la sinopsis de contracubierta de `libro.toml` (redactada tras la lectura completa).
 - Comprobar en BNE / base ISBN que ningún relato tiene traducción española previa (la ficha lo deja en certeza media).
 
