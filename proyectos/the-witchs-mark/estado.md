@@ -1,6 +1,6 @@
 # The Witch's Mark: Classic Tales of Witches and Witchcraft — antología · Black Cabinet Classics, n.º 3 provisional
 
-**Fase:** maquetado (1.ª maqueta, 3-12-2026; 162 págs.). Antes: aprobado (30-11-2026)
+**Fase:** maquetado (2.ª maqueta, 3-12-2026; 254 págs.). Antes: aprobado (30-11-2026)
 
 ## Decisiones del responsable
 - 30-11-2026: aprueba el título (ficha `candidatos/2026-11-30_the-witchs-mark.md`).
@@ -52,3 +52,24 @@
 - Ilustración/cubierta del responsable (ChatGPT) → PDF y portada de ebook; recalcular si cambian las páginas.
 - Lectura de corrección completa; ficha `kdp.md`; `novedades/para-redes.md` cerca del lanzamiento.
 - Envío a KDP: semana del 20-26 de diciembre de 2026.
+
+## 3-12-2026 (tarde): 2.ª maqueta con «Lois the Witch»
+- Nueva vía indicada por el coordinador: copias Gutenberg de Internet Archive por `https://archive.org/stream/<id>/<fichero>`.
+- **Añadido**: Gaskell, «Lois the Witch» (1859), ≈ 36.300 palabras, de Gutenberg n.º 24879 (*Curious, if True*;
+  `fuente/gaskell_lois-the-witch_gutenberg24879.txt`) → `texto/05_gaskell.md`, entre Hawthorne y Stevenson (los
+  ficheros de Stevenson, James y Whitehead se renumeran 06–09). Limpieza: comillas curvas, rayas, la cita de *Hudibras*
+  reintegrada en su párrafo, declaración de los jurados en bloque. Dos caracteres dañados en la copia de IA
+  («tête-à-tête», «Cæsar’s») restituidos. El texto plano de Gutenberg no conserva las cursivas (consta en las Notes).
+- **Cotejo**: «Feathertop» de Wikisource coincide palabra por palabra con Gutenberg n.º 512 (*Mosses*,
+  `fuente/hawthorne_feathertop_gutenberg512_cotejo.txt`), salvo mis correcciones «rolled-up», «worn-out».
+- **Sigue fuera**: Hogg, «The Witches of Traquair» (IA solo tiene el vol. I de *The Shepherd’s Calendar*, que no lo
+  incluye, ni está en *The Brownie of Bodsbeck* ni en *Great English Short-Story Writers*); Freeman, «The Little Maid at
+  the Door» (*Silence*, Gutenberg n.º 76948, no está en IA); Barham sin cotejar (las *Ingoldsby Legends* de Gutenberg no
+  están en IA). Linton, *Witch Stories* (n.º 32176), sí está, pero no se incluye: es ensayo histórico y su capítulo de
+  Salem repite el asunto de Gaskell (CONSULTA si se quiere el de Pendle).
+- Actualizados: introducción (≈ 2.000 palabras, párrafo sobre Gaskell), Notes (cronología 1697 y 1859, nota a «Lois»,
+  sobre esta edición), créditos y sinopsis en `libro.toml`, `paginas = 254`, prompt de cubierta (12,885 × 9,25 in).
+- **Maqueta**: **254 páginas** (par), 9 textos, ≈ 85.100 palabras de texto; fuentes incrustadas (solo Caladea y
+  Carlito). Sin avisos. Revisadas a baja resolución la apertura y el final de «Lois», Thrawn Janet, Notes e índice.
+- La consulta (1) del bloque anterior queda así: ¿se publica con 9 textos y 254 págs., o se espera a Hogg y Freeman?
+  Precio propuesto con 254 págs.: 14,99 $ / 4,99 $ (CONSULTA).

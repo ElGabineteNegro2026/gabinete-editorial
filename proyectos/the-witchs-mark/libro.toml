@@ -2,19 +2,19 @@ coleccion = "black-cabinet-classics"   # línea en inglés
 idioma = "en"
 titulo = "The Witch’s Mark"
 subtitulo = "Classic Tales of Witches and Witchcraft"
-autor = "Burns, Gogol, Hawthorne, Stevenson, M. R. James and others"
+autor = "Burns, Gogol, Hawthorne, Gaskell, Stevenson, M. R. James and others"
 volumen = "3"                      # n.º 3 de Black Cabinet Classics (aprobado el 30-11-2026)
 isbn = "Pending"
 creditos_obra = [
   "Contents and first publication:",
-  "Robert Burns: “Tam o’ Shanter” (1791) · Nikolai Gogol: “The Viy” (1835; English translation by Claud Field, 1916) · Richard Harris Barham: “The Hand of Glory” (The Ingoldsby Legends, 1840) · Nathaniel Hawthorne: “Feathertop” (1852) · Robert Louis Stevenson: “Thrawn Janet” (1881) · M. R. James: “The Ash-tree” (1904), “Casting the Runes” (1911) · Henry S. Whitehead: “Jumbee” (1926)",
+  "Robert Burns: “Tam o’ Shanter” (1791) · Nikolai Gogol: “The Viy” (1835; English translation by Claud Field, 1916) · Richard Harris Barham: “The Hand of Glory” (The Ingoldsby Legends, 1840) · Nathaniel Hawthorne: “Feathertop” (1852) · Elizabeth Gaskell: “Lois the Witch” (1859) · Robert Louis Stevenson: “Thrawn Janet” (1881) · M. R. James: “The Ash-tree” (1904), “Casting the Runes” (1911) · Henry S. Whitehead: “Jumbee” (1926)",
 ]
 traduccion = "Introduction and notes: El Gabinete Negro"
 capitulos_en_impar = false
 
 [cubierta]
-# 1.ª maqueta (3-12-2026). Sin ilustración todavía: prompt en cubierta/PROMPT_CHATGPT_CUBIERTA_COMPLETA.md.
+# 2.ª maqueta (3-12-2026, con «Lois the Witch»). Sin ilustración todavía: prompt en cubierta/PROMPT_CHATGPT_CUBIERTA_COMPLETA.md.
 papel = "crema"
-paginas = 162                     # 1.ª maqueta (3-12-2026)
+paginas = 254                     # 2.ª maqueta (3-12-2026)
 gancho = "THE FIRES WENT OUT. THE STORIES DID NOT."
-sinopsis = "A drunken farmer rides home through the storm and sees the witches dancing in Alloway Kirk, with the Devil as their piper. A student from Kiev reads the psalms for three nights over the coffin of a girl who rode him through the night sky. A New England witch makes a gentleman out of a scarecrow and a pipe of tobacco. A young minister takes into his manse the woman his parish calls a witch. In Suffolk, an ash-tree grows by the window of the squire who sent Mrs Mothersole to the gallows.\n\nEight classic tales and poems of witches and witchcraft, from Robert Burns and Nikolai Gogol to Nathaniel Hawthorne, Robert Louis Stevenson and M. R. James. With an introduction, a note on every piece, a chronology of the witch trials and a glossary of Scots, this annotated edition follows the witch from the courtroom to the fireside, and from the fireside to the page."
+sinopsis = "A drunken farmer rides home through the storm and sees the witches dancing in Alloway Kirk, with the Devil as their piper. A student from Kiev reads the psalms for three nights over the coffin of a girl who rode him through the night sky. A New England witch makes a gentleman out of a scarecrow and a pipe of tobacco. In Salem, in 1692, an English orphan who sings the old songs of her country is called a witch. A young minister takes into his manse the woman his parish calls a witch. In Suffolk, an ash-tree grows by the window of the squire who sent Mrs Mothersole to the gallows.\n\nNine classic tales and poems of witches and witchcraft, from Robert Burns and Nikolai Gogol to Nathaniel Hawthorne, Elizabeth Gaskell, Robert Louis Stevenson and M. R. James. With an introduction, a note on every piece, a chronology of the witch trials and a glossary of Scots, this annotated edition follows the witch from the courtroom to the fireside, and from the fireside to the page."

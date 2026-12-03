@@ -20,7 +20,7 @@
 
 **1692.** Salem, Massachusetts: nineteen people are hanged and one man is pressed to death. Among the magistrates is John Hathorne, ancestor of Nathaniel Hawthorne.
 
-**1697.** Seven people are executed at Paisley, in Renfrewshire, after the accusations of an eleven-year-old girl, Christian Shaw of Bargarran.
+**1697.** In Massachusetts, Judge Samuel Sewall publicly asks pardon for his part in the Salem trials, and twelve of the jurors sign a declaration of regret (quoted at the end of “Lois the Witch”). In Scotland, seven people are executed at Paisley, in Renfrewshire, after the accusations of an eleven-year-old girl, Christian Shaw of Bargarran.
 
 **1712.** Jane Wenham, of Walkern in Hertfordshire, is the last person convicted of witchcraft in England. She is reprieved.
 
@@ -41,6 +41,8 @@
 **1840.** Barham collects the first series of *The Ingoldsby Legends*.
 
 **1852.** Hawthorne publishes “Feathertop”.
+
+**1859.** Elizabeth Gaskell publishes “Lois the Witch” in *Household Words*.
 
 **1863.** At Sible Hedingham, in Essex, an old man known as “Dummy” dies after being thrown into a brook by villagers who believed him a wizard.
 
@@ -67,6 +69,8 @@
 **“The Hand of Glory”.** Tappington was the Barham family estate in Kent, the setting of many of the *Ingoldsby Legends*. The Hand of Glory, the hand of a hanged man dried and pickled and used as a candlestick (or itself set alight), was believed to keep the people of a house asleep while thieves robbed it; the recipe is given in the old French book of charms known as *Le Petit Albert*, and William Harrison Ainsworth had used the charm in his novel *Rookwood* (1834): hence the joke about “Mr. Ainsworth”. A “dip of sixteen to the pound” is a cheap tallow candle; the rose-noble, the moidore and the double-joe were gold coins. Andrew Ducrow (1793–1842) was the most famous trick rider of the London circus. The “swimming” of the old woman, who was thought guilty if the water refused her, was an old test for witches; it was never sanctioned by English law, but it lasted far longer than the laws (see the chronology).
 
 **“Feathertop”.** Dickon, the invisible servant who brings Mother Rigby her coals, is her familiar, and by implication the Devil, “Old Nick”, whose names he shares. The story was the source of Percy MacKaye’s play *The Scarecrow* (1908).
+
+**“Lois the Witch”.** Gaskell takes many details from the histories of the trials, probably above all Charles Upham’s *Lectures on Witchcraft* (1831): the Reverend Cotton Mather, who appears in the story, the afflicted girls, the “spectral evidence” of visions and fits, and the declaration of the jurors, which she quotes in full. Nattee, the Indian servant of the Hicksons, recalls Tituba, the enslaved woman of the household of the Reverend Samuel Parris, who was among the first to be accused at Salem. The line about the Puritans who “Blasphemed custard through the nose” comes from Samuel Butler’s satire *Hudibras* (1663–1678). Gaskell’s characters speak of the Native Americans with the fear and contempt of the colonists of 1691; the narrator does not always correct them.
 
 **“Thrawn Janet”.** *Thrawn* means twisted, crooked, and also stubborn or perverse. Stevenson added two notes to the tale. On “come forrit”: “To come forrit: to offer oneself as a communicant.” On the black man: “It was a common belief in Scotland that the devil appeared as a black man. This appears in several witch trials and I think in Law’s *Memorials*, that delightful store-house of the quaint and grisly.” The “moderates” were the liberal party in the eighteenth-century Church of Scotland. The swimming of Janet in the Dule (“soum or droun”) is the same test that Barham treats as a farce.
 
@@ -132,4 +136,4 @@ A selection of the Scots words used by Burns in “Tam o’ Shanter” and by St
 
 **IV. ABOUT THIS EDITION**
 
-The texts follow the first editions in book form or the earliest reliable printings available: *The Poetical Works of Robert Burns* (Globe edition) for “Tam o’ Shanter”; Claud Field’s translation in *The Mantle and Other Stories* (1916) for “The Viy”; *The Ingoldsby Legends* for “The Hand of Glory”; the revised edition of *Mosses from an Old Manse* (1854) for “Feathertop”; *The Merry Men and Other Tales and Fables* for “Thrawn Janet”; *Ghost Stories of an Antiquary* (1904) and *More Ghost Stories of an Antiquary* (1911) for the two stories by M. R. James; and *Weird Tales* (1938 reprint of the text of 1926) for “Jumbee”. Original spelling, British or American, and the Scots and dialect of the characters have been kept, with only obvious misprints corrected. The introduction, the notes on each piece and these notes are by the editor.
+The texts follow the first editions in book form or the earliest reliable printings available: *The Poetical Works of Robert Burns* (Globe edition) for “Tam o’ Shanter”; Claud Field’s translation in *The Mantle and Other Stories* (1916) for “The Viy”; *The Ingoldsby Legends* for “The Hand of Glory”; the revised edition of *Mosses from an Old Manse* (1854) for “Feathertop” (collated with the Project Gutenberg text); the Project Gutenberg text of Gaskell’s collected tales for “Lois the Witch”, which does not preserve the italics of the first edition; *The Merry Men and Other Tales and Fables* for “Thrawn Janet”; *Ghost Stories of an Antiquary* (1904) and *More Ghost Stories of an Antiquary* (1911) for the two stories by M. R. James; and *Weird Tales* (1938 reprint of the text of 1926) for “Jumbee”. Original spelling, British or American, and the Scots and dialect of the characters have been kept, with only obvious misprints corrected. The introduction, the notes on each piece and these notes are by the editor.
