@@ -16,12 +16,12 @@ El espacio embrujado no siempre tiene paredes. Aquí, la habitación de la posad
 La arquitectura eclesiástica y los pozos ocultos sirven como metáfora de los secretos enterrados por la Iglesia. La codicia lleva al protagonista a profanar un espacio sagrado, solo para descubrir que el verdadero guardián no es de este mundo.
 
 **6. Las ratas en las paredes (H. P. Lovecraft, 1924)**
-Exham Priory es el descenso literal y figurado a los abismos de la herencia humana. Lovecraft utiliza la estructura de la casa para trazar un mapa evolutivo inverso, donde los cimientos ocultan verdades que la mente racional no puede soportar sin quebrarse.
+Exham Priory es el descenso literal y figurado a los abismos de la herencia humana. Lovecraft utiliza la estructura de la casa para trazar un mapa evolutivo inverso, donde los cimientos ocultan verdades que la mente racional no puede soportar sin quebrarse. Una advertencia: el gato del narrador lleva en el original un nombre que es un insulto racista, habitual en la Inglaterra y la Nueva Inglaterra de la época; lo reproducimos sin cambios, como documento de su tiempo. Esta editorial no comparte ese prejuicio.
 
-**7. El conductor del autobús (E. F. Benson, 1906)**
+**7. El cobrador del autobús (E. F. Benson, 1906)**
 La premonición de la muerte se manifiesta en el umbral de la propia casa. Benson juega con la invasión de lo cotidiano por lo sobrenatural, convirtiendo un encuentro casual en una advertencia ineludible.
 
-**8. El ahorcamiento de Alfred Wadham (E. F. Benson, 1928)**
+**8. El ahorcamiento de Alfred Wadham (E. F. Benson, 1929)**
 El confesionario y la iglesia se transforman en espacios de condena en lugar de redención. La culpa y el castigo se materializan en el aire, demostrando que ningún recinto sagrado es inmune a la mancha del pecado.
 
 **9. La casa vacía (Algernon Blackwood, 1906)**
