@@ -162,8 +162,8 @@ atribuirla a un artista.
 
 - **Autores:** Poe, Doyle, Crawford, Wells, Chambers, Hodgson, Cobb, Robertson, Lovecraft y Buchan.
 - **Colección:** Black Cabinet Classics n.º 1, la nueva línea en inglés (para Amazon.com y Amazon.co.uk sobre todo).
-- **Fecha prevista:** envío a KDP la semana del 3 al 9 de enero de 2027 (no antes: lleva a H. G. Wells, en dominio
-  público en España desde el 1-1-2027).
+- **Fecha prevista:** envío a KDP la semana del 6 al 12 de diciembre de 2026, con todos los territorios (decisión del
+  responsable, 30-11-2026; H. G. Wells entra en el dominio público en España el 1-1-2027).
 - **Precio:** 16,99 $ tapa blanda (290 páginas); 4,99 $ ebook.
 - **Sinopsis breve:** quince relatos clásicos del mar y de lo que vive bajo él, de Poe a Lovecraft, en edición anotada:
   introducción, una nota para cada relato y cronología.
@@ -173,6 +173,22 @@ atribuirla a un artista.
   3. Nace Black Cabinet Classics: El Gabinete Negro, ahora también en inglés.
 - **Portada:** `proyectos/terror-from-the-deep/cubierta/terror-from-the-deep_portada_ebook.jpg`
 
+
+## Older Than the Church — *Classic Folk Horror Stories of Pagan Rites, Haunted Villages and Ancient Gods*
+
+- **Autores:** Hawthorne, Nesbit, Hardy, Kipling, Vernon Lee, Buchan, M. R. James, E. F. Benson, Saki, Wharton y Lovecraft.
+- **Colección:** Black Cabinet Classics n.º 2 (línea en inglés; Amazon.com y Amazon.co.uk).
+- **Fecha prevista:** envío a KDP la semana del 13 al 19 de diciembre de 2026.
+- **Precio:** 16,99 $ tapa blanda (354 páginas); 4,99 $ ebook.
+- **Sinopsis breve:** diecisiete relatos clásicos de *folk horror* —ritos paganos, piedras erguidas, reliquias malditas y
+  dioses más viejos que la iglesia—, de Hawthorne a Lovecraft, en edición anotada: introducción, una nota para cada
+  relato y cronología.
+- **Ganchos para redes:**
+  1. «The old gods never left the village.»
+  2. *Folk horror* antes de que tuviera nombre: de Salem (1835) a Dunwich (1929).
+  3. Un hurón convertido en dios, una corona enterrada en la costa de Suffolk, dos caballeros de mármol que salen de su
+     tumba la víspera de Todos los Santos.
+- **Portada:** `proyectos/older-than-the-church/cubierta/older-than-the-church_portada_ebook.jpg`
 
 ## El huésped de Drácula — *y otros relatos sobrenaturales*
 
