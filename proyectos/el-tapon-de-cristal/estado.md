@@ -95,3 +95,4 @@ Párrafos cotejados con la fuente en VII-XIII: coinciden (XI: dirección del tel
   unas 250 palabras). Detalle: `fuente/COTEJO_LIBRO_FOLLETIN.md`.
 - Apéndice: la nota sobre el texto de base menciona ahora el cotejo con la edición de Lafitte (cambio mínimo, por exactitud).
 - Interior regenerado: **268 páginas**. Cubierta recompuesta: **12,920 × 9,250 in** (lomo 0,670 in). DOCX y EPUB regenerados.
+- 3-12-2026: revisión humana de la traducción confirmada por el responsable (declaración de IA de KDP).

@@ -111,3 +111,4 @@ Propuesta **única** (instrucción del responsable del 3-12-2026: como máximo u
   Revisada visualmente; sinopsis corregida («once historias»). Retirado el grabado de John Martin. EPUB regenerado.
 - CONSULTA: aprobar la cubierta; aprobar el párrafo añadido al prólogo sobre «El viaje inmóvil» y la frase del apéndice sobre Jim.
 - `kdp.md` al día (286 págs.).
+- **3-12-2026: cubierta aprobada** por el responsable (definitiva, generada con la API). Revisión humana de la traducción confirmada (declaración de IA).

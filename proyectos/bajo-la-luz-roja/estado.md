@@ -167,3 +167,4 @@ de la propuesta A; si se elige otra, se rehace).
 - `cubierta/bajo-la-luz-roja_cubierta_kdp.pdf` (**12,680 × 9,250 in**, 172 págs., crema) y `cubierta/bajo-la-luz-roja_portada_ebook.jpg`.
   Revisada visualmente. Retiradas las propuestas con grabado. EPUB regenerado con la portada nueva.
 - CONSULTA: aprobar la cubierta. Pendiente: `kdp.md` (en preparación) e ISBN.
+- **3-12-2026: cubierta aprobada** por el responsable (definitiva, generada con la API). Revisión humana de la traducción confirmada (declaración de IA).
