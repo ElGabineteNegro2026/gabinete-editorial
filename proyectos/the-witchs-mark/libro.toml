@@ -15,5 +15,6 @@ capitulos_en_impar = false
 [cubierta]
 # 1.ª maqueta (3-12-2026). Sin ilustración todavía: prompt en cubierta/PROMPT_CHATGPT_CUBIERTA_COMPLETA.md.
 papel = "crema"
+paginas = 162                     # 1.ª maqueta (3-12-2026)
 gancho = "THE FIRES WENT OUT. THE STORIES DID NOT."
 sinopsis = "A drunken farmer rides home through the storm and sees the witches dancing in Alloway Kirk, with the Devil as their piper. A student from Kiev reads the psalms for three nights over the coffin of a girl who rode him through the night sky. A New England witch makes a gentleman out of a scarecrow and a pipe of tobacco. A young minister takes into his manse the woman his parish calls a witch. In Suffolk, an ash-tree grows by the window of the squire who sent Mrs Mothersole to the gallows.\n\nEight classic tales and poems of witches and witchcraft, from Robert Burns and Nikolai Gogol to Nathaniel Hawthorne, Robert Louis Stevenson and M. R. James. With an introduction, a note on every piece, a chronology of the witch trials and a glossary of Scots, this annotated edition follows the witch from the courtroom to the fireside, and from the fireside to the page."

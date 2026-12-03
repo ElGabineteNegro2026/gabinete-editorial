@@ -1,6 +1,6 @@
 # The Witch's Mark: Classic Tales of Witches and Witchcraft — antología · Black Cabinet Classics, n.º 3 provisional
 
-**Fase:** aprobado (30-11-2026)
+**Fase:** maquetado (1.ª maqueta, 3-12-2026; 162 págs.). Antes: aprobado (30-11-2026)
 
 ## Decisiones del responsable
 - 30-11-2026: aprueba el título (ficha `candidatos/2026-11-30_the-witchs-mark.md`).
@@ -12,3 +12,43 @@
 
 ## Calendario (30-11-2026, decisión del responsable: 2 novedades por semana)
 - **Envío a KDP: semana del 20-26 de diciembre de 2026.** Ver `informes/2026-11-30_calendario.md`.
+
+## 3-12-2026: textos y primera maqueta
+- **Fase: aprobado → texto → maquetado** (1.ª maqueta). Black Cabinet Classics **n.º 3**, `isbn = "Pending"`, papel crema.
+- **Fuentes** (Gutenberg da 503 y las descargas de Internet Archive están bloqueadas por el proxy de este entorno: solo
+  se ha podido usar en.wikisource, por `/wiki/` con User-Agent; la API daba 429). Originales en `fuente/` con su URL:
+  - Burns, «Tam o’ Shanter» (*Poetical Works*, Globe; páginas validadas) · Gogol, «The Viy», trad. Claud Field (1916;
+    corregido) · Barham, «The Hand of Glory» (*Ingoldsby Legends*; **6 de 8 páginas sin corregir en Wikisource**:
+    corregido a mano) · Hawthorne, «Feathertop» (*Mosses*, 1854; transcripción sin escaneo: corregido a mano) ·
+    Stevenson, «Thrawn Janet» (*The Merry Men*; corregido) · M. R. James, «The Ash-tree» y «Casting the Runes»
+    (validados) · Whitehead, «Jumbee» (*Weird Tales*, reimpresión de 1938; validado; anuncios de la revista eliminados).
+  - **Fuera por falta de copia fiable** (no están en Wikisource; Gutenberg e IA inaccesibles): Gaskell, «Lois the
+    Witch»; Hogg, «The Witches of Traquair»; Freeman, «The Little Maid at the Door»; Linton, *Witch Stories* (opcional).
+- **Limpieza**: comillas curvas, rayas, «…», versalitas de arranque, marcas de página, notas de Wikisource, anuncios.
+  Erratas corregidas: «Dickson» → «Dickon», «rolledup», «wornout» (Hawthorne); «claught baud» → «haud», «M ’Clour»,
+  «over weel. for» (Stevenson); «gibbet aims» → «airns», «Rigwooddie», «Strang», «full in this Buke» → «is» (Burns);
+  «man’ eye», «had of the foe», «Groo», «murders there», «Round he neck», «Not stout oak» (Barham); «bad heard»,
+  «itzelf», «da silva» (Whitehead); «mountain- slope» (Gogol); «don‘t/won‘t» (James). Revisión con pyspellchecker:
+  solo quedan dialecto, escocés, latín y grafías de época. Las dos notas al pie de Stevenson pasan a las Notes.
+- **Verso** (Burns, Barham): `maquetar.py` une en un párrafo las líneas seguidas, así que cada verso va como bloque
+  `> ` propio (sangrado 1 cm); párrafos de verso marcados con sangría (Burns, según las sangrías de la edición) o con
+  una línea en blanco (`->`+espacio de anchura cero+`<-`, Barham). Interlineado entre versos algo amplio (6 pt).
+- **Aparato** (borrador, CONSULTA): introducción (`texto/00_prologo.md`, ≈ 1.800 palabras, firmada «The Editor»),
+  notas de cabecera, Notes (`99_apendice.md`: cronología de los procesos, notas a cada texto con la nota sobre el
+  lenguaje de «Jumbee», glosario de escocés, sobre esta edición).
+- **Maqueta**: `interior/the-witchs-mark_interior_6x9.pdf`, **162 páginas** (par), ≈ 48.800 palabras de texto
+  (53.000 con el aparato); fuentes incrustadas (Caladea, Carlito). Revisadas portadilla, créditos, manifiesto,
+  introducción, aperturas, Notes, reseña e índice. `ebook/the-witchs-mark_kindle_create.docx` y `ebook/the-witchs-mark.epub`
+  (sin portada).
+- **Cubierta**: prompt en `cubierta/PROMPT_CHATGPT_CUBIERTA_COMPLETA.md` (diseño de serie; violeta #5a2d5e propuesto;
+  12,655 × 9,25 in para 162 páginas en crema). Sinopsis y gancho de contracubierta en `[cubierta]` de `libro.toml`.
+
+## Pendiente (3-12-2026)
+- CONSULTAS: (1) el libro queda en 162 páginas en vez de ≈ 320: ¿se publica así (8 textos) o se buscan sustitutos de
+  dominio público en Wikisource, o se espera a que el responsable descargue de Gutenberg «Lois the Witch»,
+  Hogg y Freeman (n.º 76948)?; (2) introducción y notas; (3) color de la cubierta (violeta o rojo brasa);
+  (4) precio (la ficha proponía 16,99 $ / 4,99 $ para ≈ 330 págs.; con 162 págs. quizá 12,99 $ / 3,99 $); (5) autor
+  principal en KDP (propuesta: Robert Louis Stevenson o M. R. James); (6) se mantiene «Jumbee» con nota editorial.
+- Ilustración/cubierta del responsable (ChatGPT) → PDF y portada de ebook; recalcular si cambian las páginas.
+- Lectura de corrección completa; ficha `kdp.md`; `novedades/para-redes.md` cerca del lanzamiento.
+- Envío a KDP: semana del 20-26 de diciembre de 2026.

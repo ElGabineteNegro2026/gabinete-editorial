@@ -374,3 +374,136 @@ Fue a la salida del cementerio de Montmartre, después de su muerte, cuando sent
 El extravío del viudo rozaba la demencia. Su hermoso estoicismo del principio había dejado paso a los furores del rencor. Maldecía el amor, la suerte y todo. Habría querido creer en Dios para hacerle culpable de su desamparo y blasfemar contra Él con conocimiento de causa.
 
 Conseguí, sin embargo, volver a ponerle en los dedos sus lápices y sus pinceles; tenerlo inclinado, de la mañana a la noche, sobre unos álbumes en los que pronto los retratos de Gilette se sucedieron página tras página; embrutecerlo de trabajo y de cansancio. Volvió a dar su curso del martes. Encorvado, amarillento, mudo, lanzando miradas temerosas de soslayo, ya no era el mismo, ¡ay!, pero, en fin, todavía era un hombre; y sin mí, ¿quién sabe?… Si no es la vida, es al menos la razón
+ lo que le debe a mi solicitud.
+
+¡Pero cuánto trabajo me dio al principio! El cementerio, además, no estaba lo bastante lejos de la isba. ¡Se llegaba tan pronto corriendo! Se cruzaba la plaza Blanche, se tomaba el bulevar, y enseguida, a la derecha, la avenida Rachel abría su corto callejón sin salida sobre la verja de la necrópolis. Tres días seguidos lo encontré allí, en la capillita de la familia Dupont-Lardin. En su última escapada había levantado la losa del panteón ¡y se disponía a bajar la escalera!… Obtuve de él la promesa de no volver más que una vez por semana y de dejar la losa en paz.
+
+Había tenido fuerzas para cumplir su palabra. Era buena señal. Por lo demás, no tardé en darme cuenta de que iba cada vez mejor y ya no necesitaba un ayudante.
+
+Mi papel terminaba antes de lo que había esperado. Sin embargo, señor, por breve que hubiera sido su duración, me había bastado vivir un solo mes con mis remordimientos para acostumbrarme a su compañía. Un duelo abrumador, una tristeza infinita me hacían la existencia más sepulcral que la muerte; pero ahora me había abandonado el valor de salir de ella. Era incapaz del menor esfuerzo. Mi oficio de arquitecto me repugnaba. Todo trabajo me excedía. Habría querido no salir de mi habitación y que estuviera tapizada de negro, como un catafalco. La ventana permanecía cerrada. Me tenía allí prisionero mientras el hambre no me echaba, o mientras Guillaume, sorprendido de semejante aflicción —y receloso quizá—, no se decidía a venir a sacarme. Odiaba todo lo que venía a romper mis lamentables entrevistas con la memoria de Gilette. La alegría de los demás me indignaba. La carcajada de un transeúnte bastaba para irritarme. El Carnaval, que produce en las calles un barullo de fiesta, llevó mi cólera al paroxismo.
+
+Mientras reinaba sobre París, intenté tapar la ventana con alfombras y colchones. Trabajo perdido. El rumor del pueblo en júbilo se filtraba, aunque amortiguado, a través del apagador, y me llegaba también por las habitaciones vecinas. Cantos, aullidos de alborozo, un aire de matasuegras escapaban de ellas como cohetes; y comprendí, por unas músicas ambulantes y unas explosiones de clamores, que las carrozas de una cabalgata desfilaban por la calzada.
+
+No pudiendo aguantar más, tomé la determinación de ir a buscar el silencio y la paz a un barrio más tranquilo. Salí.
+
+La cabalgata se alejaba hacia la plaza Pigalle. Yo huí en sentido contrario.
+
+A todo lo ancho del bulevar, una multitud rala entrecruzaba a sus paseantes. La alegría popular hacía estragos a fuerza de confeti. Se arrojaba con energía en todas las bocas abiertas; pero en ellas solo cortaba obscenidades o gritos de ganado, porque aquel populacho tomaba prestada la voz de un rebaño: rebuznaba y balaba de placer. Unos zorros de papel, de tiras frenéticas, violentaban las caras de pronto espantadas. El lazo de las serpentinas atrapaba los cuellos y, por un segundo, ataba a un grupo en la multitud. Algunas máscaras, pobremente disfrazadas, se pavoneaban o hacían payasadas imbéciles… ¡Oh, hatajo de borricos! ¡Hatajo de cabrones! ¡Idiotas tan lúbricos como para *divertirse* en este valle de lágrimas! ¡La alegría! ¡Miseria! ¡*La alegría*! ¡Qué locura atroz!
+
+Apreté el paso.
+
+Había llovido por la mañana. Pero el día acababa en una hermosa tarde de invierno, mezclada ya de languideces tibias y pérfidas. El sol, en su declive, encendía en los charcos llamaradas de vidriera. Un Payaso raído saltaba en aquellas charcas fangosas para salpicar los trajes de domingo de los ciudadanos. Cuando lo esquivaba dando un rodeo, alguien me abofeteó con un puñado de confeti sórdido. Me enfadé. Los testigos se desternillaron.
+
+Volví a partir aún más deprisa.
+
+Aquel bulevar me resultaba insoportable. Bordeado de cabarés de fachadas barrocas —*el Cielo*, *el Infierno*, *la Araña*, *el Gato Negro*, *les Porcherons*—, fachadas con estatuas deformes y siniestras, era sin duda el marco de fealdad grotesca más apropiado para aquella mascarada proletaria. Estuve a punto de refugiarme en casa de Guillaume; pero el temor de percibir allí todavía el aullido del Carnaval me disuadió.
+
+Todo me irritaba. *El Moulin Rouge*, a dos pasos del lugar sagrado donde reposan los difuntos, me pareció la vergüenza de París.
+
+Al cruzar la avenida Rachel vi que la verja del cementerio no estaba cerrada. ¿Debía entrar? ¡Ay! ¿Para qué? ¡Para oír a la turba divertirse contra el mausoleo de Gilette! Semejante perspectiva me devolvió, con la cabeza gacha, entre la multitud.
+
+Esta, a medida que avanzaba, iba espesándose. Me costaba cada vez más penetrar en ella. Sentía *su alegría* hostil a mi desesperación y su lentitud opuesta a mi carrera. Poco a poco tuve que aminorar. Me miraban con curiosidad. Y en la plaza Clichy el gentío, y sobre todo *la alegría*, se volvieron tan violentos que me vi obligado a desandar el camino, abriéndome paso a codazos y empujones, bajo un chaparrón de confeti, de serpentinas y de invectivas.
+
+Había que resignarse. Lo más sencillo era volver a casa. Es lo que emprendí.
+
+La afluencia disminuyó. Los mirones circularon con más juicio. Pero vi sin placer que las máscaras se multiplicaban. Sin duda la inminencia de la noche las animaba a aventurarse fuera con sus oropeles miserables. Desembocaban de todas las calles en aquel bulevar carnavalesco, ataviadas de harapos, maquilladas con tinta y empolvadas de harina, desfiguradas por innobles afeites gesticulantes, todas lastimosas y todas *¡alegres!* Salían de las callejas más tristes, de los callejones más oscuros, ¡y hasta de aquella avenida Rachel que llevaba a los sepulcros! Sí, hasta allí vivía gente que quería farrear y que reclamaba su parte de *¡alegría!*, ¡de locura! Dos *clowns* salieron de ella delante de mí. Llevaban narices postizas de cartón, blusones de lustrina mitad amarillos y mitad azules, y cantaban *alegremente* la cancioncilla de moda. Una mujer disfrazada de obrero, con pipa en los dientes y bigote en los labios, los seguía riéndose sola. Luego venía otra máscara indefinible. ¿Hombre o mujer? ¿Odalisca o romano? ¿Toga sucia o albornoz mugriento? No se sabía qué era. Pero, sin discusión, aquello estaba borracho, y aquello se apoyaba en las paredes para andar. ¡En verdad, era una apuesta! ¡Los más miserables querían regocijarse hoy, para burlarse de mí! Los pies de aquel hacían «chof, chof» sobre el asfalto mojado; seguramente su peplo, que se arrastraba por el barro, no ocultaba más que unas viejas chancletas; ¡pero iba disfrazado, el piojoso! ¡Y estaba borracho, el bruto!… ¡Oh, esa *alegría*! ¡Esa *alegría*! ¡¡¡Por todas partes!!!…
+
+Estaba indignado, y adelanté vivamente al borracho apartando los ojos. Aquella facecia de la miseria de jarana encarnaba para mí la francachela unánime y *la Alegría* universal; hasta tal punto que me resultó odioso oír chapotear detrás de mí los zancajos del beodo. Toda la tristeza del mundo se había refugiado en mi alma. Aspiraba a la soledad con un ardor enfermizo. Una campana que dio la hora lentamente me pareció tocar a muerto.
+
+Llegué a mi casa como se llega a un lugar de asilo.
+
+Aliviado de haber huido del tropel jaranero, subí sin prisa la escalera; y llegaba al primer piso cuando un ruido desagradable me hizo ir más deprisa y trepar al asalto… Era, en las losas del vestíbulo, el «chof, chof» tambaleante, que pronto se amortiguó en la moqueta de los peldaños.
+
+¡Ah, maldición! ¡El mamarracho que ahora subía! ¡*La Alegría*! ¡*La Alegría*, que me perseguía!…
+
+En cuatro zancadas estuve ante mi puerta, buscando las llaves y sin encontrarlas, a causa de unas ganas frenéticas de dar con ellas y sustraerme a la vista de aquella *Alegría*, ¿comprende usted?, ¡*la Alegría*, que pasaría por allí, por el rellano, con su risa y sus hipos, burlándose de mí!
+
+Por fin el llavín entró en la cerradura. Y me sentí burlón, liberado, victorioso.
+
+—¡Que el diablo se lleve el Martes de Carnaval! —dije—. ¡Vaya, martes!… Estamos a martes… Hoy es… ¡Ay! Es hoy cuando *ella* debería…
+
+Y de pronto, señor, empezaron a castañetearme los dientes, y mis huesos empezaron a bailar la danza de los Muertos… Estaba delante de mi puerta abierta, sin poder cruzarla… Oía subir a la máscara… la máscara de la avenida Rachel… La oía tambalearse contra las paredes, en la penumbra… *¡La precedía una exhalación de depósito de cadáveres!*…
+
+Surgió, agarrada a la barandilla… No era un albornoz… ni tampoco una toga… Apartó el sudario que la envolvía; lo que vi, a la luz del poniente, no podría traducirse. No era ni masculino ni femenino, y no estaba borracho: era un ser de limo que se acercaba a mí… un monstruo oscuro y cenagoso que me tocó…
+
+Me estrechó con su rigidez fría y viscosa… Y he aquí que un estertor intentó hablar:
+
+—Ven, ven deprisa. Nuestras dos horas se han acortado; me ha costado tanto salir… Llego tarde… Ven, amor mío… ¡Oh, sufro un martirio!… Pero te amo todavía más de lo que me duele… ¡Ven!
+
+Me dejaba hacer, embrutecido, sin comprender; *y mi difunta amante me arrastró hacia la habitación*.
+
+La ventana tapada hacía en ella una noche prematura. La noche venía también a mi cabeza. Dormía de estupor. Un abrazo abyecto me despertó de pronto. Di un respingo y rechacé al cadáver enamorado con tanta brutalidad que le oí caer con una silla volcada. Mi mano buscó por sí sola un objeto familiar; giré maquinalmente algo: se encendió una lámpara eléctrica.
+
+La muerta ya se había levantado. De pie, se arreglaba los pliegues de su mortaja. Era, a la luz despiadada, ¡algo como para volverle a uno loco!, ¡un espectáculo como para matarle!, ¡un prodigio horrible al que había que poner fin al instante!…
+
+Pero ¿cómo? ¿Qué secreta ley del hipnotismo había prolongado más allá de la muerte el efecto de mis órdenes? No estaba en condiciones de reflexionar sobre ello. Un solo expediente se ofrecía a mi espíritu trastornado: dormir a aquella cosa y ordenarle que volviera a su ataúd y permaneciera en él sin vida hasta la consumación de los siglos… ¡Sí! Pero ¿era aquel espectro material susceptible de dormirse? ¿Son magnetizables los muertos? ¿Se los puede adormecer, a ellos, que ya no velan? ¿Puede dormirse a quien ya duerme?… ¡Y yo! ¿Tendría la audacia de hundir mi mirada en aquellas dos ignominias… yo, que no me atrevía cuando eran las estrellas de mi cielo?…
+
+Hice un gran esfuerzo.
+
+—Gilette —empecé. (¡Ah, qué mal casan esos nombres diminutivos con los difuntos, y qué falso sonaba aquel!)—. Gilette… Siéntese… Hace tanto tiempo que no la contemplo… ¡No! ¡No se mire en el espejo! ¡Se lo suplico! ¡Se lo prohíbo!…
+
+Su estertor gruñó sordamente:
+
+—Es abominable saber que uno está muerto… sentirse sufrir así… y p…
+
+—¡Piedad! ¡Piedad! —supliqué.
+
+—¿Por qué pides piedad? ¿Eres culpable?… Te amo; eso es lo único que importa. ¡Ven, adorado mío! ¡Oh, tengo tanta necesidad de ser tu amante, ardiente y arrobada entre las más fogosas y las más…!
+
+Declamaba las viejas palabras enfáticas y, con los brazos alzados en una pose atrozmente coqueta, tendía la sábana, como una pantalla, detrás de su desnudez cenagosa.
+
+—¡Gilette! —farfullé, retrocediendo hasta la puerta—. Le he dicho… que quería… mirarla… un poco… Tome ese sillón…
+
+Obedeció dócilmente. Fuera, un cornetín agudísimo se empeñaba en lanzar gritos incoherentes.
+
+Intenté entonces influir en Gilette. Pero no conseguía condensar mi voluntad, y mi mirada, sin energía, vacilaba. A distancia, por lo demás, y sin tocar al paciente, no se hace nada bueno. ¿Habría que ponerse, pues, manos contra manos, rodillas contra rodillas?
+
+En el momento en que me disponía a sufrir este nuevo suplicio, un incidente fortuito me hundió más en el abismo del horror: alguien, en la antesala, exclamaba:
+
+—¡Pero bueno! ¡Todas las puertas abiertas!… ¡Oh, este olor! ¡Qué peste!… Y bien, ¿dónde estás?…
+
+¡Guillaume!… ¿Eh? ¿Qué le parece? *¡Guillaume estaba allí!* Martes de Carnaval; día de asueto; ¡no tenía clase!…
+
+La escena que iba a desarrollarse, señor, se desarrolló en mi imaginación con una rara prontitud. Asistí de antemano al flagrante delito satánico en que el viudo sorprendería a su mujer difunta en conversación galante con el amigo de la casa. Y alcancé el fondo del terror.
+
+El cadáver, erguido, tambaleante, despavorido, fue a esconderse entre las cortinas de la cama. En un abrir y cerrar de ojos apagué la luz y me abalancé al encuentro de Guillaume.
+
+Agarrarlo, arrastrarlo, bajarlo fue tan rápido que solo recobró en la calle la facultad de expresarse. No respondí a sus preguntas. Lo sujetaba con firmeza y le hacía correr entre la multitud, correr y correr sin cesar. ¿Adónde? Lo ignoraba. Íbamos a toda velocidad. A cada instante, por encima del hombro, vigilaba el espacio que dejábamos atrás; pero, pensando en el vigor de los hipnotizados y en la orden «Ven a encontrarme dondequiera que esté», paré el primer automóvil que encontré libre.
+
+Nos llevó a Montrouge, luego a Vincennes, luego a otra parte. Nos paseó por toda la periferia. Yo seguía callado.
+
+Cuando dieron las siete consentí, sin embargo, en volver a Montmartre y, después de librarme de la insistencia de Guillaume con una historia que me había inventado y que él fingió creer, lo dejé delante de la isba.
+
+Tal como había previsto, mi habitación estaba desierta.
+
+Por precaución, sacudí las cortinas de la cama… Ya no se escondía nadie en ellas. Por lo demás, se distinguían en la alfombra clara unas huellas aceitosas en las que se había escrito la partida de la cosa impura, con sus pisoteos y su llegada. Pero la estancia que había hecho en mi casa se eternizaba de un modo desolador, y tuve que airear la habitación para expulsar de ella a Gilette por entero.
+
+Entonces empecé a reflexionar…
+
+Y hace ocho días que reflexiono.
+
+«Todos los martes, de cinco a siete, cita en las condiciones de antes». Y «¡¡¡Ven a encontrarme dondequiera que esté!!!».
+
+¡Así que me he infligido la obsesión de un aparecido! Cada ocho días volverá la muerta y, durante largos años, será más repugnante de semana en semana. Me visitará primero una criatura de inmundicia, y luego un montón informe de cositas que se mueven; seguirá un esqueleto, que blanqueará con los años; y por fin será alguna nube de polvo… Pero esa nube será dentro de mucho tiempo…, será al fondo de mi tumba, la mía, adonde tendrá que bajar, todos los martes…, *si es que el fantasma es capaz de sobrevivirme*…
+
+Podría irme muy lejos… América… Nadie, en dos horas, me alcanzaría allí… Pero, ¡por la Misericordia Divina!, ¿no hay que intentar lo imposible para aniquilar lo que he formado? ¿Esta profanación de la Muerte, la dejaré proseguir sin intentar ponerle coto?… Y además, ¿quién sabe? Nadie se fijó en Gilette a causa del Carnaval y de las máscaras… Pero ¿cómo pasaría inadvertida las demás veces?
+
+Hay que detener todo esto. Sí. Sin embargo —aun cuando la cosa fuera practicable—, nunca podré volver a dormirla. Tengo demasiado miedo. ¿Y sabe usted? Ni siquiera podré volver a verla, ni oírla, ni… ¡Oh, no! ¡No! ¡No!
+
+Martes. Va a venir dentro de un rato…
+
+Por eso voy a matarme.
+
+Voy a matarme, sobre todo, porque es el único medio de volverme ciego y sordo, de quitarme el tacto, el olfato, el gusto, el recuerdo y todo lo que nos sirve para percibir, para conocer, para acordarnos…
+
+Y voy a matarme también —escuche bien— porque tengo la firme esperanza de destruir, con mi voluntad, ese fragmento de ella misma que deslicé en el cuerpo de Gilette y que, vivo todavía, la gobierna en los días señalados y le presta espantosamente un alma intermitente y fatídica.
+
+Lo creo. No estoy seguro. Porque aquí tropiezo con lo desconocido de la ciencia. No obstante, me mataré antes de las cuatro y media, antes de que se reanime, allá, antes de que levante la tap…
+
+*¡Oh! ¿Quién llama a mi puerta?… ¿Tan fuerte?… ¿Tanto rato?…*
+
+*¿Quién golpea una y otra vez?…*
+
+*¡Dios mío, qué oscuro está! ¿Qué hora es? ¡Las cuatro! ¡Todavía las cuatro! Pero… ¡Dios del cielo! ¡El péndulo que no se mueve! ¡El reloj parado desde las cuatro! ¡Cuántas líneas he escrito desde entonces!…*
+
+*¡Y golpean más fuerte! ¡Van a derribar la puerta! ¡Oh! ¡Oh! ¡Oooh! ¡Gilette!… ¡Un segundo! ¡Voy a abrir!… ¡Espere un segundo! ¡Deprisa, mi revólver!… En el nombre del Padre, del Hijo y del Espíritu Santo……*
