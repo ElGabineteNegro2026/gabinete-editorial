@@ -76,7 +76,7 @@ Y había que rogarle:
 
 —Vamos… venga… quisiera tomarme la revancha, una vez…
 
-Recogía su juego, ganaba otra vez y, desinteresado, ahora que estaba seguro de ganar, pensaba en otra cosa, miraba de pronto fijamente a su guardián con una angustia muda, intentando adivinar en sus ojos su sentencia, torturado por una sospecha:
+Recogía su juego, ganaba otra vez y, sin interés ya, ahora que estaba seguro de ganar, pensaba en otra cosa, miraba de pronto fijamente a su guardián con una angustia muda, intentando adivinar en sus ojos su sentencia, torturado por una sospecha:
 
 «¿Lo sabrá él, quizá?…».
 
@@ -98,7 +98,7 @@ Dijo que no y estuvo andando por la celda hasta el almuerzo. Comió poco, se ten
 
 No terminó la pregunta y se puso a jugar sin despegar los dientes, pero pálido, pálido, y con unas manos que temblaban. El guardián tampoco hablaba; entre ellos no se oía más que el ruido sordo de las cartas cayendo de plano sobre la madera, y los dos, con la frente inclinada, miraban obstinadamente sus juegos sin mirarse. Jugaban deprisa, nerviosos, sin recoger ya sus bazas.
 
-—¿Ya debes de haber terminado? —dijo de pronto Ranaille.
+—Ya habrás terminado, ¿no? —dijo de pronto Ranaille.
 
 —No —replicó el guardián, como si saliera bruscamente de un sueño—, no…
 
@@ -124,4 +124,4 @@ Ranaille hipaba:
 
 —Ya está… no hay derecho… no hay derecho… no hay derecho…
 
-Los guardianes callaban, inmóviles. Un ruido de zuecos se arrastró por un patio. De la calle llegaban, amortiguados, los murmullos de la tarde… El sol acababa de bajar suavemente en el cielo tranquilo, dejando un poco de rojo en el horizonte.
+Los guardianes callaban, inmóviles. Un ruido de zuecos se arrastró por un patio. De la calle llegaban, amortiguados, los murmullos de la tarde… El sol terminaba de bajar suavemente en el cielo tranquilo, dejando un poco de rojo en el horizonte.

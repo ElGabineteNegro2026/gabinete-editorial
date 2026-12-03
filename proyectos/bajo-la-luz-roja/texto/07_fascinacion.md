@@ -50,7 +50,7 @@ Persistí en negar, obstinado. Y como, a fin de cuentas, siempre hay que atribui
 
 Ahora lo considero todo con sangre fría y me pregunto si no hice mal en mentir. Si hubiera contado a los jurados lo que escribo aquí, ¿me habrían creído? ¿Me habrían absuelto? Creo que hice bien en negar. Hay verdades que se parecen a la mentira hasta confundirse con ella…
 
-¡Dios mío, qué bueno es ser libre, poder ir y venir a capricho!
+… ¡Dios mío, qué bueno es ser libre, poder ir y venir a capricho!
 
 Desde mi ventana veo la calle, las casas y los árboles… Fue aquí mismo donde ocurrió el drama. No querían darme esta habitación. Yo me empeñé en volver a ella. No temo a los espectros. Además, para consignar estas notas, más valía que estuviera aquí. Parece que los recuerdos despiertan de mejor gana en los lugares donde nacieron.
 

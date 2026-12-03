@@ -2,7 +2,7 @@
 
 Sentado en el umbral de su casa, con las piernas separadas y las dos manos apoyadas en el pomo del bastón, el viejo guardaba silencio, ese silencio de los campesinos del que no sabría decirse si está poblado de recuerdos o si es lúgubre y sin pensamiento.
 
-Terminaba el día. En el cielo reblandecido subía la llamada lejana de los animales en el establo. Pasó un caballo viejo que volvía solo a la cuadra, arrastrando tras de sí los tirantes, que se le iban por el camino.
+Terminaba el día. En el cielo reblandecido subía la llamada lejana de los animales en el establo. Pasó un caballo viejo que volvía solo a la cuadra, arrastrando por el camino los tirantes sueltos.
 
 El viejo lo siguió con los ojos, movió la cabeza y suspiró:
 
@@ -22,7 +22,7 @@ El viejo lo siguió con los ojos, movió la cabeza y suspiró:
 
 »Hará cerca de veinticinco años. Yendo a la ciudad, había conocido a la mujer de un labrador de un pueblo vecino. El marido era viejo: tendría un par de decenas de años más que yo. La mujer tenía mi edad. Cuando uno es joven, no piensa mucho en las consecuencias… Y además, aunque lo hubiera pensado, fíjese, no habría cambiado nada, porque cuando el amor habla es que la razón ha salido a hacer recados.
 
-»Una noche estaba con ella —el marido se había ido por la mañana a llevar unos bueyes a la feria— cuando oí ruido en la casa… Me pongo en pie de un salto… me calzo los zapatos, me pongo la chaqueta; bajo la escalera a paso de lobo, cruzo la sala de abajo, el cercado… No había dado diez pasos cuando me salen dos tiros por la espalda.
+»Una noche estaba con ella —el marido se había ido por la mañana a llevar unos bueyes a la feria— cuando oí ruido en la casa… Me pongo en pie de un salto… me calzo los zapatos, me pongo la chaqueta; bajo la escalera sin hacer ruido, cruzo la sala de abajo, el cercado… No había dado diez pasos cuando me disparan dos tiros por la espalda.
 
 »Por instinto, me tiro boca abajo. No tenía nada… Ni un rasguño. Pero, al levantarme, vi encima de mí al marido, que blandía la escopeta para matarme a culatazos. Eché a correr con todas mis fuerzas. Se lanzó en mi persecución. Le oía aullar:
 
@@ -64,7 +64,7 @@ El viejo lo siguió con los ojos, movió la cabeza y suspiró:
 
 »Más tarde me contaron que un chiquillo que pasaba por allí se había asomado para tirar piedras y había pedido socorro. Según mis cálculos, había estado allí cerca de dieciocho horas.
 
-»Ahora me pregunto si no habría sido mejor dejarme morir allí. Me curé del cuerpo, pero puedo decir que no pasa una hora sin que se me vuelva a los ojos. Hace veinticinco años que tengo delante a aquel hombre colgado por el costado, veinticinco años que veo su cara, que sigo su cuerpo desgarrado, que siento en la cara las gotas de agua del pozo…
+»Ahora me pregunto si no habría sido mejor dejarme morir allí. Me curé del cuerpo, pero puedo decir que no pasa una hora sin que me vuelva a los ojos. Hace veinticinco años que tengo delante a aquel hombre colgado por el costado, veinticinco años que veo su cara, que sigo su cuerpo desgarrado, que siento en la cara las gotas de agua del pozo…
 
 —¿Y la mujer? —pregunté.
 

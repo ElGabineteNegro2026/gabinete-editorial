@@ -196,6 +196,6 @@ Ella se encogió de hombros. La otra siguió:
 
 —¿Qué dices? ¿El…?
 
-Y la chica, tras echarse un trago al coleto y volviendo a su partida, le soltó:
+Y la chica, tras echarse un trago al coleto y volver a su partida, le soltó:
 
 —El Bingue… ¡El verdugo, vaya!…

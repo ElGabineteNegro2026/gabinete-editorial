@@ -32,7 +32,7 @@ Hizo una pausa, sacó el pañuelo con sus manos temblorosas y se enjugó la fren
 
 Prosiguió:
 
-—¿Tenía que pagar caro todo aquello? Un día, la sospecha se deslizó en mi felicidad. Uno de mis amigos, el más antiguo, el mejor, se volvió junto a mi mujer de una asiduidad inquietante; ella no rechazaba sus homenajes. ¿En qué lo noté?… En gestos, en palabras, en «nadas», en todas esas cosas ínfimas que bastan sin embargo para volcar el corazón y turbar la razón. Desde entonces conocí la duda: esas horas que se pasan buscando en la noche el resplandor fugitivo que debe guiar nuestros pasos. Los espié. Los seguí. No encontré nada. Me volví rencoroso y malo; pero ¿podía yo, por una sospecha, sin un indicio, provocar un escándalo? Y sin embargo, se lo juro, si los hubiera sorprendido en brazos el uno del otro, habría podido, en un arrebato de furor, matarlos a los dos; pero no habría tenido ni un segundo de asombro: tan seguro estaba, tanto sentía la traición sobre mí.
+—Todo aquello iba a pagarlo caro. Un día, la sospecha se deslizó en mi felicidad. Uno de mis amigos, el más antiguo, el mejor, se volvió junto a mi mujer de una asiduidad inquietante; ella no rechazaba sus homenajes. ¿En qué lo noté?… En gestos, en palabras, en «nadas», en todas esas cosas ínfimas que bastan sin embargo para trastornar el corazón y turbar la razón. Desde entonces conocí la duda: esas horas que se pasan buscando en la noche el resplandor fugitivo que debe guiar nuestros pasos. Los espié. Los seguí. No encontré nada. Me volví rencoroso y malo; pero ¿podía yo, por una sospecha, sin un indicio, provocar un escándalo? Y sin embargo, se lo juro, si los hubiera sorprendido en brazos el uno del otro, habría podido, en un arrebato de furor, matarlos a los dos; pero no habría tenido ni un segundo de asombro: tan seguro estaba, tanto sentía la traición sobre mí.
 
 »Aquella vida duró años. Durante años busqué sin encontrar; luego pasó el tiempo, poniendo sobre todas las cosas su capa de perdón y de olvido. Acabé por creer que me había equivocado, y volvió la calma, como en el pasado, sin que ni mi amigo ni mi mujer sospecharan nunca nada.
 
@@ -80,7 +80,7 @@ Prosiguió:
 
 »“Durante veinte años, ¿me oyes?, veinte años, toda nuestra juventud, toda mi vida… ¡Ah, qué claro lo veo! ¡Cómo lo comprendo todo ahora! ¡Y qué justas eran mis sospechas! ¡Y yo, que me arrepentía de haberme atrevido a rozarte con la sombra de una duda! Segura de la impunidad, ¿has querido al cobarde hasta en la muerte? ¿Tenías que descansar entre tu marido y tu amante? ¿Así lo veías… bajo tierra?”.
 
-»Me entró una locura. Fui hacia ella. Le cogí el cuello entre las manos. Debí de apretar como un loco; ya no lo sé. No sé más que la angustia que le volcó los pobres ojos. Y luego la lámpara se apagó. En la calle, un perro se puso a aullar a la luna. Me encontraron allí por la mañana… Eso es todo…
+»Me entró una locura. Fui hacia ella. Le cogí el cuello entre las manos. Debí de apretar como un loco; ya no lo sé. No sé más que la angustia que le extravió los pobres ojos. Y luego la lámpara se apagó. En la calle, un perro se puso a aullar a la luna. Me encontraron allí por la mañana… Eso es todo…
 
 Se sentó. Gruesas lágrimas le corrían por las mejillas, color de marfil.
 

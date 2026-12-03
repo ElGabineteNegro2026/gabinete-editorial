@@ -80,7 +80,7 @@ El animal, estropeado tiempo atrás, avanzaba a saltos torpes. No le quitaba ojo
 
 —Anda… anda… Llévame…
 
-De pronto, un viento fresco le acarició la cara y ante él se recortó un trozo de cielo, donde las estrellas acababan de brillar. A lo lejos se le apareció un rayo de luz nevada, orlado de nubes. Con las dos manos juntas, lloró.
+De pronto, un viento fresco le acarició la cara y ante él se recortó un trozo de cielo, donde las estrellas se iban apagando. A lo lejos se le apareció un rayo de luz nevada, orlado de nubes. Con las dos manos juntas, lloró.
 
 Después, sacudiéndose la emoción, adelantó una pierna: el pie le resbaló. Puso el otro: el otro resbaló también. El suelo parecía hurtarse bajo él; se hundió hasta los tobillos. Intentó liberar las piernas prisioneras: se hundió más deprisa. Ahora estaba atascado hasta las rodillas. Tendió las manos, y sus manos, que creía apoyar en tierra firme, se hundieron en un fango espeso… Bajaba, bajaba… Quiso llamar: la voz se le apagó en la garganta. El fango subía. Le llegaba a las caderas… Le apretó el vientre, se deslizó hasta las axilas, le rozó la barbilla y vino a tocarle los labios…
 

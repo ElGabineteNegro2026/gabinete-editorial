@@ -1,6 +1,6 @@
 ## EL BESO
 
-—¡Sí, hermana, por una mujer se ha hecho esto, mi pobre chico! Desde que la conoció, ya no era el mismo. Él, que de ordinario era tan dulce, tan educado, se había vuelto malo y brusco. Me contaba historias para no darme la paga del sábado. A veces lo esperaba hasta las dos de la mañana y, cuando lo oía cerrar la puerta y entraba a paso de lobo en su cuarto, muy despacito, para que no sospechara que lo vigilaba, veía que tenía los ojos hinchados y que lloraba en sueños.
+—¡Sí, hermana, por una mujer se ha hecho esto, mi pobre chico! Desde que la conoció, ya no era el mismo. Él, que de ordinario era tan dulce, tan educado, se había vuelto malo y brusco. Me contaba historias para no darme la paga del sábado. A veces lo esperaba hasta las dos de la mañana y, cuando lo oía cerrar la puerta y entraba de puntillas en su cuarto, muy despacito, para que no sospechara que lo vigilaba, veía que tenía los ojos hinchados y que lloraba en sueños.
 
 »Al principio creí que tenía disgustos en el taller. Fui a ver a su patrón, y su patrón me dijo: “Pues no. Solo que nosotros también notamos que se descarría, que ya no está en su trabajo como antes. Debe de andar con malas compañías”. Entonces, con mucho cuidado de que no se diera cuenta de nada, lo vigilé, y supe que andaba con una chica del barrio, una pelandusca, una mujer de la calle (con perdón) que por las noches se paseaba por la acera buscando hombres.
 
@@ -20,7 +20,7 @@ Llorando más fuerte, pero mordiéndose los labios para que no se oyeran sus sol
 
 Un gran silencio pesaba sobre la sala. La tarde caía muy despacio. El ruido, los cuchicheos que había despertado la llegada de un ingreso, se habían ido apagando. Era la hora en que los enfermos cansados se adormecen. La hermana se sentó a la cabecera del herido.
 
-Era muy joven. Tenía los ojos claros, y su mirada tenía el asombro de las miradas de niño. Su boca no había tomado aún ese pliegue que dan a los labios las oraciones susurradas sin cesar. Su rostro era sonrosado y dulce; los cabellos que a veces le resbalaban de la toca sobre la frente ponían en ella un reflejo dorado. Sin embargo, pese a su risa de chiquilla, sabía las palabras que calman los dolores. Su voz tenía, para hablar a los enfermos, esas inflexiones de ternura que tiene la voz de una madre o de una hermana mayor.
+Era muy joven. Tenía los ojos claros, y en su mirada había el asombro de las miradas de niño. Su boca no había tomado aún ese pliegue que dan a los labios las oraciones susurradas sin cesar. Su rostro era sonrosado y dulce; los cabellos que a veces le resbalaban de la toca sobre la frente ponían en ella un reflejo dorado. Sin embargo, pese a su risa de chiquilla, sabía las palabras que calman los dolores. Su voz tenía, para hablar a los enfermos, esas inflexiones de ternura que tiene la voz de una madre o de una hermana mayor.
 
 Hacia la mitad de la noche, el herido recobró el conocimiento. La hermana no se había movido de su lado. Él quería preguntar. Ella lo hizo callar. Obedeció, dócil, y volvió a adormecerse.
 
@@ -64,7 +64,7 @@ La hermana lo detuvo con un gesto:
 
 Se calló; luego, moviendo la cabeza:
 
-—¡Mi pobre vieja!… ¡Cuánta pena le he dado! Tienen que perdonarme… no es culpa mía… Era tan desgraciado… Cuando esa mujer me dejó, creí que no podría seguir viviendo. ¡La quería tanto!… Habría hecho de mí lo que hubiera querido… Y ya ve, sabe que estoy enfermo, muy enfermo por su culpa… Ni siquiera viene a verme. Cuando acechaba, al oír chirriar la puerta, era a ella a quien esperaba… tenía esperanza. Ahora estoy seguro de que no vendrá… Lo prefiero… Ya no pensaré en ella… Ya no la querré… No, ya no la quiero…
+—¡Mi pobre vieja!… ¡Cuánta pena le he dado! Tiene que perdonarme… no es culpa mía… Era tan desgraciado… Cuando esa mujer me dejó, creí que no podría seguir viviendo. ¡La quería tanto!… Habría hecho de mí lo que hubiera querido… Y ya ve, sabe que estoy enfermo, muy enfermo por su culpa… Ni siquiera viene a verme. Cuando acechaba, al oír chirriar la puerta, era a ella a quien esperaba… tenía esperanza. Ahora estoy seguro de que no vendrá… Lo prefiero… Ya no pensaré en ella… Ya no la querré… No, ya no la quiero…
 
 Las lágrimas que le corrían por las mejillas desmentían sus palabras.
 
@@ -82,7 +82,7 @@ Ella bajó la cabeza, juntó las manos; sus hombros parecieron estremecerse, las
 
 El principio de la noche fue bueno. Hacia las dos, el enfermo se agitó.
 
-—¿Y bien? —dijo la hermana, a la que habían despertado—. ¿Qué es esto?… ¿No somos buenos?
+—¿Y bien? —dijo la hermana, a la que habían despertado—. ¿Qué es esto?… ¿No nos portamos bien?
 
 Él respondió palabras incoherentes, con el habla dura, entrecortada.
 
@@ -144,4 +144,4 @@ Pero él la cogió de los hombros y, arrastrando su sueño hasta el umbral de la
 
 … Ella cerró los ojos e inclinó la cabeza. El moribundo le tomó la boca y se la magulló con un beso silencioso, profundo, uno de esos grandes besos en que los seres se mezclan, un beso igual a los que había aprendido en brazos de la prostituta.
 
-Bajo la caricia, los labios de la hermana se habían entreabierto y temblaban… ¿de una última oración o de un primer escalofrío?…, habiendo prestado, en recuerdo quizá de un amor difunto, su carne de virgen a aquella ilusión de despedida.
+Bajo la caricia, los labios de la hermana se habían entreabierto y temblaban… ¿de una última oración o de un primer escalofrío?… Había prestado, en recuerdo quizá de un amor difunto, su carne de virgen a aquella ilusión de despedida.

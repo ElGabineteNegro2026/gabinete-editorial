@@ -62,7 +62,7 @@ El ciego juntó las manos:
 
 —¡Oh, señor!… En el espacio de un año perdí a mi mujer, a mi hija, a mis dos hijos… todo lo que yo quería… todo lo que me quería… Yo mismo estuve a punto de morir; luego me curé… Pero ya no podía trabajar… Entonces vino la miseria… la gran miseria… ¡No como todos los días, no crea!… Desde ayer no he tomado más que un trozo de pan, y la mitad se la di a mi perro… Con lo que usted me ha dado me compraré un poco para esta noche y para mañana.
 
-Mientras lo escuchaba, el mendigo removía las monedas en el fondo del bolsillo. Las tentaba, las palpaba, distinguiendo al tacto las grandes de las pequeñas. Contó veintitrés. Entonces dijo:
+Mientras lo escuchaba, el mendigo removía las monedas en el fondo del bolsillo. Las tanteaba, las palpaba, distinguiendo al tacto las grandes de las pequeñas. Contó veintitrés. Entonces dijo:
 
 —Venga conmigo. Aquí hace demasiado frío. Le voy a llevar a comer algo.
 

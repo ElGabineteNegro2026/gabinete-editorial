@@ -46,7 +46,7 @@ Temblando todavía de miedo y de cólera, retrocedió un paso y contempló su ob
 
 —¡Ah! ¿Conque estabas ahí?… Pues ya lo has visto, ¿eh?…
 
-Pero, inclinado sobre el rostro inmóvil, le vino de pronto el pensamiento —tan poco habían cambiado las facciones— de que había mechado la manta, pero de que el viejo no estaba muerto y seguía mirándolo con una ironía soberana.
+Pero, inclinado sobre el rostro inmóvil, le vino de pronto el pensamiento —tan poco habían cambiado las facciones— de que había acribillado la manta, pero de que el viejo no estaba muerto y seguía mirándolo con una ironía soberana.
 
 Por segunda vez levantó el arma y la descargó; la levantó y la descargó otra vez con un frenesí salvaje, embriagado por el ruido sordo de la punta que agujereaba el pecho, excitándose a golpear con juramentos y gritos, indiferente al peligro de despertar a la casa. La camisa ya no era más que un harapo, y la carne, una llaga. Solo la cara, que ninguna herida había tocado, conservaba su impasibilidad temible. Entonces el hombre, medio loco, tiró la linterna y cogió a su víctima por el cuello para golpear una última vez.
 

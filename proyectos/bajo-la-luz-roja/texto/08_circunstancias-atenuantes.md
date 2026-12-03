@@ -62,7 +62,7 @@ Llegó a la ciudad hacia las siete. Durante el viaje su terror no había hecho m
 
 Murmuraba *padrenuestros* y *avemarías*, añadiendo súplicas a las oraciones que maquinalmente le acudían a los labios:
 
-—¡Oh, Virgen santa, usted no ha querido esto, ¿verdad?… ¡Qué oraciones tan bonitas le voy a rezar luego!…
+—¡Oh, Virgen santa! Tú no has querido esto, ¿verdad?… ¡Qué oraciones tan bonitas te voy a rezar luego!…
 
 Detrás de la verja se extendía el patio del cuartel, todo blanco, con sus edificios cuadrados. Unos soldados estaban sentados en el umbral, charlando en la calma de la tarde. Su chico le había enseñado a conocer los galones. Muy humilde, se detuvo:
 

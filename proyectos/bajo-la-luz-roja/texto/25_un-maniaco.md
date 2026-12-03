@@ -10,7 +10,7 @@ Buscaba únicamente la angustia horrible y fugaz de lo «nunca visto». Hasta el
 
 Cuando se vio privado de aquellos dos placeres favoritos —había empleado diez años de su vida en llegar a verlos realizados—, vivió largos meses en el marasmo, saliendo poco, ocioso.
 
-Pero he aquí que una mañana las paredes de París se cubrieron de carteles multicolores que representaban, sobre un fondo azul celeste, una extraña pista inclinada que se anudaba y volvía a caer como una cinta. En lo más alto, un ciclista, punto minúsculo, parecía esperar una señal para lanzarse al zambullido vertiginoso.
+Pero he aquí que una mañana las paredes de París se cubrieron de carteles multicolores que representaban, sobre un fondo azul celeste, una extraña pista inclinada que se anudaba y volvía a caer como una cinta. En lo más alto, un ciclista, punto minúsculo, parecía esperar una señal para lanzarse al picado vertiginoso.
 
 Al mismo tiempo se leyó en los periódicos el relato de una proeza extraordinaria, y así se tuvo la explicación de aquel cartel extraño.
 
@@ -24,7 +24,7 @@ Nuestro maniático, desde el anuncio del espectáculo, había recobrado un poco 
 
 Había alquilado un palco que quedaba en la prolongación de la pista y desde allí, solo —no había querido a nadie a su lado que pudiera distraer su atención—, pudo seguir el salto vertiginoso.
 
-Todo duraba apenas unos segundos. Tuvo el tiempo justo de ver la mancha negra lanzarse sobre la blancura de la pista: un impulso formidable, un zambullido, un salto gigantesco, y eso era todo. Esta vez había tenido una angustia tan rápida como un relámpago.
+Todo duraba apenas unos segundos. Tuvo el tiempo justo de ver la mancha negra lanzarse sobre la blancura de la pista: un impulso formidable, un picado, un salto gigantesco, y eso era todo. Esta vez había tenido una angustia tan rápida como un relámpago.
 
 Pero, mientras salía, mezclándose con la multitud, reflexionó que dos, quizá tres veces, aquel espectáculo le haría pasar un escalofrío, y que luego se hastiaría de él como de los otros.
 

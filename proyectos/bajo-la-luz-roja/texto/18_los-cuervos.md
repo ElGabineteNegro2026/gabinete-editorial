@@ -48,7 +48,7 @@ La sombra se detuvo. Camus distinguió a un hombre, reconoció sus facciones, lo
 
 Camus se echó a reír con una risa terrible:
 
-—¡Ja, ja! ¡Que me equivoco! ¿A que no eres Pierre, el boyero…? A ver, dime qué vienes a hacer por aquí a estas horas… ¿No contestas…? Pues te lo digo yo: ¡vas a ver a mi mujer, a mi casa!
+—¡Ja, ja! ¡Que me equivoco! ¿O es que no eres Pierre, el boyero…? A ver, dime qué vienes a hacer por aquí a estas horas… ¿No contestas…? Pues te lo digo yo: ¡vas a ver a mi mujer, a mi casa!
 
 —Pero si no…
 

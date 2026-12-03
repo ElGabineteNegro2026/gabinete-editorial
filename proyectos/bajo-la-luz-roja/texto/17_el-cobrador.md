@@ -40,9 +40,9 @@ Respondió sin vacilar:
 
 —Duverger, Henri Duverger.
 
-Cuando estuvo en la calle, lanzó un suspiro de alivio. La primera parte de su programa estaba cumplida. Ya podían echarle mano al cuello: el producto de su robo estaba fuera de su alcance.
+Cuando estuvo en la calle, lanzó un suspiro de alivio. La primera parte de su programa estaba cumplida. Ya podían echarle mano al cuello: el producto de su robo estaba a salvo.
 
-Lo había calculado fríamente: «Al cumplir la condena, retiro mi depósito. Nadie podrá discutirme su propiedad. Cuatro o cinco años malos que pasar, y ya soy rico. ¡Es menos tonto que deslomarse toda la vida! Me iré a vivir al campo. Para todos seré el señor Duverger. Envejeceré tranquilo, como un hombre de bien, haciendo el bien, sin remordimientos».
+Lo había calculado fríamente: «Al cumplir la condena, retiro mi depósito. Nadie podrá discutirme su propiedad. Cuatro o cinco años malos que pasar, y ya soy rico. ¡Es menos tonto que deslomarse toda la vida! Me iré a vivir al campo. Para todos seré el señor Duverger. Envejeceré tranquilo, como un buen hombre, haciendo el bien, sin remordimientos».
 
 Esperó todavía veinticuatro horas para estar seguro de que no tenían los números de los billetes y, tranquilo en ese punto, deliberadamente, con el cigarrillo en los labios, fue a entregarse.
 

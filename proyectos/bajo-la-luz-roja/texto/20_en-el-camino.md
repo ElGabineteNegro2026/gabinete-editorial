@@ -92,7 +92,7 @@ Llegó la tarde. Todavía no había comido. Había vuelto a la carretera y, mien
 
 Poco a poco, sin embargo, empezaba a comprender.
 
-—No, yo no tengo cara de tener un luis. El oro en manos de un muerto de hambre como yo parece sospechoso. La gente se pregunta de dónde lo he sacado… Quizá creen que lo he robado… que he asaltado a un caminante a la vuelta del bosque. ¡Le pone a uno una cara tan rara, el hambre!…
+—No, yo no tengo cara de tener un luis. El oro en manos de un muerto de hambre como yo parece sospechoso. La gente se pregunta de dónde lo he sacado… Quizá creen que lo he robado… que he asaltado a un caminante en despoblado. ¡Le pone a uno una cara tan rara, el hambre!…
 
 Mientras monologaba así, en el recodo del camino vio a un hombre que venía hacia él. También él iba con paso cansino, encorvando el espinazo. Llevaba ropa gastada. Un sombrero viejo le cubría la cabeza, y su barba descuidada, gris de polvo, hacía resaltar mejor lo curtido de su cara.
 
@@ -150,7 +150,7 @@ El hambre, el hambre horrible, atenazaba el vientre del vagabundo, deslizándose
 
 El otro abría mucho los ojos. Él siguió, muy deprisa:
 
-—Sí, veinte francos. Los encontré esta mañana en el polvo. Pero en todas partes me los rechazan, porque voy demasiado andrajoso. Mira. Lo que llevo ya no es ropa… Son harapos. Además, el hambre hace brillar los ojos, le pone a uno mala cara… y la gente tiene miedo. Mientras que tú llevas ropa más limpia. Con tu gran capote de pastor pareces un pastor de viaje… Veinte francos en tus manos no extrañarán a nadie. Y además, tú quizá no hayas sufrido tanto como yo… tú has comido hace un rato… y yo, desde hace dos días… tengo hambre…
+—Sí, veinte francos. Los encontré esta mañana en el polvo. Pero en todas partes me los rechazan, porque voy demasiado andrajoso. Mira. Lo que llevo ya no es ropa… Son harapos. Además, el hambre hace brillar los ojos, le pone a uno mala cara… y la gente tiene miedo. Mientras que tú llevas ropa más limpia. Con ese capote de lana pareces un pastor de viaje… Veinte francos en tus manos no extrañarán a nadie. Y además, tú quizá no hayas sufrido tanto como yo… tú has comido hace un rato… y yo, desde hace dos días… tengo hambre…
 
 Dijo estas últimas palabras en voz baja, avergonzado y terrible, con la cara bajo el aliento del otro.
 

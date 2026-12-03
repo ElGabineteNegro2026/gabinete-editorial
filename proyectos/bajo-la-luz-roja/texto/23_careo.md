@@ -58,7 +58,7 @@ El acusado inclinó la cabeza.
 
 El juez levantó la barbilla de la muerta.
 
-En el cuello aparecieron unas líneas amoratadas que destacaban sobre la piel blanca; y, en el extremo de cada equimosis, la carne estaba profundamente hendida, como si se hubiera clavado en ella una uña. Se habrían dicho los nervios oscuros de una hoja gigante.
+En el cuello aparecieron unas líneas amoratadas que destacaban sobre la piel blanca; y, en el extremo de cada equimosis, la carne estaba profundamente hendida, como si se hubiera clavado en ella una uña. Se habrían dicho las nervaduras oscuras de una hoja gigante.
 
 —Esta es su obra. Mientras con la mano izquierda intentaba estrangular a esa desdichada, con la derecha, que le quedaba libre, le hundía este cuchillo en el pecho. Acérquese y haga como en la noche del crimen. Ponga los dedos sobre las equimosis que acabo de mostrarle… Vamos…
 

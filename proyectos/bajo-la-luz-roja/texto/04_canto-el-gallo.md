@@ -60,13 +60,13 @@ Mientras hablaba había conservado esa postura inmóvil de los ciegos, que conve
 
 »“¿Es que cree usted que voy a perder la vista?”.
 
-»No me dijo que sí, no me dijo que no; pero me mandó estar acostado boca arriba, en plano, sin moverme, ni siquiera para comer, dos o tres meses.
+»No me dijo que sí, no me dijo que no; pero me mandó estar acostado boca arriba, bien estirado, sin moverme, ni siquiera para comer, dos o tres meses.
 
 »“Por lo menos —le dije—, ¿me curaré?”.
 
 »“Quizá…”.
 
-»De vuelta en casa, lloré todo lo que quise. Bien me figuraba yo que no quería decírmelo todo, que me iba a quedar ciego. Me puse a andar por la casa, por el huerto, mirando con los ojos muy abiertos, donde seguían bailando las moscas, como si pudiera encerrar en ellos todo lo que pronto no iba a ver: los muebles, la buena cama, y el reloj que hace tictac dentro de su caja, y el perro viejo que duerme junto al asador que da vueltas, los árboles del huerto y las flores de los arriates; el pozo, de donde sube el fresco en verano; el gallinero alegre donde los animales dan picotazos entre las piedras grises, y el gallito blanco, que se escondió cuando me vio aparecer, el gallito tan triste, con las plumas sin brillo y la cresta descolorida…
+»De vuelta en casa, lloré hasta hartarme. Bien me figuraba yo que no quería decírmelo todo, que me iba a quedar ciego. Me puse a andar por la casa, por el huerto, mirando con los ojos muy abiertos, donde seguían bailando las moscas, como si pudiera encerrar en ellos todo lo que pronto no iba a ver: los muebles, la buena cama, y el reloj que hace tictac dentro de su caja, y el perro viejo que duerme junto al asador que da vueltas, los árboles del huerto y las flores de los arriates; el pozo, de donde sube el fresco en verano; el gallinero alegre donde los animales dan picotazos entre las piedras grises, y el gallito blanco, que se escondió cuando me vio aparecer, el gallito tan triste, con las plumas sin brillo y la cresta descolorida…
 
 »Al día siguiente empecé el tratamiento. Me acosté; cerraron los postigos y, para que pudieran guiarse por la habitación al atenderme, encendieron una lamparilla en la repisa de la chimenea: era toda la luz que me habían permitido. ¡Ay, aquellos días! ¡Cuántas cosas pensé, y qué tristes! ¡Cuánto me devané los sesos para saber de dónde podía venirme el mal!
 
@@ -140,7 +140,7 @@ Mientras hablaba había conservado esa postura inmóvil de los ciegos, que conve
 
 »¡Ay, Dios mío! ¡Respiré! ¡Me había dicho la verdad! Se me habían hecho tan largas las horas que había creído que era de día, que la lamparilla ardía y que yo ya no la veía… ¡Era todavía de noche, noche cerrada!…
 
-»Entonces, señor, en el silencio y en *mi noche*, el gallito, mudo desde hacía días, ¡cantó! Cantó, con una voz triunfante que debió de hinchársele en el cuello y alzarlo sobre sus patitas.
+»Entonces, señor, en el silencio y en *mi noche*, el gallito, mudo desde hacía días, ¡cantó! Cantó, con una voz triunfante que debió de hincharle el cuello y alzarlo sobre sus patitas.
 
 »Cantó, y comprendí que el día que ya no vería nunca estaba ahí, que la lamparilla alumbraba la habitación y que mi mujer, desde hacía horas, me mentía piadosamente para retrasar el momento en que lo supiera todo…
 

@@ -40,7 +40,7 @@ Agotado en seguida, y compasivo, el pobre dijo:
 
 —Déjelo resollar un poco. Pesa demasiado para él.
 
-—Qué va. Es pura vagancia. Si lo dejamos pararse aquí, ya no habrá quien lo arranque en mitad de la cuesta. ¡Arre! ¡So!… Pásame una piedra para calzar la rueda. Lo haremos subir de través para arrancar…
+—Qué va. Es pura vagancia. Si lo dejamos pararse aquí, ya no habrá quien lo arranque en mitad de la cuesta. ¡Arre! ¡Eh!… Pásame una piedra para calzar la rueda. Lo haremos subir de través para arrancar…
 
 El mendigo cogió una piedra y se la tendió.
 
@@ -138,7 +138,7 @@ No hubo respuesta. Gritó otra vez:
 
 —¡Compañero!
 
-La oscuridad era tan profunda que ni siquiera distinguía el tiro. De pronto oyó un relincho. Avanzó. A unos pasos de él, el caballo seguía tumbado de costado, y el carro se hundía de proa.
+La oscuridad era tan profunda que ni siquiera distinguía el tiro. De pronto oyó un relincho. Avanzó. A unos pasos de él, el caballo seguía tumbado de costado, y el carro seguía volcado hacia delante.
 
 —¡Compañero! ¡Compañero!
 

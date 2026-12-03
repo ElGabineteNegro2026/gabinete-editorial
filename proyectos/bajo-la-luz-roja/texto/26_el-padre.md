@@ -12,7 +12,7 @@ Y dos lágrimas le resbalaron por su buena cara redonda, su buena cara que la pe
 
 Luego, por necesidad de oír algo que no fuera el ronroneo del gato, el tictac del reloj y el crepitar de la leña sobre los morillos, invadido sin saberlo por ese orgullo de vivir después de los que se han ido para siempre, se puso a hablar:
 
-—¿Has visto a los Dupont? Estaban todos, y la presencia del abuelo me ha conmovido mucho… Tu mamá los quería mucho… Pero ¿cómo es que tu amigo Brémaud no ha venido?… Sí, ya sé… Con tanta gente, puede que yo no me haya fijado…
+—¿Has visto a los Dupont? Estaban todos, y la presencia del abuelo me ha conmovido mucho… Tu mamá los apreciaba… Pero ¿cómo es que tu amigo Brémaud no ha venido?… Sí, ya sé… Con tanta gente, puede que yo no me haya fijado…
 
 Suspiró otra vez: «¡Mi pobre chico!…», ganado de nuevo por una ternura mimosa hacia aquel muchachote de veinticinco años que lloraba en silencio a su lado.
 

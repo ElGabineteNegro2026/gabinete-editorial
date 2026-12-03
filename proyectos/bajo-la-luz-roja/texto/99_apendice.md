@@ -16,7 +16,7 @@
 
 **1913.** Publica un segundo libro de cuentos, *Les Oiseaux de nuit* («Las aves nocturnas»).
 
-**1920.** Aparece en inglés una selección de sus cuentos, traducida por Alys Eyre Macklin, que da a conocer su obra en Gran Bretaña y en los Estados Unidos.
+**1920.** Aparece en inglés *Crises* (en Estados Unidos, *Tales of Mystery and Horror*), veintiséis cuentos traducidos por Alys Eyre Macklin, que da a conocer su obra en Gran Bretaña y en los Estados Unidos.
 
 **1926.** Muere en París el 15 de abril.
 
@@ -24,13 +24,13 @@
 
 **II. EL GRAND GUIGNOL**
 
-El Théâtre du Grand-Guignol fue fundado en 1897 por Oscar Méténier en una antigua capilla del barrio de Pigalle, al pie de Montmartre. Su nombre venía de Guignol, el títere popular de Lyon; su especialidad, desde muy pronto, fue el drama de horror en uno o dos actos, alternado con comedias ligeras: la famosa «ducha escocesa» de risa y espanto. Durante casi setenta años, hasta su cierre en 1962, sus actores fueron estrangulados, quemados, operados y descuartizados con una verosimilitud que se hizo legendaria. Autores como André de Lorde, el llamado «príncipe del terror», y el propio Level le dieron sus piezas más célebres. Muchos de los cuentos de este libro tienen la estructura de aquellas obras: una situación cotidiana, una tensión creciente y un golpe final.
+El Théâtre du Grand-Guignol abrió sus puertas en 1897, fundado por Oscar Méténier en una antigua capilla del barrio de Pigalle, al pie de Montmartre. Su nombre venía de Guignol, el títere popular de Lyon; su especialidad, desde muy pronto, fue el drama de horror en uno o dos actos, alternado con comedias ligeras: la famosa «ducha escocesa» de risa y espanto. Durante casi setenta años, hasta su cierre en 1962, sus actores fueron estrangulados, quemados, operados y descuartizados con una verosimilitud que se hizo legendaria. Autores como André de Lorde, el llamado «príncipe del terror», y el propio Level le dieron sus piezas más célebres. Muchos de los cuentos de este libro tienen la estructura de aquellas obras: una situación cotidiana, una tensión creciente y un golpe final.
 
 ***
 
 **III. LOS CUENTOS**
 
-**«Bajo la luz roja»** (*Sous la lumière rouge*). El cuento más célebre de Level, adaptado al teatro del Grand Guignol. La fotografía *post mortem*, costumbre corriente en el siglo XIX, y el revelado en el cuarto oscuro, a la luz de una linterna roja, son el punto de partida.
+**«Bajo la luz roja»** (*Sous la lumière rouge*). Uno de los cuentos más conocidos de Level. Él mismo, con Étienne Rey, lo llevó a la escena del Grand Guignol en un drama del mismo título (hacia 1911), con un desarrollo distinto. La fotografía *post mortem*, costumbre corriente en el siglo XIX, y el revelado en el cuarto oscuro, a la luz de una linterna roja, son el punto de partida.
 
 **«Sol»** (*Soleil*). La «Inclusa» traduce los *Enfants-Assistés*, el servicio de niños expósitos de París. El castigo de calabozo en los penales militares de la época podía prolongarse, en efecto, durante meses.
 

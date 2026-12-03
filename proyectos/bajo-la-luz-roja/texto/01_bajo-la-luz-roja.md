@@ -12,7 +12,7 @@ Solo el ronroneo del gato, enroscado delante del fuego, y el crepitar de los le�
 
 Negó con la cabeza:
 
-—Nada de eso, nada de eso… Los médicos nunca supieron decirme qué tuvo… Se la llevó en dos días. Desde entonces no sé cómo ni para qué vivo. Me paso el día rondando por las habitaciones, persiguiendo un recuerdo que se escapa, imaginando que va a aparecérseme detrás de una cortina, que todavía flota un poco de su olor entre estas piezas deshabitadas…
+—Nada de eso, nada de eso… Los médicos nunca supieron decirme qué tuvo… Se murió en dos días. Desde entonces no sé cómo ni para qué vivo. Me paso el día rondando por las habitaciones, persiguiendo un recuerdo que se escapa, imaginando que va a aparecérseme detrás de una cortina, que todavía flota un poco de su olor entre estas piezas deshabitadas…
 
 Alargó la mano hacia la mesa:
 

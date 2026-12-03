@@ -10,7 +10,7 @@ Cruzó el paseo, abrió la verja y, haciéndose a un lado para dejarme pasar, me
 
 —¿Viene a alquilar, señor?
 
-A la buena de Dios, respondí: «Sí».
+Por si acaso, respondí: «Sí».
 
 Por sus ojos pasó un asombro. Se inclinó y, tras volver a cerrar con cuidado la verja, murmuró:
 
@@ -30,7 +30,7 @@ Se detuvo, me miró largamente, como si mi pregunta hubiera tenido algo de insó
 
 —No. Queda todavía esta pieza.
 
-Entré. Estaba muy oscura, muy húmeda. Distinguí una ventana provista de gruesos barrotes, dos taburetes y una mesa cuadrada arrimada a la pared. Entornó los postigos y, a la media luz que entró, vi, colgada de un gancho del techo, una cuerda con un nudo corredizo y, en un rincón, un reloj de pie de los del campo, tan polvoriento que había perdido el color, y que, aunque parecía, como todos los objetos de aquella casa, no haber sido tocado desde hacía años, marcaba el tiempo con un tictac lúgubre y regular.
+Entré. Estaba muy oscura, muy húmeda. Distinguí una ventana provista de gruesos barrotes, dos taburetes y una mesa cuadrada arrimada a la pared. Entreabrió los postigos y, a la media luz que entró, vi, colgada de un gancho del techo, una cuerda con un nudo corredizo y, en un rincón, un reloj de pie de los del campo, tan polvoriento que había perdido el color, y que, aunque parecía, como todos los objetos de aquella casa, no haber sido tocado desde hacía años, marcaba el tiempo con un tictac lúgubre y regular.
 
 En el acto aquel sencillo reloj retuvo mis miradas y mi pensamiento con una fuerza tan extraordinaria que la voz del desconocido, resonando en aquella sala baja, apenas me hizo estremecer.
 
@@ -92,7 +92,7 @@ Lo miré, estupefacto; oía a mi espalda el tictac del reloj. No pareció advert
 
 »Y de pronto se hizo en mí la luz: la espantosa agonía de los dos miserables se me apareció. La seguí, la viví con ellos en el pensamiento, y hoy puedo explicar con certeza cómo pasaron las cosas. Yo les había dicho: “Cuando este reloj dé las cuatro, os mataré”. Cerrada la puerta, habían intentado huir; pero cuando comprendieron que era imposible, que todos sus esfuerzos serían vanos, en su cerebro vaciado por el miedo ya no oyeron más que aquel tictac, cada una de cuyas notas les sacaba una gota de sangre. Después, perdiendo la cabeza, por ese resto de instinto que hace que el condenado se aferre a la existencia al pie mismo del cadalso, quisieron saber cuánto les quedaba de vida y se precipitaron hacia el reloj… Pero el reloj sin agujas, el reloj que sabía el tiempo y lo martilleaba con su vaivén implacable, no quería decir su secreto: ¡lo llevaba en el vientre y lo guardaba bien!… Y por más que espiaron su aliento y contaron sus latidos, oyeron su canción lúgubre y no la entendieron.
 
-»Entonces los segundos se volvieron para ellos horas, noches, ¡siglos! ¿Cada golpe sería quizá el último?… Cuantas veces tropezó el péndulo, otras tantas tuvieron la angustia de la matanza. A cada oscilación creyeron ver abrirse esa puerta… Murieron así cien veces, mil veces, ¡despedazados, a jirones!… ¡Ah, yo no había previsto aquel suplicio, aquel suplicio grande como el Destino, que les fue estrujando lentamente, con mano pesada, implacable, el corazón, la piel, la razón!
+»Entonces los segundos se volvieron para ellos horas, noches, ¡siglos! ¿Y si cada ruido era el último?… Cuantas veces tropezó el péndulo, otras tantas tuvieron la angustia de la matanza. A cada oscilación creyeron ver abrirse esa puerta… Murieron así cien veces, mil veces, ¡despedazados, a jirones!… ¡Ah, yo no había previsto aquel suplicio, aquel suplicio grande como el Destino, que les fue estrujando lentamente, con mano pesada, implacable, el corazón, la piel, la razón!
 
 »Los hombres no saben castigar así, señor, y en aquel minuto bendije al cielo.
 

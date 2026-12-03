@@ -40,7 +40,7 @@ Se estremeció y, con el cuerpo paralizado tenso en un esfuerzo violento, los oj
 
 »La lluvia seguía sin llegar, y la tormenta se acercaba. Corríamos en su dirección. Se habría dicho que íbamos tras ella.
 
-»Por muy poco cobarde que uno sea, impresiona sentirse lanzado contra la tempestad sobre esa bestia de acero que embiste como una loca.
+»Aunque uno no sea cobarde, impresiona sentirse lanzado contra la tempestad sobre esa bestia de acero que embiste como una loca.
 
 »Delante de nosotros —¡oh, ni a cien metros!— un rayo se clavó derecho en el suelo, y aún llameaba ante mí cuando retumbó una detonación terrible, y luego otra, tan desgarradora que cerré los ojos y caí de rodillas.
 
@@ -70,7 +70,7 @@ Se estremeció y, con el cuerpo paralizado tenso en un esfuerzo violento, los oj
 
 »No, señor; aunque yo fuera un sabio y buscara palabras y más palabras, nada en el mundo podría darle idea del terror que se apoderó de mí.
 
-»En el fuego, los soldados ven caer a sus compañeros a su alrededor y no por eso dejan de seguir en su puesto, con el arma en la mano. Pero saben de dónde viene el golpe que los hiere. Miran los cuerpos derrumbados. Temen la bala, y sin embargo la esperan. A mí, mi compañero me había sido arrebatado como por arte de magia, ¡arrancado!… ¡volatilizado!…
+»Bajo el fuego, los soldados ven caer a sus compañeros a su alrededor y no por eso dejan de seguir en su puesto, con el arma en la mano. Pero saben de dónde viene el golpe que los hiere. Miran los cuerpos derrumbados. Temen la bala, y sin embargo la esperan. A mí, mi compañero me había sido arrebatado como por arte de magia, ¡arrancado!… ¡volatilizado!…
 
 »Y eso no es nada todavía. Apenas se había precisado esta primera visión, cuando surgió otra, y esa tan terrible que no puedo evocarla sin estremecerme.
 
