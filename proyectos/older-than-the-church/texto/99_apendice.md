@@ -26,13 +26,15 @@
 
 **1911.** Saki publishes *The Chronicles of Clovis*, with “Sredni Vashtar” and “The Music on the Hill”.
 
+**1912.** E. F. Benson publishes *The Room in the Tower and Other Stories*, with “The Man Who Went Too Far”.
+
 **1916.** Edith Wharton publishes “Kerfol” in *Scribner’s Magazine*.
 
 **1921.** Margaret Murray publishes *The Witch-Cult in Western Europe*, which argues, on very weak evidence, that the witches of the trials were the last worshippers of a pagan religion. The theory is now discredited, but it shaped the fiction of a century. Lovecraft’s “The Picture in the House” is published.
 
 **1922.** E. F. Benson publishes “Negotium Perambulans…” in *Hutchinson’s Magazine*.
 
-**1925.** M. R. James publishes “A Warning to the Curious”; Lovecraft publishes “The Festival” in *Weird Tales*.
+**1925.** Lovecraft publishes “The Festival” in *Weird Tales* (January); M. R. James publishes “A Warning to the Curious” in the *London Mercury* (August).
 
 **1929.** “The Dunwich Horror” appears in *Weird Tales*.
 

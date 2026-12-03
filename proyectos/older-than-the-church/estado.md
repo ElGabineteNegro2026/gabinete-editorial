@@ -119,3 +119,8 @@ cabecera y notas; cotejo con Wikisource de los pasajes dudosos). **≈ 90 cambio
 
 ## Decisión del responsable (3-12-2026)
 - **Los relatos van en estricto orden cronológico** (de primera publicación).
+- Aplicado (3-12-2026): orden estrictamente cronológico de primera publicación. Cambios: «The Man Who Went Too Far» pasa
+  al n.º 11 (primera publicación documentada: *The Room in the Tower*, 1912; la fecha de 1904 no se pudo confirmar), tras
+  los dos de Saki (1911); «The Festival» (enero de 1925) va antes de «A Warning to the Curious» (agosto de 1925).
+  Corregidos la nota de cabecera de Benson, los créditos, la cronología, la introducción («in the order in which they
+  first appeared») y `kdp.md`. Interior regenerado: **354 páginas** (la cubierta no cambia); DOCX y EPUB regenerados.
