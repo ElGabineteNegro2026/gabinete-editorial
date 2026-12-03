@@ -2,7 +2,7 @@
 @lamina laminas/13_casa-encantada.jpg | Ilustración de la primera edición de este volumen (El Gabinete Negro).
 -->*Virginia Woolf (1921)*
 
-> *Virginia Woolf abrió con esta pieza breve* Monday or Tuesday *(1921), el único libro de relatos que publicó en vida, impreso a mano en su Hogarth Press. Es la casa encantada vuelta del revés: los fantasmas no asustan, buscan; y lo que buscan no es una venganza, sino un tesoro.*
+> *Virginia Woolf abrió con esta pieza breve* Monday or Tuesday *(1921), el único libro de relatos que publicó en vida, publicado por su propia Hogarth Press. Es la casa encantada vuelta del revés: los fantasmas no asustan, buscan; y lo que buscan no es una venganza, sino un tesoro.*
 
 A cualquier hora que uno se despertara, había una puerta que se cerraba. Iban de habitación en habitación, cogidos de la mano, levantando aquí, abriendo allá, asegurándose: una pareja de fantasmas.
 

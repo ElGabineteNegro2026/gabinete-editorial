@@ -48,7 +48,7 @@ def bloques_de(lineas, base=RAIZ):
     def cierra():
         nonlocal buf, tipo
         if buf:
-            bloques.append({tipo: runs(" ".join(buf))})
+            bloques.append({"verso": [runs(x) for x in buf]} if tipo == "verso" else {tipo: runs(" ".join(buf))})
         buf, tipo = [], "p"
     for l in lineas:
         s = l.strip()
@@ -56,6 +56,9 @@ def bloques_de(lineas, base=RAIZ):
             cierra(); continue
         if s in ("***", "* * *", "---"):
             cierra(); bloques.append({"sep": True}); continue
+        if s.startswith("|"):   # verso: «| línea» conserva cada línea; una línea en blanco separa estrofas
+            if tipo != "verso": cierra(); tipo = "verso"
+            buf.append(s[1:].strip()); continue
         if s.startswith(">"):
             if tipo != "cita": cierra(); tipo = "cita"
             buf.append(s.lstrip("> ").strip()); continue
@@ -222,6 +225,12 @@ def hace_docx(dir_proy, slug, meta, col, datos):
             if "sep" in b: p_runs([["* * *", ""]], WD_ALIGN_PARAGRAPH.CENTER)
             elif "cita" in b:
                 p = p_runs(b["cita"]); p.paragraph_format.left_indent = Cm(1); p.paragraph_format.right_indent = Cm(1)
+            elif "verso" in b:
+                p = d.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.LEFT; p.paragraph_format.left_indent = Cm(1.5)
+                for k, linea in enumerate(b["verso"]):
+                    if k: p.add_run().add_break()
+                    for t, st in linea:
+                        r = p.add_run(t); r.italic = "i" in st; r.bold = "b" in st
             elif "centrado" in b: p_runs(b["centrado"], WD_ALIGN_PARAGRAPH.CENTER)
             elif "derecha" in b: p_runs(b["derecha"], WD_ALIGN_PARAGRAPH.RIGHT)
             elif "imagen" in b:

@@ -71,6 +71,7 @@
 #let bloque(b) = {
   if "sep" in b { align(center, block(above: 1em, below: 1em, text(tracking: 0.3em)[\* \* \*])) }
   else if "cita" in b { pad(left: 1cm, right: 1cm, par(runs(b.cita))) }
+  else if "verso" in b { pad(left: 1.5cm, par(justify: false, b.verso.map(l => runs(l)).join(linebreak()))) }
   else if "centrado" in b { align(center, par(justify: false, runs(b.centrado))) }
   else if "derecha" in b { align(right, par(justify: false, runs(b.derecha))) }
   else if "imagen" in b {

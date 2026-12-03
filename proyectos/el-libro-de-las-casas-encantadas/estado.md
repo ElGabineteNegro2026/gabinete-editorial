@@ -1,6 +1,6 @@
 # El libro de las casas encantadas — reedición revisada · Archivo Arcano I (tapa dura)
 
-**Fase:** texto (traducciones en curso), 3-12-2026.
+**Fase:** maquetado + cubierta ajustada (3-12-2026), pendiente de las CONSULTAS y de las medidas de KDP.
 
 ## Decisión del responsable (3-12-2026)
 - Tras la revisión del 3-12-2026 (`gabinete-coordinacion/revisiones/2026-12-03_casas-encantadas-y-noche-de-difuntos.md`):
@@ -26,3 +26,17 @@
 - ISBN: ¿el mismo (9798199035477, revisión del título publicado) o uno nuevo (nueva edición)?
 - Papel: la edición publicada, ¿en blanco o en crema? KDP no deja cambiar el papel de un título publicado.
 - Licencia de Blackwood; lámina para Jacobs; créditos de las ilustraciones de la primera edición (¿generadas con IA?).
+
+## 3-12-2026: traducciones completas, maqueta y cubierta
+- **18 textos traducidos** (≈ 124.000 palabras), del inglés y del francés, sin consultar traducciones españolas; fuentes en
+  `fuente/`, notas en `notas_traduccion/`. «El conductor del autobús» pasa a **«El cobrador del autobús»** (*bus-conductor*).
+  Wadham: primera publicación documentada, *Weird Tales*, agosto de 1929. Henry James, versión de 1885 (familia Wingrave).
+- Nota en el apéndice sobre el nombre del gato de Lovecraft (insulto racista, se reproduce como documento de época).
+- Versos (poema de Poe, epígrafe de Béranger, leyenda del escudo): sintaxis nueva `| verso` en `scripts/maquetar.py`
+  y en la plantilla (un verso por línea, estrofas separadas; también en DOCX/EPUB).
+- **Interior**: `interior/el-libro-de-las-casas-encantadas_interior_6x9.pdf`, **396 páginas** (la edición anterior tenía
+  525), Caladea/Carlito incrustadas, sin avisos; 17 láminas; ex libris; índice. DOCX y EPUB con portada.
+- **Cubierta**: `cubierta/el-libro-de-las-casas-encantadas_cubierta_tapa_dura.pdf`, **14,754 × 10,417 in**, lomo
+  **1,179 in PROVISIONAL** (estimación: 396 × 0,0025 + 0,189, la fórmula que cuadra con las plantillas de KDP de
+  *Licántropos* y *Noche de difuntos*). Hay que confirmarlo con la calculadora de KDP antes de subir.
+- Blackwood va incluido hasta que se confirme la licencia; si no, se quita y se rehace la maqueta (≈ −20 págs.).

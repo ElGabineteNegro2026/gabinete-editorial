@@ -4,8 +4,8 @@
 
 > *Poe publicó este cuento en el* Burton's Gentleman's Magazine *en septiembre de 1839 y lo retocó para sus* Tales *de 1845, versión que aquí se traduce. Una casa que enferma con quienes la habitan, una hermana sepultada antes de tiempo y un poema cantado al son de una guitarra: el modelo de cuantas casas encantadas vinieron después.*
 
-> *Son cœur est un luth suspendu;*
-> *Sitôt qu'on le touche il résonne.*
+| *Son cœur est un luth suspendu;*
+| *Sitôt qu'on le touche il résonne.*
 
 -->De Béranger
 
@@ -49,69 +49,69 @@ Acabo de hablar de aquel estado morboso del nervio auditivo que hacía intolerab
 
 ->I<-
 
-> En el más verde de nuestros valles,
-> morada de ángeles buenos,
-> un palacio hermoso y señorial
-> —palacio radiante— alzaba la frente.
-> ¡En los dominios del rey Pensamiento,
-> allí se erguía!
-> Nunca un serafín tendió sus alas
-> sobre fábrica ni la mitad de bella.
+| En el más verde de nuestros valles,
+| morada de ángeles buenos,
+| un palacio hermoso y señorial
+| —palacio radiante— alzaba la frente.
+| ¡En los dominios del rey Pensamiento,
+| allí se erguía!
+| Nunca un serafín tendió sus alas
+| sobre fábrica ni la mitad de bella.
 
 ->II<-
 
-> Estandartes amarillos, gloriosos, de oro,
-> en su techo ondeaban y fluían
-> (esto, todo esto, era en los tiempos
-> antiguos, hace mucho);
-> y cada brisa suave que jugaba,
-> en aquel dulce día,
-> por las murallas pálidas y empenachadas
-> se iba, aroma alado.
+| Estandartes amarillos, gloriosos, de oro,
+| en su techo ondeaban y fluían
+| (esto, todo esto, era en los tiempos
+| antiguos, hace mucho);
+| y cada brisa suave que jugaba,
+| en aquel dulce día,
+| por las murallas pálidas y empenachadas
+| se iba, aroma alado.
 
 ->III<-
 
-> Los caminantes de aquel valle dichoso
-> veían por dos ventanas luminosas
-> espíritus que se movían musicales
-> a la ley bien templada de un laúd,
-> en torno a un trono donde, sentado
-> (¡porfirogéneta!),
-> con la pompa que a su gloria convenía,
-> se veía al señor de aquel reino.
+| Los caminantes de aquel valle dichoso
+| veían por dos ventanas luminosas
+| espíritus que se movían musicales
+| a la ley bien templada de un laúd,
+| en torno a un trono donde, sentado
+| (¡porfirogéneta!),
+| con la pompa que a su gloria convenía,
+| se veía al señor de aquel reino.
 
 ->IV<-
 
-> Y de perlas y rubíes resplandecía
-> toda la puerta del hermoso palacio,
-> por la que fluía, fluía, fluía,
-> centelleando sin cesar,
-> un tropel de Ecos cuyo dulce oficio
-> no era otro que cantar,
-> con voces de belleza sin igual,
-> el ingenio y el saber de su rey.
+| Y de perlas y rubíes resplandecía
+| toda la puerta del hermoso palacio,
+| por la que fluía, fluía, fluía,
+| centelleando sin cesar,
+| un tropel de Ecos cuyo dulce oficio
+| no era otro que cantar,
+| con voces de belleza sin igual,
+| el ingenio y el saber de su rey.
 
 ->V<-
 
-> Mas seres malignos, en ropas de duelo,
-> asaltaron la alta majestad del monarca
-> (¡ay, lloremos, pues nunca una mañana
-> amanecerá sobre él, desolado!),
-> y en torno a su morada la gloria
-> que se encendía y florecía
-> no es más que una historia apenas recordada
-> del tiempo antiguo sepultado.
+| Mas seres malignos, en ropas de duelo,
+| asaltaron la alta majestad del monarca
+| (¡ay, lloremos, pues nunca una mañana
+| amanecerá sobre él, desolado!),
+| y en torno a su morada la gloria
+| que se encendía y florecía
+| no es más que una historia apenas recordada
+| del tiempo antiguo sepultado.
 
 ->VI<-
 
-> Y los viajeros, hoy, en aquel valle,
-> por las ventanas de luz roja ven
-> vastas formas que se mueven, fantásticas,
-> al son de una melodía discordante,
-> mientras, como un río veloz y espectral,
-> por la pálida puerta
-> una horda espantosa se precipita sin fin,
-> y ríe…, pero ya no sonríe.
+| Y los viajeros, hoy, en aquel valle,
+| por las ventanas de luz roja ven
+| vastas formas que se mueven, fantásticas,
+| al son de una melodía discordante,
+| mientras, como un río veloz y espectral,
+| por la pálida puerta
+| una horda espantosa se precipita sin fin,
+| y ríe…, pero ya no sonríe.
 
 Recuerdo bien que las sugerencias que nacieron de esta balada nos llevaron a una serie de reflexiones en las que se puso de manifiesto una opinión de Usher que menciono no tanto por su novedad (pues otros hombres¹ han pensado así) como por la tenacidad con que la sostenía. Esta opinión, en su forma general, era la de la sensibilidad de todos los seres vegetales. Pero en su fantasía trastornada la idea había adquirido un carácter más audaz y había invadido, bajo ciertas condiciones, el reino de lo inorgánico. Me faltan palabras para expresar todo el alcance, o el ferviente abandono, de su convencimiento. La creencia, sin embargo, se relacionaba (como ya he insinuado) con las piedras grises de la morada de sus antepasados. Las condiciones de esa sensibilidad se habían cumplido aquí, imaginaba él, en el modo de colocación de aquellas piedras, en el orden de su disposición, así como en el de los muchos hongos que las cubrían y de los árboles podridos que se alzaban alrededor; y, sobre todo, en la larga e imperturbada permanencia de esa disposición y en su reflejo en las aguas quietas de la laguna. La prueba —la prueba de la sensibilidad— podía verse, decía (y aquí me sobresalté al oírle), en la condensación gradual pero cierta de una atmósfera propia en torno a las aguas y a los muros. El resultado podía descubrirse, añadió, en aquella influencia silenciosa, pero insistente y terrible, que durante siglos había modelado los destinos de su familia y que había hecho de él lo que yo veía ahora, lo que era. Tales opiniones no necesitan comentario, y no haré ninguno.
 
@@ -147,8 +147,8 @@ Al terminar esta frase me sobresalté y me detuve un momento; pues me pareció (
 
 > Pero el buen campeón Ethelred, entrando ya por la puerta, quedó muy enojado y asombrado al no ver señal alguna del avieso ermitaño, sino, en su lugar, un dragón de escamoso y prodigioso continente y de lengua de fuego, que estaba sentado de guardia ante un palacio de oro con suelo de plata; y en el muro colgaba un escudo de bronce reluciente con esta leyenda escrita:
 
-> *Quien aquí entrare, vencedor será tenido;*
-> *quien al dragón matare, el escudo habrá obtenido.*
+| *Quien aquí entrare, vencedor será tenido;*
+| *quien al dragón matare, el escudo habrá obtenido.*
 
 > Y Ethelred alzó su maza y golpeó en la cabeza al dragón, que cayó ante él y exhaló su aliento pestífero con un alarido tan horrible y áspero, y a la vez tan penetrante, que Ethelred hubo de taparse los oídos con las manos contra su espantoso estruendo, cuyo igual jamás se había oído.
 

@@ -1,7 +1,7 @@
 coleccion = "archivo-arcano"
 titulo = "El libro de las casas encantadas"
 subtitulo = ""
-autor = "Poe, Le Fanu, M. R. James, Lovecraft, Benson, Wharton y otros"
+autor = "Poe, Le Fanu, M. R. James, Lovecraft y otros"
 volumen = "I"
 isbn = "9798199035477"        # ISBN de la edición publicada. CONSULTA: ¿misma ISBN (revisión) o nuevo ISBN (nueva edición)?
 isbn_ebook = ""
