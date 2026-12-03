@@ -336,3 +336,173 @@ Suspiró profundamente.
 »Cuando me deja por un tiempo, es siempre de noche, a oscuras, y del mismo modo. Primero se inquieta, luego se enfurece, y luego avanza hacia mí haciendo muecas y sacudiendo los puños apretados, y al mismo tiempo aparece algo como fuego en la chimenea. Yo nunca tengo fuego encendido. No puedo dormir en una habitación donde lo haya; y él se acerca cada vez más a la chimenea, temblando, según parece, de rabia, y, cuando su furia llega al colmo, salta a la rejilla y sube por el tiro, y ya no lo veo más.
 
 »La primera vez que ocurrió esto, creí que me había librado. Era un hombre nuevo. Pasó un día, una noche, y no volvió, y una semana bendita, una semana, otra semana. Siempre estaba de rodillas, doctor Hesselius, siempre, dando gracias a Dios y rezando. Pasó todo un mes de libertad, pero de pronto volvió a estar conmigo.
+
+->**VIII**<-
+
+->*Segunda etapa*<-
+
+—Estaba conmigo, y la malicia que antes yacía aletargada bajo un exterior hosco se había vuelto activa. En todo lo demás seguía exactamente igual. Esa nueva energía se manifestaba en su actividad y en sus miradas, y pronto de otras maneras.
+
+»Durante un tiempo, compréndalo usted, el cambio se mostró solo en una mayor vivacidad y en un aire de amenaza, como si estuviera siempre incubando algún plan atroz. Sus ojos, como antes, nunca se apartaban de mí.
+
+—¿Está aquí ahora? —pregunté.
+
+—No —respondió—; lleva ausente exactamente dos semanas y un día: quince días. A veces ha estado fuera hasta casi dos meses; una vez, tres. Su ausencia siempre pasa de las dos semanas, aunque sea por un solo día. Como han pasado ya quince días desde la última vez que lo vi, puede volver en cualquier momento.
+
+—¿Su regreso —pregunté— va acompañado de alguna manifestación particular?
+
+—Nada, no —dijo—. Sencillamente vuelve a estar conmigo. Al levantar los ojos de un libro, o al volver la cabeza, lo veo como de costumbre, mirándome, y entonces se queda, como antes, el tiempo que le está fijado. Nunca había contado tanto, ni con tanto detalle, a nadie.
+
+Advertí que estaba agitado y que tenía un aspecto cadavérico, y que se llevaba repetidas veces el pañuelo a la frente; le sugerí que quizá estuviera cansado y le dije que con mucho gusto volvería por la mañana, pero él dijo:
+
+—No, si no le importa oírlo todo ahora. He llegado hasta aquí y preferiría hacer un solo esfuerzo. Cuando hablé con el doctor Harley, no tenía ni la mitad que contar. Usted es un médico filósofo. Usted da al espíritu el rango que le corresponde. Si esta cosa es real…
+
+Se detuvo y me miró con una pregunta agitada en los ojos.
+
+—Podremos discutirlo más adelante, y con todo detalle. Le diré todo lo que pienso —respondí, al cabo de un momento.
+
+—Bien…, muy bien. Si es algo real, digo, está ganando terreno, poco a poco, y me está arrastrando cada vez más adentro del infierno. Él hablaba de los nervios ópticos. ¡Ah, bueno! Hay otros nervios de comunicación. ¡Que Dios todopoderoso me ayude! Ya lo oirá usted.
+
+»Su capacidad de acción, le digo, había aumentado. Su malicia se volvió, en cierto modo, agresiva. Hace unos dos años, una vez resueltas ciertas cuestiones que tenía pendientes con el obispo, bajé a mi parroquia de Warwickshire, deseoso de encontrar ocupación en mi ministerio. No estaba preparado para lo que ocurrió, aunque luego he pensado que debería haber temido algo parecido. La razón por la que lo digo es esta…
+
+Empezaba a hablar con mucho más esfuerzo y repugnancia, suspiraba a menudo y a ratos parecía casi vencido. Pero en ese momento sus maneras no eran agitadas. Se parecían más a las de un enfermo que se hunde y que se ha dado ya por perdido.
+
+—Sí, pero primero le hablaré de Kenlis, mi parroquia.
+
+»Estaba conmigo cuando salí de aquí hacia Dawlbridge. Fue mi silencioso compañero de viaje y se quedó conmigo en la vicaría. Cuando empecé a cumplir con mis deberes, se produjo otro cambio. La cosa mostró una determinación atroz de estorbarme. Estaba conmigo en la iglesia: en el atril, en el púlpito, dentro de la barandilla del comulgatorio. Al final llegó a este extremo: mientras yo leía a los fieles, saltaba sobre el libro abierto y se agazapaba allí, de modo que no podía ver la página. Esto ocurrió más de una vez.
+
+»Me marché de Dawlbridge por un tiempo. Me puse en manos del doctor Harley. Hice todo lo que me dijo. Dedicó mucha reflexión a mi caso. Le interesaba, creo. Pareció tener éxito. Durante casi tres meses estuve completamente libre de recaídas. Empecé a creer que estaba a salvo. Con su pleno consentimiento, regresé a Dawlbridge.
+
+»Viajé en una silla de posta. Estaba de buen ánimo. Más que eso: estaba feliz y agradecido. Volvía, según creía, libre de una alucinación espantosa, al escenario de unos deberes que ansiaba emprender. Era una tarde hermosa y soleada, todo parecía sereno y alegre, y yo estaba encantado. Recuerdo que me asomé a la ventanilla para ver la aguja de mi iglesia de Kenlis entre los árboles, en el punto desde el que se la divisa por primera vez. Es justo donde el arroyuelo que marca el límite de la parroquia pasa por debajo de la carretera por una alcantarilla, y donde sale al borde del camino hay colocada una piedra con una antigua inscripción. Al pasar por ese punto, metí la cabeza y me senté, y en el rincón de la silla de posta estaba el mono.
+
+»Por un momento me sentí desfallecer, y luego enloquecí de desesperación y de horror. Llamé al cochero, me apeé, me senté al borde del camino y pedí en silencio a Dios misericordia. Sobrevino una resignación desesperada. Mi compañero estaba conmigo cuando volví a entrar en la vicaría. Siguió la misma persecución. Tras una breve lucha me sometí, y pronto me marché de allí.
+
+»Le he dicho —prosiguió— que la bestia se había vuelto antes de esto agresiva en ciertos aspectos. Se lo explicaré un poco. Parecía movida por una furia intensa y creciente cada vez que yo rezaba mis oraciones, o incluso cuando me disponía a rezar. Llegó a ser al fin una interrupción espantosa. Me preguntará usted cómo podía lograr eso un fantasma silencioso e inmaterial. Pues así: cada vez que me disponía a rezar, estaba siempre delante de mí, y cada vez más cerca.
+
+»Solía saltar sobre una mesa, sobre el respaldo de una silla, sobre la repisa de la chimenea, y balancearse despacio de un lado a otro sin dejar de mirarme. Hay en su movimiento un poder indefinible que disipa el pensamiento y que reduce la atención a aquella monotonía, hasta que las ideas se encogen, por así decirlo, hasta un punto, y al final hasta nada; y, si no me hubiera levantado de un salto para sacudirme la catalepsia, he sentido que mi mente estaba a punto de perderse. Hay otras maneras —suspiró profundamente—. Así, por ejemplo, mientras rezo con los ojos cerrados, se acerca más y más, y lo veo. Sé que no puede explicarse físicamente, pero lo veo de verdad, aunque tenga los párpados cerrados, y así me mece la mente, por así decirlo, y me domina, y me veo obligado a levantarme de rodillas. Si usted hubiera conocido alguna vez esto, sabría lo que es la desesperación.
+
+->**IX**<-
+
+->*Tercera etapa*<-
+
+—Veo, doctor Hesselius, que no pierde usted una palabra de mi declaración. No necesito pedirle que escuche con especial atención lo que voy a contarle ahora. Hablan de los nervios ópticos y de ilusiones espectrales, como si el órgano de la vista fuera el único punto vulnerable a las influencias que se han aferrado a mí. Yo sé que no es así. Durante dos años, en mi espantoso caso, se mantuvo esa limitación. Pero así como el alimento se toma suavemente con los labios y luego pasa bajo los dientes; así como la punta del dedo meñique atrapada en el cigüeñal de un molino arrastra la mano, y el brazo, y el cuerpo entero, así el mísero mortal al que se ha atrapado con firmeza una vez por el extremo de la fibra más fina de sus nervios es arrastrado más y más adentro por la enorme maquinaria del infierno, hasta que llega a estar como yo. Sí, doctor, como estoy *yo*; porque, mientras le hablo e imploro alivio, siento que mi oración pide lo imposible y que mi súplica se dirige a lo inexorable.
+
+Procuré calmar su agitación, que crecía a ojos vistas, y le dije que no debía desesperar.
+
+Mientras hablábamos se nos había echado encima la noche. La tenue luz de la luna se extendía sobre el paisaje que dominaba la ventana, y dije:
+
+—Quizá prefiera usted que traigan velas. Esta luz, ya sabe, es extraña. Desearía que estuviera usted, en lo posible, en sus condiciones habituales mientras hago mi diagnóstico, por llamarlo así; por lo demás, me da igual.
+
+—Todas las luces son iguales para mí —dijo—; salvo cuando leo o escribo, me tiene sin cuidado que la noche sea perpetua. Voy a contarle lo que ocurrió hace cosa de un año. La cosa empezó a hablarme.
+
+—¡Hablarle! ¿Qué quiere decir? ¿Hablar como habla un hombre?
+
+—Sí; hablar con palabras y frases seguidas, con perfecta coherencia y articulación; pero hay una particularidad. No se parece al tono de una voz humana. No me llega por los oídos; viene como un canto que me atraviesa la cabeza.
+
+»Esa facultad, el poder de hablarme, será mi perdición. No me deja rezar; me interrumpe con blasfemias espantosas. No me atrevo a seguir, no podría. ¡Oh, doctor! ¿Es que de nada pueden servirme la ciencia, la reflexión y las oraciones de los hombres?
+
+—Ha de prometerme, mi querido señor, que no se atormentará con pensamientos que le exciten sin necesidad; cíñase estrictamente al relato de los *hechos*, y recuerde, sobre todo, que, aunque la cosa que le infesta sea lo que usted parece suponer, una realidad con vida y voluntad propias e independientes, no puede tener poder para hacerle daño a menos que se le conceda desde lo alto. Su acceso a los sentidos de usted depende sobre todo de su estado físico: en eso, después de Dios, está su consuelo y su apoyo. Todos estamos igualmente rodeados. Lo que ocurre es que en su caso el *paries*, el velo de la carne, la pantalla, está un poco deteriorado, y se transmiten visiones y sonidos. Hemos de emprender un nuevo camino, señor; tenga ánimo. Dedicaré esta noche a considerar con detenimiento todo el caso.
+
+—Es usted muy bueno, señor; cree que vale la pena intentarlo, no me da usted del todo por perdido; pero, señor, no sabe usted… está ganando tal influencia sobre mí… Me da órdenes, es un tirano tal, y yo me vuelvo tan indefenso… ¡Que Dios me libre!
+
+—¿Le da órdenes? Se refiere, claro está, a que le habla.
+
+—Sí, sí; siempre me está incitando a cometer crímenes, a hacer daño a otros o a mí mismo. Ya ve usted, doctor, la situación es urgente, de veras que lo es. Cuando estuve en Shropshire hace unas semanas —el señor Jennings hablaba ahora deprisa y temblando, agarrándome el brazo con una mano y mirándome a la cara—, salí un día a pasear con un grupo de amigos: mi perseguidor, le digo, estaba entonces conmigo. Me quedé rezagado: la comarca cercana al Dee, como sabe, es hermosa. Nuestro camino pasaba casualmente cerca de una mina de carbón, y en el lindero del bosque hay un pozo vertical que, según dicen, tiene ciento cincuenta pies de hondo. Mi sobrina se había quedado atrás conmigo; ella no sabe nada, naturalmente, de la naturaleza de mis sufrimientos. Sabía, sin embargo, que había estado enfermo y que estaba abatido, y se quedó para que no estuviera del todo solo. Mientras avanzábamos despacio, entreteniéndonos, la bestia que me acompañaba me estaba incitando a arrojarme por el pozo. Le digo ahora (¡oh, señor, piénselo!) que lo único que me salvó de aquella muerte horrible fue el temor de que la impresión de presenciarlo fuera demasiado para la pobre muchacha. Le pedí que siguiera adelante y diera su paseo con sus amigos, diciéndole que yo no podía ir más lejos. Puso excusas, y cuanto más insistía yo, más firme se mostraba ella. Parecía indecisa y asustada. Supongo que había algo en mi aspecto o en mis maneras que la alarmó; pero no quiso irse, y eso, literalmente, me salvó. No tenía usted idea, señor, de que se pudiera hacer de un hombre vivo un esclavo tan abyecto de Satanás —dijo, con un gemido espantoso y un estremecimiento.
+
+Hubo aquí una pausa, y dije:
+
+—Y, sin embargo, fue usted preservado. Fue obra de Dios. Está usted en sus manos y no en poder de ningún otro ser: tenga, pues, confianza en el porvenir.
+
+->**X**<-
+
+->*En casa*<-
+
+Hice que encendieran velas, y no le dejé hasta ver la habitación con un aspecto alegre y habitado. Le dije que debía considerar su enfermedad estrictamente como dependiente de causas físicas, aunque físicas *sutiles*. Le dije que tenía una prueba del cuidado y del amor de Dios en la liberación que acababa de describir, y que había advertido con pesar que parecía considerar sus rasgos particulares como indicio de que había sido entregado a la reprobación espiritual. Nada podía estar menos justificado que semejante conclusión, insistí; y no solo eso, sino que nada podía ser más contrario a los hechos, tal como se revelaban en su misteriosa liberación de aquella influencia homicida durante su excursión por Shropshire. En primer lugar, su sobrina se había quedado a su lado sin que él tuviera intención de retenerla junto a sí; y, en segundo lugar, se había infundido en su mente una repugnancia irresistible a cumplir la espantosa sugestión en presencia de ella.
+
+Mientras le exponía este razonamiento, el señor Jennings lloró. Parecía consolado. Le arranqué una promesa: que, si el mono volvía en cualquier momento, me mandaría llamar de inmediato; y, tras repetirle mi seguridad de que no dedicaría ni tiempo ni pensamiento a ningún otro asunto hasta haber investigado a fondo su caso, y de que al día siguiente conocería el resultado, me despedí.
+
+Antes de subir al coche le dije al criado que su amo estaba lejos de encontrarse bien y que se cuidara de entrar a menudo en su habitación.
+
+Por mi parte, tomé mis disposiciones con vistas a estar del todo a salvo de interrupciones.
+
+Pasé apenas por mi alojamiento y, con un escritorio de viaje y un saco de alfombra, salí en un coche de alquiler hacia una posada situada a unas dos millas de Londres, llamada The Horns, una casa muy tranquila y cómoda, de buenos muros gruesos. Y allí resolví, sin posibilidad de intrusión ni de distracción, dedicar algunas horas de la noche, en mi cómoda salita, al caso del señor Jennings, y tanta parte de la mañana como pudiera requerir.
+
+(Figura aquí una minuciosa nota de la opinión del doctor Hesselius sobre el caso y de los hábitos, la dieta y los medicamentos que prescribió. Es curiosa; algunos dirían que mística. Pero, en conjunto, dudo que interesara lo bastante a la clase de lector que probablemente encontraré como para justificar que se reimprima aquí. La carta entera se escribió, evidentemente, en la posada donde se había escondido para la ocasión. La carta siguiente está fechada en su alojamiento de Londres.)
+
+Salí de Londres hacia la posada donde dormí anoche a las nueve y media, y no llegué a mi habitación de Londres hasta la una de esta tarde. Encontré sobre la mesa una carta con la letra del señor Jennings. No había llegado por correo y, al preguntar, supe que la había traído el criado del señor Jennings y que, al enterarse de que yo no volvería hasta hoy y de que nadie podía darle mis señas, había parecido muy contrariado y había dicho que su amo le había ordenado que no volviera sin una respuesta.
+
+Abrí la carta y leí:
+
+> Querido doctor Hesselius: Está aquí. No hacía una hora que se había marchado usted cuando volvió. Está hablando. Sabe todo lo que ha ocurrido. Lo sabe todo; le conoce a usted, y está frenético y atroz. Insulta. Le envío esto. Sabe cada palabra que he escrito… que escribo. Esto lo prometí, y por eso escribo, pero me temo que de un modo muy confuso, muy incoherente. Me interrumpen tanto, me perturban tanto…
+
+> Siempre suyo, sinceramente suyo,
+
+> ROBERT LYNDER JENNINGS
+
+—¿Cuándo llegó esto? —pregunté.
+
+—Hacia las once de anoche. El hombre ha vuelto otra vez, y ha estado aquí tres veces hoy. La última, hará cosa de una hora.
+
+Con esta respuesta, y con las notas que había tomado sobre su caso en el bolsillo, a los pocos minutos iba en coche hacia Richmond para ver al señor Jennings.
+
+Como ve usted, no desesperaba en absoluto del caso del señor Jennings. Él mismo había recordado y aplicado, aunque de un modo del todo equivocado, el principio que establezco en mi *Medicina metafísica* y que rige todos los casos semejantes. Yo me disponía a aplicarlo en serio. Estaba profundamente interesado y muy ansioso por verle y examinarle mientras el «enemigo» estuviera de verdad presente.
+
+Llegué en el coche ante la casa sombría, subí corriendo los escalones y llamé. Al poco rato me abrió la puerta una mujer alta vestida de seda negra. Tenía mal aspecto, y parecía haber estado llorando. Hizo una reverencia y escuchó mi pregunta, pero no respondió. Volvió la cara y tendió la mano hacia dos hombres que bajaban la escalera; y, habiéndome así, por decirlo de algún modo, confiado tácitamente a ellos, cruzó deprisa una puerta lateral y la cerró.
+
+Me dirigí de inmediato al hombre que estaba más cerca del vestíbulo, pero, al estar ya muy cerca de él, me horroricé al ver que tenía las dos manos cubiertas de sangre.
+
+Retrocedí un poco, y el hombre, que seguía bajando la escalera, se limitó a decir en voz baja:
+
+—Aquí está el criado, señor.
+
+El criado se había detenido en la escalera, confundido y mudo al verme. Se frotaba las manos con un pañuelo, y el pañuelo estaba empapado de sangre.
+
+—Jones, ¿qué ocurre? ¿Qué ha pasado? —pregunté, mientras una sospecha nauseabunda se apoderaba de mí.
+
+El hombre me pidió que subiera hasta el rellano. En un instante estuve a su lado y, ceñudo y lívido, con los ojos entornados, me contó el horror que yo ya medio adivinaba.
+
+Su amo se había quitado la vida.
+
+Subí con él a la habitación. Lo que vi allí no se lo contaré. Se había cortado el cuello con la navaja de afeitar. Era un tajo espantoso. Los dos hombres lo habían tendido en la cama y le habían compuesto los miembros. Había ocurrido, como proclamaba el inmenso charco de sangre del suelo, a cierta distancia, entre la cama y la ventana. Había alfombra alrededor de la cama y una alfombra bajo el tocador, pero ninguna en el resto del suelo, pues, según dijo el criado, a su amo no le gustaba tener alfombra en el dormitorio. En aquella habitación sombría, y ahora terrible, uno de los grandes olmos que oscurecían la casa movía lentamente la sombra de una de sus grandes ramas sobre aquel suelo espantoso.
+
+Hice una seña al criado y bajamos juntos. Desde el vestíbulo pasé a una habitación anticuada, revestida de madera, y allí, de pie, oí todo lo que el criado tenía que contar. No era gran cosa.
+
+—Saqué la conclusión, señor, por sus palabras y por su cara, señor, cuando se marchó usted anoche, de que creía que mi amo estaba gravemente enfermo. Pensé que quizá temiera usted un ataque o algo así. De modo que seguí muy al pie de la letra sus indicaciones. Se quedó levantado hasta tarde, hasta pasadas las tres. No escribía ni leía. Hablaba mucho solo, pero eso no tenía nada de raro. Hacia esa hora le ayudé a desvestirse, y lo dejé en zapatillas y bata. Volví sin hacer ruido al cabo de una media hora. Estaba en la cama, desvestido del todo, y había dos velas encendidas en la mesa, junto a la cama. Cuando entré estaba apoyado en el codo, mirando hacia el otro lado de la cama. Le pregunté si deseaba algo, y me dijo que no.
+
+»No sé si fue por lo que usted me había dicho, señor, o por algo un poco raro en él, pero anoche estaba inquieto, inquieto como nunca, por él.
+
+»Al cabo de otra media hora, o quizá algo más, volví a subir. No le oí hablar como antes. Entreabrí la puerta. Las dos velas estaban apagadas, lo que no era normal. Yo llevaba una palmatoria, y dejé entrar la luz, solo un poquito, mirando con cuidado a mi alrededor. Le vi sentado en esa silla junto al tocador, vestido otra vez. Se volvió y me miró. Me pareció raro que se hubiera levantado y vestido y que hubiera apagado las velas para sentarse a oscuras de aquel modo. Pero me limité a preguntarle otra vez si podía hacer algo por él. Me dijo que no, de un modo bastante brusco, me pareció. Le pregunté si podía encender las velas, y me dijo: «Haga lo que quiera, Jones». Así que las encendí, y me quedé por la habitación un rato, y me dijo: «Dígame la verdad, Jones, ¿por qué ha vuelto? ¿No ha oído a nadie maldecir?». «No, señor», le dije, preguntándome qué querría decir.
+
+»«No», repitió él después de mí, «claro que no»; y yo le dije: «¿No sería mejor, señor, que se acostara? Son ya las cinco»; y él no dijo más que: «Seguramente; buenas noches, Jones». Así que me fui, señor, pero en menos de una hora volví. La puerta estaba cerrada, y él me oyó y me preguntó, desde la cama, me pareció, qué quería, y me pidió que no volviera a molestarle. Me acosté y dormí un poco. Debían de ser entre las seis y las siete cuando volví a subir. La puerta seguía cerrada y él no respondió, así que no quise molestarle y, pensando que dormía, lo dejé hasta las nueve. Tenía la costumbre de llamar cuando quería que yo acudiera, y yo no tenía una hora fija para despertarle. Llamé muy suavemente y, como no obtuve respuesta, me mantuve apartado un buen rato, suponiendo que estaba descansando un poco. No fue hasta las once cuando empecé a inquietarme de verdad por él, porque, que yo recuerde, nunca se levantaba más tarde de las diez y media. No obtuve respuesta. Golpeé y le llamé, y seguía sin responder. Así que, como yo solo no podía forzar la puerta, llamé a Thomas, el de las cuadras, y entre los dos la forzamos y lo encontramos de esa manera espantosa que usted ha visto.
+
+Jones no tenía nada más que contar. El pobre señor Jennings era muy apacible y muy bondadoso. Toda su servidumbre le tenía cariño. Pude ver que el criado estaba muy conmovido.
+
+Así, abatido y agitado, salí de aquella casa terrible y de su oscuro dosel de olmos, y espero no volver a verla nunca. Mientras le escribo, me siento como un hombre que solo ha despertado a medias de un sueño espantoso y monótono. Mi memoria rechaza la escena con incredulidad y horror. Y, sin embargo, sé que es verdad. Es la historia del proceso de un veneno, un veneno que excita la acción recíproca del espíritu y del nervio y paraliza el tejido que separa esas funciones afines de los sentidos, la externa y la interior. Así nos encontramos con extraños compañeros de lecho, y lo mortal y lo inmortal traban conocimiento antes de tiempo.
+
+->**CONCLUSIÓN**<-
+
+->*Unas palabras para los que sufren*<-
+
+Mi querido Van L.: usted ha padecido una afección semejante a la que acabo de describir. Dos veces se quejó de una recaída.
+
+¿Quién, después de Dios, le curó? Su humilde servidor, Martin Hesselius. Permítame más bien adoptar la piedad, más enfática, de cierto buen cirujano francés de hace trescientos años: «Yo le traté, y Dios le curó».
+
+Vamos, amigo mío, no hay que dejarse llevar por la hipocondría. Permítame contarle un hecho.
+
+He encontrado y tratado, como muestra mi libro, cincuenta y siete casos de esta clase de visión, que denomino indistintamente «sublimada», «precoz» e «interior».
+
+Hay otra clase de afecciones a las que se llama con propiedad —aunque suelen confundirse con las que yo describo— ilusiones espectrales. A estas últimas las considero no menos sencillamente curables que un resfriado o una dispepsia sin importancia.
+
+Son las que entran en la primera categoría las que ponen a prueba la prontitud de nuestro pensamiento. Cincuenta y siete casos así he encontrado, ni más ni menos. ¿Y en cuántos he fracasado? En ni uno solo.
+
+No hay aflicción de la condición mortal que pueda dominarse con más facilidad y certeza, con un poco de paciencia y una confianza razonable en el médico. Con estas sencillas condiciones, considero la curación absolutamente segura.
+
+Ha de recordar usted que yo ni siquiera había empezado a tratar el caso del señor Jennings. No me cabe ninguna duda de que le habría curado por completo en dieciocho meses, o quizá se habría prolongado hasta dos años. Algunos casos se curan muy deprisa; otros son sumamente lentos. Todo médico inteligente que dedique reflexión y diligencia a la tarea logrará la curación.
+
+Conoce usted mi tratado sobre *Las funciones cardinales del cerebro*. En él, con la prueba de innumerables hechos, demuestro, a mi juicio, la gran probabilidad de una circulación a través de los nervios, arterial y venosa en su mecanismo. En este sistema, así considerado, el cerebro es el corazón. El fluido que desde él se propaga por una clase de nervios regresa alterado por otra, y la naturaleza de ese fluido es espiritual, aunque no inmaterial, como tampoco lo son, según observé antes, la luz o la electricidad.
+
+Por diversos abusos, entre los que figura el uso habitual de agentes como el té verde, ese fluido puede verse afectado en su calidad, pero con más frecuencia se altera su equilibrio. Como ese fluido es lo que tenemos en común con los espíritus, una congestión en las masas del cerebro o de los nervios relacionadas con el sentido interior forma una superficie indebidamente expuesta sobre la que pueden obrar los espíritus desencarnados: así se establece, de manera más o menos efectiva, la comunicación. Entre esta circulación cerebral y la circulación cardiaca hay una íntima afinidad. La sede, o más bien el instrumento, de la visión exterior es el ojo. La sede de la visión interior es el tejido nervioso y el cerebro, justo alrededor y por encima de la ceja. Recuerde con qué eficacia disipé sus visiones con la simple aplicación de agua de colonia helada. Pocos casos, sin embargo, pueden tratarse exactamente igual con un éxito que se parezca a la rapidez. El frío actúa con fuerza para repeler el fluido nervioso. Si se prolonga lo bastante, llega a producir esa insensibilidad permanente que llamamos entumecimiento y, si se prolonga un poco más, la parálisis, tanto muscular como sensorial.
+
+No tengo, repito, la menor duda de que primero habría velado y por último sellado ese ojo interior que el señor Jennings había abierto sin advertirlo. Esos mismos sentidos se abren en el *delirium tremens*, y vuelven a cerrarse por completo cuando la actividad excesiva del corazón cerebral, y las prodigiosas congestiones nerviosas que la acompañan, terminan con un cambio decidido en el estado del cuerpo. Es actuando con constancia sobre el cuerpo, mediante un proceso sencillo, como se produce ese resultado, y se produce inevitablemente. Nunca he fracasado.
+
+El pobre señor Jennings se quitó la vida. Pero aquella catástrofe fue el resultado de una enfermedad completamente distinta que, por así decirlo, se proyectó sobre la dolencia ya establecida. Su caso era, en el sentido más propio, una complicación, y el mal al que en realidad sucumbió fue una manía suicida hereditaria. Al pobre señor Jennings no puedo llamarlo paciente mío, pues ni siquiera había empezado a tratar su caso, y él aún no me había concedido, estoy convencido, su confianza plena y sin reservas. Si el paciente no se pone del lado de la enfermedad, su curación es segura.

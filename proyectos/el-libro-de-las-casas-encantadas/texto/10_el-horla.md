@@ -333,7 +333,7 @@ Se quedó tan sorprendida que no me atreví a insistir. Intenté, sin embargo, d
 
 2 de agosto. — Nada nuevo; hace un tiempo espléndido. Paso los días mirando correr el Sena.
 
-4 de agosto. — Riñas entre mis criados. Sostienen que, por la noche, alguien rompe los vasos dentro de los armarios. El ayuda de cámara acusa a la cocinera, que acusa a la costurera, que acusa a los otros dos. ¿Quién es el culpable? ¡Muy listo habría de ser quien lo dijera!
+4 de agosto. — Riñas entre mis criados. Sostienen que, por la noche, alguien rompe los vasos dentro de los armarios. El ayuda de cámara acusa a la cocinera, que acusa a la lencera, que acusa a los otros dos. ¿Quién es el culpable? ¡Muy listo habría de ser quien lo dijera!
 
 6 de agosto. — Esta vez no estoy loco. He visto…, he visto…, ¡he visto!… Ya no puedo dudar…, ¡he visto!… Todavía tengo frío hasta en las uñas…, todavía tengo miedo hasta en los tuétanos…, ¡he visto!…
 
