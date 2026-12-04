@@ -247,6 +247,14 @@ Claude no genera imágenes salvo con Higgsfield (vía 3, aprobada el 17-11-2026)
 `propuesto → aprobado → texto → maquetado → cubierta → revisión → listo para KDP`, registrado en
 `proyectos/<slug>/estado.md` (fase, decisiones del responsable con fecha, pendientes).
 
+**Libros traducidos por la casa**: `aprobado → traducción → revisión de la traducción → texto → maquetado → …`.
+La revisión de la traducción es obligatoria (decisión del responsable, 4-12-2026), en cualquier lengua de partida.
+Comprende tres pasadas separadas: traducción con cotejo estructural, pasada de estilo solo en español y cotejo de
+control por muestreo frente al original. Se mide con un umbral de incidencias por capítulo. El método está en
+`plantillas/revision-traduccion.md` y coincide con la skill «revision-traduccion». No se maqueta sin el informe
+`proyectos/<slug>/revision-traduccion.md`, cuyo veredicto debe figurar en el informe semanal. En los libros ya
+publicados, corregir es una CONSULTA (implica volver a subirlos a KDP).
+
 Antes de dar un libro por «listo para KDP», prepara su **ficha KDP** en `proyectos/<slug>/kdp.md` a partir de
 `plantillas/ficha-kdp.md` (petición del responsable, 24-11-2026). Debe incluir:
 - título, subtítulo y serie;
