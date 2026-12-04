@@ -1,5 +1,5 @@
 ## LA LITERA DE ARRIBA
-@lamina laminas/16_litera.jpg | Ilustración de la primera edición de este volumen (El Gabinete Negro).
+@lamina laminas/16_litera.jpg
 -->*F. Marion Crawford (1886)*
 
 > *Francis Marion Crawford (1854-1909), novelista estadounidense afincado en Italia, escribió este relato para un anuario navideño londinense fechado en 1886; figura también en su recopilación póstuma* Uncanny Tales *(1911). La casa encantada es aquí un camarote de vapor transatlántico, el número ciento cinco, y lo que lo habita ha subido del mar.*

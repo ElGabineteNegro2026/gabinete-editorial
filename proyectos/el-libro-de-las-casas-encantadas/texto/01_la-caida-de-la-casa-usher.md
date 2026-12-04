@@ -1,5 +1,5 @@
 ## LA CAÍDA DE LA CASA USHER
-@lamina laminas/01_usher.jpg | Ilustración de la primera edición de este volumen (El Gabinete Negro).
+@lamina laminas/01_usher.jpg
 -->*Edgar Allan Poe (1839)*
 
 > *Poe publicó este cuento en el* Burton's Gentleman's Magazine *en septiembre de 1839 y lo retocó para sus* Tales *de 1845, versión que aquí se traduce. Una casa que enferma con quienes la habitan, una hermana sepultada antes de tiempo y un poema cantado al son de una guitarra: el modelo de cuantas casas encantadas vinieron después.*

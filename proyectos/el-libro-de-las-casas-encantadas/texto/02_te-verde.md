@@ -1,5 +1,5 @@
 ## TÉ VERDE
-@lamina laminas/02_te-verde.jpg | Ilustración de la primera edición de este volumen (El Gabinete Negro).
+@lamina laminas/02_te-verde.jpg
 -->*J. Sheridan Le Fanu (1869)*
 
 > *El irlandés Joseph Sheridan Le Fanu publicó «Té verde» en la revista de Dickens* All the Year Round *(1869) y lo puso a la cabeza de* In a Glass Darkly *(1872), cuyo texto seguimos. No hay aquí casa en ruinas: la casa encantada es un hombre, un clérigo de vida apacible al que una presencia diminuta no deja solo ni un instante.*

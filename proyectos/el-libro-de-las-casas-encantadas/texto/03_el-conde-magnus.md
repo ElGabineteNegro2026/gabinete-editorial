@@ -1,5 +1,5 @@
 ## EL CONDE MAGNUS
-@lamina laminas/03_conde-magnus.jpg | Ilustración de la primera edición de este volumen (El Gabinete Negro).
+@lamina laminas/03_conde-magnus.jpg
 -->*M. R. James (1904)*
 
 > *Montague Rhodes James, medievalista y rector del King's College de Cambridge, leía sus cuentos de fantasmas a sus amigos en las noches de Navidad. «El conde Magnus» apareció en* Ghost Stories of an Antiquary *(1904): una cripta sueca, un mausoleo con tres candados y un viajero demasiado curioso. Pocas veces la casa que se abandona ha pesado tanto como la que se cierra con llave.*

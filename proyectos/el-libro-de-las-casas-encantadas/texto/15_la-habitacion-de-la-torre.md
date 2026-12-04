@@ -1,5 +1,5 @@
 ## LA HABITACIÓN DE LA TORRE
-@lamina laminas/15_torre.jpg | Ilustración de la primera edición de este volumen (El Gabinete Negro).
+@lamina laminas/15_torre.jpg
 -->*E. F. Benson (1912)*
 
 > *Relato que da título a* The Room in the Tower and Other Stories *(1912), el primer libro de fantasmas de Benson. Un sueño recurrente durante quince años, una casa de ladrillo rojo que el soñador no ha visto nunca y una habitación en lo alto de la torre que lo espera: uno de los clásicos indiscutibles del vampirismo inglés.*

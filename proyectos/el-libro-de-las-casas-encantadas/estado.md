@@ -40,3 +40,11 @@
   **1,179 in PROVISIONAL** (estimación: 396 × 0,0025 + 0,189, la fórmula que cuadra con las plantillas de KDP de
   *Licántropos* y *Noche de difuntos*). Hay que confirmarlo con la calculadora de KDP antes de subir.
 - Blackwood va incluido hasta que se confirme la licencia; si no, se quita y se rehace la maqueta (≈ −20 págs.).
+
+## Decisiones del responsable (4-12-2026)
+- **Mismo ISBN** (9798199035477): la reedición se sube como revisión del título publicado. **Papel crema.**
+- **Blackwood**: la licencia lo cubre → «La casa vacía» se queda.
+- **Sin lámina para Jacobs.** **Sin créditos de las láminas** (ni pies ni mención en créditos o apéndice).
+- Cubierta: **quitar el logotipo de la portada** y poner el nombre de la editorial donde mejor quede → hecho:
+  logotipo borrado (rellenado con el follaje de ambos lados) y «EL GABINETE NEGRO» en la contracubierta, en el oro del
+  diseño, bajo el ornamento que cierra la lista de autores.

@@ -1,5 +1,5 @@
 ## EL TESORO DEL ABAD THOMAS
-@lamina laminas/05_abad-thomas.jpg | Ilustración de la primera edición de este volumen (El Gabinete Negro).
+@lamina laminas/05_abad-thomas.jpg
 -->*M. R. James (1904)*
 
 > *Cierra* Ghost Stories of an Antiquary *(1904) este relato de vidrieras, criptogramas y un pozo en el patio de una abadía premonstratense de la Renania. M. R. James, que catalogó durante años los manuscritos y las vidrieras de Cambridge, hizo con él su homenaje a la erudición paciente… y a lo que esa paciencia puede desenterrar.*

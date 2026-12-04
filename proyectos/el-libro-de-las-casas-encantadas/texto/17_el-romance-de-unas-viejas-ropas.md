@@ -1,5 +1,5 @@
 ## EL ROMANCE DE UNAS VIEJAS ROPAS
-@lamina laminas/17_viejas-ropas.jpg | Ilustración de la primera edición de este volumen (El Gabinete Negro).
+@lamina laminas/17_viejas-ropas.jpg
 -->*Henry James (1868)*
 
 > *Henry James tenía veinticuatro años cuando* The Atlantic Monthly *publicó este relato en febrero de 1868; lo revisó para* Stories Revived *(1885), versión que aquí se traduce. Dos hermanas, un mismo pretendiente y un arcón cerrado con tres candados en el desván de una casa de la Nueva Inglaterra colonial: el primer cuento de fantasmas de un maestro del género.*

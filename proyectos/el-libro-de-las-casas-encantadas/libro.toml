@@ -3,12 +3,12 @@ titulo = "El libro de las casas encantadas"
 subtitulo = ""
 autor = "Poe, Le Fanu, M. R. James, Lovecraft y otros"
 volumen = "I"
-isbn = "9798199035477"        # ISBN de la edición publicada. CONSULTA: ¿misma ISBN (revisión) o nuevo ISBN (nueva edición)?
+isbn = "9798199035477"        # mismo ISBN que la edición publicada (decisión del responsable, 4-12-2026)
 isbn_ebook = ""
 creditos_obra = [
   "Contenido y títulos originales:",
   "Edgar Allan Poe: «La caída de la Casa Usher» (The Fall of the House of Usher, 1839) · J. S. Le Fanu: «Té verde» (Green Tea, 1869) · M. R. James: «El conde Magnus» (Count Magnus, 1904), «Silba y acudiré» (“Oh, Whistle, and I'll Come to You, My Lad”, 1904), «El tesoro del abad Thomas» (The Treasure of Abbot Thomas, 1904), «El fresno» (The Ash-tree, 1904) · H. P. Lovecraft: «Las ratas en las paredes» (The Rats in the Walls, 1924) · E. F. Benson: «El cobrador del autobús» (The Bus-Conductor, 1906), «El ahorcamiento de Alfred Wadham» (The Hanging of Alfred Wadham, 1929), «La habitación de la torre» (The Room in the Tower, 1912) · Algernon Blackwood: «La casa vacía» (The Empty House, 1906) · Guy de Maupassant: «El Horla» (Le Horla, 1887) · Bram Stoker: «La casa del juez» (The Judge's House, 1891) · Edith Wharton: «Después» (Afterward, 1910) · Virginia Woolf: «Una casa encantada» (A Haunted House, 1921) · F. Marion Crawford: «La litera de arriba» (The Upper Berth, 1886) · Henry James: «El romance de unas viejas ropas» (The Romance of Certain Old Clothes, 1868) · W. W. Jacobs: «La casa del portazgo» (The Toll-House, 1907)",
-  "Edición revisada, 2026. Ilustraciones de la primera edición.",
+  "Edición revisada, 2026.",
 ]
 traduccion = "Traducción: El Gabinete Negro"
 capitulos_en_impar = false

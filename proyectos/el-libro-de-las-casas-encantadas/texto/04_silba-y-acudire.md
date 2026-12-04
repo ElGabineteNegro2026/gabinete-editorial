@@ -1,5 +1,5 @@
 ## SILBA Y ACUDIRÉ, MUCHACHO
-@lamina laminas/04_silba.jpg | Ilustración de la primera edición de este volumen (El Gabinete Negro).
+@lamina laminas/04_silba.jpg
 -->*M. R. James (1904)*
 
 > *El título procede de una canción de Robert Burns en la que una muchacha promete acudir en cuanto su enamorado silbe. M. R. James lo convirtió, en* Ghost Stories of an Antiquary *(1904), en la historia de un profesor escéptico, un silbato hallado entre unas ruinas templarias y una habitación de hostal con dos camas, una de ellas vacía. O eso cree él.*

@@ -1,5 +1,5 @@
 ## EL FRESNO
-@lamina laminas/14_fresno.jpg | Ilustración de la primera edición de este volumen (El Gabinete Negro).
+@lamina laminas/14_fresno.jpg
 -->*M. R. James (1904)*
 
 > *Publicado en* Ghost Stories of an Antiquary *(1904), «El fresno» lleva a M. R. James a la Inglaterra de los procesos por brujería y a una casa de campo de Suffolk que, generación tras generación, guarda una habitación en la que nadie quiere dormir. Junto a la ventana, un árbol viejo; dentro del árbol, una herencia.*

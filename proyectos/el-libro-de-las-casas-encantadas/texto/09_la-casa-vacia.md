@@ -1,5 +1,5 @@
 ## LA CASA VACÍA
-@lamina laminas/09_casa-vacia.jpg | Ilustración de la primera edición de este volumen (El Gabinete Negro).
+@lamina laminas/09_casa-vacia.jpg
 -->*Algernon Blackwood (1906)*
 
 > *Relato que abre* The Empty House and Other Ghost Stories *(1906), el primer libro de Blackwood. Una solterona aficionada a la investigación psíquica, su sobrino y las llaves de la casa con peor fama de una plaza de provincias: una noche entera dentro de un edificio idéntico a sus vecinos y, sin embargo, «horriblemente distinto».*

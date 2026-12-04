@@ -1,5 +1,5 @@
 ## LA CASA DEL JUEZ
-@lamina laminas/11_casa-del-juez.jpg | Ilustración de la primera edición de este volumen (El Gabinete Negro).
+@lamina laminas/11_casa-del-juez.jpg
 -->*Bram Stoker (1891)*
 
 > *Bram Stoker (1847-1912) publicó este cuento en el número de Navidad de* Holly Leaves *en 1891, seis años antes de* Drácula*; se recogió después en* Dracula's Guest *(1914). Un estudiante alquila, para preparar sus exámenes en paz, la casa vacía de un juez implacable. Las ratas, el cuadro y la cuerda de la campana hacen el resto.*

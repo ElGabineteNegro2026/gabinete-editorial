@@ -55,6 +55,6 @@ La envidia y el rencor fraternal trascienden la muerte. El arcón del ático se 
 Cuatro amigos apuestan a pasar la noche en una casa donde todos los inquilinos han muerto de la misma manera. Jacobs, el autor de «La pata de mono», cierra el volumen con la casa encantada en su forma más pura: la que no necesita explicar nada, solo esperar a que alguien suba la escalera.
 
 **Sobre esta edición**
-Esta edición revisada (2026) presenta traducciones nuevas y propias de El Gabinete Negro, hechas directamente de los originales en inglés y en francés. Las ilustraciones que acompañan a cada relato se hicieron para la primera edición de este volumen.
+Esta edición revisada (2026) presenta traducciones nuevas y propias de El Gabinete Negro, hechas directamente de los originales en inglés y en francés.
 
 Estos expedientes quedan ahora en sus manos. Procedan con cautela. Las casas que aquí se describen han sido cerradas, pero sus puertas, en la imaginación, permanecen siempre abiertas.
