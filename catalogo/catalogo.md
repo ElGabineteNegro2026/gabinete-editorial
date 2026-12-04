@@ -10,7 +10,7 @@ diciembre). Sin bajas.
 ## Colección Archivo Arcano (5)
 - El libro de los licántropos: Historias de hombres lobo, de Petronio a Saki — 24,95 € (alta 12-2026)
 - Drácula: Los manuscritos perdidos — 29,49 €
-- El libro de las casas encantadas — 34,49 €
+- El libro de las casas encantadas — 34,49 € (reedición revisada en KDP el 4-12-2026: traducciones propias, 396 págs.)
 - El libro de los cultos prohibidos — 29,95 €
 - El libro de los objetos malditos — 25,49 €
 

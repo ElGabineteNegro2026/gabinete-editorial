@@ -48,3 +48,7 @@
 - Cubierta: **quitar el logotipo de la portada** y poner el nombre de la editorial donde mejor quede → hecho:
   logotipo borrado (rellenado con el follaje de ambos lados) y «EL GABINETE NEGRO» en la contracubierta, en el oro del
   diseño, bajo el ornamento que cierra la lista de autores.
+
+## 4-12-2026: subida a KDP
+- **Fase: publicado (reedición revisada).** El responsable ha actualizado el título en Amazon con este interior
+  (396 páginas) y la cubierta ajustada; mismo ISBN.

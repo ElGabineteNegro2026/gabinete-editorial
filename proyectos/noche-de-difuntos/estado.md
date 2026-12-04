@@ -143,3 +143,5 @@
   **tapa dura** `cubierta/noche-de-difuntos_cubierta_tapa_dura.pdf` (14,809 × 10,417 in, plantilla de KDP), portada de
   ebook y EPUB. Al estar publicado, la tapa blanda y el ebook se actualizan con una resubida (no cuenta para el cupo).
 - CONSULTA: aprobar la portada corregida.
+- **4-12-2026: portada corregida aprobada** por el responsable (tapa blanda, tapa dura y ebook). Pendiente: resubirla en
+  KDP (tapa blanda y ebook; la tapa dura, cuando se cree el título).
