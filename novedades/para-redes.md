@@ -210,14 +210,14 @@ atribuirla a un artista.
 - **Autores:** Burns, Gogol, Barham, Hawthorne, Gaskell, Stevenson, M. R. James y Whitehead.
 - **Colección:** Black Cabinet Classics n.º 3 (línea en inglés).
 - **Fecha prevista:** envío a KDP la semana del 20 al 26 de diciembre de 2026.
-- **Precio:** propuesta 14,99 $ tapa blanda (254 páginas); 4,99 $ ebook (pendiente de aprobación).
+- **Precio:** 14,99 $ tapa blanda (254 páginas); 4,99 $ ebook (aprobados el 3-12-2026).
 - **Sinopsis breve:** nueve relatos y poemas clásicos de brujas y brujería, de Escocia a Ucrania y de Salem a las Antillas,
   en edición anotada: introducción, una nota para cada texto, cronología de los procesos y glosario de escocés.
 - **Ganchos para redes:**
   1. «The fires went out. The stories did not.»
   2. Del aquelarre de Alloway Kirk (Burns) a las runas de M. R. James: un siglo de brujas en la literatura.
   3. Salem, 1692: una huérfana inglesa que canta las baladas de su tierra es acusada de bruja (Gaskell).
-- **Portada (pendiente de aprobación; no publicar aún):** `proyectos/the-witchs-mark/cubierta/the-witchs-mark_portada_ebook.jpg`
+- **Portada (aprobada el 3-12-2026):** `proyectos/the-witchs-mark/cubierta/the-witchs-mark_portada_ebook.jpg`
 
 ## El libro de las momias — *Relatos de momias y maldiciones del antiguo Egipto, de Poe a Lovecraft*
 
@@ -232,3 +232,33 @@ atribuirla a un artista.
   2. Lovecraft escribió para Houdini un relato bajo la Esfinge.
   3. En Tenerife también se momificaba a los muertos: así lo contaba un fraile en 1594.
 - **Portada:** `proyectos/el-libro-de-las-momias/cubierta/el-libro-de-las-momias_portada_ebook.jpg`
+
+## La niebla del 26 de octubre — *y otras historias singulares*
+
+- **Autor:** Maurice Renard (traducción de la casa; no anunciar como «primera traducción» hasta comprobarlo en la BNE).
+- **Colección:** Límite Abisal, vol. XXI.
+- **Fecha prevista:** envío a KDP la semana del 27 de diciembre de 2026 al 2 de enero de 2027.
+- **Precio:** 17,95 € tapa blanda (286 páginas).
+- **Sinopsis breve:** dos sabios suben en 1907 a una colina de Champaña; cuando la niebla se levanta, el paisaje ya no es
+  el de su siglo. Once historias del autor de *El peligro azul*, entre el horror científico y lo maravilloso, con la novela
+  corta «El viaje inmóvil».
+- **Ganchos para redes:**
+  1. Una niebla de otoño que, al levantarse, deja ver la Tierra de hace millones de años.
+  2. «Lo maravilloso científico»: el Wells francés, en traducción nueva para esta edición.
+  3. Un hombre escribe al fiscal la carta de su suicidio porque a las cuatro y media espera una visita.
+- **Portada (aprobada el 3-12-2026):** `proyectos/la-niebla-del-26-de-octubre/cubierta/la-niebla-del-26-de-octubre_portada_ebook.jpg`
+
+## Bajo la luz roja — *Cuentos crueles*
+
+- **Autor:** Maurice Level (traducción de la casa).
+- **Colección:** Cámara Sellada, vol. XVIII.
+- **Fecha prevista:** envío a KDP la semana del 27 de diciembre de 2026 al 2 de enero de 2027.
+- **Precio:** 14,95 € tapa blanda (172 páginas); 4,99 € ebook.
+- **Sinopsis breve:** veintiséis cuentos del maestro francés del *conte cruel* y autor del Grand Guignol. Sin fantasmas ni
+  monstruos: el miedo, la culpa y la crueldad de la gente corriente, en relatos de pocas páginas que terminan con un golpe seco.
+- **Ganchos para redes:**
+  1. Un viudo revela, a la luz roja del cuarto oscuro, la fotografía que hizo a su mujer muerta.
+  2. El escritor del Grand Guignol al que comparaban con Poe y con Maupassant.
+  3. Cuentos de cinco páginas que no se olvidan: para leer de uno en uno, con la luz encendida.
+- **Portada (aprobada el 3-12-2026):** `proyectos/bajo-la-luz-roja/cubierta/bajo-la-luz-roja_portada_ebook.jpg`
+

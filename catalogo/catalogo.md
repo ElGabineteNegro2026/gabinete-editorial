@@ -1,11 +1,9 @@
-# Catálogo publicado (tienda, 3-12-2026)
+# Catálogo publicado (tienda, 7-12-2026)
 
 Se actualiza en cada revisión semanal desde la API de la tienda.
 Fuente: `https://elgabinetenegro.com/wp-json/wc/store/v1/products?per_page=100` (57 productos, 47 libros).
-Altas desde el 30-11-2026 (3): *Lo que yace eternamente: Lovecraft esencial* (Límite Abisal, 21,95 €), *Noche de difuntos:
-Antología esencial del relato gótico y de fantasmas* (Cámara Sellada, 19,95 €) y *El libro de los licántropos: Historias de
-hombres lobo, de Petronio a Saki* (Archivo Arcano, 24,95 €; en la tienda antes de su envío a KDP, previsto del 6 al 12 de
-diciembre). Sin bajas.
+Sin altas, bajas ni cambios de precio desde el 3-12-2026 (comprobado el 7-12-2026). Últimas altas (30-11 a 3-12): *Lo que yace
+eternamente*, *Noche de difuntos* y *El libro de los licántropos*.
 
 ## Colección Archivo Arcano (5)
 - El libro de los licántropos: Historias de hombres lobo, de Petronio a Saki — 24,95 € (alta 12-2026)

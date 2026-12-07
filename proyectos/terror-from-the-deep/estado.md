@@ -113,3 +113,6 @@
 - **Envío la semana del 6 al 12 de diciembre de 2026, con todos los países** (incluidos España, México y Colombia).
   Queda registrado el aviso del Editor Jefe: H. G. Wells (†13-8-1946) entra en dominio público en España el 1-1-2027.
 - `kdp.md` actualizado (territorios: todos).
+
+## 7-12-2026
+- Precio de la tapa blanda en Amazon.com corregido en `kdp.md`: **15,99 $** (DC-7, aprobada el 3-12-2026; antes 16,99 $).

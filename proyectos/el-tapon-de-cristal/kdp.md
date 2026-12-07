@@ -88,7 +88,7 @@ Elegir en el selector las rutas más parecidas y las mismas que en *813*, en tap
 | Manuscrito | `interior/el-tapon-de-cristal_interior_6x9.pdf` (**268 páginas**, tras el cotejo con la edición Lafitte) |
 | Cubierta | `cubierta/el-tapon-de-cristal_cubierta_kdp.pdf` (aprobada): KDP debe pedir **12,920 × 9,250 in** (lomo 0,670 in). Si pide otra medida, no subirla y avisar al Editor Jefe. |
 | Territorios | Todos |
-| Precio (aprobado) | **16,49 €** (Amazon.es, IVA incluido; el mismo PVP en la tienda web, por la ley del precio fijo) · Amazon.com **17,99 $** · Reino Unido **14,49 £** · resto de mercados en euros: **16,49 €** |
+| Precio (aprobado, DC-6, 3-12-2026) | **14,95 €** (Amazon.es, IVA incluido; el mismo PVP en la tienda web, por la ley del precio fijo) · Amazon.com **14,99 $** · Reino Unido **12,99 £** · resto de mercados en euros: **14,95 €** (dólares y libras según la regla de «otros mercados» de DC-2) |
 | Distribución ampliada | No |
 
 ---

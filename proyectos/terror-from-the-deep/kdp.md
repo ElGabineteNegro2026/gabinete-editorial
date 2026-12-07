@@ -96,7 +96,7 @@ Alternativa: «Fiction › Horror › Occult» o «Literary Collections › Anth
 | Manuscrito | `interior/terror-from-the-deep_interior_6x9.pdf` (**290 páginas**) |
 | Cubierta | `cubierta/terror-from-the-deep_cubierta_kdp.pdf`: **12,975 × 9,25 in**, 300 ppp, sin fuentes |
 | Territorios | **Todos** (decisión del responsable, 30-11-2026) |
-| Precio (aprobado) | Amazon.com **16,99 $** · Reino Unido **12,99 £** · Amazon.de, .fr, .es, .it, .nl **15,99 €** · Canadá **22,99 CAD** · Australia **26,99 AUD** |
+| Precio (aprobado; DC-7, 3-12-2026) | Amazon.com **15,99 $** · Reino Unido **12,99 £** · Amazon.de, .fr, .es, .it, .nl **15,99 €** · Canadá **22,99 CAD** · Australia **26,99 AUD** |
 | Distribución ampliada | No |
 
 ---

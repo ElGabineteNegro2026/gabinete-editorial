@@ -10,7 +10,7 @@
 - Precio: 13,95 € tapa blanda / 2,99 € ebook (como los Dossiers I-III), CONSULTA.
 
 ## Precio (2-12-2026)
-- **Aprobado**: 16,49 € tapa blanda y 2,99 € ebook.
+- ~~16,49 €~~ → **14,95 € tapa blanda** (DC-6, 3-12-2026) y 2,99 € ebook. Ficha `kdp.md` corregida el 7-12-2026.
 
 ## Traducción y maqueta (3-12-2026)
 - Fuente: fr.wikisource, `Le_Bouchon_de_cristal/Texte_entier` (texto validado), copia en `fuente/` con URL.
