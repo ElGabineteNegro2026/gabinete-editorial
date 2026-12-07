@@ -1,0 +1,25 @@
+coleccion = "camara-sellada"
+titulo = "La mujer alta"
+subtitulo = "Cuentos de terror españoles del siglo XIX"
+autor = "Alarcón, Bécquer, Pardo Bazán, Galdós y Clarín"
+volumen = "XIX"                    # PROVISIONAL (CONSULTA): siguiente tras Bajo la luz roja (XVIII); pendiente de confirmar
+isbn = "En trámite"
+creditos_obra = [
+  "Contenido y primera publicación:",
+  "Pedro Antonio de Alarcón: «La mujer alta» (fechado en Valdemoro, agosto de 1881; recogido en Narraciones inverosímiles, 1882) y «El clavo» (1853; recogido en Cuentos amatorios, 1881) · Gustavo Adolfo Bécquer: «La ajorca de oro» (El Contemporáneo, 1861), «El Cristo de la calavera» (El Contemporáneo, 1862), «El miserere» (El Contemporáneo, 1862), «El gnomo» (La América, 1863) y «El beso» (La América, 1863) · Emilia Pardo Bazán: «El indulto» (La Revista Ibérica, 1883), «Un destripador de antaño» (La España Moderna, 1890) y «El talismán» (Cuentos sacroprofanos, 1899) · Benito Pérez Galdós: «¿Dónde está mi cabeza?» (1892) · Leopoldo Alas, «Clarín»: «El dúo de la tos» (Cuentos morales, 1896)",
+]
+traduccion = "Textos originales en español, con la ortografía y la puntuación actualizadas para esta edición."
+capitulos_en_impar = false
+
+[cubierta]
+papel = "crema"
+ilustracion = "cubierta/ilustracion_20261207_1008_1_x2.png"   # propuesta única (OpenAI, 7-12-2026; ampliada ×2), pendiente de aprobación
+grabado = false
+encuadre = [0.5, 0.5]
+titulo_portada = "LA MUJER|ALTA"
+subtitulo_portada = "Cuentos de terror españoles del siglo XIX"
+autor_portada = "Alarcón · Bécquer · Pardo Bazán · Galdós · Clarín"
+paginas = 0
+sinopsis = "Una madrugada, en una calle desierta de Madrid, un joven ingeniero se cruza con una vieja altísima, inmóvil en el hueco de una puerta, que le sonríe como si lo conociera de siempre. La primera vez que la ve, muere su padre. La segunda, su novia.\n\nDoce cuentos de miedo escritos en español por los grandes narradores del siglo XIX: Pedro Antonio de Alarcón, Gustavo Adolfo Bécquer, Emilia Pardo Bazán, Benito Pérez Galdós y Clarín. Una estatua de piedra que defiende el honor de su dama, un *Miserere* que cantan los esqueletos de unos monjes, una fuente que habla de noche, un clavo hallado en una calavera, una raíz de mandrágora que gime en su caja de cristal. Leyendas de Toledo y del Moncayo, crímenes de aldea gallega, hoteles de enfermos y calles sin farolas: el lado oscuro de la literatura española, que no tiene nada que envidiar a Poe ni a Hoffmann. En la Cámara Sellada, el horror no grita: susurra."
+cita = "«Si era criatura humana, ya debe de haber muerto, y si no lo era…»"
+cita_autor = "Pedro Antonio de Alarcón, «La mujer alta»"
