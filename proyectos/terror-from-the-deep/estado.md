@@ -116,3 +116,4 @@
 
 ## 7-12-2026
 - Precio de la tapa blanda en Amazon.com corregido en `kdp.md`: **15,99 $** (DC-7, aprobada el 3-12-2026; antes 16,99 $).
+- **ISBN de la tapa blanda: 9798149882342** (dado por el responsable el 7-12-2026). Puesto en `libro.toml` (`isbn_ebook` vacío) y en `kdp.md`; interior regenerado: sigue en 290 págs., fuentes incrustadas, la cubierta no cambia. **Fase: listo para KDP.** Subir `interior/terror-from-the-deep_interior_6x9.pdf` (versión del 7-12).

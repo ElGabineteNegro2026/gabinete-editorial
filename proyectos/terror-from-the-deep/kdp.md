@@ -89,7 +89,7 @@ Alternativa: «Fiction › Horror › Occult» o «Literary Collections › Anth
 
 | Campo | Valor |
 |---|---|
-| ISBN | ISBN gratuito de KDP → `isbn` en `libro.toml` y regenerar el interior |
+| ISBN | **9798149882342** (tapa blanda, ISBN gratuito de KDP; dado por el responsable el 7-12-2026). Interior regenerado con él (290 págs.); el ebook no lleva ISBN |
 | Tinta y papel | Blanco y negro, **papel crema** |
 | Tamaño | 6 × 9 in, sin sangrado |
 | Acabado | **Mate** |
