@@ -157,7 +157,7 @@ en la descripción puede añadirse: «Edición en tapa dura ilustrada, con una l
 
 | Campo | Valor |
 |---|---|
-| ISBN | pendiente (el responsable no puede crearlo esta semana: cupo de subidas de KDP cerrado) |
+| ISBN | **9798149890798** (ISBN gratuito de KDP, dado por el responsable el 7-12-2026); interior de tapa dura regenerado con él |
 | Tinta y papel | Blanco y negro, **papel crema** |
 | Tamaño | 6 × 9 in · tapa dura laminada (*case laminate*) · acabado mate |
 | Manuscrito | `interior/noche-de-difuntos_interior_tapa_dura_6x9.pdf` (418 páginas) |

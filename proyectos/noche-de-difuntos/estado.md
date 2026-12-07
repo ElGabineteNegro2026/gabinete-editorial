@@ -145,3 +145,9 @@
 - CONSULTA: aprobar la portada corregida.
 - **4-12-2026: portada corregida aprobada** por el responsable (tapa blanda, tapa dura y ebook). Pendiente: resubirla en
   KDP (tapa blanda y ebook; la tapa dura, cuando se cree el título).
+
+## Tapa dura: ISBN (7-12-2026)
+- **ISBN de la tapa dura: 9798149890798** (dado por el responsable). Puesto en `[tapa_dura]` de `libro.toml` y en `kdp.md`.
+- Interior regenerado (`python3 scripts/maquetar.py proyectos/noche-de-difuntos --tapa-dura`): **418 páginas**, como la plantilla
+  de KDP, así que la cubierta `cubierta/noche-de-difuntos_cubierta_tapa_dura.pdf` (14,809 × 10,417 in) vale tal cual; fuentes incrustadas.
+- **Tapa dura: lista para KDP.** Subir `interior/noche-de-difuntos_interior_tapa_dura_6x9.pdf` y la cubierta de tapa dura (portada corregida del 4-12).
