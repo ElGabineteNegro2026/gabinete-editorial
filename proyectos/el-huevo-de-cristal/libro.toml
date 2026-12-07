@@ -1,0 +1,30 @@
+coleccion = "limite-abisal"
+titulo = "El huevo de cristal"
+subtitulo = "y otros relatos de lo extraño"   # título aprobado el 2-12-2026
+autor = "H. G. Wells"
+volumen = "XXII"               # PROVISIONAL (CONSULTA): propuesta tras XXI (Renard)
+pagina_resena = false          # como en La niebla del 26 de octubre (página de reseña pendiente de aprobación)
+isbn = "En trámite"
+creditos_obra = [
+  "H. G. Wells (1866-1946): obra en dominio público en España desde el 1 de enero de 2027",
+  "Contenido y títulos originales:",
+  "«El huevo de cristal» (The Crystal Egg, 1897) · «La historia de Plattner» (The Plattner Story, 1896) · «El extraordinario caso de los ojos de Davidson» (The Remarkable Case of Davidson’s Eyes, 1895) · «La historia del difunto señor Elvesham» (The Story of the Late Mr. Elvesham, 1896) · «El cuerpo robado» (The Stolen Body, 1898) · «La habitación roja» (The Red Room, 1896) · «La floración de la extraña orquídea» (The Flowering of the Strange Orchid, 1894) · «Pollock y el hombre porroh» (Pollock and the Porroh Man, 1895) · «El valle de las arañas» (The Valley of Spiders, 1903) · «El imperio de las hormigas» (The Empire of the Ants, 1905) · «Bajo el bisturí» (Under the Knife, 1896) · «La puerta en el muro» (The Door in the Wall, 1906) · «La estrella» (The Star, 1897)",
+  "Relatos recogidos por el autor en The Stolen Bacillus and Other Incidents (1895), The Plattner Story and Others (1897), Tales of Space and Time (1899), Twelve Stories and a Dream (1903) y The Country of the Blind and Other Stories (1911)",
+]
+traduccion = "Traducción: El Gabinete Negro"
+capitulos_en_impar = false
+
+[cubierta]
+# Propuesta única (7-12-2026): ilustración generada con la API de OpenAI; ver cubierta/CREDITOS.md.
+# Precio aprobado (2-12-2026): 15,95 € tapa blanda · 3,99 € ebook.
+# H. G. Wells (†13-8-1946): dominio público en España desde el 1-1-2027. No publicar antes.
+ilustracion = "cubierta/ilustracion_20261207_0958_1_x2.png"   # propuesta única (OpenAI, 7-12-2026; ampliada ×2)
+grabado = false
+encuadre = [0.5, 0.45]
+titulo_portada = "EL HUEVO|DE CRISTAL"
+subtitulo_portada = "y otros relatos de lo extraño"
+papel = "crema"
+paginas = 0
+sinopsis = "En una tienda mugrienta cerca de Seven Dials, un viejo anticuario descubre que un huevo de cristal pulido, mirado a oscuras y en el ángulo justo, muestra un valle de acantilados rojos, canales y criaturas aladas. Y que, desde el otro lado, algo le está mirando a él.\n\nUn profesor vuelve de nueve días de ausencia con el corazón a la derecha. Un joven hereda la fortuna de un anciano y algo más que su fortuna. Una orquídea florece por fin en un invernadero de Londres. Un estudiante ve, en pleno laboratorio, una playa del otro lado del mundo. Y una estrella errante entra en el sistema solar.\n\nTrece relatos de H. G. Wells, el autor de *La guerra de los mundos* y *La máquina del tiempo*, que inventaron buena parte de lo que hoy llamamos lo extraño. En una traducción nueva."
+cita = "«Ninguna teoría de la alucinación basta para explicar los hechos»."
+cita_autor = "H. G. Wells, «El huevo de cristal»"
