@@ -1,0 +1,6 @@
+
+## 20261207_1014 · gpt-image-2 · 1024x1536
+
+Night inside an old Victorian manor house in winter. In the foreground, large and dark, a young woman in a long Victorian dress seen from behind and slightly from the side, holding a lit candle, standing at a tall arched window; the wall around the window is covered with a bold, swirling, faintly sinister patterned wallpaper. Through the window, outside in the deep snow under a huge pale full moon, a small pale ghostly girl in a hooded cloak stands among bare twisted holly trees and presses one hand against the glass, looking up at her. Far off on the moor, a tiny old-fashioned coach with lamps on a lonely road. The woman and the window very large, the child small but clearly visible. Vertical composition. Printed in only two inks: black (#141414) and deep midnight slate blue (#2e4a6b) on warm bone-white paper (#ece4d3); the snow, the moon and the ghost child are the bare bone-white paper. Style: bold modern linocut / woodcut print, strong carved lines and flat areas, only two inks (black and one flat accent colour) on warm bone-white paper, no gradients, no photorealism. Book cover artwork for a classic horror/mystery edition. No text, no letters, no typography, no title, no border, no frame, no watermark.
+
+- ilustracion_20261207_1014_1.png

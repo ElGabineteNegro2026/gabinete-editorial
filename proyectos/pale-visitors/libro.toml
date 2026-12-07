@@ -1,0 +1,21 @@
+coleccion = "black-cabinet-classics"   # línea en inglés
+idioma = "en"
+titulo = "Pale Visitors"
+subtitulo = "Classic Ghost Stories by Women Writers"
+autor = "Gaskell, Oliphant, Vernon Lee, Gilman, Wharton and others"
+volumen = "4"                      # n.º 4 de Black Cabinet Classics (aprobado el 2-12-2026)
+isbn = "Pending"
+creditos_obra = [
+  "Contents and first publication:",
+  "Elizabeth Gaskell: “The Old Nurse’s Story” (1852) · Amelia B. Edwards: “The Phantom Coach” (1864), “The Four-Fifteen Express” (1866) · Rhoda Broughton: “The Truth, the Whole Truth, and Nothing but the Truth” (1868) · Vernon Lee: “Amour Dure” (1887) · E. Nesbit: “John Charrington’s Wedding” (1891) · Charlotte Perkins Gilman: “The Yellow Wall-Paper” (1892) · Margaret Oliphant: “The Library Window” (1896) · Mary Elizabeth Braddon: “Good Lady Ducayne” (1896) · Mary E. Wilkins Freeman: “Luella Miller” (1902) · Edith Wharton: “Afterward” (1910) · Ellen Glasgow: “The Shadowy Third” (1916)",
+]
+traduccion = "Introduction and notes: El Gabinete Negro"
+capitulos_en_impar = false
+
+[cubierta]
+# Compuesta con cubierta/componer_cubierta.py (diseño de serie de Black Cabinet Classics), como los n.º 2 y 3.
+papel = "crema"
+paginas = 304                     # maqueta del 7-12-2026
+gancho = "THEY WERE NOT BELIEVED. THEY WERE RIGHT."
+ilustracion = "cubierta/ilustracion_20261207_1014_1_x2.png"
+sinopsis = "A little girl cries at the windows of a northern manor in the snow. A traveller lost on the moors is offered a seat in the night mail. A young historian in an Italian hill town falls in love with a woman three hundred years dead. A wife, forbidden to write, watches something move behind the pattern of the yellow wall-paper. A girl in a Scottish university town sees a man at a window that may not be a window at all. And a nurse in New York meets a little girl on the stairs whom nobody else will admit to seeing.\n\nTwelve classic ghost stories by women writers, from Elizabeth Gaskell and Margaret Oliphant to Vernon Lee, Charlotte Perkins Gilman and Edith Wharton. With an introduction, a note on every story and a chronology, this annotated edition restores the women who wrote the Victorian ghost story, and shows how their ghosts learned to speak."
