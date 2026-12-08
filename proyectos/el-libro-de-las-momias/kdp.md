@@ -15,7 +15,7 @@ Subtítulo, volumen, prólogo, precios y cubierta aprobados por el responsable (
 | Subtítulo | `Relatos de momias y maldiciones del antiguo Egipto, de Poe a Lovecraft` (aprobado) |
 | Serie | `Archivo Arcano (El Gabinete Negro)`, volumen **6** |
 | Número de edición | (vacío) |
-| Autor principal | `Arthur` `Conan Doyle` (**propuesta, CONSULTA**): es el nombre más buscado del volumen y firma dos de sus textos (≈ 20.000 palabras, el bloque más largo junto con Haggard). Alternativa: `H. P.` `Lovecraft`, que ya tiene página de autor con muchos libros de la casa. |
+| Autor principal | `Arthur` `Conan Doyle` (**aprobado por el responsable el 8-12-2026**, EJ-1). |
 | Colaboradores (rol «Autor») | Por este orden: `H. P. Lovecraft`, `Edgar Allan Poe`, `H. Rider Haggard`, `Théophile Gautier`, `Louisa May Alcott`, `Grant Allen`, `Jane Webb Loudon`, `E. Heron`, `H. Heron`, `Harry Houdini`, `Heródoto`, `Alonso de Espinosa`. Cada nombre, escrito igual que en los libros sueltos del catálogo, si los hay. |
 | Descripción | § 2 |
 | Derechos de publicación | **«Soy el propietario de los derechos de autor…»**: traducciones de la casa, prólogo, apéndice y edición propios (ver el § 6). |
@@ -108,7 +108,7 @@ Revisión: a los 30 y a los 90 días.
 |---|---|
 | Texto | **Sí: «algunas secciones, con edición extensa»**. El prólogo, el apéndice y las notas de cabecera los redactó el Editor Jefe (Claude, IA de Anthropic) y los revisó y aprobó el responsable. |
 | Imágenes | **Sí**: la cubierta la hizo el responsable con ChatGPT (OpenAI), y 3 de las 12 láminas se generaron con OpenAI. Las otras 9 son grabados, litografías e ilustraciones de dominio público (créditos en `laminas/CREDITOS.md`). |
-| Traducción | **Sí, con edición extensa**: las traducciones las hizo Claude (IA de Anthropic). Hay que declararlo así; el responsable confirma si han tenido revisión humana. |
+| Traducción | **Sí, con edición extensa**: las traducciones las hizo Claude (IA de Anthropic). Hay que declararlo así. (EJ-2: el responsable decide no responderla, 8-12-2026; la declaración la completa él al subir el título). |
 
 **Riesgo con la política de dominio público.** Como en *El libro de los licántropos*: KDP admite como contenido
 diferenciado una traducción propia de un texto libre de derechos. Si pusiera condiciones a las traducciones con IA,

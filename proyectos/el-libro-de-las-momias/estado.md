@@ -81,3 +81,4 @@
 - **ISBN de la tapa dura: 9798150230163** (dado por el responsable). Puesto en `libro.toml` (`isbn_ebook` vacío) y en `kdp.md`.
 - Interior regenerado: sigue en **290 páginas**, fuentes incrustadas; la cubierta de tapa dura no cambia. DOCX y EPUB regenerados, sin ISBN.
 - **Fase: listo para KDP** (envío 13-19 dic.). Siguen abiertas EJ-1 (autor principal: propuesta Conan Doyle) y EJ-2 (revisión humana de las traducciones, para la declaración de IA).
+- 8-12-2026: **EJ-1 aprobada**: autor principal en KDP, Arthur Conan Doyle. **EJ-2**: el responsable decide omitirla (la declaración de IA la completa él al subir). **Fase: listo para KDP.**
