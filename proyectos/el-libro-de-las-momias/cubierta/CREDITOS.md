@@ -24,3 +24,10 @@
   dentro de la zona segura y fuera de bisagras y vueltas. El resto es fondo negro con el grano del original hasta el borde.
   Comprobado: PDF de 1 página, 14,489 × 10,417 in, imagen 4347 × 3125 px a 300 ppp, sin fuentes, sin bordes blancos.
   Vista sobre la plantilla: `informes/2026-12-07_vistas/el-libro-de-las-momias_cubierta_sobre_plantilla_8-12.jpg`.
+- 8-12-2026 (4.ª corrección, **definitiva**): comparada con el PNG del diseño que manda el responsable, el original a 300 ppp tenía
+  **truncados el filete exterior derecho e inferior y el adorno de la esquina inferior derecha** de portada y contracubierta (de
+  ahí que «se viera mal» en esos márgenes). Reconstruido en alta resolución con `reconstruir_marco.py`: lado derecho = espejo
+  del izquierdo, inferior = espejo del superior, y las esquinas superior derecha, inferior izquierda e inferior derecha = el
+  adorno de la superior izquierda volteado (sin tocar texto; filetes comprobados píxel a píxel, sin cortes). Resultado:
+  `responsable_cubierta_completa_marco_reconstruido.jpg`. Después, `componer_plantilla.py` lo coloca en las zonas seguras de la
+  plantilla de KDP y `cubierta_pdf.typ` genera el PDF (14,489 × 10,417 in; imagen 4347 × 3125 px a 300 ppp; sin fuentes).
