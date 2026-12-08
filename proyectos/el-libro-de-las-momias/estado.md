@@ -82,3 +82,6 @@
 - Interior regenerado: sigue en **290 páginas**, fuentes incrustadas; la cubierta de tapa dura no cambia. DOCX y EPUB regenerados, sin ISBN.
 - **Fase: listo para KDP** (envío 13-19 dic.). Siguen abiertas EJ-1 (autor principal: propuesta Conan Doyle) y EJ-2 (revisión humana de las traducciones, para la declaración de IA).
 - 8-12-2026: **EJ-1 aprobada**: autor principal en KDP, Arthur Conan Doyle. **EJ-2**: el responsable decide omitirla (la declaración de IA la completa él al subir). **Fase: listo para KDP.**
+- 8-12-2026: **cubierta corregida** a petición del responsable: en la vista previa de KDP el marco dorado se cortaba. Contenido de
+  portada y contracubierta reducido al 92 % y centrado: el marco queda a ≥ 0,29 in del pliegue en todos los bordes. Misma medida
+  (14,489 × 10,417 in). Subir de nuevo `cubierta/el-libro-de-las-momias_cubierta_tapa_dura.pdf`.
