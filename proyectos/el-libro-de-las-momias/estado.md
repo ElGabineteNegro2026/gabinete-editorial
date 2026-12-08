@@ -86,3 +86,4 @@
   portada y contracubierta reducido al 92 % y centrado: el marco queda a ≥ 0,29 in del pliegue en todos los bordes. Misma medida
   (14,489 × 10,417 in). Subir de nuevo `cubierta/el-libro-de-las-momias_cubierta_tapa_dura.pdf`.
 - 8-12-2026: 2.ª corrección: el lomo también al 92 %, los tres marcos alineados como en el diseño original (PNG del responsable); ninguno a menos de 0,29 in del pliegue.
+- 8-12-2026: **cubierta definitiva para KDP** según la plantilla del responsable: cada pieza en su zona segura a escala 1:1 (300 ppp). Subir `cubierta/el-libro-de-las-momias_cubierta_tapa_dura.pdf`.

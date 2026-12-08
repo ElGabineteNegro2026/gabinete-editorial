@@ -17,3 +17,10 @@
 - 8-12-2026 (2.ª corrección, con el PNG del diseño original como referencia): también el lomo se reduce al 92 %, para que los tres
   marcos (contracubierta, lomo y portada) queden alineados como en el diseño y ninguno toque el pliegue: a ≥ 0,42 in arriba y
   abajo y a ≥ 0,29 in por los costados.
+- 8-12-2026 (3.ª corrección, **definitiva**, con la plantilla de KDP del responsable: 14,489 × 10,417 in, lomo 0,914 in, 290 págs.,
+  crema): se descarta la reducción al 92 %. Cada pieza del diseño (contracubierta, lomo y portada, con su marco) se coloca a
+  escala 1:1, sacada del original a 300 ppp, centrada en su **zona segura** (área blanca de la plantilla: contracubierta
+  0,724-6,368 in; lomo 6,861-7,628 in; portada 8,114-13,757 in; alto 0,724-9,693 in). Los marcos quedan entre 0,04 y 0,09 in
+  dentro de la zona segura y fuera de bisagras y vueltas. El resto es fondo negro con el grano del original hasta el borde.
+  Comprobado: PDF de 1 página, 14,489 × 10,417 in, imagen 4347 × 3125 px a 300 ppp, sin fuentes, sin bordes blancos.
+  Vista sobre la plantilla: `informes/2026-12-07_vistas/el-libro-de-las-momias_cubierta_sobre_plantilla_8-12.jpg`.
