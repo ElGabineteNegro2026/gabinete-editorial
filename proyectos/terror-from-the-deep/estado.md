@@ -1,6 +1,6 @@
 # Terror from the Deep — antología en inglés (horror marino)
 
-**Fase:** **listo para KDP salvo ISBN**; envío la semana del 6 al 12 de diciembre de 2026 (todos los territorios).
+**Fase:** **publicado** (8-12-2026). Tapa blanda B0HV5G71YZ (ISBN 9798149882342); ebook B0HV5BW9MW; audiolibro B0HV31GP3B.
 
 ## Decisiones del responsable
 - 23-11-2026: aprueba la n.º 1 del plan de la línea en inglés (`candidatos/2026-11-23_plan-linea-ingles.md`) y la pone en producción el 24-11-2026 a las 4:05.
@@ -117,3 +117,6 @@
 ## 7-12-2026
 - Precio de la tapa blanda en Amazon.com corregido en `kdp.md`: **15,99 $** (DC-7, aprobada el 3-12-2026; antes 16,99 $).
 - **ISBN de la tapa blanda: 9798149882342** (dado por el responsable el 7-12-2026). Puesto en `libro.toml` (`isbn_ebook` vacío) y en `kdp.md`; interior regenerado: sigue en 290 págs., fuentes incrustadas, la cubierta no cambia. **Fase: listo para KDP.** Subir `interior/terror-from-the-deep_interior_6x9.pdf` (versión del 7-12).
+
+## Publicado (8-12-2026)
+- A la venta, según el responsable: **tapa blanda ASIN B0HV5G71YZ**, **ebook ASIN B0HV5BW9MW**, **audiolibro ASIN B0HV31GP3B**.

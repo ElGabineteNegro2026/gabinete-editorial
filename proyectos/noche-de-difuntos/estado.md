@@ -151,3 +151,6 @@
 - Interior regenerado (`python3 scripts/maquetar.py proyectos/noche-de-difuntos --tapa-dura`): **418 páginas**, como la plantilla
   de KDP, así que la cubierta `cubierta/noche-de-difuntos_cubierta_tapa_dura.pdf` (14,809 × 10,417 in) vale tal cual; fuentes incrustadas.
 - **Tapa dura: lista para KDP.** Subir `interior/noche-de-difuntos_interior_tapa_dura_6x9.pdf` y la cubierta de tapa dura (portada corregida del 4-12).
+
+## Tapa dura publicada (8-12-2026)
+- El responsable confirma que la **tapa dura ilustrada** está a la venta: **ASIN B0HV74VZW1** (ISBN 9798149890798).
