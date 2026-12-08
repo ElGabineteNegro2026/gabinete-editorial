@@ -91,7 +91,7 @@ Revisión: a los 30 y a los 90 días.
 
 | Campo | Valor |
 |---|---|
-| ISBN | ISBN gratuito de KDP. Pasárselo al Editor Jefe para ponerlo en los créditos y regenerar el interior. |
+| ISBN | **9798150230163** (tapa dura, ISBN gratuito de KDP; dado por el responsable el 8-12-2026). Interior regenerado con él (290 págs.); el ebook no lleva ISBN |
 | Tinta y papel | Blanco y negro, **papel crema** |
 | Tamaño | 6 × 9 in, **sin sangrado** |
 | Acabado | **Mate** |

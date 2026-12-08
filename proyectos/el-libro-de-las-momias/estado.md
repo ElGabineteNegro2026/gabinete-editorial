@@ -76,3 +76,8 @@
 - Ficha KDP: `kdp.md`. CONSULTA: autor principal en KDP (propuesta: Arthur Conan Doyle; alternativa: Lovecraft) y
   confirmar si las traducciones han tenido revisión humana (declaración de IA).
 - **Fase: listo para KDP salvo ISBN**, a falta de esas dos respuestas. Envío: semana del 13 al 19 de diciembre.
+
+## ISBN (8-12-2026)
+- **ISBN de la tapa dura: 9798150230163** (dado por el responsable). Puesto en `libro.toml` (`isbn_ebook` vacío) y en `kdp.md`.
+- Interior regenerado: sigue en **290 páginas**, fuentes incrustadas; la cubierta de tapa dura no cambia. DOCX y EPUB regenerados, sin ISBN.
+- **Fase: listo para KDP** (envío 13-19 dic.). Siguen abiertas EJ-1 (autor principal: propuesta Conan Doyle) y EJ-2 (revisión humana de las traducciones, para la declaración de IA).

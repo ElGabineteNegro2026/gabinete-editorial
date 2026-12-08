@@ -3,7 +3,8 @@ titulo = "El libro de las momias"
 subtitulo = "Relatos de momias y maldiciones del antiguo Egipto, de Poe a Lovecraft"   # aprobado el 1-12-2026
 autor = "Poe, Alcott, Conan Doyle, Rider Haggard, Lovecraft y otros"
 volumen = "VI"                     # aprobado por el responsable el 1-12-2026
-isbn = "En trámite"
+isbn = "9798150230163"        # tapa dura (ISBN gratuito de KDP, dado por el responsable el 8-12-2026)
+isbn_ebook = ""               # el ISBN de KDP no vale para el ebook
 creditos_obra = [
   "Contenido y títulos originales:",
   "Heródoto: Historia, II, 78 y 85-90 (siglo V a. C.; trad. de Bartolomé Pou) · Fray Alonso de Espinosa: Del origen y milagros de la Santa Imagen de Nuestra Señora de Candelaria, I, 9 (1594) · Jane Webb Loudon: «La momia» (The Mummy! A Tale of the Twenty-Second Century, cap. IX, 1827) · Edgar Allan Poe: «Conversación con una momia» (Some Words with a Mummy, 1845) · Théophile Gautier: «La tumba intacta» (Le Roman de la momie, prólogo, 1857-1858) · Louisa May Alcott: «Perdidos en una pirámide, o la maldición de la momia» (Lost in a Pyramid; or, The Mummy’s Curse, 1869) · Grant Allen: «Mi Nochevieja entre las momias» (My New Year’s Eve Among the Mummies, 1878) · Arthur Conan Doyle: «El anillo de Thoth» (The Ring of Thoth, 1890) y «Lote n.º 249» (Lot No. 249, 1892) · E. y H. Heron: «La historia de Baelbrow» (The Story of Baelbrow, 1898) · H. Rider Haggard: «Smith y los faraones» (Smith and the Pharaohs, 1912-1913) · H. P. Lovecraft y Harry Houdini: «Bajo las pirámides» (Imprisoned with the Pharaohs, 1924)",
