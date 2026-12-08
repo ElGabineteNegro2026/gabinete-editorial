@@ -14,3 +14,6 @@
   del corte) y se cortaba. Corregido: el contenido de cada tapa se reduce al 92 % y se centra sobre el fondo negro (mismo tono y
   grano que la vuelta). Ahora el marco queda a ≥ 0,29 in del pliegue y a ≥ 0,59 in del lomo por el lado de la bisagra; el lomo
   no cambia. Misma medida: 14,489 × 10,417 in, 300 ppp.
+- 8-12-2026 (2.ª corrección, con el PNG del diseño original como referencia): también el lomo se reduce al 92 %, para que los tres
+  marcos (contracubierta, lomo y portada) queden alineados como en el diseño y ninguno toque el pliegue: a ≥ 0,42 in arriba y
+  abajo y a ≥ 0,29 in por los costados.
