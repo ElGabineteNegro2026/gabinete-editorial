@@ -175,3 +175,6 @@
   del ebook no cambia.
 - Interior: `interior/lo-que-yace-eternamente_interior_tapa_dura_6x9.pdf` (548 páginas).
 - **Lista para KDP** (ISBN 9798147764626).
+
+## Tapa dura publicada (9-12-2026)
+- El responsable confirma que la **tapa dura ilustrada** está a la venta en Amazon y en la web: **ASIN B0HTFDNL52** (ISBN 9798147764626).
