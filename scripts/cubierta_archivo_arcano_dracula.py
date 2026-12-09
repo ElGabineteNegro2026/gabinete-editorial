@@ -67,12 +67,34 @@ def ilustracion_fundida(ruta, wpx, hpx, arriba=0.30, lados=0.10, abajo=0.10, opa
     return Image.fromarray(np.clip(im * m[..., None], 0, 255).astype("uint8"))
 
 def separador(ancho_in):
-    """Filete dorado con rombo central y puntos (como en Drácula), en Typst."""
-    return (f'box(width: {ancho_in}in, height: 0.12in, {{ place(horizon + left, line(length: {ancho_in/2 - 0.09}in, stroke: 0.7pt + rgb("{ORO_D}"))) ; '
-            f'place(horizon + right, line(length: {ancho_in/2 - 0.09}in, stroke: 0.7pt + rgb("{ORO_D}"))) ; '
-            f'place(center + horizon, polygon(fill: rgb("{ORO_D}"), (0in, -0.05in), (0.05in, 0in), (0in, 0.05in), (-0.05in, 0in))) ; '
-            f'place(center + horizon, dx: -0.10in, circle(radius: 0.012in, fill: rgb("{ORO_D}"))) ; '
-            f'place(center + horizon, dx: 0.10in, circle(radius: 0.012in, fill: rgb("{ORO_D}"))) }})')
+    """Filete con rombo central, simétrico: línea · rombo · línea en una sola fila centrada (Typst)."""
+    l = max(0.05, ancho_in / 2 - 0.09)
+    return (f'box(stack(dir: ltr, spacing: 0.04in, '
+            f'box(height: 0.10in, align(horizon, line(length: {l:.3f}in, stroke: 0.7pt + rgb("{ORO_D}")))), '
+            f'box(height: 0.10in, align(horizon, polygon(fill: rgb("{ORO_D}"), (0in, 0.05in), (0.05in, 0in), (0.10in, 0.05in), (0.05in, 0.10in)))), '
+            f'box(height: 0.10in, align(horizon, line(length: {l:.3f}in, stroke: 0.7pt + rgb("{ORO_D}"))))))')
+
+def marco_lomo(wpx, hpx):
+    """Doble filete del lomo hecho con un tramo limpio del filete del marco de bronce (misma textura mate);
+    esquinas a inglete, sin florones ni adornos de esquina."""
+    src = np.asarray(Image.open(REC / MARCO["archivo"]).convert("RGB")).astype(float)
+    s = 0.75                                                      # filete más fino que en las tapas: el lomo es estrecho
+    v = src[160:1380, 12:52]                                      # tramo vertical liso (doble filete)
+    h = np.transpose(v, (1, 0, 2))[::-1]                          # el mismo tramo, girado: idéntico en los cuatro lados
+    a = round(v.shape[1] * s)
+    tv = np.asarray(Image.fromarray(v.astype("uint8")).resize((a, hpx), Image.LANCZOS)).astype(float)
+    th = np.asarray(Image.fromarray(h.astype("uint8")).resize((wpx, a), Image.LANCZOS)).astype(float)
+    out = np.zeros((hpx, wpx, 3))
+    out[:, :a] = tv; out[:, wpx - a:] = tv[:, ::-1]
+    yy, xx = np.mgrid[0:a, 0:a]
+    for y0, x0, fy, fx in ((0, 0, False, False), (0, wpx - a, False, True), (hpx - a, 0, True, False), (hpx - a, wpx - a, True, True)):
+        bloque_h = th[:a, x0:x0 + a] if not fy else th[::-1][:a, x0:x0 + a]
+        yr = (a - 1 - yy) if fy else yy; xr = (a - 1 - xx) if fx else xx
+        usa_h = yr <= xr                                          # inglete a 45°
+        reg = out[y0:y0 + a, x0:x0 + a]; reg[usa_h] = bloque_h[usa_h]; out[y0:y0 + a, x0:x0 + a] = reg
+    out[:a, a:wpx - a] = th[:, a:wpx - a]; out[hpx - a:, a:wpx - a] = th[::-1][:, a:wpx - a]
+    out[out.max(2) < 30] = 0
+    return Image.fromarray(np.clip(out * 0.92, 0, 255).astype("uint8")), a / P      # imagen y grosor (in)
 
 def main():
     dir_proy = (Path.cwd() / sys.argv[1]).resolve(); slug = dir_proy.name
@@ -142,6 +164,9 @@ def main():
     marco = marco_dracula(round(fw * P), round(fh * P))
     lienzo = aclarar(lienzo, marco, round(fx_p * P), round(fy * P))
     lienzo = aclarar(lienzo, marco, round(fx_c * P), round(fy * P))
+    mlomo, grosor = marco_lomo(round((lomo - 0.12) * P), round((Y1 - Y0 - 0.12) * P))
+    lienzo = aclarar(lienzo, mlomo, round((l0 + 0.06) * P), round((Y0 + 0.06) * P))
+    interior = lomo - 0.12 - 2 * grosor                                # hueco libre dentro del marco del lomo (in)
     base = out / f"_base{sal}.png"; lienzo.save(base)
     # ---------- composición final (Typst) ----------
     sinop = "\n\n".join(md(p) for p in cfg["sinopsis"].split("\n\n"))
@@ -149,6 +174,9 @@ def main():
     cw = fw - 1.5
     lomo_tit = esc(cfg["lomo"].replace("|", " ").upper())
     autor_lomo = " \\ ".join(esc(x.upper()) for x in cfg.get("autor_lomo", "").split("|")) if cfg.get("autor_lomo") else ""
+    # «ARCHIVO ARCANO» del lomo: «ARCHIVO» (la línea más ancha, ≈ 5,5 em en Cinzel) cabe con 0,06 in de aire por lado
+    tam_aa = min(8.5, (interior - 0.08) * 72 / 5.4)
+    tam_aut_lomo = min(10.0, (interior - 0.08) * 72 / (0.80 * max([len(x) for x in cfg.get("autor_lomo", "x").split("|")])))
     typ = f'''#set page(width: {W}in, height: 10.417in, margin: 0pt)
 #set text(font: "Libertinus Serif", lang: "es", hyphenate: false)
 #set par(justify: false)
@@ -171,24 +199,22 @@ def main():
 #place(top + left, dx: {fx_c}in, dy: {fy + fh - 0.66}in, box(width: {fw}in, align(center,
   text(font: "Cinzel", weight: "bold", size: 9pt, fill: rgb("{ORO_D}"), tracking: 0.18em)[EL GABINETE NEGRO])))
 // ---- lomo ----
-#place(top + left, dx: {l0 + 0.10}in, dy: {Y0 + 0.08}in, rect(width: {lomo - 0.20}in, height: {Y1 - Y0 - 0.16}in, stroke: 1.1pt + rgb("{ORO_D}")))
-#place(top + left, dx: {l0 + 0.16}in, dy: {Y0 + 0.14}in, rect(width: {lomo - 0.32}in, height: {Y1 - Y0 - 0.28}in, stroke: 0.5pt + rgb("{ORO_D}")))
 #place(top + left, dx: {l0}in, dy: {Y0 + 0.30}in, box(width: {lomo}in, align(center, {{
   set par(leading: 0.3em)
-  {"text(font: \"Cinzel\", weight: \"bold\", size: " + f"{min(10, lomo*72*0.13):.1f}" + "pt, fill: rgb(\"" + ORO_D + "\"))[" + autor_lomo + "] ; v(0.08in) ; " if autor_lomo else ""}
-  {separador(min(0.5, lomo - 0.40))}
+  {"text(font: \"Cinzel\", weight: \"bold\", size: " + f"{tam_aut_lomo:.1f}" + "pt, fill: rgb(\"" + ORO_D + "\"))[" + autor_lomo + "] ; v(0.08in) ; " if autor_lomo else ""}
+  {separador(min(0.46, interior - 0.08))}
 }})))
 #place(top + left, dx: {(l0+l1)/2}in, dy: {(Y0 + Y1)/2 + 0.05}in, place(center + horizon, rotate(90deg, reflow: false,
   text(font: "Cinzel", weight: "bold", size: {min(20, lomo*72*0.30):.1f}pt, fill: rgb("{ORO_D}"), tracking: 0.02em)[{lomo_tit}])))
-#place(top + left, dx: {l0}in, dy: {Y1 - 1.35}in, box(width: {lomo}in, align(center, {{
+#place(bottom + left, dx: {l0}in, dy: -{10.417 - (Y1 - 0.06 - grosor - 0.14):.3f}in, box(width: {lomo}in, align(center, {{   // anclado abajo, dentro del marco
   set par(leading: 0.3em)
-  {separador(min(0.5, lomo - 0.40))}
+  {separador(min(0.46, interior - 0.08))}
   v(0.08in)
-  text(font: "Cinzel", weight: "bold", size: {min(8.5, lomo*72*0.115):.1f}pt, fill: rgb("{ORO_D}"), tracking: 0.04em)[ARCHIVO \\ ARCANO]
+  text(font: "Cinzel", weight: "bold", size: {tam_aa:.1f}pt, fill: rgb("{ORO_D}"))[ARCHIVO \\ ARCANO]
   v(0.05in)
   text(font: "Cinzel", weight: "bold", size: {min(15, lomo*72*0.19):.1f}pt, fill: rgb("{MARFIL}"))[{esc(cfg["volumen"])}]
   v(0.08in)
-  {separador(min(0.5, lomo - 0.40))}
+  {separador(min(0.46, interior - 0.08))}
 }})))
 '''
     src = out / f"_cubierta{sal}.typ"; src.write_text(typ, encoding="utf-8")
