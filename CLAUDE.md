@@ -182,12 +182,21 @@ python3 scripts/cubierta.py proyectos/<slug>     # cubierta KDP (tapa blanda o d
   - **Archivo Lupin**: azul petróleo #172933, ilustración a sangre Belle Époque, filete dorado; DOSSIER N,
     «EL ARCHIVO» (Cormorant), «LUPIN» (Bodoni Moda Black), llave en círculo, «N. TÍTULO», rombo rojo,
     autor y editorial en Cinzel. Cubierta completa de referencia en `referencias/cubiertas/`.
-  - **Archivo Arcano** (tapa dura): negro con textura envejecida, marco dorado ornamental en portada y
-    contracubierta; autor arriba en versales doradas, título enorme en serif clásica crema, subtítulo en
-    versales rojo sangre, grabado oscuro con acentos rojos fundido con el fondo, «ARCHIVO ARCANO · EL
-    GABINETE NEGRO» abajo; lomo enmarcado con autor y colección en horizontal y título en vertical dorado;
-    contracubierta con frase gancho en versales doradas y sinopsis centrada. Referencia:
-    `referencias/cubiertas/archivo-arcano_Dracula_tapa_dura.jpg`.
+  - **Archivo Arcano** (tapa dura) · **estándar aprobado por el responsable el 9-12-2026 (EJ-30, «propuesta B»)**.
+    Se genera con `python3 scripts/cubierta_archivo_arcano_dracula.py proyectos/<slug> --salida ""`, a partir de la sección
+    `[cubierta_maestra]` de `libro.toml` (ver la cabecera del script y el ejemplo de `proyectos/la-guerra-de-los-mundos/`):
+    - fondo de **imitación de piel negra** en tapas y lomo;
+    - **marco sobrio de bronce envejecido mate** (doble filete, esquinas pequeñas con hoja, un florón arriba y otro abajo),
+      igual en portada y contracubierta (`colecciones/recursos/archivo-arcano/marco_bronce_ia.png`);
+    - portada: autores arriba en versales de bronce dorado (Cinzel); separador con rombo; título en versales marfil
+      (Cinzel Bold) con desgaste suave, como el de *Drácula*; subtítulo en versales rojas; separador; **ilustración grande
+      generada con la API de OpenAI** (grabado fino en sepia y oro sobre negro, sin texto), a todo el ancho bajo el título y
+      fundida con el fondo; «ARCHIVO ARCANO · N» al pie;
+    - contracubierta: frase gancho en versales, separador, sinopsis, «Relatos de…» y «EL GABINETE NEGRO», con un eco de la
+      ilustración al pie;
+    - lomo: doble filete de bronce, autor arriba (si es uno solo), título en vertical, «ARCHIVO ARCANO» y número abajo;
+    - nada de grabados de dominio público en la portada (quedan para las láminas interiores).
+    Referencias: `informes/2026-12-07_vistas/archivo-arcano_propuesta_dracula.jpg` y `archivo-arcano_lomos_bronce.jpg`.
 
 ### Ilustraciones
 
