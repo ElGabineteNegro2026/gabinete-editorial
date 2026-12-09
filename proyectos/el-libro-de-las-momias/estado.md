@@ -1,4 +1,4 @@
-# El libro de las momias — antología · Archivo Arcano (tapa dura), vol. VI provisional
+# El libro de las momias — antología · Archivo Arcano (tapa dura), vol. VI
 
 **Fase:** **publicado** (9-12-2026). Tapa dura ASIN B0HV9BKNDH (ISBN 9798150230163); ebook ASIN B0HV95VDJC.
 
