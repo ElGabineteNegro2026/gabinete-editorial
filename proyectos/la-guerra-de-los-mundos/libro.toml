@@ -1,0 +1,20 @@
+# Proyecto aprobado el 2-12-2026 (texto aún sin empezar). De momento, solo la maqueta de cubierta con la plantilla maestra.
+coleccion = "archivo-arcano"
+titulo = "La guerra de los mundos"
+autor = "H. G. Wells"
+volumen = "VII"
+
+[cubierta_maestra]
+paginas = 230            # estimación (62.000 palabras + 16 láminas): lomo PROVISIONAL
+volumen = "VII"
+autores = "H. G. Wells"
+titulo = "La guerra|de los mundos"
+subtitulo = "Con los grabados originales|de Warwick Goble"
+lomo = "La guerra de los mundos"
+grabado = "cubierta/goble_marcianos_windsor_1898.jpg"
+recorte = [0.04, 0.05, 0.96, 0.78]
+ventana = [318.0, 606.0]
+invertir = true
+gancho = "La Tierra estaba siendo observada"
+sinopsis = "En los últimos años del siglo XIX, nadie habría creído que los asuntos humanos eran observados con atención por inteligencias más vastas que la nuestra. Una noche cae un cilindro en un arenal de Surrey. Lo que sale de él avanza hacia Londres sobre trípodes de metal y deja tras de sí el rayo calórico, el humo negro y la hierba roja.\n\nLa novela que inventó la invasión de otro mundo, en traducción nueva y con las ilustraciones que Warwick Goble dibujó para su primera publicación en *Pearson's Magazine* (1897)."
+pie_contra = "Edición ilustrada · Grabados de Warwick Goble"

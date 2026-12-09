@@ -216,3 +216,7 @@ Fuentes descargadas de Project Gutenberg en `fuente/`:
 
 ## Publicado (8-12-2026)
 - El responsable confirma que la **tapa dura** está a la venta: **ASIN B0HTFB3YCF**.
+
+## 9-12-2026 · Maqueta de cubierta con la plantilla maestra (EJ-29)
+- `cubierta/el-libro-de-los-licantropos_cubierta_tapa_dura_maestra.pdf` (288 págs., 14,484 in, la medida de KDP). Grabado de
+  Cranach. **No sustituye la cubierta publicada** mientras el responsable no lo decida.

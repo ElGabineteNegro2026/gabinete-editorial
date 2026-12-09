@@ -37,3 +37,20 @@ sinopsis = "Un soldado que se desnuda en un cementerio a la luz de la luna. Un c
 ilustracion = "cubierta/goltzius_licaon_1589.jpg"
 grabado = true
 encuadre = [0.5, 0.5]
+
+[cubierta_maestra]
+# Maqueta con la plantilla maestra de Archivo Arcano (9-12-2026, EJ-29). No sustituye la cubierta publicada.
+paginas = 288
+volumen = "V"
+autores = "Petronio · Marie de France · Marryat · Crowe|Erckmann-Chatrian · Stenbock · Bierce · Saki"
+titulo = "~El libro de los|Licántropos"
+subtitulo = "Historias de hombres lobo,|de Petronio a Saki"
+lomo = "El libro de los|licántropos"
+grabado = "cubierta/cranach_werwolf_1512.jpg"
+recorte = [0.07, 0.035, 0.93, 0.915]   # sin el filete de la xilografía ni las signaturas del museo
+ventana = [300.0, 606.0]
+invertir = true
+gancho = "Hay algo en el bosque que no termina de ser un animal"
+sinopsis = "Un soldado que se desnuda en un cementerio a la luz de la luna. Un caballero bretón al que su esposa roba la ropa. Un pastor de trece años que confiesa ante el Parlamento de Burdeos. Una madrastra hermosa que sale de noche en camisón y vuelve con las manos sucias. Una vieja que aúlla en la nieve de la Selva Negra. Un muchacho que toma el sol desnudo junto al río y que, cuando le preguntan de qué se alimenta, responde con toda naturalidad.\n\nTrece textos, de la Roma de Nerón a la Inglaterra eduardiana, reúnen la gran tradición literaria del hombre lobo: leyendas medievales, actas de los procesos de licantropía, cuentos góticos victorianos y relatos de Marryat, Erckmann-Chatrian, Bierce y Saki, en nueva traducción de El Gabinete Negro, con prólogo y apéndice. Antes de la luna llena y de la bala de plata, el hombre lobo era el vecino, el marido, la esposa: alguien que guardaba un secreto."
+relatos_de = ["Petronio", "Marie de France", "Sabine Baring-Gould", "Sutherland Menzies", "Frederick Marryat", "Catherine Crowe", "Erckmann-Chatrian", "Eric Stenbock", "Eugene Field", "Ambrose Bierce", "Honoré Beaugrand", "Saki"]
+pie_contra = "Edición ilustrada · Una lámina para cada texto"

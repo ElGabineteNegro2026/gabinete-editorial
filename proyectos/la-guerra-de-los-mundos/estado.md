@@ -13,3 +13,7 @@
 - **Archivo Arcano, vol. VII** (aprobado).
 - **Formato: solo tapa dura, sin ebook** (aprobado).
 - **Precio: 27,95 € tapa dura** (aprobado).
+
+## 9-12-2026 · Maqueta de cubierta con la plantilla maestra (EJ-29)
+- `cubierta/la-guerra-de-los-mundos_cubierta_tapa_dura_maestra.pdf` (lomo provisional: 230 págs. estimadas). Grabado de Warwick
+  Goble (1898), de dominio público (`cubierta/CREDITOS.md`). Pendiente de aprobación.
