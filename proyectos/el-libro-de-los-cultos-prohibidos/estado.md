@@ -1,6 +1,6 @@
 # El libro de los cultos prohibidos — Archivo Arcano II (tapa dura) · reedición revisada
 
-**Fase:** **reedición lista para KDP** (9-12-2026): interior de 448 págs. y cubierta sobre la plantilla de KDP de 448 págs.
+**Fase:** **reedición lista para KDP** (9-12-2026): interior de **450 págs.** y cubierta de 14,889 in (lomo 1,314 in; confirmar con la plantilla de KDP de 450 págs.).
 ISBN 9798163698226 (el mismo de la edición publicada).
 
 ## Decisiones del responsable (9-12-2026)
@@ -101,3 +101,18 @@ ISBN 9798163698226 (el mismo de la edición publicada).
 - **Portada, laterales**: las enredaderas y adornos de los laterales, bajo los medallones, son parte del marco y se habían
   quitado con las del centro. Ahora solo se quitan las del centro, donde va la ilustración.
 - 9-12-2026: medallón superior del lomo rehecho desde la imagen original: solo se quitan las dos líneas horizontales y la vertical del lomo antiguo; el círculo y los trazos tenues quedan completos.
+
+### Error de KDP en la página 8 (9-12-2026) y nueva medida
+- **El error**: «texto fuera de los márgenes» en la pág. 8.
+  - Al extraerlo, el prólogo había quedado en un solo párrafo, porque en el original sus párrafos van sin espacio extra.
+  - La plantilla no deja partir el último párrafo del prólogo (para que la firma no quede sola) y, al ser tan largo, se salía
+    de la página.
+- **La corrección**:
+  - prólogo rehecho en sus 14 párrafos;
+  - quitada su mención a «El polvo blanco», que no está en el libro: «"El gran dios Pan" acerca el lenguaje médico…»;
+  - comprobado que en ninguna página el texto sale de la caja.
+- **Nueva medida: 450 págs.** (+2, porque el prólogo ocupa una página más y la parte siguiente empieza en impar).
+  - Apéndice regenerado: págs. 433-446.
+  - Cubierta rehecha para 450 págs. con `cubierta/cubierta_n.py 450`: lomo de 1,314 in y ancho de **14,889 × 10,417 in**,
+    calculados con la misma fórmula que cuadró con la plantilla de 448.
+  - **Hay que descargar de KDP la plantilla de 450 págs. para confirmarlo.**
