@@ -1,0 +1,4 @@
+Pinyon Script
+Copyright (c) 2011, Nicole Fally (www.fontpelaria.com).
+Licensed under the SIL Open Font License, Version 1.1 (texto completo en LICENCIA_OFL.txt).
+Fuente: Google Fonts (github.com/google/fonts/tree/main/ofl/pinyonscript).
