@@ -92,3 +92,11 @@ ISBN 9798163698226 (el mismo de la edición publicada).
   - «No me atrevo a adivina»;
   - «los últimos día»;
   - «tu amigó».
+
+### Cubierta, 3.ª corrección (9-12-2026)
+- **Lomo**: las dos imágenes del lomo (símbolos arriba, adorno abajo) traían dibujados filetes del lomo antiguo, más ancho, que
+  ahora quedaban descolocados, sobre todo abajo. Se han quitado esas líneas (`cubierta/x11_limpio.png`, `x12_limpio.png`) y las
+  imágenes van centradas, con fondo negro puro, dentro del doble filete vectorial. Además, el lomo se compone sobre fondo liso,
+  sin restos desplazados.
+- **Portada, laterales**: las enredaderas y adornos de los laterales, bajo los medallones, son parte del marco y se habían
+  quitado con las del centro. Ahora solo se quitan las del centro, donde va la ilustración.
