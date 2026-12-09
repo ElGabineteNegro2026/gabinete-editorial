@@ -1,6 +1,6 @@
 # El huésped de Drácula y otros relatos sobrenaturales — Bram Stoker · Cámara Sellada
 
-**Fase:** **listo para KDP salvo ISBN** (30-11-2026); envío la semana del 20 al 26 de diciembre.
+**Fase:** **listo para KDP salvo ISBN** (30-11-2026); envío **adelantado a la semana del 13 al 19 de diciembre** (decisión del responsable, 9-12-2026).
 
 ## Decisiones del responsable
 - 30-11-2026: entrega el manuscrito en Word (`fuente/El_huesped_de_Dracula_6x9.doc`, no se sube al repositorio) y lo
@@ -105,3 +105,4 @@ Lectura completa del texto en español (prólogo, 6 relatos, apéndice). **≈ 3
 
 ## Decisión del responsable (3-12-2026)
 - **La traducción es de la casa** (respuesta a la consulta sobre el origen): se mantiene «Traducción: El Gabinete Negro». Fase: listo salvo ISBN.
+- 9-12-2026: el responsable adelanta el envío a la semana del 13 al 19 de diciembre. Al crear el título, KDP da el ISBN → regenerar el interior.

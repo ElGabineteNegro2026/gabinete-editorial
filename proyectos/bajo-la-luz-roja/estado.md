@@ -1,6 +1,6 @@
 # Bajo la luz roja. Cuentos crueles — Maurice Level · Cámara Sellada
 
-**Fase:** **cubierta → revisión** (3-12-2026). Traducción corregida y cotejada con el francés; interior rehecho (172 págs.); 3 propuestas de cubierta a la espera de elección.
+**Fase:** **listo para KDP salvo ISBN** (cubierta aprobada el 3-12-2026); envío **adelantado a la semana del 20 al 26 de diciembre** (decisión del responsable, 9-12-2026).
 
 ## Decisiones del responsable
 - 30-11-2026: aprueba el título (ficha `candidatos/2026-11-30_bajo-la-luz-roja.md`).
@@ -168,3 +168,4 @@ de la propuesta A; si se elige otra, se rehace).
   Revisada visualmente. Retiradas las propuestas con grabado. EPUB regenerado con la portada nueva.
 - CONSULTA: aprobar la cubierta. Pendiente: `kdp.md` (en preparación) e ISBN.
 - **3-12-2026: cubierta aprobada** por el responsable (definitiva, generada con la API). Revisión humana de la traducción confirmada (declaración de IA).
+- 9-12-2026: el responsable adelanta el envío a la semana del 20 al 26 de diciembre.

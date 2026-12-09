@@ -194,7 +194,7 @@ atribuirla a un artista.
 
 - **Autor:** Bram Stoker.
 - **Colección:** Cámara Sellada, vol. XVII.
-- **Fecha prevista:** envío a KDP la semana del 20 al 26 de diciembre de 2026.
+- **Fecha prevista:** envío a KDP la semana del 13 al 19 de diciembre de 2026 (adelantado).
 - **Precio:** 12,99 € tapa blanda (104 páginas); 2,99 € ebook (IVA incluido).
 - **Sinopsis breve:** noche de Walpurgis en las afueras de Múnich: un viajero inglés encuentra, en mitad de la nieve,
   una tumba atravesada por una estaca de hierro. Seis relatos del creador de *Drácula*, con el capítulo suprimido de su
@@ -252,7 +252,7 @@ atribuirla a un artista.
 
 - **Autor:** Maurice Level (traducción de la casa).
 - **Colección:** Cámara Sellada, vol. XVIII.
-- **Fecha prevista:** envío a KDP la semana del 27 de diciembre de 2026 al 2 de enero de 2027.
+- **Fecha prevista:** envío a KDP la semana del 20 al 26 de diciembre de 2026 (adelantado).
 - **Precio:** 14,95 € tapa blanda (172 páginas); 4,99 € ebook.
 - **Sinopsis breve:** veintiséis cuentos del maestro francés del *conte cruel* y autor del Grand Guignol. Sin fantasmas ni
   monstruos: el miedo, la culpa y la crueldad de la gente corriente, en relatos de pocas páginas que terminan con un golpe seco.
