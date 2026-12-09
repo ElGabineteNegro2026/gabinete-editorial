@@ -1,6 +1,6 @@
 # El libro de los cultos prohibidos — Archivo Arcano II (tapa dura) · reedición revisada
 
-**Fase:** **reedición maquetada y con cubierta** (9-12-2026). Pendiente: plantilla de KDP de 448 págs. para confirmar el lomo.
+**Fase:** **reedición lista para KDP** (9-12-2026): interior de 448 págs. y cubierta sobre la plantilla de KDP de 448 págs.
 ISBN 9798163698226 (el mismo de la edición publicada).
 
 ## Decisiones del responsable (9-12-2026)
@@ -63,8 +63,7 @@ ISBN 9798163698226 (el mismo de la edición publicada).
 
 ### Cubierta
 `cubierta/…_cubierta_tapa_dura.pdf`, **14,884 × 10,417 in**, 300 ppp, sin fuentes.
-- **Lomo de 1,309 in (PROVISIONAL)**: sale de la fórmula de KDP para tapa dura crema, 0,189 + 0,0025 × páginas. La fórmula
-  cuadra exacta con las plantillas de 290, 418 y 548 págs. Hay que confirmarla con la plantilla de KDP de 448 págs.
+- **Lomo de 1,309 in**, confirmado con la plantilla de KDP de 448 págs. que mandó el responsable (14,884 × 10,417 in).
 - **Portada**: la ilustración central se dibuja ahora **debajo** del marco. Ya no tapa el filete interior ni los medallones
   laterales.
 - **Contracubierta**:
@@ -75,8 +74,19 @@ ISBN 9798163698226 (el mismo de la edición publicada).
 - Base vectorial: `cubierta/base_vectorial_448.pdf`; texto de la contracubierta: `cubierta/texto_contra.typ`.
 - **Portada de ebook**: `cubierta/…_portada_ebook.jpg` (1600 × 2560).
 
+### Cubierta, 2.ª corrección (9-12-2026, con las marcas del responsable)
+- **Problema**: la portada tenía un marco incompleto, hecho de tiras: banda superior, laterales estrechos y dos esquinas
+  abajo. Le faltaban los arcos interiores y las enjutas, así que arriba quedaba un hueco negro que cortaba el arco y abajo la
+  ilustración ocupaba el sitio del marco.
+- **Corrección**:
+  - la portada lleva ahora el **marco completo de la contracubierta**, el mismo diseño, sin las enredaderas del interior del
+    arco (`cubierta/marco_limpio.png`);
+  - la ilustración va **dentro del arco**, con el borde difuminado y mezcla «aclarar», así que no tapa ningún filete;
+  - el título, el logotipo y «ARCHIVO ARCANO · II» se conservan tal cual (`cubierta/componer_portada.py`).
+- **Montaje** sobre las zonas seguras de la plantilla de 448 págs. (`cubierta/montar_448.py`): los tres paneles quedan
+  dentro, con 0,06 in de margen como mínimo, y portada y contracubierta al mismo tamaño.
+
 ## Pendiente
-- Plantilla de KDP de 448 págs. (tapa dura, crema) para confirmar el lomo. Si no coincide, se ajusta en minutos.
 - **Lectura de corrección recomendable**. Las traducciones tienen erratas a la vista, por ejemplo en *El gran dios Pan*:
   - «lo que se y he visto»;
   - «No me atrevo a adivina»;
