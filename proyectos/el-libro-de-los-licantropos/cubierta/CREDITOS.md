@@ -15,3 +15,6 @@ La propuesta C sería una ilustración original del responsable, hecha en ChatGP
 Diseño completo del responsable, hecho con ChatGPT (OpenAI) sobre la plantilla de KDP y a partir del prompt de
 `PROMPT_CHATGPT_CUBIERTA_COMPLETA.md`. Original: `responsable_cubierta_completa.jpg` (4329 × 3125 px, 300 ppp).
 Las propuestas A y B (grabados de arriba) quedan descartadas. **En KDP, la imagen se declara generada por IA.**
+
+## Maqueta con la plantilla maestra (9-12-2026)
+- Ilustración generada con la API de OpenAI (`gpt-image-2`, 1 imagen): `ilustracion_20261209_1157_1.png`; prompt en `PROMPTS.md`.

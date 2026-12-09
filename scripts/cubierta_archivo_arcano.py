@@ -31,7 +31,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 REC = RAIZ / "colecciones" / "recursos" / "archivo-arcano"
 P = 300                      # ppp
 FONDO = (12, 12, 12); FONDO_LOMO = (9, 9, 9)
-ORO = "#B8A684"; CREMA = "#DCCDA6"; ROJO = "#A8392F"
+ORO = "#C9A24B"; CREMA = "#DCCDA6"; ROJO = "#B3262B"; MARFIL = "#E9DDC2"   # colores de la cubierta de Drácula (9-12-2026)
 MARCO_PT = (402.0, 655.0)    # medida natural del marco (pt)
 
 def zonas(lomo):
@@ -52,13 +52,44 @@ def tiñe(img, invertir, recorte=None):
     rgb = (a[..., None] * oro).clip(0, 255).astype("uint8")
     return Image.fromarray(rgb)
 
+def bucaran(w, h, oscuro=1.0, semilla=7):
+    """Textura de tela bucarán negra (como la cubierta de Casas encantadas): trama y urdimbre finas, irregularidad y motas."""
+    rng = np.random.default_rng(semilla)
+    def ruido(escala):
+        sw, sh = max(2, w // escala), max(2, h // escala)
+        return np.asarray(Image.fromarray((rng.random((sh, sw)) * 255).astype("uint8")).resize((w, h), Image.BICUBIC)).astype(float) / 255
+    y, x = np.mgrid[0:h, 0:w].astype(np.float32)
+    per = 5.2                                                     # ≈ 58 hilos por pulgada a 300 ppp
+    jit = (ruido(40) - 0.5) * 2.2
+    trama = 0.5 + 0.5 * np.sin(2 * np.pi * (y + jit) / per)
+    urdimbre = 0.5 + 0.5 * np.sin(2 * np.pi * (x + jit * 0.8) / per)
+    tejido = np.where(((x // per).astype(int) + (y // per).astype(int)) % 2 == 0, trama, urdimbre)
+    hilo = 0.6 + 0.4 * ruido(3)                                   # grosor irregular de los hilos
+    nubes = 0.75 + 0.5 * ruido(220) * 0.6 + 0.25 * ruido(60)      # desgaste suave
+    v = (13 + 9 * tejido * hilo) * nubes * oscuro
+    motas = rng.random((h, w)) > 0.9985
+    v = np.where(motas, v + 18, v)
+    rgb = np.stack([v * 1.06, v * 1.0, v * 0.9], -1)
+    return Image.fromarray(np.clip(rgb, 0, 255).astype("uint8"))
+
+def aclarar(base, capa, x, y):
+    """Pega «capa» sobre «base» en modo aclarar (el negro de la capa deja ver la tela)."""
+    b = np.asarray(base).copy(); c = np.asarray(capa)
+    b[y:y + c.shape[0], x:x + c.shape[1]] = np.maximum(b[y:y + c.shape[0], x:x + c.shape[1]], c)
+    return Image.fromarray(b)
+
 def portada_raster(cfg, dir_proy):
     marco = Image.open(REC / "marco_portada.png").convert("RGB"); W, H = marco.size
     k = W / MARCO_PT[0]
     xl = np.load(REC / "arco_xl.npy"); xr = np.load(REC / "arco_xr.npy")
     # ventana del grabado (pt del marco): bajo el título, hasta el pie
     v0, v1 = cfg.get("ventana", [262.0, 606.0])
-    ilu = tiñe(Image.open(dir_proy / cfg["grabado"]), cfg.get("invertir", False), cfg.get("recorte"))
+    if cfg.get("ilustracion"):   # ilustración generada con la API de OpenAI (decisión del responsable, 9-12-2026): sin teñir
+        ilu = Image.open(dir_proy / cfg["ilustracion"]).convert("RGB")
+        if cfg.get("recorte"):
+            w, h = ilu.size; r = cfg["recorte"]; ilu = ilu.crop((int(r[0]*w), int(r[1]*h), int(r[2]*w), int(r[3]*h)))
+    else:
+        ilu = tiñe(Image.open(dir_proy / cfg["grabado"]), cfg.get("invertir", False), cfg.get("recorte"))
     alto = int((v1 - v0) * k); ancho_max = int(330 * k)
     f = min(alto / ilu.height, ancho_max / ilu.width)
     ilu = ilu.resize((int(ilu.width * f), int(ilu.height * f)), Image.LANCZOS)
@@ -93,11 +124,14 @@ def main():
     fx_c = (Z["contra"][0] + Z["contra"][1]) / 2 - fw / 2
     fx_p = (Z["portada"][0] + Z["portada"][1]) / 2 - fw / 2
     WP, HP = round(W * P), round(10.417 * P)
-    lienzo = Image.new("RGB", (WP, HP), FONDO)
-    lienzo.paste(Image.new("RGB", (round(l1 * P) - round(l0 * P), HP), FONDO_LOMO), (round(l0 * P), 0))
-    def pega(im, x, y): lienzo.paste(im.resize((round(fw * P), round(fh * P)), Image.LANCZOS), (round(x * P), round(y * P)))
-    pega(Image.open(REC / "marco_contracubierta.png").convert("RGB"), fx_c, fy)
-    pega(portada_raster(cfg, dir_proy), fx_p, fy)
+    lienzo = bucaran(WP, HP)
+    lienzo.paste(bucaran(round(l1 * P) - round(l0 * P), HP, oscuro=0.85, semilla=11), (round(l0 * P), 0))   # lomo, algo más oscuro
+    def pega(im, x, y):
+        global_ = im.resize((round(fw * P), round(fh * P)), Image.LANCZOS)
+        a = np.asarray(global_).astype(int); a[a.max(2) < 16] = 0     # el negro liso del marco deja ver la tela
+        return aclarar(lienzo, Image.fromarray(a.astype("uint8")), round(x * P), round(y * P))
+    lienzo = pega(Image.open(REC / "marco_contracubierta.png").convert("RGB"), fx_c, fy)
+    lienzo = pega(portada_raster(cfg, dir_proy), fx_p, fy)
     # lomo: adornos limpios centrados (con «aclarar»)
     lc = (l0 + l1) / 2; A = np.asarray(lienzo).astype(int)
     ancho_ad = min(0.847, lomo - 0.38)      # en lomos estrechos, los adornos no pueden pisar los filetes
@@ -116,10 +150,10 @@ def main():
     tit = []
     for linea in cfg["titulo"].split("|"):
         if linea.startswith("~"):   # línea pequeña («El libro de los»), con aire debajo para no tocar las tildes de las versales
-            tit.append(f'block(below: {pt(7)}in, text(size: {pt(21)*72:.2f}pt, fill: rgb("{CREMA}"))[{esc(linea[1:])}])')
+            tit.append(f'block(below: {pt(6)}in, text(font: "Cinzel", weight: "bold", size: {pt(19)*72:.2f}pt, fill: rgb("{MARFIL}"), tracking: 0.04em)[{esc(linea[1:].upper())}])')
         else:                       # versales: el cuerpo se ajusta para que cada línea quepa en el ancho de la caja
-            t = linea.upper(); tam = min(50.0, 300.0 / (0.56 * max(len(w) for w in t.split())))   # la palabra más larga cabe
-            tit.append(f'block(above: 0pt, below: {pt(2)}in, text(size: {pt(tam)*72:.2f}pt, fill: rgb("{CREMA}"), tracking: 0.01em)[{esc(t)}])')
+            t = linea.upper(); tam = min(48.0, 300.0 / (0.74 * max(len(w) for w in t.split())))   # la palabra más larga cabe
+            tit.append(f'block(above: 0pt, below: {pt(3)}in, text(font: "Cinzel", weight: "bold", size: {pt(tam)*72:.2f}pt, fill: rgb("{MARFIL}"))[{esc(t)}])')
     sub = " \\ ".join(esc(x.upper()) for x in cfg.get("subtitulo", "").split("|")) if cfg.get("subtitulo") else ""
     aut = " \\ ".join(esc(x.upper()) for x in cfg["autores"].split("|"))
     sinop = "\n\n".join(md(p) for p in cfg["sinopsis"].split("\n\n"))
@@ -127,23 +161,43 @@ def main():
     lomo_t = cfg["lomo"].split("|")
     lomo_txt = esc(lomo_t[0]) + (" " + esc(lomo_t[1].upper()) if len(lomo_t) > 1 else "")
     bw = pt(300)   # ancho de la caja de texto de portada
-    typ = f'''#set page(width: {W}in, height: 10.417in, margin: 0pt)
+    tam_aut = min(10.5, 300.0 / (0.86 * max(len(x) for x in cfg["autores"].split("|"))))
+    # Bloque de título de portada (autores, filete, título, subtítulo): se compone aparte, con fondo transparente,
+    # y se «envejece» el marfil del título como en la cubierta de Drácula (desgaste y luz irregular).
+    tit_typ = f'''#set page(width: {bw}in, height: auto, margin: 0pt, fill: none)
 #set text(font: "Libertinus Serif", lang: "es", hyphenate: false)
 #set par(justify: false)
-#place(top + left, image("{base.name}", width: {W}in, height: 10.417in))
-// ---- portada ----
-#place(top + left, dx: {fx_p + fw/2 - bw/2}in, dy: {fy + pt(108)}in, box(width: {bw}in, align(center, {{
+#align(center, {{
   set par(leading: 0.42em)
-  text(size: {pt(10.5)*72:.2f}pt, fill: rgb("{ORO}"), tracking: 0.12em)[{aut}]
+  text(font: "Cinzel", weight: "semibold", size: {pt(tam_aut)*72:.2f}pt, fill: rgb("{ORO}"), tracking: 0.12em)[{aut}]
   v({pt(6)}in)
   line(length: {pt(150)}in, stroke: 0.4pt + rgb("{ORO}"))
   v({pt(8)}in)
   set par(leading: 0.18em)
   {" ; ".join(tit)}
-  {"v(" + str(pt(8)) + "in) ; set par(leading: 0.35em) ; text(size: " + f"{pt(11.5)*72:.2f}" + 'pt, fill: rgb("' + ROJO + '"), tracking: 0.06em)[' + sub + "]" if sub else ""}
-}})))
+  {"v(" + str(pt(8)) + "in) ; set par(leading: 0.35em) ; text(size: " + f"{pt(11.5)*72:.2f}" + 'pt, font: "Cinzel", weight: "semibold", fill: rgb("' + ROJO + '"), tracking: 0.04em)[' + sub + "]" if sub else ""}
+}})
+'''
+    (out / f"_titulo{sal}.typ").write_text(tit_typ, encoding="utf-8")
+    import typst as _ty
+    from io import BytesIO as _B
+    t = np.asarray(Image.open(_B(_ty.compile(str(out / f"_titulo{sal}.typ"), format="png", ppi=300, font_paths=[str(RAIZ / "fuentes")]))).convert("RGBA")).astype(float)
+    th, tw = t.shape[:2]; rng = np.random.default_rng(5)
+    def nz(e): return np.asarray(Image.fromarray((rng.random((max(2, th // e), max(2, tw // e))) * 255).astype("uint8")).resize((tw, th), Image.BICUBIC)).astype(float) / 255
+    marfil = (t[..., 0] > 170) & (t[..., 2] > 130)                     # solo las letras marfil del título
+    desgaste = np.clip((nz(5) * 0.55 + nz(2) * 0.45 - 0.60) * 6, 0, 1) + (rng.random((th, tw)) > 0.993)
+    luz = 0.78 + 0.22 * nz(30)
+    for ch in range(3): t[..., ch] = np.where(marfil, t[..., ch] * luz, t[..., ch])
+    t[..., 3] = np.where(marfil, t[..., 3] * (1 - 0.8 * np.clip(desgaste, 0, 1)), t[..., 3])
+    Image.fromarray(np.clip(t, 0, 255).astype("uint8"), "RGBA").save(out / f"_titulo{sal}.png")
+    typ = f'''#set page(width: {W}in, height: 10.417in, margin: 0pt)
+#set text(font: "Libertinus Serif", lang: "es", hyphenate: false)
+#set par(justify: false)
+#place(top + left, image("{base.name}", width: {W}in, height: 10.417in))
+// ---- portada ----
+#place(top + left, dx: {fx_p + fw/2 - bw/2}in, dy: {fy + pt(108)}in, image("_titulo{sal}.png", width: {bw}in))
 #place(top + left, dx: {fx_p}in, dy: {fy + pt(626)}in, box(width: {fw}in, align(center,
-  text(size: {pt(9.5)*72:.2f}pt, fill: rgb("{ORO}"), tracking: 0.16em)[ARCHIVO ARCANO · {esc(cfg["volumen"])}])))
+  text(font: "Cinzel", weight: "semibold", size: {pt(9.5)*72:.2f}pt, fill: rgb("{ORO}"), tracking: 0.16em)[ARCHIVO ARCANO · {esc(cfg["volumen"])}])))
 // ---- contracubierta ----
 #place(top + left, dx: {fx_c + fw/2 - pt(285)/2}in, dy: {fy + pt(112)}in, box(width: {pt(285)}in, align(center, {{
   set par(leading: 0.42em, spacing: 0.8em)
@@ -161,12 +215,12 @@ def main():
 #place(top + left, dx: {l0 + 0.10}in, dy: {Y0 + 0.08}in, rect(width: {lomo - 0.20}in, height: {Y1 - Y0 - 0.16}in, stroke: 0.6pt + rgb("{ORO}")))
 #place(top + left, dx: {l0 + 0.15}in, dy: {Y0 + 0.13}in, rect(width: {lomo - 0.30}in, height: {Y1 - Y0 - 0.26}in, stroke: 0.4pt + rgb("{ORO}")))
 #place(top + left, dx: {(l0+l1)/2}in, dy: {(Y0 + Y1)/2 + 0.35}in, place(center + horizon, rotate(90deg, reflow: false,
-  text(size: {min(24, lomo*72*0.40):.1f}pt, fill: rgb("{CREMA}"))[{lomo_txt}])))
-#place(top + left, dx: {l0}in, dy: {Y1 - 1.18}in, box(width: {lomo}in, align(center, {{
+  text(font: "Cinzel", weight: "bold", size: {min(21, lomo*72*0.34):.1f}pt, fill: rgb("{MARFIL}"))[{lomo_txt.upper()}])))
+#place(top + left, dx: {l0}in, dy: {Y1 - 1.42}in, box(width: {lomo}in, align(center, {{
   set par(leading: 0.3em)
-  text(size: {min(9.5, lomo*72*0.13):.1f}pt, fill: rgb("{ORO}"), tracking: 0.08em)[ARCHIVO \\ ARCANO]
+  text(font: "Cinzel", weight: "semibold", size: {min(8.5, lomo*72*0.115):.1f}pt, fill: rgb("{ORO}"), tracking: 0.06em)[ARCHIVO \\ ARCANO]
   v(0.06in)
-  text(size: {min(15, lomo*72*0.19):.1f}pt, fill: rgb("{CREMA}"))[{esc(cfg["volumen"])}]
+  text(font: "Cinzel", weight: "bold", size: {min(15, lomo*72*0.19):.1f}pt, fill: rgb("{MARFIL}"))[{esc(cfg["volumen"])}]
 }})))
 '''
     src = out / f"_cubierta_maestra{sal}.typ"; src.write_text(typ, encoding="utf-8")

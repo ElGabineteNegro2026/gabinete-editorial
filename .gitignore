@@ -2,3 +2,6 @@ proyectos/*/build/
 __pycache__/
 *.pyc
 /build/
+
+# temporales de scripts/cubierta_archivo_arcano.py
+proyectos/*/cubierta/_*

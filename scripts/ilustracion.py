@@ -21,8 +21,10 @@ ESTILO = {
                      "cosmic horror, vast ocean depths, ancient indifferent forces, fine cross-hatching",
     "camara-sellada": "antique sepia and aged gold illustration, Belle Epoque / Victorian gothic atmosphere, "
                       "enclosed spaces, candlelight, moonlight, ornate details, painterly etching",
-    "archivo-arcano": "dark Victorian gothic engraving, black background, aged ivory and charcoal tones with "
-                      "blood-red accents, castles, manuscripts, wax seals, red velvet, full moon, bats, highly detailed",
+    # Archivo Arcano (decisión del responsable, 9-12-2026): como las portadas de Casas encantadas y Cultos prohibidos
+    "archivo-arcano": "highly detailed antique steel engraving with fine cross-hatching, monochrome sepia and aged antique "
+                      "gold lines on a pure black background, the scene fades softly into black at every edge, "
+                      "vertical composition with a strong central subject, Victorian gothic atmosphere",
     "archivo-lupin": "cinematic Belle Epoque Paris night scene, deep petrol blue palette with warm candle highlights, "
                      "elegant gentleman thief in top hat seen from behind, mansions, safes, marble busts",
     "black-cabinet-classics": "bold modern linocut / woodcut print, strong carved lines and flat areas, only two inks "
