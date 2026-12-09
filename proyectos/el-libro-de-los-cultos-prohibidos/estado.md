@@ -100,3 +100,4 @@ ISBN 9798163698226 (el mismo de la edición publicada).
   sin restos desplazados.
 - **Portada, laterales**: las enredaderas y adornos de los laterales, bajo los medallones, son parte del marco y se habían
   quitado con las del centro. Ahora solo se quitan las del centro, donde va la ilustración.
+- 9-12-2026: medallón superior del lomo rehecho desde la imagen original: solo se quitan las dos líneas horizontales y la vertical del lomo antiguo; el círculo y los trazos tenues quedan completos.
