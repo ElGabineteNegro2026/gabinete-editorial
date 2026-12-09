@@ -1,6 +1,6 @@
 # El libro de las momias — antología · Archivo Arcano (tapa dura), vol. VI provisional
 
-**Fase:** **listo para KDP salvo ISBN** (1-12-2026); envío la semana del 13 al 19 de diciembre de 2026.
+**Fase:** **publicado** (9-12-2026). Tapa dura ASIN B0HV9BKNDH (ISBN 9798150230163); ebook ASIN B0HV95VDJC.
 
 ## Decisiones del responsable
 - 30-11-2026: aprueba el título (ficha `candidatos/2026-11-30_el-libro-de-las-momias.md`).
@@ -88,3 +88,6 @@
 - 8-12-2026: 2.ª corrección: el lomo también al 92 %, los tres marcos alineados como en el diseño original (PNG del responsable); ninguno a menos de 0,29 in del pliegue.
 - 8-12-2026: **cubierta definitiva para KDP** según la plantilla del responsable: cada pieza en su zona segura a escala 1:1 (300 ppp). Subir `cubierta/el-libro-de-las-momias_cubierta_tapa_dura.pdf`.
 - 8-12-2026: **marco reconstruido** (filetes derecho e inferior y esquinas, truncados en el original) y cubierta recompuesta sobre la plantilla de KDP. PDF definitivo: `cubierta/el-libro-de-las-momias_cubierta_tapa_dura.pdf`.
+
+## Publicado (9-12-2026)
+- El responsable confirma que está a la venta: **tapa dura ASIN B0HV9BKNDH**, **ebook ASIN B0HV95VDJC**.
