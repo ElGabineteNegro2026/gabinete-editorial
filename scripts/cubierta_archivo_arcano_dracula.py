@@ -159,9 +159,10 @@ def main():
     v0 = tit_fin - 0.25; v1 = fy + fh - 0.72; ih_top = v1 - v0      # la ilustración ocupa todo lo que queda
     lienzo = aclarar(lienzo, ilustracion_fundida(ilu, round(iw * P), round(ih_top * P), arriba=0.22, lados=0.08, abajo=0.08, ancla=float(cfg.get("ancla_ilustracion", 0.15))),
                      round((fx_p + 0.15) * P), round(v0 * P))
+    y_pie_c = min(fy + fh - 0.66, 0.709 + 9 - 0.25 - 1.2 - 0.30)   # «EL GABINETE NEGRO», por encima del código de barras
     ch = 2.6                                                        # contracubierta: eco de la ilustración al pie
     lienzo = aclarar(lienzo, ilustracion_fundida(ilu, round(iw * P), round(ch * P), arriba=0.50, lados=0.15, abajo=0.12, opacidad=0.8),
-                     round((fx_c + 0.15) * P), round((fy + fh - 0.55 - ch) * P))
+                     round((fx_c + 0.15) * P), round((y_pie_c - 0.12 - ch) * P))   # termina sobre «EL GABINETE NEGRO»
     # marcos
     marco = marco_dracula(round(fw * P), round(fh * P))
     lienzo = aclarar(lienzo, marco, round(fx_p * P), round(fy * P))
@@ -198,7 +199,9 @@ def main():
   [{sinop}]
   {("v(0.06in) ; " + separador(cw * 0.45) + " ; v(0.05in) ; text(style: \"italic\", size: 10pt, fill: rgb(\"" + ORO_D + "\"))[Relatos de " + rel + "]") if rel else ""}
 }})))
-#place(top + left, dx: {fx_c}in, dy: {fy + fh - 0.66}in, box(width: {fw}in, align(center,
+// Zona del código de barras de KDP (2 × 1,2 in, abajo a la derecha de la contracubierta, a 0,25 in del corte): nada encima.
+// «EL GABINETE NEGRO» va centrado por encima de ella.
+#place(top + left, dx: {fx_c}in, dy: {y_pie_c}in, box(width: {fw}in, align(center,
   text(font: "Cinzel", weight: "bold", size: 9pt, fill: rgb("{ORO_D}"), tracking: 0.18em)[EL GABINETE NEGRO])))
 // ---- lomo ----
 #place(top + left, dx: {l0}in, dy: {Y0 + 0.30}in, box(width: {lomo}in, align(center, {{

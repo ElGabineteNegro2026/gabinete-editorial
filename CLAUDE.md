@@ -196,6 +196,8 @@ python3 scripts/cubierta.py proyectos/<slug>     # cubierta KDP (tapa blanda o d
       ilustración al pie;
     - lomo: doble filete de bronce, autor arriba (si es uno solo), título en vertical, «ARCHIVO ARCANO» y número abajo;
     - nada de grabados de dominio público en la portada (quedan para las láminas interiores).
+    - la zona del código de barras de KDP (2 × 1,2 in abajo a la derecha de la contracubierta) queda libre: «EL GABINETE NEGRO»
+      va por encima de ella (el script ya lo hace).
     Referencias: `informes/2026-12-07_vistas/archivo-arcano_propuesta_dracula.jpg` y `archivo-arcano_lomos_bronce.jpg`.
 
 ### Ilustraciones
