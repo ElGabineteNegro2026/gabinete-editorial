@@ -141,7 +141,7 @@ def lee_proyecto(dir_proy: Path):
                 cuerpo.append(actual)
             else:
                 m = LAMINA.match(l.strip())
-                if m and actual is not None and actual["tipo"] == "capitulo":
+                if m and actual is not None and actual["tipo"] in ("capitulo", "parte"):   # también tras «# PARTE»
                     ruta = (dir_proy / m.group(1).strip()).resolve()
                     if not ruta.exists(): sys.exit(f"Falta la lámina {ruta}")
                     actual["lamina"] = {"imagen": str(ruta.relative_to(RAIZ)), "pie": runs((m.group(2) or "").strip())}
@@ -159,11 +159,24 @@ def lee_proyecto(dir_proy: Path):
         "isbn_ebook": meta.get("isbn_ebook", meta.get("isbn", "En trámite")),
         "creditos_obra": meta.get("creditos_obra"), "traduccion": meta.get("traduccion"),
         "proximo_titulo": meta.get("proximo_titulo"),
-        "textos": TEXTOS[meta.get("idioma", "es")],
+        # `nota_dp` en libro.toml sustituye la nota de dominio público; `apendice_titulo`, el título del apéndice
+        "textos": {**TEXTOS[meta.get("idioma", "es")],
+                   **({"dp": meta["nota_dp"]} if "nota_dp" in meta else {}),
+                   **({"apendice": meta["apendice_titulo"]} if "apendice_titulo" in meta else {})},
+        # Apéndice compuesto de páginas PDF ya diseñadas (p. ej. «Documentos reservados» de Cultos prohibidos):
+        # `apendice_pdf = "fuente/x.pdf"`; en el PDF de imprenta se insertan a página completa (con su propio folio);
+        # en DOCX/EPUB van como imágenes (`apendice_imagenes = ["fuente/x-01.png", …]`).
+        "apendice_pdf": ({"ruta": str((dir_proy / meta["apendice_pdf"]).relative_to(RAIZ)),
+                          "paginas": int(re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", str(dir_proy / meta["apendice_pdf"])],
+                                         capture_output=True, text=True).stdout).group(1))}
+                         if meta.get("apendice_pdf") else None),
         "resena": ({"titulo": RESENA_EN[0] if meta.get("idioma") == "en" else RESENA_TITULO,
                     "texto": meta.get("texto_resena", RESENA_EN[1] if meta.get("idioma") == "en" else RESENA)}
                    if meta.get("pagina_resena", True) else None),
-        "prologo": prologo, "apendice": apendice, "cuerpo": cuerpo, "coleccion": col,
+        "prologo": prologo, "cuerpo": cuerpo, "coleccion": col,
+        # `partes_ilustradas = true`: la lámina de cada parte ES la página de parte (la imagen ya lleva el título)
+        "partes_ilustradas": meta.get("partes_ilustradas", False),
+        "apendice": apendice + [{"imagen": str((dir_proy / r).relative_to(RAIZ)), "pie": []} for r in meta.get("apendice_imagenes", [])],
     }
     return meta, col, datos
 

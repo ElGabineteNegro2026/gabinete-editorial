@@ -1,0 +1,40 @@
+coleccion = "archivo-arcano"
+titulo = "El libro de los cultos prohibidos"
+subtitulo = ""
+autor = "Chambers, Machen, M. R. James, Blackwood, Lovecraft y otros"
+volumen = "II"
+isbn = "9798163698226"        # mismo ISBN que la edición publicada (reedición, 9-12-2026)
+isbn_ebook = ""
+creditos_obra = [
+  "Contenido y títulos originales:",
+  "Robert W. Chambers: «El reparador de reputaciones» (The Repairer of Reputations, 1895), «La máscara» (The Mask, 1895), «En la corte del Dragón» (In the Court of the Dragon, 1895) · Arthur Machen: «El pueblo blanco» (The White People, 1904), «El gran dios Pan» (The Great God Pan, 1894) · M. R. James: «El conde Magnus» (Count Magnus, 1904) · Algernon Blackwood: «Brujerías ancestrales» (Ancient Sorceries, 1908) · E. F. Benson: «El hombre que fue demasiado lejos» (The Man Who Went Too Far, 1904), «Negotium perambulans» (Negotium Perambulans, 1922) · H. P. Lovecraft: «El ceremonial» (The Festival, 1925), «El horror de Dunwich» (The Dunwich Horror, 1929), «La llamada de Cthulhu» (The Call of Cthulhu, 1928) · Robert E. Howard: «La piedra negra» (The Black Stone, 1931) · William Hope Hodgson: «Una casa entre los laureles» (The House Among the Laurels, 1910) · A. Merritt: «El pueblo del abismo» (The People of the Pit, 1918)",
+  "Edición revisada, 2026.",
+]
+# Sin datos de traducción (decisión del responsable, 9-12-2026)
+nota_dp = "Los textos de esta antología se publican en dominio público o con la licencia correspondiente."
+capitulos_en_impar = false
+partes_ilustradas = true      # la imagen de cada parte ya lleva su título
+# Apéndice «Documentos reservados»: páginas ya diseñadas de la edición anterior, sin la ficha A13 y renumeradas
+# (fuente/preparar_apendice.py → fuente/documentos_reservados.pdf); en el ebook, como imágenes
+apendice_titulo = "DOCUMENTOS RESERVADOS"
+apendice_pdf = "fuente/documentos_reservados.pdf"
+apendice_imagenes = [
+  "fuente/apendice_ebook/doc-01.png",
+  "fuente/apendice_ebook/doc-02.png",
+  "fuente/apendice_ebook/doc-03.png",
+  "fuente/apendice_ebook/doc-04.png",
+  "fuente/apendice_ebook/doc-05.png",
+  "fuente/apendice_ebook/doc-06.png",
+  "fuente/apendice_ebook/doc-07.png",
+  "fuente/apendice_ebook/doc-08.png",
+  "fuente/apendice_ebook/doc-09.png",
+  "fuente/apendice_ebook/doc-10.png",
+  "fuente/apendice_ebook/doc-11.png",
+  "fuente/apendice_ebook/doc-12.png",
+  "fuente/apendice_ebook/doc-13.png",
+  "fuente/apendice_ebook/doc-14.png",
+]
+
+[cubierta]
+# Tapa dura. Cubierta de la edición publicada, ajustada por el Editor Jefe (cubierta/ajustar_zonas_seguras.py). No regenerar con cubierta.py.
+papel = "crema"

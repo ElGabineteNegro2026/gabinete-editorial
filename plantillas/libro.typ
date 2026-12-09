@@ -176,7 +176,17 @@
 // ======================= CUERPO =======================
 #let previo = none
 #for s in L.cuerpo {
-  if s.tipo == "parte" {
+  if s.tipo == "parte" and L.at("partes_ilustradas", default: false) and s.at("lamina", default: none) != none {
+    // La imagen ya lleva el título de la parte: página impar con la imagen y el título oculto (para el índice)
+    a-impar()
+    [#metadata("lam") <lam>]
+    place(hide(heading(level: 1, s.titulo)))
+    block(height: 100%, width: 100%, align(center + horizon, layout(size => {
+      let im = image("/" + s.lamina.imagen, width: size.width)
+      if measure(im, width: size.width).height > size.height { im = image("/" + s.lamina.imagen, height: size.height) }
+      im
+    })))
+  } else if s.tipo == "parte" {
     if s.at("lamina", default: none) != none { lamina-pagina(s.lamina) }
     // Si va justo tras la página de título interior, comparte página con ella (como en Belfegor)
     if previo == "titulo-obra" { v(1.5cm) } else { a-impar(); v(4.5cm) }
@@ -208,11 +218,22 @@
 }
 
 // ======================= APÉNDICE =======================
-#a-impar()
-#v(1cm)
-#heading(level: 2, T.apendice)
-#if L.apendice != none { for b in L.apendice { bloque(b) } }
-#pagebreak()
+#if L.at("apendice_pdf", default: none) != none {
+  // Apéndice de páginas ya diseñadas: cada página del PDF a página completa, con su propio folio
+  a-impar()
+  for i in range(L.apendice_pdf.paginas) {
+    page(margin: 0pt, footer: none, {
+      if i == 0 { place(hide(heading(level: 1, T.apendice))) }
+      image("/" + L.apendice_pdf.ruta, page: i + 1, width: 100%, height: 100%)
+    })
+  }
+} else {
+  a-impar()
+  v(1cm)
+  heading(level: 2, T.apendice)
+  if L.apendice != none { for b in L.apendice { bloque(b) } }
+}
+#pagebreak(weak: true)
 #{
   text(weight: "bold", style: "italic", size: 10pt)[El Gabinete Negro]
   v(0.5cm)
