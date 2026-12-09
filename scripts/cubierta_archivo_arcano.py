@@ -78,25 +78,35 @@ def aclarar(base, capa, x, y):
     b[y:y + c.shape[0], x:x + c.shape[1]] = np.maximum(b[y:y + c.shape[0], x:x + c.shape[1]], c)
     return Image.fromarray(b)
 
+def desgaste_suave(t, marfil, rng, nz):
+    """Desgaste del marfil como en Drácula: manchas suaves más oscuras y pocas motas, sin rasgar la letra."""
+    th, tw = t.shape[:2]
+    manchas = nz(14) * 0.55 + nz(5) * 0.45
+    sombra = 0.70 + 0.30 * np.clip((manchas - 0.25) / 0.6, 0, 1)          # 70-100 % de luz
+    motas = np.clip((nz(2) - 0.80) * 8, 0, 1) * 0.45 + (rng.random((th, tw)) > 0.997) * 0.5
+    for ch in range(3): t[..., ch] = np.where(marfil, t[..., ch] * sombra, t[..., ch])
+    t[..., 3] = np.where(marfil, t[..., 3] * (1 - np.clip(motas, 0, 0.6)), t[..., 3])
+    return t
+
 def portada_raster(cfg, dir_proy):
     marco = Image.open(REC / "marco_portada.png").convert("RGB"); W, H = marco.size
     k = W / MARCO_PT[0]
     xl = np.load(REC / "arco_xl.npy"); xr = np.load(REC / "arco_xr.npy")
     # ventana del grabado (pt del marco): bajo el título, hasta el pie
-    v0, v1 = cfg.get("ventana", [262.0, 606.0])
+    v0, v1 = cfg.get("ventana", [262.0, 640.0])
     if cfg.get("ilustracion"):   # ilustración generada con la API de OpenAI (decisión del responsable, 9-12-2026): sin teñir
         ilu = Image.open(dir_proy / cfg["ilustracion"]).convert("RGB")
         if cfg.get("recorte"):
             w, h = ilu.size; r = cfg["recorte"]; ilu = ilu.crop((int(r[0]*w), int(r[1]*h), int(r[2]*w), int(r[3]*h)))
     else:
         ilu = tiñe(Image.open(dir_proy / cfg["grabado"]), cfg.get("invertir", False), cfg.get("recorte"))
-    alto = int((v1 - v0) * k); ancho_max = int(330 * k)
+    alto = int((v1 - v0) * k); ancho_max = int(372 * k)
     f = min(alto / ilu.height, ancho_max / ilu.width)
     ilu = ilu.resize((int(ilu.width * f), int(ilu.height * f)), Image.LANCZOS)
     capa = Image.new("RGB", (W, H), (0, 0, 0))
     capa.paste(ilu, ((W - ilu.width) // 2, int(v0 * k) + (alto - ilu.height) // 2))
     # máscara: interior del arco con margen y bordes difuminados (también arriba y abajo de la ventana)
-    M = np.zeros((H, W), np.uint8); g = int(0.11 * P)
+    M = np.zeros((H, W), np.uint8); g = int(0.05 * P)
     for y in range(int(v0 * k), min(H, int(v1 * k))):
         a0 = int(xl[y]) + g; a1 = int(xr[y]) - g
         if a1 > a0: M[y, a0:a1] = 255
@@ -185,10 +195,7 @@ def main():
     th, tw = t.shape[:2]; rng = np.random.default_rng(5)
     def nz(e): return np.asarray(Image.fromarray((rng.random((max(2, th // e), max(2, tw // e))) * 255).astype("uint8")).resize((tw, th), Image.BICUBIC)).astype(float) / 255
     marfil = (t[..., 0] > 170) & (t[..., 2] > 130)                     # solo las letras marfil del título
-    desgaste = np.clip((nz(5) * 0.55 + nz(2) * 0.45 - 0.60) * 6, 0, 1) + (rng.random((th, tw)) > 0.993)
-    luz = 0.78 + 0.22 * nz(30)
-    for ch in range(3): t[..., ch] = np.where(marfil, t[..., ch] * luz, t[..., ch])
-    t[..., 3] = np.where(marfil, t[..., 3] * (1 - 0.8 * np.clip(desgaste, 0, 1)), t[..., 3])
+    t = desgaste_suave(t, marfil, rng, nz)
     Image.fromarray(np.clip(t, 0, 255).astype("uint8"), "RGBA").save(out / f"_titulo{sal}.png")
     typ = f'''#set page(width: {W}in, height: 10.417in, margin: 0pt)
 #set text(font: "Libertinus Serif", lang: "es", hyphenate: false)

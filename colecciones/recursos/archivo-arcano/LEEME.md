@@ -8,3 +8,9 @@ Recursos fijos de la colección, tomados de la cubierta de *El libro de los cult
 Script: `scripts/cubierta_archivo_arcano.py proyectos/<slug>` (sección `[cubierta_maestra]` de `libro.toml`).
 Sistema: marco y paleta (sepia y oro apagado) fijos; autores arriba en versales; título grande en crema; subtítulo en rojo;
 grabado de dominio público teñido en oro dentro del arco; «ARCHIVO ARCANO · N» al pie; lomo igual en todos los tomos.
+
+## Propuesta B, estilo Drácula (9-12-2026)
+- `marco_dracula_ia.png`: marco dorado de filigrana generado con la API de OpenAI (gpt-image-2, 1 imagen; prompt en `PROMPTS.md`).
+  `scripts/cubierta_archivo_arcano_dracula.py` lo recompone por tramos para cada tamaño (esquinas y florones sin deformar).
+- Fondo de bucarán; autores en oro (Cinzel), título en marfil con desgaste suave, subtítulo en rojo, separadores dorados;
+  ilustración generada con OpenAI a todo el ancho bajo el título; contracubierta con el mismo marco y un eco de la ilustración.
