@@ -1,0 +1,3 @@
+Mi padre es inglés y yo llevo un apellido inglés, aunque jamás he visto Inglaterra. Pero aquí, en este sitio solitario y primitivo, donde todo es tan asombrosamente barato, no veo de qué modo una cantidad de dinero mucho mayor podría añadir nada a nuestras comodidades, o incluso lujos.
+
+Mi padre perteneció al ejército austríaco y se retiró con una pensión y su patrimonio, comprando esta residencia feudal y los pequeños dominios en los que se alza: una ganga. Nada puede ser más pintoresco o solitario. Se yergue sobre una pequeña eminencia en un bosque. El camino, muy viejo y estrecho, pasa frente a su puente levadizo —jamás levantado en mi tiempo— y a su foso, provisto de percas y surcado por muchos cisnes; sobre su superficie flotan hojas de lirios de agua.

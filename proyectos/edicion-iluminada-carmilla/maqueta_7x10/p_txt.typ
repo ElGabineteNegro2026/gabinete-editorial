@@ -1,0 +1,9 @@
+El primer acontecimiento de mi existencia que produjo en mi mente una impresión terrible —que, de hecho, jamás se ha borrado— fue uno de los primerísimos incidentes de mi vida que puedo recordar. Habrá quien lo considere tan trivial que no merezca consignarlo aquí. Ya verán ustedes, sin embargo, en su momento, por qué lo menciono.
+
+El cuarto de los niños, como lo llamaban, aunque lo tenía entero para mí sola, era una amplia habitación en el piso superior del castillo, con un alto techo de roble. No debía tener más de seis años cuando, cierta noche, me desperté y, mirando la habitación a mi alrededor desde la cama, no vi a la doncella encargada de aquel cuarto. Tampoco estaba allí mi niñera, y me creí sola.
+
+No me asusté, porque era de esas felices criaturas a las que se mantiene deliberadamente en la ignorancia de las historias de fantasmas y cuentos fantásticos, todos esos conocimientos que hacen que nos tapemos la cabeza cuando la puerta cruje o el aleteo de una vela a punto de extinguirse hace bailar sobre la pared, cerca de nosotros, la sombra de uno de los pilares de la cama. Me sentí molesta y ofendida al encontrarme desatendida, y me puse a gemir como preparación de un robusto estallido de bramidos; entonces, ante mi sorpresa, vi un rostro solemne pero hermoso mirándome al lado de la cama.
+
+Era el rostro de una joven dama arrodillada, con las manos bajo la colcha. La miré con asombro complacido y dejé de gemir. Me acarició con sus manos, se tendió a mi lado en la cama y me atrajo hacia sí, sonriendo; me sentí de inmediato deliciosamente confortada y volví a dormirme.
+
+Me desperté con una sensación como si dos agujas se me hundieran profundamente en el pecho simultáneamente y grité muy fuerte. La dama retrocedió, con sus ojos fijos en mí, y luego se deslizó al suelo, escondiéndose, según creí, debajo de la cama.

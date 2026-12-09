@@ -1,4 +1,4 @@
-# Carmilla · Edición iluminada (maqueta de diseño)
+# Carmilla y los casos del doctor Hesselius · Edición iluminada (maquetas de diseño)
 
 Prueba de diseño, 9-12-2026, para valorar una línea de ediciones en **color prémium de KDP** (8,25 × 11 in, tapa dura),
 con la referencia de las *Illuminated Editions* de Beehive Books. **No es un proyecto aprobado.**
@@ -11,4 +11,5 @@ con la referencia de las *Illuminated Editions* de Beehive Books. **No es un pro
 - Ilustraciones: `ilustraciones/carmilla_alcoba.png` (API de OpenAI, 1 imagen; prompt en `ilustraciones/PROMPTS.md`)
   y grabado de D. H. Friston para *The Dark Blue* (1872, dominio público) en duotono burdeos.
 
-Compilar: `python3 -c "import typst; open('muestra_carmilla_iluminada.pdf','wb').write(typst.compile('muestra_carmilla_iluminada.typ', font_paths=['../../fuentes']))"`
+Maqueta 7 × 10 (vigente): `maqueta_7x10/muestra_7x10.pdf`; estilo e interior en `ESTILO_ILUSTRACION.md`.
+Compilar: `python3 -c "import typst; open('maqueta_7x10/muestra_7x10.pdf','wb').write(typst.compile('maqueta_7x10/muestra_7x10.typ', root='.', font_paths=['../../fuentes']))"`
