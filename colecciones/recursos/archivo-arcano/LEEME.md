@@ -14,3 +14,6 @@ grabado de dominio público teñido en oro dentro del arco; «ARCHIVO ARCANO · 
   `scripts/cubierta_archivo_arcano_dracula.py` lo recompone por tramos para cada tamaño (esquinas y florones sin deformar).
 - Fondo de bucarán; autores en oro (Cinzel), título en marfil con desgaste suave, subtítulo en rojo, separadores dorados;
   ilustración generada con OpenAI a todo el ancho bajo el título; contracubierta con el mismo marco y un eco de la ilustración.
+- 9-12-2026 (2.ª versión, indicaciones del responsable): marco más sobrio en **bronce envejecido** (`marco_bronce_ia.png`, OpenAI,
+  1 imagen): doble filete, esquinas pequeñas con hoja y un florón arriba y abajo. Fondo de **imitación de piel negra**
+  (`piel()` en `scripts/cubierta_archivo_arcano.py`) en lugar de bucarán. Textos y filetes en bronce dorado (#B48D5C).

@@ -72,6 +72,32 @@ def bucaran(w, h, oscuro=1.0, semilla=7):
     rgb = np.stack([v * 1.06, v * 1.0, v * 0.9], -1)
     return Image.fromarray(np.clip(rgb, 0, 255).astype("uint8"))
 
+def piel(w, h, oscuro=1.0, semilla=7):
+    """Imitación de piel negra (decisión del responsable, 9-12-2026): grano de cuero en relieve, pliegues finos,
+    brillo suave e irregular; muy oscura, como la encuadernación en piel."""
+    from scipy import ndimage
+    rng = np.random.default_rng(semilla)
+    def ruido(escala):
+        sw, sh = max(2, w // escala), max(2, h // escala)
+        return np.asarray(Image.fromarray((rng.random((sh, sw)) * 255).astype("uint8")).resize((w, h), Image.BICUBIC)).astype(np.float32) / 255
+    # grano: celdas irregulares (distancia a semillas aleatorias), ≈ 1 mm
+    semillas = rng.random((h, w)) > 0.985
+    dist = ndimage.distance_transform_edt(~semillas).astype(np.float32)
+    grano = 1 - np.clip(dist / 6.0, 0, 1)                         # cúpulas del grano
+    grano = ndimage.gaussian_filter(grano, 1.2)
+    # pliegues: líneas finas y sinuosas
+    pl = ndimage.gaussian_filter(rng.random((h, w)).astype(np.float32), 6)
+    pl = np.abs(pl - pl.mean()) < 0.0025
+    pliegue = ndimage.gaussian_filter(pl.astype(np.float32), 0.8)
+    relieve = grano - 0.8 * pliegue
+    # luz rasante (relieve)
+    gy, gx = np.gradient(ndimage.gaussian_filter(relieve, 1.0))
+    luz = np.clip(0.5 + 2.2 * (-gx - gy), 0, 1)
+    brillo = 0.75 + 0.5 * ruido(260) * 0.6 + 0.2 * ruido(80)      # brillo irregular de la piel
+    v = (9 + 10 * luz + 4 * grano) * brillo * oscuro
+    rgb = np.stack([v * 1.04, v * 1.0, v * 0.95], -1)
+    return Image.fromarray(np.clip(rgb, 0, 255).astype("uint8"))
+
 def aclarar(base, capa, x, y):
     """Pega «capa» sobre «base» en modo aclarar (el negro de la capa deja ver la tela)."""
     b = np.asarray(base).copy(); c = np.asarray(capa)

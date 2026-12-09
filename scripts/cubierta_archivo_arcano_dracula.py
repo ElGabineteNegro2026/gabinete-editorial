@@ -15,19 +15,22 @@ from io import BytesIO
 import numpy as np
 from PIL import Image, ImageFilter
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from cubierta_archivo_arcano import bucaran, aclarar, esc, md, zonas, desgaste_suave, REC, RAIZ, P, ORO, ROJO, MARFIL, CREMA
+from cubierta_archivo_arcano import bucaran, piel, aclarar, esc, md, zonas, desgaste_suave, REC, RAIZ, P, ORO, ROJO, MARFIL, CREMA
 
 Image.MAX_IMAGE_PIXELS = None
-ORO_D = "#D2A955"          # oro de Drácula (algo más cálido)
+ORO_D = "#B48D5C"          # bronce dorado envejecido (textos y filetes), a juego con el marco de bronce (9-12-2026)
+
+# Marco de bronce envejecido, sobrio (decisión del responsable, 9-12-2026): esquinas pequeñas y un florón arriba y abajo
+MARCO = {"archivo": "marco_bronce_ia.png", "X": [0, 115, 468, 556, 909, 1024], "Y": [0, 115, 1421, 1536], "tono": False}
 
 def marco_dracula(wpx, hpx):
     """Marco dorado a medida (wpx × hpx) por 9 tramos: esquinas y florones sin deformar; solo se estiran los filetes."""
-    src = Image.open(REC / "marco_dracula_ia.png").convert("RGB")
+    src = Image.open(REC / MARCO["archivo"]).convert("RGB")
     s = wpx / 1024.0
     up = src.resize((round(1024 * s), round(1536 * s)), Image.LANCZOS)
     up = up.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
     a = np.asarray(up)
-    X = [0, 300, 472, 551, 723, 1024]; Y = [0, 303, 1227, 1536]
+    X = list(MARCO["X"]); Y = list(MARCO["Y"])
     X = [round(x * s) for x in X]; Y = [round(y * s) for y in Y]
     fijo_x = (X[1] - X[0]) + (X[3] - X[2]) + (X[5] - X[4]); resto_x = wpx - fijo_x
     anchos = [X[1] - X[0], resto_x // 2, X[3] - X[2], resto_x - resto_x // 2, X[5] - X[4]]
@@ -40,7 +43,9 @@ def marco_dracula(wpx, hpx):
             pieza = pieza.resize((anchos[i], altos[j]), Image.LANCZOS) if pieza.size != (anchos[i], altos[j]) else pieza
             out[yy:yy + altos[j], xx:xx + anchos[i]] = np.asarray(pieza); xx += anchos[i]
         yy += altos[j]
-    # color del oro de Drácula: luminancia → degradado oro oscuro / oro claro
+    if not MARCO["tono"]:
+        o = out.astype(float); o[o.max(2) < 30] = 0
+        return Image.fromarray(np.clip(o * 0.92, 0, 255).astype("uint8"))   # bronce del propio marco, algo apagado
     L = out.astype(float).max(2) / 255.0
     oscuro = np.array([120, 84, 34.0]); claro = np.array([236, 204, 140.0])
     t = np.clip((L - 0.15) / 0.85, 0, 1)[..., None]
@@ -76,13 +81,13 @@ def main():
     lomo = round(0.189 + 0.0025 * int(cfg["paginas"]), 3)
     W, Z, (Y0, Y1), (l0, l1) = zonas(lomo)
     M = 0.05
-    Y_TIT = 1.02          # el bloque de título empieza bajo las esquinas de filigrana
+    Y_TIT = 0.72          # el bloque de título empieza bajo el florón superior
     fw = Z["portada"][1] - Z["portada"][0] - 2 * M; fh = Y1 - Y0 - 2 * M
     fy = Y0 + M; fx_p = Z["portada"][0] + M; fx_c = Z["contra"][0] + (Z["contra"][1] - Z["contra"][0] - fw) / 2
     WP, HP = round(W * P), round(10.417 * P)
     out = dir_proy / "cubierta"; out.mkdir(exist_ok=True)
-    lienzo = bucaran(WP, HP)
-    lienzo.paste(bucaran(round(l1 * P) - round(l0 * P), HP, oscuro=0.85, semilla=11), (round(l0 * P), 0))
+    lienzo = piel(WP, HP)
+    lienzo.paste(piel(round(l1 * P) - round(l0 * P), HP, oscuro=0.85, semilla=11), (round(l0 * P), 0))
 
     # ---------- bloque de título de portada (aparte, con desgaste suave del marfil) ----------
     bw = fw - 1.5
@@ -127,7 +132,7 @@ def main():
     ilu = dir_proy / cfg["ilustracion"]
     iw = fw - 0.30
     tit_fin = fy + Y_TIT + th / P                                   # fin del bloque de título (in)
-    v0 = tit_fin - 0.25; v1 = fy + fh - 0.62; ih_top = v1 - v0      # la ilustración ocupa todo lo que queda
+    v0 = tit_fin - 0.25; v1 = fy + fh - 0.72; ih_top = v1 - v0      # la ilustración ocupa todo lo que queda
     lienzo = aclarar(lienzo, ilustracion_fundida(ilu, round(iw * P), round(ih_top * P), arriba=0.22, lados=0.08, abajo=0.08, ancla=float(cfg.get("ancla_ilustracion", 0.15))),
                      round((fx_p + 0.15) * P), round(v0 * P))
     ch = 2.6                                                        # contracubierta: eco de la ilustración al pie
@@ -153,7 +158,7 @@ def main():
 #place(top + left, dx: {fx_p}in, dy: {fy + fh - 0.66}in, box(width: {fw}in, align(center,
   text(font: "Cinzel", weight: "bold", size: 10pt, fill: rgb("{ORO_D}"), tracking: 0.12em)[ARCHIVO ARCANO · {esc(cfg["volumen"])}])))
 // ---- contracubierta ----
-#place(top + left, dx: {fx_c + (fw - cw)/2}in, dy: {fy + 1.05}in, box(width: {cw}in, align(center, {{
+#place(top + left, dx: {fx_c + (fw - cw)/2}in, dy: {fy + 0.80}in, box(width: {cw}in, align(center, {{
   set par(leading: 0.5em, spacing: 0.9em)
   text(font: "Cinzel", weight: "bold", size: 13pt, fill: rgb("{ORO_D}"), tracking: 0.05em)[{esc(cfg["gancho"].upper())}]
   v(0.06in)
