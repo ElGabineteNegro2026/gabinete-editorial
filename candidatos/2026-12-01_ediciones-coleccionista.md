@@ -1,4 +1,9 @@
-# Ediciones de coleccionista (línea de libros numerados) — EN PAUSA
+# Ediciones de coleccionista (línea de libros numerados)
+
+> **9-12-2026: nuevo planteamiento del responsable** (libro base de KDP + acabados propios: cantos pintados, emblema de
+> bronce, sello seco, numeración y estuche fabricado fuera). Estudio de viabilidad con cifras y proveedores en el repositorio
+> privado: `gabinete-coordinacion/revisiones/2026-12-09_coleccionista/`. Pendiente de decisión (EJ-32 a EJ-36).
+
 
 > **1-12-2026: en pausa por decisión del responsable**, a la espera de novedades (presupuestos de imprentas). No se
 > trabaja en ella hasta nuevo aviso. Las cifras económicas del estudio están en el informe de Benjamín (fuera de este
