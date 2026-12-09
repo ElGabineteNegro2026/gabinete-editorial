@@ -14,3 +14,16 @@ capitulos_en_impar = false
 
 [cubierta]
 # Tapa dura (case laminate, papel blanco). Pendiente: medidas de la calculadora de KDP y cubierta.
+
+[cubierta_maestra]
+# Nueva imagen de Archivo Arcano (EJ-30/EJ-31, 9-12-2026): scripts/cubierta_archivo_arcano_dracula.py
+paginas = 290            # plantilla de KDP: 14,489 × 10,417 in, lomo 0,914 in
+ilustracion = "cubierta/ilustracion_20261209_1543_1.png"   # API de OpenAI (gpt-image-2), 9-12-2026
+volumen = "VI"
+autores = "Poe · Alcott · Gautier · Conan Doyle|Rider Haggard · Lovecraft"
+titulo = "~El libro de las|Momias"
+subtitulo = "Relatos de momias y maldiciones|del antiguo Egipto, de Poe a Lovecraft"
+lomo = "El libro de las momias"
+gancho = "Los muertos de Egipto fueron preparados para la eternidad"
+sinopsis = "Un joven que devuelve la vida a Keops con una pila galvánica. Un conde egipcio que, despertado por una descarga eléctrica, se burla de la vanidad de los modernos. Una tumba intacta que nadie había abierto en tres mil años. Un egipcio inmortal que vaga por el Louvre en busca de su amada. Un estudiante de Oxford que guarda en su cuarto algo que sale de noche por los caminos.\n\nDoce textos, de Heródoto a Lovecraft, sobre el antiguo Egipto, sus tumbas y sus maldiciones, en nueva traducción de El Gabinete Negro y con una lámina para cada texto."
+relatos_de = ["Heródoto", "Alonso de Espinosa", "Jane Webb Loudon", "Edgar Allan Poe", "Théophile Gautier", "Louisa May Alcott", "Grant Allen", "Arthur Conan Doyle", "E. y H. Heron", "H. Rider Haggard", "H. P. Lovecraft"]

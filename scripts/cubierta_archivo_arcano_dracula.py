@@ -125,6 +125,8 @@ def main():
             t = linea.upper(); tam = tam_tit
             tit.append(f'block(above: 0pt, below: 0.04in, text(font: "Cinzel", weight: "bold", size: {tam:.1f}pt, fill: rgb("{MARFIL}"))[{esc(t)}])')
     sub = " \\ ".join(esc(x.upper()) for x in cfg.get("subtitulo", "").split("|")) if cfg.get("subtitulo") else ""
+    lineas_sub = cfg.get("subtitulo", "x").split("|")
+    tam_sub = min(14.0, bw * 72 / (0.74 * max(len(x) for x in lineas_sub)))   # cada línea del subtítulo cabe entera
     tit_typ = f'''#set page(width: {bw}in, height: auto, margin: 0pt, fill: none)
 #set text(lang: "es", hyphenate: false)
 #set par(justify: false)
@@ -136,7 +138,7 @@ def main():
   v(0.10in)
   set par(leading: 0.15em)
   {" ; ".join(tit)}
-  {"v(0.05in) ; set par(leading: 0.30em) ; text(font: \"Cinzel\", weight: \"bold\", size: 14pt, fill: rgb(\"" + ROJO + "\"), tracking: 0.02em)[" + sub + "]" if sub else ""}
+  {"v(0.05in) ; set par(leading: 0.30em) ; text(font: \"Cinzel\", weight: \"bold\", size: " + f"{tam_sub:.1f}" + "pt, fill: rgb(\"" + ROJO + "\"), tracking: 0.02em)[" + sub + "]" if sub else ""}
   v(0.12in)
   {separador(bw * 0.82)}
 }})

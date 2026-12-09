@@ -220,3 +220,9 @@ Fuentes descargadas de Project Gutenberg en `fuente/`:
 ## 9-12-2026 · Maqueta de cubierta con la plantilla maestra (EJ-29)
 - `cubierta/el-libro-de-los-licantropos_cubierta_tapa_dura_maestra.pdf` (288 págs., 14,484 in, la medida de KDP). Grabado de
   Cranach. **No sustituye la cubierta publicada** mientras el responsable no lo decida.
+
+## Nueva imagen de Archivo Arcano (EJ-31, 9-12-2026)
+- Cubierta rehecha con el estándar aprobado (propuesta B): piel negra, marco de bronce envejecido, ilustración de OpenAI
+  (1 imagen). `cubierta/<slug>_cubierta_tapa_dura.pdf` (medida de la plantilla de KDP, 300 ppp, fuentes incrustadas) y
+  portada de ebook nueva. La cubierta anterior queda como `…_anterior.pdf/.jpg`.
+- **Pendiente**: resubir en KDP la cubierta de tapa dura y la portada del ebook (no consume cupo). El interior no cambia.

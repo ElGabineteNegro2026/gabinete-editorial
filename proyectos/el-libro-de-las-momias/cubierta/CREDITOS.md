@@ -31,3 +31,5 @@
   adorno de la superior izquierda volteado (sin tocar texto; filetes comprobados píxel a píxel, sin cortes). Resultado:
   `responsable_cubierta_completa_marco_reconstruido.jpg`. Después, `componer_plantilla.py` lo coloca en las zonas seguras de la
   plantilla de KDP y `cubierta_pdf.typ` genera el PDF (14,489 × 10,417 in; imagen 4347 × 3125 px a 300 ppp; sin fuentes).
+- 9-12-2026 · Nueva imagen de Archivo Arcano: ilustración generada con la API de OpenAI (`gpt-image-2`, 1 imagen),
+  `ilustracion_20261209_1543_1.png`; prompt en `PROMPTS.md`. Marco: `colecciones/recursos/archivo-arcano/marco_bronce_ia.png`.
