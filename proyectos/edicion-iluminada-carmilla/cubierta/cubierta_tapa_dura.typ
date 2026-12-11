@@ -2,7 +2,7 @@
 // PROVISIONAL: el lomo depende del número final de páginas. Copiar ancho, alto y lomo de la plantilla de KDP.
 // Medidas como en las plantillas de KDP de tapa dura: vuelta + sangrado 0,709 in por los cuatro lados,
 // cara visible de cada tapa 7,0785 in (incluida la bisagra de 0,394 in junto al lomo), alto visible 10 in.
-#let PAG = 234                          // páginas estimadas con los cuatro relatos
+#let PAG = 296                          // páginas del interior (11-12-2026); confirmar con la plantilla de KDP
 #let LOMO = (0.189 + 0.00235 * PAG) * 1in
 #let V = 0.709in                        // vuelta + sangrado
 #let TAPA = 7.0785in
@@ -34,9 +34,17 @@
 #place(top + left, dx: x-frente + BIS, dy: V, image("orla_2048.jpg", width: TAPA - BIS, height: 10in, fit: "stretch"))
 #let fila-frente(y, cuerpo) = place(top + left, dx: x-frente + BIS, dy: V + y, box(width: TAPA - BIS, align(center, cuerpo)))
 #fila-frente(1.56in, text(font: "Cinzel", size: 10.5pt, tracking: 0.32em, fill: sepia)[J. SHERIDAN LE FANU])
-#fila-frente(1.80in, text(font: "Cormorant Garamond", size: 60pt, weight: "semibold", fill: granza, top-edge: "cap-height", bottom-edge: "baseline")[Carmilla])
-#fila-frente(2.66in, text(font: "Cormorant Garamond", style: "italic", size: 17pt, fill: tinta)[y los casos del doctor Hesselius])
-#fila-frente(3.02in, floron(granza))
+// rótulo del título: «C» capital mayor con sombra de oro desplazada y perfil de tinta, como una letra grabada e iluminada
+#let rotulo(desp, color, borde) = {
+  set text(font: "Cormorant Garamond", weight: "bold", fill: color, stroke: borde, top-edge: "cap-height", bottom-edge: "baseline")
+  box(move(dx: desp, dy: desp, [#text(size: 84pt)[C]#text(size: 62pt, tracking: 0.02em)[armilla]]))
+}
+#fila-frente(1.78in, box({
+  place(rotulo(1.6pt, oro, none))
+  rotulo(0pt, granza, 0.35pt + tinta)
+}))
+#fila-frente(2.76in, text(font: "Cormorant Garamond", style: "italic", size: 17.5pt, fill: tinta)[y los casos del doctor Hesselius])
+#fila-frente(3.10in, floron(granza))
 // óvalo impreso: retrato de Mircalla con marco; en la edición de coleccionista el engaste de bronce va encima
 #place(top + left, dx: cx - 22.5mm, dy: cy - 28mm, ellipse(width: 45mm, height: 56mm, fill: crema, stroke: 1.2pt + oro))
 #place(top + left, dx: cx - 20.5mm, dy: cy - 26mm, ellipse(width: 41mm, height: 52mm, stroke: 0.5pt + oro))
@@ -82,5 +90,7 @@
   v(7mm)
   align(center, text(size: 10pt, style: "italic", fill: sepia)[Traducción y notas de El Gabinete Negro.\ Ilustraciones de Kazimir Vóronov.])
 }))
+// viñeta de la contracubierta: el amuleto prendido en la almohada
+#place(top + left, dx: V, dy: V + 6.05in, box(width: TAPA - BIS, align(center, image("../ilustraciones/imprenta/V1_contracubierta_c.jpg", width: 1.75in))))
 // sello de la casa, abajo a la izquierda; la zona del código de barras (2 × 1,2 in abajo a la derecha) queda libre
 #place(top + left, dx: V + 0.95in, dy: V + 10in - 0.95in - 1.15in, image("../../../colecciones/recursos/sello-casa/sello_casa_sepia.svg", width: 1.15in))

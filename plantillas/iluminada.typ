@@ -59,10 +59,11 @@
       if r == none { return }
       let par = calc.even(here().page())
       // pestaña de 30 mm a sangre en el canto exterior; entra 6 mm en la página para absorber la tolerancia de corte
-      place(top + (if par { left } else { right }), dy: s + r.pestana * 1mm, rect(width: 6mm + s, height: 30mm, fill: rgb(r.color)))
+      place(top + (if par { left } else { right }), dy: s + r.pestana * 1mm, rect(width: 6mm + s, height: 30mm, fill: rgb(r.at("tab", default: r.color))))
     })
   set text(font: "Libertinus Serif", size: 12pt, fill: negro, lang: "es", region: "ES", hyphenate: true, number-type: "old-style")
   set par(justify: true, leading: 0.66em, spacing: 0.66em, first-line-indent: (amount: 1em, all: true))
+  set text(costs: (widow: 400%, orphan: 400%, runt: 150%, hyphenation: 120%))
   show heading: it => it.body
   cuerpo
 }
@@ -70,6 +71,7 @@
 // ── elementos del texto ──
 #let separador(c: sepia) = { v(0.66em); align(center, text(size: 10pt, fill: c)[#rombo(c, s: 4pt)#h(8pt)❦#h(8pt)#rombo(c, s: 4pt)]); v(0.66em) }
 #let cita(cuerpo) = pad(x: 1em, { set text(size: 11pt); set par(first-line-indent: 0pt, spacing: 0.9em); cuerpo })
+#let verso(cuerpo) = pad(left: 2.2em, par(first-line-indent: 0pt, justify: false, text(style: "italic", cuerpo)))
 #let centrado(cuerpo) = align(center, par(first-line-indent: 0pt, cuerpo))
 #let derecha(cuerpo) = align(right, par(first-line-indent: 0pt, cuerpo))
 // inicial elevada (raised cap) del color del relato
@@ -78,6 +80,7 @@
 // ── láminas ──
 #let lamina-sangre(ruta, pie: none, c: sepia) = page(margin: 0pt, header: none, footer: none, background: none)[
   #sin-folio()#sin-cabeza()
+  #if pie != none [#metadata(pie) <ilus>]
   #image(ruta, width: 100%, height: 100%, fit: "cover")
   #banda-canto(SANG)
   #if pie != none {
@@ -87,6 +90,7 @@
 ]
 #let lamina-pegada(ruta, pie: none, ancho: 118mm) = page(fill: papel, margin: 0pt, header: none, footer: none, background: banda-canto(SANG))[
   #sin-folio()#sin-cabeza()
+  #if pie != none [#metadata(pie) <ilus>]
   #place(center + horizon, dy: -6mm, box(stroke: 0.75pt + sepia, inset: 3mm, fill: white, image(ruta, width: ancho)))
   #if pie != none { place(bottom + center, dy: -22mm, box(width: 120mm, align(center, text(size: 9.5pt, style: "italic", fill: sepia, pie)))) }
 ]
@@ -142,10 +146,10 @@
     #v(10mm)
   ]
 ]
-#let capitulo(num, titulo, c) = {
+#let capitulo(num, titulo, c, cab: none) = {
   pagebreak(weak: true)
   sin-cabeza()
-  v(28mm)
+  if cab != none { v(2mm); image(cab, width: 100%); v(6mm) } else { v(28mm) }
   align(center)[
     #if num != "" { text(size: 9pt, tracking: 0.3em, fill: c)[CAPÍTULO #num] } else { text(size: 9pt, tracking: 0.3em, fill: c)[PRÓLOGO] }
     #v(3mm)
@@ -172,3 +176,69 @@
   show outline.entry.where(level: 3): it => pad(left: 6mm, block(spacing: 2.4mm, { link(it.element.location(), text(size: 10pt, style: "italic", it.body())); box(width: 1fr, repeat[#h(2pt).#h(2pt)]); text(size: 10pt, it.page()) }))
   outline(title: none, depth: 3)
 }
+
+// ── capitular de tres líneas con el texto alrededor ──
+// `palabras`: el primer párrafo partido en palabras (sin la letra inicial). Se busca cuántas caben en tres líneas junto
+// a la capitular; el resto sigue como párrafo sin sangría. `fondo`: imagen historiada opcional bajo la letra.
+#let capitular(letra, palabras, c, fondo: none) = layout(size => {
+  let tres = measure(block(width: size.width, par(first-line-indent: 0pt)[X#linebreak()X#linebreak()X])).height
+  let lado = tres + 0.5mm
+  let gap = 3.2mm
+  let w = size.width - lado - gap
+  let une(a) = a.join([ ])
+  let cabe(n) = measure(block(width: w, par(justify: true, first-line-indent: 0pt, une(palabras.slice(0, n))))).height <= tres + 1pt
+  let k = 1
+  while k < palabras.len() and cabe(k + 1) { k += 1 }
+  let caja = box(width: lado, height: lado, {
+    if fondo != none { place(image(fondo, width: lado, height: lado, fit: "cover")) }
+    else { place(rect(width: lado, height: lado, fill: c.lighten(88%))) }
+    place(rect(width: lado, height: lado, stroke: 0.75pt + c))
+    place(dx: 1.1mm, dy: 1.1mm, rect(width: lado - 2.2mm, height: lado - 2.2mm, stroke: 0.4pt + vela))
+    for (x, y) in ((0pt, 0pt), (lado, 0pt), (0pt, lado), (lado, lado)) { place(dx: x - 1.6mm, dy: y - 1.6mm, rombo(c, s: 3.2mm)) }
+    place(center + horizon, dy: 0.4mm, text(font: "Cormorant Garamond", weight: "bold", size: lado * 0.86, fill: c,
+      top-edge: "cap-height", bottom-edge: "baseline", if fondo != none { box(fill: white.transparentize(15%), inset: 0.6mm, letra) } else { letra }))
+  })
+  grid(columns: (lado, 1fr), column-gutter: gap, caja,
+    par(justify: true, first-line-indent: 0pt, une(palabras.slice(0, k)) + if k < palabras.len() { linebreak(justify: true) }))
+  if k < palabras.len() { par(first-line-indent: 0pt, une(palabras.slice(k))) }
+})
+
+// ── guardas impresas: patrón de rombos y hojas sobre papel ──
+#let guarda(c) = page(margin: 0pt, header: none, footer: none, background: none,
+  fill: tiling(size: (16mm, 16mm), {
+    place(rect(width: 16mm, height: 16mm, fill: papel))
+    place(dx: 8mm - 1.5mm, dy: 8mm - 1.5mm, rombo(c, s: 3mm))
+    place(dx: 0mm, dy: 0mm, text(size: 9pt, fill: c.lighten(25%))[❦])
+  }))[#sin-folio()#sin-cabeza()]
+
+// ── lista de ilustraciones ──
+#let indice-ilustraciones() = context {
+  let l = query(<ilus>)
+  set par(first-line-indent: 0pt, justify: false)
+  for m in l {
+    block(spacing: 2.2mm, { text(size: 9.5pt, style: "italic", m.value); box(width: 1fr, repeat[#h(2pt).#h(2pt)]); text(size: 9.5pt, str(counter(page).at(m.location()).first())) })
+  }
+}
+
+// ── doble página: la imagen se reparte entre una par y la impar siguiente ──
+#let lamina-doble(ruta, pie: none, c: sepia) = {
+  salto-a("par")
+  let W = 7in + SANG
+  let H = 10in + 2 * SANG
+  page(margin: 0pt, header: none, footer: none, background: none)[
+    #sin-folio()#sin-cabeza()
+    #if pie != none [#metadata(pie) <ilus>]
+    #place(top + left, box(width: W, height: H, clip: true, place(top + left, image(ruta, width: 2 * W, height: H, fit: "cover"))))
+    #banda-canto(SANG)
+  ]
+  page(margin: 0pt, header: none, footer: none, background: none)[
+    #sin-folio()#sin-cabeza()
+    #place(top + left, box(width: W, height: H, clip: true, place(top + left, dx: -W, image(ruta, width: 2 * W, height: H, fit: "cover"))))
+    #banda-canto(SANG)
+    #if pie != none { place(bottom + right, dx: -20mm, dy: -18mm, box(fill: white.transparentize(12%), inset: (x: 8pt, y: 5pt), text(size: 9.5pt, style: "italic", fill: c, pie))) }
+  ]
+}
+#let guarda-imagen(ruta) = page(margin: 0pt, header: none, footer: none, background: none)[
+  #sin-folio()#sin-cabeza()
+  #image(ruta, width: 100%, height: 100%, fit: "cover")
+]

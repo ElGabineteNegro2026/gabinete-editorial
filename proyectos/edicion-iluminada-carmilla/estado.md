@@ -1,6 +1,6 @@
 # Carmilla y los casos del doctor Hesselius · edición iluminada (7 × 10, tapa dura, color prémium)
 
-**Fase**: diseño (interior y cubierta en marcha). Libro base también para la edición de coleccionista.
+**Fase**: maquetado completo (296 págs.) con ilustraciones; pendiente de revisión del responsable y prueba impresa. Libro base también para la edición de coleccionista.
 
 ## Decisiones del responsable
 - 9-12-2026: formato 7 × 10 in; primer volumen *Carmilla y los casos del doctor Hesselius*; estilo de ilustración propio
@@ -8,7 +8,23 @@
 - 11-12-2026: materiales de coleccionista elegidos (caja Rajapack BK330N negra, esquineros y engaste de Temu, cabujones
   30 × 40, papel envejecido 20 × 14,5 cm, pegatina dorada con el sello de la casa). Inicio del diseño de cubierta e interior.
 
-## Hecho
+- 11-12-2026: aprobadas las traducciones de «El familiar», «El juez Harbottle» y el prólogo de *Carmilla*; las láminas
+  interiores (≈ 40-45 imágenes en total) y las normas propias de la línea (sangría sin espacio entre párrafos, titulillos,
+  seudónimo Kazimir Vóronov declarado). Pide aplicar todas las mejoras de diseño.
+
+## Hecho (11-12-2026)
+- Traducciones de «El familiar» (≈ 15.000 palabras) y «El juez Harbottle» (≈ 13.000) con tres pasadas y revisión
+  independiente (skill revision-traduccion): ambas «aptas con correcciones», correcciones aplicadas; informes en
+  `notas_traduccion/`. Prólogo de Hesselius a *Carmilla* traducido.
+- 30 imágenes de OpenAI (`ilustraciones/libro/`, prompts en PROMPTS.md; versiones de imprenta ampliadas en
+  `ilustraciones/imprenta/`): ficha de personajes, 17 láminas (una doble), 4 emblemas, 4 cabeceras, 16 capitulares
+  historiadas (4 hojas), guardas y viñeta de contracubierta.
+- Interior: capitulares de tres líneas con el texto alrededor, cabecera ilustrada en cada capítulo, «desangrado» del color
+  en *Carmilla*, guardas impresas, lista de ilustraciones, apéndice con el grabado de Friston (1872), canto impreso,
+  viudas y huérfanas controladas, total par.
+- Cubierta: rótulo propio del título, viñeta en la contracubierta, lomo recalculado para 296 págs. (PROVISIONAL).
+
+## Hecho (anterior)
 - Interior: `scripts/maquetar_iluminada.py` + `plantillas/iluminada.typ`; *Té verde* y *Carmilla* maquetados (164 págs.
   provisionales), con fichas de expediente, portadillas, capitulares, titulillos, pestañas en el canto e índice.
 - Cubierta de tapa dura PROVISIONAL (lomo estimado para 234 págs.): orla de estampa popular y óvalo impreso con el
@@ -16,6 +32,7 @@
 - Coleccionista: camafeos, carta del general, amuletos, plantilla de colocación, sello de la casa vectorizado.
 
 ## Pendiente
-- Traducir «El familiar» y «El juez Harbottle» (≈ 21.000 palabras) y el prólogo de Hesselius a *Carmilla*.
+- Decidir propuestas de las revisiones (le/lo, «en verdad», «corre como un farolero», notas sobre *Twofold* e *impassability*).
+- Extensión: 296 págs. (más de lo previsto): coste de impresión ≈ 22-26 €; valorar capítulos seguidos o cuerpo 11,5 pt.
 - Prólogo firmado (CONSULTA), láminas interiores (≈ 25-30 imágenes, número a aprobar), recalcular lomo y pedir la
   plantilla de KDP con el número final de páginas, prueba impresa en color.

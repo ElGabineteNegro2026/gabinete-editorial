@@ -1,5 +1,17 @@
 ## Carmilla
 
+###  | Prólogo
+
+En un papel unido al relato que sigue, el doctor Hesselius ha escrito una nota bastante extensa, que acompaña de una referencia a su ensayo sobre el extraño asunto que ilumina el manuscrito.
+
+En ese ensayo trata tan misteriosa cuestión con su erudición y agudeza habituales, y con notable franqueza y concisión. Formará solo uno de los volúmenes de la serie de escritos reunidos de aquel hombre extraordinario.
+
+Como publico el caso en este volumen solo para interés de los «profanos», no me adelantaré en nada a la inteligente dama que lo refiere; y, tras pensarlo detenidamente, he resuelto abstenerme de presentar ningún resumen de los razonamientos del sabio doctor ni extracto alguno de su exposición sobre un asunto que él describe como «relacionado, no improbablemente, con algunos de los más profundos arcanos de nuestra doble existencia y de sus estados intermedios».
+
+Al descubrir este papel, deseé reanudar la correspondencia que el doctor Hesselius había iniciado, tantos años atrás, con una persona tan inteligente y cuidadosa como parece haber sido su informante. Con gran pesar, sin embargo, supe que había muerto entretanto.
+
+Ella, probablemente, poco habría podido añadir al relato que comunica en las páginas siguientes con tan concienzuda minuciosidad, hasta donde yo puedo juzgar.
+
 ### I | El comienzo del horror
 
 En Estiria, aunque no pertenecemos en absoluto a la grandeza, habitamos un castillo, o *schloss*. Una pequeña renta, en esa parte del mundo, da para mucho: ochocientas o novecientas libras anuales hacen maravillas. Muy a duras penas nuestros ingresos nos habrían colocado entre los ricos en la patria.
@@ -137,6 +149,8 @@ La dama arrojó sobre su hija una mirada que me pareció no ser todo lo afectuos
 Yo estaba llena de asombro de que mi padre pareciera no percibir el cambio, y también tenía una indecible curiosidad por averiguar qué podía estar diciéndole, casi al oído, con tanta vehemencia y velocidad.
 
 Dos o tres minutos como mucho, según creo, se mantuvo en aquella ocupación; luego se volvió, y en unos pocos pasos llegó donde yacía su hija, asistida por Madame Perrodon. Se arrodilló un momento junto a ella y le susurró al oído, según supuso Madame, una breve bendición; luego, tras besarla apresuradamente, volvió a subir al carruaje, se cerró la puerta, los lacayos, con espléndidas libreas, se subieron detrás de un salto, los jinetes delanteros espolearon a sus bestias, los postillones hicieron chasquear sus látigos, los caballos rompieron súbitamente en un brioso trote que amenazaba con no tardar en volver a convertirse en un galope, y el carruaje avanzó velozmente, seguido, al mismo ritmo rápido, por los dos jinetes de retaguardia.
+
+@lamina ilustraciones/imprenta/C2_accidente.jpg | El accidente del carruaje, a la luz de la luna.
 
 ### III | Comparando observaciones
 
@@ -438,6 +452,8 @@ El médico sonreía, y respondió, meneando la cabeza:
 
 Y, con esto, salieron de la habitación, y no oí nada más. No sabía yo entonces qué había estado exponiendo el médico, pero creo que ahora lo adivino.
 
+@lamina ilustraciones/imprenta/C3_jorobado.jpg | El jorobado y sus amuletos contra el upiro.
+
 ### V | Un parecido asombroso
 
 Aquel anochecer llegó de Gratz el solemne hijo, de fúnebre rostro, del restaurador de pinturas, con un caballo y una carreta cargada con dos grandes cajas de embalaje, cada una de las cuales contenía varias pinturas. Era un viaje de diez leguas, y, cada vez que llegaba un mensajero de nuestra pequeña capital de Gratz, solíamos aglomerarnos a su alrededor, en el vestíbulo, para escuchar las noticias.
@@ -592,6 +608,8 @@ No puedo calificarlo de pesadilla, porque tenía plena conciencia de estar dormi
 
 Me sentí entonces aliviada, y capaz de respirar y de moverme. Mi primera idea fue que Carmilla me había gastado una broma. Corrí hacia la puerta, y me la encontré, como de costumbre, cerrada por dentro. Tenía miedo de abrirla: estaba horrorizada. Me metí en la cama de un salto, y me tapé la cabeza con las sábanas, permaneciendo así, más muerta que viva, hasta el amanecer.
 
+@doble ilustraciones/imprenta/C4_bestia_doble.jpg | Un animal de un negro fuliginoso, parecido a un gato monstruoso.
+
 ### VII | Descenso
 
 Sería inútil que tratara de contarte el horror con que, incluso ahora, recuerdo el episodio de aquella noche. No fue el terror transitorio que deja tras de sí un sueño. Parecía profundizarse con el tiempo, y comunicarse a la habitación y al mismo mobiliario que habían enmarcado la aparición.
@@ -677,6 +695,8 @@ Nos asustamos todas, porque la puerta estaba cerrada con llave. Regresamos, llen
 Algunos sirvientes, sin embargo, no tardaron en subir corriendo las escaleras; yo me había puesto entretanto la bata y las zapatillas, y mis compañeras estaban ya ataviadas del mismo modo. Al reconocer las voces de los sirvientes en el pasillo, salimos todas juntas; y, tras renovar infructuosamente nuestras llamadas a la puerta de Carmilla, ordené a los hombres que forzaran la puerta. Eso hicieron, y nosotras, que sosteníamos en alto nuestras lámparas en la entrada, miramos dentro de la habitación.
 
 La llamamos por su nombre; pero seguía sin haber respuesta. Miramos por toda la habitación. Todo estaba en su lugar, en el mismo estado en que yo lo había dejado al darle las buenas noches. Pero Carmilla había desaparecido.
+
+@lamina ilustraciones/imprenta/C5_figura_pie_cama.jpg | Una figura inmóvil a los pies de la cama.
 
 ### VIII | La búsqueda
 
@@ -1028,6 +1048,8 @@ Le contó a mi pobre niña una historia que explicaba el que no se hubiera unido
 
 Aquel día, Millarca se vino a casa con nosotros. Yo me sentía muy feliz, a fin de cuentas, de haberle encontrado una compañera tan encantadora a mi querida niña.
 
+@lamina ilustraciones/imprenta/C6_baile_mascaras.jpg | El baile de máscaras en el schloss del general.
+
 ### XIII | El leñador
 
 Muy pronto, sin embargo, se revelaron algunos inconvenientes. En primer lugar, Millarca padecía una extremada languidez (la debilidad que le quedaba tras su reciente enfermedad), y jamás salía de su habitación hasta que la tarde estaba muy avanzada. Luego, se descubrió casualmente, pese a que siempre cerraba la puerta con llave por dentro y jamás sacaba la llave de su sitio, hasta que admitía a la doncella para ayudarla a asearse, que, indudablemente, estaba a veces ausente de su habitación a primeras horas de la mañana, y en distintos momentos ya más avanzado el día, antes de que deseara que los demás supieran que se había movido. Se la vio repetidamente, desde las ventanas del schloss, en las primeras luces del alba, caminando entre los árboles, en dirección al este, con el aire de una persona en trance. Esto me convenció de que andaba en sueños. Pero esa hipótesis no resolvía el enigma. ¿Cómo salía de su habitación, dejándola cerrada con llave por dentro? ¿Cómo lograba escapar de la casa sin desatrancar puerta ni ventana?
@@ -1103,6 +1125,8 @@ Aquel noble moravo tenía la autorización del entonces cabeza de familia para t
 —Ningún alma viviente podría decirle eso ahora —dijo—. Además, dicen que su cuerpo fue trasladado; pero nadie está seguro de eso tampoco.
 
 Tras hablar de este modo, como el tiempo apremiaba, dejó su hacha en el suelo y partió, y nosotros nos quedamos a oír el resto de la extraña historia del general.
+
+@lamina ilustraciones/imprenta/C7_capilla_karnstein.jpg | La capilla en ruinas de los Karnstein.
 
 ### XIV | El encuentro
 
@@ -1207,6 +1231,8 @@ En cuanto a mí, no he oído ninguna teoría capaz de explicar lo que yo misma h
 El día siguiente tuvieron lugar en la capilla de Karnstein los procedimientos formales. Se abrió la tumba de la condesa Mircalla; y el general y mi padre reconocieron a la pérfida y hermosa huésped en el rostro ahora expuesto a sus miradas. Sus facciones, aunque habían pasado ciento cincuenta años desde su funeral, estaban teñidas con el calor de la vida. Tenía los ojos abiertos. Ningún hedor a cadáver surgía del féretro. Los dos médicos, uno presente oficialmente, y el otro por parte del promotor de la investigación, atestiguaron el maravilloso hecho de que había una respiración tenue, pero perceptible, y una actividad correspondiente del corazón. Los miembros eran perfectamente flexibles, la carne elástica; y el féretro de plomo estaba bañado en sangre, y en ella, en una profundidad de siete pulgadas, estaba inmerso el cuerpo. Ahí estaban, pues, todas las pruebas admitidas de vampirismo. En consecuencia, el cuerpo, de acuerdo con la vieja práctica, fue levantado, y una afilada estaca clavada en el corazón del vampiro, que, en aquel momento, profirió un agudo chillido, en todos los sentidos semejante al de una persona viva que sufre la más extrema angustia. Luego se le cortó la cabeza, y del cuello cortado surgió un torrente de sangre. Luego, el cuerpo y la cabeza fueron colocados sobre una pila de leña y reducidos a cenizas que fueron esparcidas sobre el río, que se las llevó; y este territorio no ha vuelto a ser atormentado por las visitas del vampiro.
 
 Mi padre posee una copia del informe de la Comisión Imperial, con las firmas de todos los que estuvieron presentes en los procedimientos, anexas en testimonio de asentimiento con lo dicho. Es a partir de este documento oficial que he resumido el relato de esta última y espantosa escena.
+
+@lamina ilustraciones/imprenta/C8_tumba.jpg | La tumba de la condesa Mircalla.
 
 ### XVI | Conclusión
 

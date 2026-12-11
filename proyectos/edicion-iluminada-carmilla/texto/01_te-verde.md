@@ -162,6 +162,8 @@ Una larga nota, escrita con un lápiz muy fino y afilado, con la pulcra letra de
 
 Leía unas páginas que tratan de los «representativos» y de los «correspondientes», en el lenguaje técnico de Swedenborg, y había llegado a un pasaje cuya sustancia es que los espíritus malignos, cuando los ven otros ojos que los de sus compañeros infernales, se presentan, por «correspondencia», bajo la forma de la bestia (*fera*) que representa su concupiscencia y su vida particulares, con un aspecto espantoso y atroz. Es un pasaje largo, que detalla buen número de esas formas bestiales.
 
+@lamina ilustraciones/imprenta/T2_biblioteca.jpg | El doctor Hesselius lee los *Arcana Caelestia* anotados por el señor Jennings.
+
 ### IV | Cuatro ojos leían el pasaje
 
 Iba pasando el extremo de mi portaminas a lo largo del renglón según lo leía, y algo me hizo alzar la vista.
@@ -359,6 +361,8 @@ Empezaba a hablar con mucho más esfuerzo y repugnancia, suspiraba a menudo y a 
 »Le he dicho —prosiguió— que la bestia se había vuelto antes de esto agresiva en ciertos aspectos. Se lo explicaré un poco. Parecía movida por una furia intensa y creciente cada vez que yo rezaba mis oraciones, o incluso cuando me disponía a rezar. Llegó a ser al fin una interrupción espantosa. Me preguntará usted cómo podía lograr eso un fantasma silencioso e inmaterial. Pues así: cada vez que me disponía a rezar, estaba siempre delante de mí, y cada vez más cerca.
 
 »Solía saltar sobre una mesa, sobre el respaldo de una silla, sobre la repisa de la chimenea, y balancearse despacio de un lado a otro sin dejar de mirarme. Hay en su movimiento un poder indefinible que disipa el pensamiento y que reduce la atención a aquella monotonía, hasta que las ideas se encogen, por así decirlo, hasta un punto, y al final hasta nada; y, si no me hubiera levantado de un salto para sacudirme la catalepsia, he sentido que mi mente estaba a punto de perderse. Hay otras maneras —suspiró profundamente—. Así, por ejemplo, mientras rezo con los ojos cerrados, se acerca más y más, y lo veo. Sé que no puede explicarse físicamente, pero lo veo de verdad, aunque tenga los párpados cerrados, y así me mece la mente, por así decirlo, y me domina, y me veo obligado a levantarme de rodillas. Si usted hubiera conocido alguna vez esto, sabría lo que es la desesperación.
+
+@lamina ilustraciones/imprenta/T3_pulpito.jpg | El acompañante del señor Jennings, sobre la Biblia abierta.
 
 ### IX | Tercera etapa
 

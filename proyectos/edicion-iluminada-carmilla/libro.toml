@@ -8,16 +8,21 @@ coleccion = "Edición iluminada"       # nombre de la línea pendiente (EJ-35/EJ
 isbn = "En trámite"
 anio = 2027
 sangrado = true                        # PDF de imprenta con 0,125 in de sangrado (hay láminas a sangre)
+guardas = "#8E1B24"
+guardas_imagen = "ilustraciones/imprenta/G1_guardas.jpg"
 frontispicio = "ilustraciones/maqueta/01_retrato_mircalla.jpg"
 pie_frontispicio = "El retrato de Mircalla, condesa Karnstein, fechado en 1698."
 
 # Un bloque por relato, en el orden de *In a Glass Darkly* (el IV, «La habitación del Dragón Volador», va aparte).
 [[relatos]]
 archivo = "01_te-verde.md"
+cabecera = "ilustraciones/imprenta/K1_cabecera_te_b.jpg"
+pie_lamina = "Dos ojillos rojos en el rincón del ómnibus."
+lamina = "ilustraciones/imprenta/T1_omnibus.jpg"
 expediente = "I"
 color = "#4F7A6E"           # verdín
 pestana = 70                # mm desde la cabeza (índice en el canto)
-emblema = "ilustraciones/maqueta/03_te_verde.jpg"
+emblema = "ilustraciones/imprenta/03_te_verde_b.jpg"
 lema = "El reverendo Jennings no está nunca solo."
 original = "Green Tea (1869)"
 caso = "El reverendo señor Jennings, clérigo de vida intachable"
@@ -26,6 +31,10 @@ sintomas = "Una presencia diminuta que no lo deja solo ni un instante"
 
 [[relatos]]
 archivo = "02_el-familiar.md"
+cabecera = "ilustraciones/imprenta/K2_cabecera_familiar_b.jpg"
+emblema = "ilustraciones/imprenta/F0_emblema_b.jpg"
+pie_lamina = "Pasos en una calle desierta de Dublín."
+lamina = "ilustraciones/imprenta/F1_calle.jpg"
 expediente = "II"
 color = "#7C8FA6"           # gris luna
 pestana = 105
@@ -37,10 +46,13 @@ sintomas = "Unos pasos que lo siguen y un vigilante que nadie más ve"
 
 [[relatos]]
 archivo = "03_el-juez-harbottle.md"
+cabecera = "ilustraciones/imprenta/K3_cabecera_harbottle_b.jpg"
+emblema = "ilustraciones/imprenta/H0_emblema_b.jpg"
+pie_lamina = "Un hombre con una soga al cuello, junto al bordillo."
 expediente = "III"
 color = "#8A5A1E"           # oro viejo
 pestana = 140
-lamina = "ilustraciones/maqueta/04_juez_harbottle.jpg"
+lamina = "ilustraciones/imprenta/H1_ahorcado.jpg"
 lema = "Hay un tribunal que no se reúne de día."
 original = "Mr. Justice Harbottle (1872)"
 caso = "El juez Elijah Harbottle, del Tribunal de Causas Comunes"
@@ -49,10 +61,15 @@ sintomas = "Un aviso, una citación y un tribunal que no es de este mundo"
 
 [[relatos]]
 archivo = "05_carmilla.md"
+capitulares = ["ilustraciones/imprenta/Q1_1.jpg", "ilustraciones/imprenta/Q1_2.jpg", "ilustraciones/imprenta/Q1_3.jpg", "ilustraciones/imprenta/Q1_4.jpg", "ilustraciones/imprenta/Q2_1.jpg", "ilustraciones/imprenta/Q2_2.jpg", "ilustraciones/imprenta/Q2_3.jpg", "ilustraciones/imprenta/Q3_1.jpg", "ilustraciones/imprenta/Q2_4.jpg", "ilustraciones/imprenta/Q3_2.jpg", "ilustraciones/imprenta/Q3_4.jpg", "ilustraciones/imprenta/Q3_3.jpg", "ilustraciones/imprenta/Q4_1.jpg", "ilustraciones/imprenta/Q4_2.jpg", "ilustraciones/imprenta/Q4_3.jpg", "ilustraciones/imprenta/Q4_4.jpg"]
+cabecera = "ilustraciones/imprenta/K4_cabecera_carmilla_b.jpg"
+emblema = "ilustraciones/imprenta/C9_emblema_b.jpg"
+pie_lamina = "La visita: Laura tenía seis años."
 expediente = "V"
 color = "#8E1B24"           # granza
+progresion = ["#7C8FA6", "#8E1B24"]   # «el desangrado de Laura»: los ornamentos pasan del gris luna a la granza
 pestana = 175
-lamina = "ilustraciones/maqueta/01_retrato_mircalla.jpg"
+lamina = "ilustraciones/imprenta/C1_visita_infancia.jpg"
 lema = "Una invitada llega al schloss una noche de luna."
 original = "Carmilla (1871-1872)"
 caso = "Laura, hija de un antiguo oficial austríaco"
@@ -64,3 +81,13 @@ sintomas = "Languidez, sueños de una visitante nocturna, dos punzadas en el pec
 [canto]
 color = "#5E141C"     # granza oscura
 ancho = 6             # mm dentro de la página (absorbe la tolerancia de corte de KDP, hasta ±3 mm)
+
+[apendice_1872]
+titulo = "El Carmilla de 1872"
+texto = [
+  "*Carmilla* apareció por entregas en *The Dark Blue*, una revista literaria londinense, entre diciembre de 1871 y marzo de 1872, antes de reunirse ese mismo año en *In a Glass Darkly*. La acompañaban grabados en madera de David Henry Friston (1820-1906) y Michael Fitzgerald, que no pasaron a las ediciones en libro.",
+  "Reproducimos aquí la lámina de Friston en la que Laura, despierta en su cama, contempla una figura que se aleja: la primera imagen que tuvieron los lectores de la condesa Karnstein.",
+]
+laminas = [
+  { ruta = "ilustraciones/dominio_publico/friston_1872_laura.jpg", pie = "D. H. Friston, ilustración para *Carmilla*, *The Dark Blue*, 1872 (dominio público)." },
+]
