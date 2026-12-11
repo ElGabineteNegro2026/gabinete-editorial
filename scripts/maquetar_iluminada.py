@@ -92,7 +92,8 @@ def main():
     shutil.copy(RAIZ / "plantillas/iluminada.typ", proy / "build/iluminada.typ")
     tit, sub, autor, ilus = cfg["titulo"], cfg.get("subtitulo", ""), cfg["autor"], cfg.get("ilustrador", "")
     B = ['#import "iluminada.typ": *',
-         f'#show: libro.with(titulo: {tstr(tit + " " + sub)}, sangrado: {"true" if cfg.get("sangrado", True) else "false"})']
+         f'#show: libro.with(titulo: {tstr(tit + " " + sub)}, sangrado: {"true" if cfg.get("sangrado", True) else "false"}, '
+         f'canto: {"(color: " + tstr(cfg["canto"]["color"]) + ", ancho: " + str(cfg["canto"].get("ancho", 6)) + ")" if cfg.get("canto") else "none"})']
     # ── preliminares ──
     B.append(f'''#page[#sin-folio()#v(55mm)#align(center, text(font: "Cormorant Garamond", size: 26pt, fill: sepia)[{esc(tit)}])]
 #lamina-pegada("../{cfg["frontispicio"]}", pie: [{inline(cfg.get("pie_frontispicio", ""))}])

@@ -58,3 +58,9 @@ original = "Carmilla (1871-1872)"
 caso = "Laura, hija de un antiguo oficial austríaco"
 lugar = "Un schloss en el bosque de Estiria"
 sintomas = "Languidez, sueños de una visitante nocturna, dos punzadas en el pecho"
+
+# Canto impreso: banda a sangre en el borde exterior de todas las páginas (el canto delantero sale teñido);
+# las pestañas de cada relato quedan como bloques de su color dentro de la banda.
+[canto]
+color = "#5E141C"     # granza oscura
+ancho = 6             # mm dentro de la página (absorbe la tolerancia de corte de KDP, hasta ±3 mm)

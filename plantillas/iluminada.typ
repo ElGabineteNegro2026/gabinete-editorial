@@ -25,8 +25,17 @@
 #let sin-folio() = [#marca-sin-folio <sin-folio>]
 #let en-esta(etiqueta) = query(etiqueta).any(m => m.location().page() == here().page())
 
-#let libro(titulo: "", sangrado: true, cuerpo) = {
+#let CANTO = state("canto", none)
+// banda de color a sangre en el canto exterior de TODAS las páginas: con el libro cerrado, el canto se ve teñido
+#let banda-canto(s) = context {
+  let c = CANTO.get()
+  if c == none { return }
+  let par = calc.even(here().page())
+  place(top + (if par { left } else { right }), rect(width: c.ancho * 1mm + s, height: 100%, fill: rgb(c.color)))
+}
+#let libro(titulo: "", sangrado: true, canto: none, cuerpo) = {
   let s = if sangrado { SANG } else { 0pt }
+  CANTO.update(canto)
   set document(title: titulo)
   set page(width: 7in + s, height: 10in + 2 * s,
     margin: (inside: 24mm, outside: 42mm + s, top: 24mm + s, bottom: 38mm + s),
@@ -45,8 +54,9 @@
       align(center, text(size: 9pt, fill: negro)[#rombo(c, s: 4.5pt)#h(6pt)#counter(page).display()#h(6pt)#rombo(c, s: 4.5pt)])
     },
     background: context {
+      banda-canto(s)
       let r = relato-actual.get()
-      if r == none or en-esta(<sin-folio>) { return }
+      if r == none { return }
       let par = calc.even(here().page())
       // pestaña de 30 mm a sangre en el canto exterior; entra 6 mm en la página para absorber la tolerancia de corte
       place(top + (if par { left } else { right }), dy: s + r.pestana * 1mm, rect(width: 6mm + s, height: 30mm, fill: rgb(r.color)))
@@ -69,17 +79,18 @@
 #let lamina-sangre(ruta, pie: none, c: sepia) = page(margin: 0pt, header: none, footer: none, background: none)[
   #sin-folio()#sin-cabeza()
   #image(ruta, width: 100%, height: 100%, fit: "cover")
+  #banda-canto(SANG)
   #if pie != none {
     place(bottom + left, dx: 18mm, dy: -18mm, box(fill: white.transparentize(12%), inset: (x: 8pt, y: 5pt),
       text(size: 9.5pt, style: "italic", fill: c, pie)))
   }
 ]
-#let lamina-pegada(ruta, pie: none, ancho: 118mm) = page(fill: papel, margin: 0pt, header: none, footer: none)[
+#let lamina-pegada(ruta, pie: none, ancho: 118mm) = page(fill: papel, margin: 0pt, header: none, footer: none, background: banda-canto(SANG))[
   #sin-folio()#sin-cabeza()
   #place(center + horizon, dy: -6mm, box(stroke: 0.75pt + sepia, inset: 3mm, fill: white, image(ruta, width: ancho)))
   #if pie != none { place(bottom + center, dy: -22mm, box(width: 120mm, align(center, text(size: 9.5pt, style: "italic", fill: sepia, pie)))) }
 ]
-#let hueco-lamina(descripcion, c: sepia) = page(header: none, footer: none)[
+#let hueco-lamina(descripcion, c: sepia) = page(header: none, footer: none, background: banda-canto(SANG))[
   #sin-folio()#sin-cabeza()
   #align(center + horizon, box(width: 100%, height: 80%, stroke: (paint: c, thickness: 0.75pt, dash: "dashed"), inset: 10mm,
     align(center + horizon, text(size: 10pt, style: "italic", fill: c)[Lámina pendiente: #descripcion])))
