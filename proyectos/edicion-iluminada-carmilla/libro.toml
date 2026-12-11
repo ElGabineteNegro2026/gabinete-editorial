@@ -1,0 +1,60 @@
+# Edición iluminada · Carmilla y los casos del doctor Hesselius
+# Interior: python3 scripts/maquetar_iluminada.py proyectos/edicion-iluminada-carmilla
+titulo = "Carmilla"
+subtitulo = "y los casos del doctor Hesselius"
+autor = "J. Sheridan Le Fanu"
+ilustrador = "Kazimir Vóronov"        # seudónimo de taller (EJ-42, pendiente)
+coleccion = "Edición iluminada"       # nombre de la línea pendiente (EJ-35/EJ-37)
+isbn = "En trámite"
+anio = 2027
+sangrado = true                        # PDF de imprenta con 0,125 in de sangrado (hay láminas a sangre)
+frontispicio = "ilustraciones/maqueta/01_retrato_mircalla.jpg"
+pie_frontispicio = "El retrato de Mircalla, condesa Karnstein, fechado en 1698."
+
+# Un bloque por relato, en el orden de *In a Glass Darkly* (el IV, «La habitación del Dragón Volador», va aparte).
+[[relatos]]
+archivo = "01_te-verde.md"
+expediente = "I"
+color = "#4F7A6E"           # verdín
+pestana = 70                # mm desde la cabeza (índice en el canto)
+emblema = "ilustraciones/maqueta/03_te_verde.jpg"
+lema = "El reverendo Jennings no está nunca solo."
+original = "Green Tea (1869)"
+caso = "El reverendo señor Jennings, clérigo de vida intachable"
+lugar = "Londres y Richmond"
+sintomas = "Una presencia diminuta que no lo deja solo ni un instante"
+
+[[relatos]]
+archivo = "02_el-familiar.md"
+expediente = "II"
+color = "#7C8FA6"           # gris luna
+pestana = 105
+lema = "El capitán Barton oye pasos que lo siguen."
+original = "The Familiar (1847/1872)"
+caso = "El capitán Barton, oficial retirado de la Marina"
+lugar = "Dublín, hacia 1794"
+sintomas = "Unos pasos que lo siguen y un vigilante que nadie más ve"
+
+[[relatos]]
+archivo = "03_el-juez-harbottle.md"
+expediente = "III"
+color = "#8A5A1E"           # oro viejo
+pestana = 140
+lamina = "ilustraciones/maqueta/04_juez_harbottle.jpg"
+lema = "Hay un tribunal que no se reúne de día."
+original = "Mr. Justice Harbottle (1872)"
+caso = "El juez Elijah Harbottle, del Tribunal de Causas Comunes"
+lugar = "Westminster, a comienzos del siglo XVIII"
+sintomas = "Un aviso, una citación y un tribunal que no es de este mundo"
+
+[[relatos]]
+archivo = "05_carmilla.md"
+expediente = "V"
+color = "#8E1B24"           # granza
+pestana = 175
+lamina = "ilustraciones/maqueta/01_retrato_mircalla.jpg"
+lema = "Una invitada llega al schloss una noche de luna."
+original = "Carmilla (1871-1872)"
+caso = "Laura, hija de un antiguo oficial austríaco"
+lugar = "Un schloss en el bosque de Estiria"
+sintomas = "Languidez, sueños de una visitante nocturna, dos punzadas en el pecho"
