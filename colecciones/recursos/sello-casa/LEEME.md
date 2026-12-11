@@ -8,4 +8,4 @@ Uso previsto: pegatina de lámina dorada en relieve para estuches y cajas de las
   al fabricante; se puede escalar sin pérdida.
 - `sello_casa_600ppp.png`: versión de mapa de bits a 600 ppp por si el vendedor la pide.
 
-Grosor mínimo a 70 mm: ≈ 0,4 mm (plumas del cuervo y huecos de los anillos). No reducirlo por debajo de ≈ 50 mm.
+Pegatina (proveedor: PNG/JPEG de hasta 15 MB, máximo 6 cm, una sola tinta): `sello_casa_pegatina_60mm_transparente.png` y `_blanco.png`, 60 mm a 1200 ppp. Trazo más fino a 60 mm ≈ 0,3 mm.
