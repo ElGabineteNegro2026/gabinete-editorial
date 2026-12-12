@@ -22,7 +22,7 @@ from cubierta_archivo_arcano import bucaran
 ARGS = [a for a in sys.argv[1:] if not a.startswith("--")]
 PAG = int(ARGS[0]) if ARGS else 270
 NEGRO = "--negro" in sys.argv          # variante en tela negra
-PPI = 300
+PPI = 400                             # 400 ppp: dorados y textos pequeños del lomo más limpios
 LOMO = 0.189 + 0.00235 * PAG          # PROVISIONAL: confirmar con la plantilla de KDP
 V, TAPA, BIS = 0.709, 7.0785, 0.394
 W, H = 2 * V + 2 * TAPA + LOMO, 10 + 2 * V
@@ -99,15 +99,15 @@ ORO = GEO + r"""
 
 // ── TAPA DELANTERA ──
 #let fila(y, cuerpo) = place(top + left, dx: CF, dy: V + y, box(width: CW, align(center, cuerpo)))
-#fila(1.16in, text(font: "Cinzel", size: 10pt, tracking: 0.36em)[J. SHERIDAN LE FANU])
-#fila(1.44in, text(font: "Cinzel", weight: "bold", size: 40pt, tracking: 0.12em)[CARMILLA])
-#fila(2.12in, text(font: "Cormorant Garamond", style: "italic", size: 15pt, tracking: 0.02em)[y los casos del doctor Hesselius])
-#fila(2.42in, box(grid(columns: 5, column-gutter: 4pt, align: horizon,
+#fila(1.06in, text(font: "Cinzel", size: 10pt, tracking: 0.36em)[J. SHERIDAN LE FANU])
+#fila(1.32in, text(font: "Cinzel", weight: "bold", size: 40pt, tracking: 0.12em)[CARMILLA])
+#fila(1.98in, text(font: "Cormorant Garamond", style: "italic", size: 15pt, tracking: 0.02em)[y los casos del doctor Hesselius])
+#fila(2.27in, box(grid(columns: 5, column-gutter: 4pt, align: horizon,
   line(length: 15mm, stroke: 0.8pt + b), rombo(4pt), image(D + "m_rosa.png", height: 4.2mm), rombo(4pt), line(length: 15mm, stroke: 0.8pt + b))))
 // plancha central alrededor del camafeo y filete oval del retrato
-#place(top + left, dx: CX - 40mm, dy: CY - 57.5mm, image(D + "m_centro.png", width: 80mm, height: 115mm))
-#place(top + left, dx: CX - 23mm, dy: CY - 29mm, ellipse(width: 46mm, height: 58mm, stroke: 1.4pt + b))
-#place(top + left, dx: CX - 21mm, dy: CY - 27mm, ellipse(width: 42mm, height: 54mm, stroke: 0.6pt + b))
+#place(top + left, dx: CX - 43mm, dy: CY - 62mm, image(D + "m_centro.png", width: 86mm, height: 124mm))
+#place(top + left, dx: CX - 25mm, dy: CY - 31mm, ellipse(width: 50mm, height: 62mm, stroke: 1.4pt + b))
+#place(top + left, dx: CX - 21mm, dy: CY - 27mm, ellipse(width: 42mm, height: 54mm, stroke: 0.8pt + b))
 #fila(8.72in, text(font: "Cinzel", size: 8pt, tracking: 0.42em)[EDICIÓN ILUMINADA])
 
 // ── LOMO ──
@@ -119,19 +119,19 @@ ORO = GEO + r"""
 #let centro-lomo(y, cuerpo) = place(top + left, dx: XL, dy: V + y, box(width: LOMO, align(center, cuerpo)))
 #let lx = 0.06in
 #for (y, h) in ((1.12in, 1.05in), (4.37in, 1.5in)) {
-  place(top + left, dx: XL + lx + 0.8mm, dy: V + y + 0.8mm, rect(width: LOMO - 2 * lx - 1.6mm, height: h - 1.6mm, stroke: 0.6pt + b))
+  place(top + left, dx: XL + lx + 0.8mm, dy: V + y + 0.8mm, rect(width: LOMO - 2 * lx - 1.6mm, height: h - 1.6mm, stroke: 0.8pt + b))
 }
 #centro-lomo(1.48in, text(font: "Cinzel", weight: "bold", size: 7.4pt, tracking: 0.03em)[CARMILLA])
 #centro-lomo(1.74in, rombo(3.5pt))
-#centro-lomo(4.62in, text(font: "Cinzel", size: 6.6pt, tracking: 0.05em)[J. S.])
+#centro-lomo(4.6in, text(font: "Cinzel", size: 7pt, tracking: 0.05em)[J. S.])
 #centro-lomo(4.85in, text(font: "Cinzel", size: 7.4pt, tracking: 0.06em)[LE FANU])
-#centro-lomo(5.2in, text(font: "Cormorant Garamond", style: "italic", size: 7pt)[Hesselius])
+#centro-lomo(5.2in, text(font: "Cormorant Garamond", style: "italic", size: 8pt)[Hesselius])
 #for (y, t) in ((0.25in, "m_luna.png"), (2.88in, "m_llave.png"), (6.55in, "m_polilla.png")) {
   centro-lomo(y, image(D + t, width: LOMO * 0.62))
 }
 #centro-lomo(8.32in, text(font: "Cinzel", size: 7pt, tracking: 0.12em)[1872])
 #centro-lomo(8.62in, image(D + "m_rosa.png", width: LOMO * 0.34))
-#centro-lomo(9.18in, text(font: "Cinzel", size: 5.2pt, tracking: 0.06em)[EL GABINETE\ NEGRO])
+#centro-lomo(9.12in, text(font: "Cinzel", size: 7pt, tracking: 0.01em)[EL GABINETE\ NEGRO])
 
 // ── CONTRACUBIERTA: solo ornamento (la sinopsis va en la ficha del producto) ──
 #let cxb = V + CW / 2
@@ -171,10 +171,10 @@ def main():
     c1, c2, c3 = np.array([118, 88, 44.]), np.array([168, 132, 70.]), np.array([204, 172, 104.])   # oro viejo, 3 tonos
     oro = np.where(tono[..., None] < 0.5, c1 + (c2 - c1) * (tono[..., None] / 0.5), c2 + (c3 - c2) * ((tono[..., None] - 0.5) / 0.5))
     oro = oro * (0.82 + 0.18 * np.clip(L, 0.6, 1.4)[..., None] / 1.4) * 1.08            # grano de la tela a través del oro
-    arriba = np.roll(m, 2, axis=0); borde = np.clip(m - arriba, 0, 1)                    # hundido: borde superior más oscuro
+    arriba = np.roll(m, max(2, PPI // 150), axis=0); borde = np.clip(m - arriba, 0, 1)                    # hundido: borde superior más oscuro
     oro = oro * (1 - 0.32 * borde[..., None])
-    faltas = (ruido(2) > 0.93) & (ruido(9) > 0.62)                                        # pequeñas faltas de oro
-    ma = m * np.where(faltas, 0.45, 1.0)
+    faltas = (ruido(2) > 0.95) & (ruido(9) > 0.66)                                        # pequeñas faltas de oro
+    ma = m * np.where(faltas, 0.6, 1.0)
     img = img * (1 - ma[..., None]) + oro * ma[..., None]
     out = Image.fromarray(np.clip(img, 0, 255).astype("uint8"))
     SUF = "_negro" if NEGRO else "_granza"
