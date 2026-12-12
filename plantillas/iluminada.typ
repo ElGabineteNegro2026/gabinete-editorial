@@ -246,3 +246,26 @@
   #sin-folio()#sin-cabeza()
   #image(ruta, width: 100%, height: 100%, fit: "cover")
 ]
+
+// ── portada ilustrada: la orla de estampa popular a sangre, con el título en el centro ──
+#let portada-orla(ruta, autor, titulo, subtitulo, ilustrador) = page(margin: 0pt, header: none, footer: none, background: none)[
+  #sin-folio()#sin-cabeza()
+  #image(ruta, width: 100%, height: 100%, fit: "cover")
+  #banda-canto(SANG)
+  #let granza = rgb("#8E1B24")
+  #let oro = rgb("#A8823A")
+  #let fila(y, cuerpo) = place(top + left, dy: SANG + y, box(width: 100%, align(center, cuerpo)))
+  #fila(1.62in, text(font: "Cinzel", size: 10pt, tracking: 0.32em, fill: sepia, autor))
+  #fila(1.86in, box({
+    set text(font: "Cormorant Garamond", weight: "bold", top-edge: "cap-height", bottom-edge: "baseline")
+    let r = [#text(size: 80pt)[#titulo.first()]#text(size: 60pt, tracking: 0.02em)[#titulo.slice(1)]]
+    place(move(dx: 1.5pt, dy: 1.5pt, text(fill: oro, r)))
+    text(fill: granza, stroke: 0.35pt + negro, r)
+  }))
+  #fila(2.78in, text(font: "Cormorant Garamond", style: "italic", size: 17pt, fill: negro, subtitulo))
+  #fila(3.12in, floron(granza))
+  #fila(4.05in, text(size: 10pt, style: "italic", fill: negro)[Ilustraciones de])
+  #fila(4.27in, text(font: "Cinzel", size: 10.5pt, tracking: 0.22em, fill: negro, ilustrador))
+  #fila(4.72in, text(size: 9pt, fill: negro)[Traducción y notas de El Gabinete Negro])
+  #fila(5.12in, text(font: "Cinzel", size: 8.5pt, tracking: 0.3em, fill: sepia)[EL GABINETE NEGRO])
+]

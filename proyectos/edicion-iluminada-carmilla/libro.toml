@@ -8,6 +8,7 @@ coleccion = "Edición iluminada"       # nombre de la línea pendiente (EJ-35/EJ
 isbn = "En trámite"
 anio = 2027
 sangrado = true                        # PDF de imprenta con 0,125 in de sangrado (hay láminas a sangre)
+portada_orla = "cubierta/orla_2048.jpg"   # la cubierta A, como portada ilustrada del interior (12-12-2026)
 guardas = "#8E1B24"
 guardas_imagen = "ilustraciones/imprenta/G1_guardas.jpg"
 frontispicio = "ilustraciones/maqueta/01_retrato_mircalla.jpg"

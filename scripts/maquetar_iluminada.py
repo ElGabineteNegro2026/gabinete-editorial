@@ -142,15 +142,10 @@ def main():
         prologo = "\n\n".join(inline(x) for x in ps) + '\n\n#v(6mm)\n#derecha[— El Editor\\ #text(size: 10pt, style: "italic")[El Gabinete Negro]]'
     else:
         prologo = '#align(center, text(style: "italic", fill: sepia)[Prólogo pendiente.])'
-    B = ['#import "iluminada.typ": *',
-         f'#show: libro.with(titulo: {tstr(tit + " " + sub)}, sangrado: {"true" if cfg.get("sangrado", True) else "false"}, '
-         f'canto: {"(color: " + tstr(cfg["canto"]["color"]) + ", ancho: " + str(cfg["canto"].get("ancho", 6)) + ")" if cfg.get("canto") else "none"})']
-    # ── preliminares ──
-    if cfg.get("guardas_imagen"): B.append(f'#guarda-imagen("../{cfg["guardas_imagen"]}")\n#guarda-imagen("../{cfg["guardas_imagen"]}")')
-    elif cfg.get("guardas"): B.append(f'#guarda(rgb({tstr(cfg["guardas"])}))\n#guarda(rgb({tstr(cfg["guardas"])}))')
-    B.append(f'''#page[#sin-folio()#v(55mm)#align(center, text(font: "Cormorant Garamond", size: 26pt, fill: sepia)[{esc(tit)}])]
-#lamina-pegada("../{cfg["frontispicio"]}", pie: [{inline(cfg.get("pie_frontispicio", ""))}])
-#page[#sin-folio()
+    if cfg.get("portada_orla"):
+        portada = (f'#portada-orla("../{cfg["portada_orla"]}", {tstr(autor.upper())}, {tstr(tit)}, [{inline(sub)}], {tstr(ilus.upper())})')
+    else:
+        portada = f'''#page[#sin-folio()
   #set par(first-line-indent: 0pt)
   #v(14mm)
   #align(center)[
@@ -171,6 +166,16 @@ def main():
     #v(4mm)
   ]
 ]
+'''
+    B = ['#import "iluminada.typ": *',
+         f'#show: libro.with(titulo: {tstr(tit + " " + sub)}, sangrado: {"true" if cfg.get("sangrado", True) else "false"}, '
+         f'canto: {"(color: " + tstr(cfg["canto"]["color"]) + ", ancho: " + str(cfg["canto"].get("ancho", 6)) + ")" if cfg.get("canto") else "none"})']
+    # ── preliminares ──
+    if cfg.get("guardas_imagen"): B.append(f'#guarda-imagen("../{cfg["guardas_imagen"]}")\n#guarda-imagen("../{cfg["guardas_imagen"]}")')
+    elif cfg.get("guardas"): B.append(f'#guarda(rgb({tstr(cfg["guardas"])}))\n#guarda(rgb({tstr(cfg["guardas"])}))')
+    B.append(f'''#page[#sin-folio()#v(55mm)#align(center, text(font: "Cormorant Garamond", size: 26pt, fill: sepia)[{esc(tit)}])]
+#lamina-pegada("../{cfg["frontispicio"]}", pie: [{inline(cfg.get("pie_frontispicio", ""))}])
+{portada}
 #page[#sin-folio()
   #set par(first-line-indent: 0pt, justify: false, spacing: 0.9em)
   #set text(size: 8.5pt)
