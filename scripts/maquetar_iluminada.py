@@ -25,9 +25,10 @@ def esc(t):
 def inline(t):
     """Markdown en línea (**negrita**, *cursiva*) → Typst, escapando el resto."""
     out, pos = [], 0
-    for m in re.finditer(r'\*\*(.+?)\*\*|\*(.+?)\*', t):
+    for m in re.finditer(r'\^\[(.+?)\]|\*\*(.+?)\*\*|\*(.+?)\*', t):
         out.append(esc(t[pos:m.start()]))
-        out.append(f'#strong[{inline(m.group(1))}]' if m.group(1) is not None else f'#emph[{inline(m.group(2))}]')
+        if m.group(1) is not None: out.append(f'#footnote[{inline(m.group(1))}]')
+        else: out.append(f'#strong[{inline(m.group(2))}]' if m.group(2) is not None else f'#emph[{inline(m.group(3))}]')
         pos = m.end()
     out.append(esc(t[pos:]))
     return ''.join(out)
@@ -96,7 +97,7 @@ def cuerpo_relato(md, c, progresion=None, cabecera=None, capitulares=None):
             if progresion:
                 col = mezcla(progresion[0], progresion[1], icap / max(ncap - 1, 1))
                 out.append(f'#let c = rgb("{col}")'); out.append(f'#relato-actual.update(r => (..r, color: "{col}"))')
-            cab = f', cab: "../{cabecera}"' if cabecera else ""
+            cab = (f', cab: "../{cabecera}"' if cabecera else "") if icap == 0 else ", nueva: false"
             out.append(f'#capitulo({tstr(num.strip())}, [{inline(tit.strip())}], c{cab})'); tras_titulo = True
             ncapnum = sum(1 for x in out if x.startswith("#capitulo(") and not x.startswith('#capitulo(""'))
             fondo_actual = capitulares[ncapnum - 1] if (capitulares and num.strip() and ncapnum - 1 < len(capitulares)) else None
@@ -135,6 +136,12 @@ def main():
     (proy / "build").mkdir(exist_ok=True); (proy / "interior").mkdir(exist_ok=True)
     shutil.copy(RAIZ / "plantillas/iluminada.typ", proy / "build/iluminada.typ")
     tit, sub, autor, ilus = cfg["titulo"], cfg.get("subtitulo", ""), cfg["autor"], cfg.get("ilustrador", "")
+    fp = proy / "texto/00_prologo.md"
+    if fp.exists():
+        ps = [x.strip() for x in fp.read_text(encoding="utf-8").split("\n\n") if x.strip()]
+        prologo = "\n\n".join(inline(x) for x in ps) + '\n\n#v(6mm)\n#derecha[— El Editor\\ #text(size: 10pt, style: "italic")[El Gabinete Negro]]'
+    else:
+        prologo = '#align(center, text(style: "italic", fill: sepia)[Prólogo pendiente.])'
     B = ['#import "iluminada.typ": *',
          f'#show: libro.with(titulo: {tstr(tit + " " + sub)}, sangrado: {"true" if cfg.get("sangrado", True) else "false"}, '
          f'canto: {"(color: " + tstr(cfg["canto"]["color"]) + ", ancho: " + str(cfg["canto"].get("ancho", 6)) + ")" if cfg.get("canto") else "none"})']
@@ -191,11 +198,11 @@ def main():
   #indice-ilustraciones()
 ]
 #salto-a("impar")
-#page[#sin-folio()
+#page(footer: none)[#sin-folio()
   #v(28mm)
   #align(center, text(size: 9pt, tracking: 0.3em, fill: sepia)[PRÓLOGO])
   #v(10mm)
-  #align(center, text(style: "italic", fill: sepia)[Prólogo firmado por «El Editor»: pendiente de aprobación del responsable.])
+  {prologo}
 ]''')
     # ── relatos ──
     for r in cfg["relatos"]:

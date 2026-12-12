@@ -1,6 +1,6 @@
 # Carmilla y los casos del doctor Hesselius · edición iluminada (7 × 10, tapa dura, color prémium)
 
-**Fase**: maquetado completo (296 págs.) con ilustraciones; pendiente de revisión del responsable y prueba impresa. Libro base también para la edición de coleccionista.
+**Fase**: maquetado completo (270 págs.); falta elegir cubierta (A orla / B tela) y prueba impresa cuando el diseño sea definitivo. Libro base también para la edición de coleccionista.
 
 ## Decisiones del responsable
 - 9-12-2026: formato 7 × 10 in; primer volumen *Carmilla y los casos del doctor Hesselius*; estilo de ilustración propio
@@ -11,6 +11,10 @@
 - 11-12-2026: aprobadas las traducciones de «El familiar», «El juez Harbottle» y el prólogo de *Carmilla*; las láminas
   interiores (≈ 40-45 imágenes en total) y las normas propias de la línea (sangría sin espacio entre párrafos, titulillos,
   seudónimo Kazimir Vóronov declarado). Pide aplicar todas las mejoras de diseño.
+
+- 12-12-2026: capítulos seguidos dentro de cada relato (270 págs.); propuestas de los revisores aplicadas (le de persona en
+  Harbottle, «en verdad», «farolero», notas sobre *Twofold* y la errata *impassability*); prólogo de «El Editor» redactado
+  (pendiente de que lo lea el responsable); la prueba impresa se pedirá con el diseño definitivo.
 
 ## Hecho (11-12-2026)
 - Traducciones de «El familiar» (≈ 15.000 palabras) y «El juez Harbottle» (≈ 13.000) con tres pasadas y revisión

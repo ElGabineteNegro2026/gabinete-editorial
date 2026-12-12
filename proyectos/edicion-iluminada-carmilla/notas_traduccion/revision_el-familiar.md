@@ -214,3 +214,34 @@ porque el scratchpad se borra.
 38. Posdata: «de cuya mano lo recibió el doctor Hesselius» → «tal como lo entregó, de su puño y letra, al doctor Hesselius».
 39. Posdata: «reservarme el poder de asegurar» → «conservar la facultad de asegurar».
 40. (Ajuste del n.º 4) Se evita la ambigüedad de «su tía» con antecedente en Barton.
+
+## Decisiones del responsable (12-12-2026)
+
+El responsable aprobó tres propuestas pendientes (§ 3.7 y § 7). Cambios hechos en `texto/02_el-familiar.md`:
+
+**«En verdad»** (de 12 apariciones quedan 3: Barton al clérigo en el cap. IV, «podría, en verdad, decir más»; el clérigo en el
+cap. V, «porque, en verdad, *sufre* usted»; y Barton en el cap. VIII, «entonces, en verdad, los tormentos…»):
+
+1. II: «a menudo no podía, en verdad, distinguirlas» → «a menudo no podía distinguirlas» (relleno suprimido).
+2. III: «que en verdad me infundieron de un modo irresistible» → «que ciertamente me infundieron de un modo irresistible».
+3. III: «—En verdad, esa es más pregunta para un abogado» → «—A decir verdad, esa es más pregunta para un abogado».
+4. IV: «en verdad me causará una satisfacción infinita» → «de veras me causará una satisfacción infinita».
+5. V: «ha sido usted en verdad muy desdichado» → «ha sido usted realmente muy desdichado».
+6. VI: «que, en verdad, era la más verosímil» → «que era, en efecto, la más verosímil».
+7. VI: «un partido intachable y, en verdad, de lo más deseable» → «un partido intachable y aun de lo más deseable».
+8. VI: «pero en verdad es una lástima verle» → «pero es una verdadera lástima verle».
+9. VI: «consiguieron, en verdad sin mucha dificultad, convencerlo» → «consiguieron, sin mucha dificultad, convencerlo».
+
+**«Farolero»**:
+
+10. VI: «Ese tipo corre como un farolero» → «Ese tipo corre como un gamo».
+
+**Nota al pie sobre *impassability*** (Prólogo, al final de la frase «La pérdida de esa cubierta trae consigo…»):
+
+11. «…de las que la naturaleza quiso resguardarnos.» → «…de las que la naturaleza quiso
+    resguardarnos^[En la edición de 1872 se lee *impassability* («impasibilidad»), probable errata por *impressibility*
+    («impresionabilidad»): el propio Le Fanu usa el adjetivo *impressible*, con la misma construcción, en el capítulo IV.
+    Traducimos según este sentido.].»
+
+Nota técnica: `scripts/maquetar.py` todavía no interpreta la sintaxis `^[…]` de notas al pie; hay que añadirla antes de
+maquetar, o la nota saldrá como texto literal.

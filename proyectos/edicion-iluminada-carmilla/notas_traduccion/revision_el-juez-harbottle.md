@@ -180,3 +180,36 @@ Copia del texto anterior a la revisión (temporal): `/tmp/claude-0/-home-user/10
 El relato puede pasar a maquetación. El libro aún no está publicado, así que no hay que volver a subir nada a KDP. El
 responsable debe decidir sobre las propuestas discutibles del apartado 3, sobre todo el leísmo uniforme y la nota de
 *Twofold* en el apéndice. No se ha hecho commit ni push.
+
+## Decisiones del responsable (12-12-2026)
+
+El responsable aprobó el leísmo uniforme de persona y la nota sobre *Twofold* (como nota al pie en el texto, no en el
+apéndice). Cambios hechos en `texto/03_el-juez-harbottle.md`:
+
+**Leísmo de persona (complemento directo masculino singular → «le»)**:
+
+1. Prólogo: «unas líneas… que lo exoneraban por completo» (al doctor Heyne) → «que le exoneraban por completo».
+2. Cap. IV: «y el juez lo perdió de vista» (a Pyneweck) → «y el juez le perdió de vista».
+3. Cap. VII: «Sus guardianes lo entregaron a otras personas» → «Sus guardianes le entregaron a otras personas».
+4. Cap. VII: «“Llévense al preso”, lo sacaron del banquillo» → «le sacaron del banquillo».
+5. Cap. VIII: «y lo arrebataban en un instante» → «y le arrebataban en un instante».
+6. Cap. VIII: «para llevarlo a un mundo de sombras» → «para llevarle a un mundo de sombras».
+7. Cap. IX: «Lo encontraron, no en la cama» → «Le encontraron, no en la cama».
+8. Cap. IX: «la pompa de un gran funeral lo acompañó a la tumba» → «le acompañó a la tumba».
+
+Se mantienen, revisados caso por caso: los «lo» neutros («si lo hace», «lo advirtió», «no lo es», «¿lo ves?»…), los
+referidos a cosas («no he podido encontrarlo» [el memorial], «sabrá cómo tratarlo» [el asunto], «Nadie lo vio» [el
+papel], «inmovilizándolo» [el pie], «llamarlo» [el sueño]…) y dos grupos de clíticos con persona en los que «le» sonaría
+forzado: la fórmula «¡Que el dia—— se lo lleve!» y «Tráigamelo detenido» («tráigamele» es leísmo admitido, pero muy
+marcado). Si el responsable quiere la unificación también ahí, son dos cambios inmediatos.
+
+**Nota al pie sobre *Twofold*** (primera aparición, en la notificación del cap. V):
+
+9. «ante el muy honorable lord presidente Twofold,» → «ante el muy honorable lord presidente Twofold^[En inglés,
+   *twofold* significa «doble»: el presidente del tribunal es el doble siniestro del propio juez Harbottle.],».
+
+Observación: en el cap. III sigue «echó a correr con la ligereza de un farolero», el mismo calco que se ha corregido en
+«El familiar» («como un gamo»). Queda pendiente de decisión.
+
+Nota técnica: `scripts/maquetar.py` todavía no interpreta la sintaxis `^[…]` de notas al pie; hay que añadirla antes de
+maquetar, o la nota saldrá como texto literal.

@@ -65,6 +65,8 @@
   set par(justify: true, leading: 0.66em, spacing: 0.66em, first-line-indent: (amount: 1em, all: true))
   set text(costs: (widow: 400%, orphan: 400%, runt: 150%, hyphenation: 120%))
   show heading: it => it.body
+  show footnote.entry: set text(size: 8.5pt)
+  set footnote.entry(separator: line(length: 25%, stroke: 0.5pt + sepia), gap: 0.6em)
   cuerpo
 }
 
@@ -146,18 +148,20 @@
     #v(10mm)
   ]
 ]
-#let capitulo(num, titulo, c, cab: none) = {
-  pagebreak(weak: true)
-  sin-cabeza()
-  if cab != none { v(2mm); image(cab, width: 100%); v(6mm) } else { v(28mm) }
-  align(center)[
-    #if num != "" { text(size: 9pt, tracking: 0.3em, fill: c)[CAPÍTULO #num] } else { text(size: 9pt, tracking: 0.3em, fill: c)[PRÓLOGO] }
-    #v(3mm)
-    #heading(level: 3, outlined: true, text(font: "Cormorant Garamond", style: "italic", weight: "regular", size: 19pt, fill: negro, titulo))
-    #v(5mm)
+#let capitulo(num, titulo, c, cab: none, nueva: true) = {
+  if nueva {
+    pagebreak(weak: true)
+    sin-cabeza()
+    if cab != none { v(2mm); image(cab, width: 100%); v(6mm) } else { v(28mm) }
+  } else { v(9mm, weak: true) }
+  block(sticky: true, breakable: false, align(center)[
+    #if num != "" { text(size: 9pt, tracking: 0.3em, fill: c)[CAPÍTULO #num] }
+    #v(if nueva { 3mm } else { 2mm })
+    #heading(level: 3, outlined: true, text(font: "Cormorant Garamond", style: "italic", weight: "regular", size: if nueva { 19pt } else { 16pt }, fill: negro, titulo))
+    #v(if nueva { 5mm } else { 3mm })
     #floron(c)
-  ]
-  v(12mm)
+    #v(if nueva { 12mm } else { 6mm })
+  ])
 }
 
 // saltos a página par/impar: la página en blanco que se intercala no lleva folio ni titulillo
