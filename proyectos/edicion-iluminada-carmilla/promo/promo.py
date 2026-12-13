@@ -36,10 +36,10 @@ def coleccionista(frente):
     f = frente.convert("RGBA"); w, h = f.size; k = w / (TAPA * 25.4)          # px por mm
     cx = w - 85 * k; cy = 127 * k
     capa = Image.new("RGBA", f.size, (0, 0, 0, 0)); d = ImageDraw.Draw(capa)
-    def bronce(t): return (int(150 + 60 * t), int(112 + 45 * t), int(58 + 25 * t), 255)
+    def bronce(t): return (int(104 + 64 * t), int(76 + 50 * t), int(40 + 30 * t), 255)   # bronce envejecido
     # engaste: aro con perlado y cuatro remates
-    for i in range(16):
-        t = i / 15; ex, ey = 22.5 * k - i * 0.22 * k, 28 * k - i * 0.22 * k
+    for i in range(10):
+        t = i / 9; ex, ey = 22.5 * k - i * 0.22 * k, 28 * k - i * 0.22 * k
         d.ellipse((cx - ex, cy - ey, cx + ex, cy + ey), outline=bronce(0.4 + 0.6 * math.sin(t * math.pi)), width=max(1, int(0.25 * k)))
     for a in range(0, 360, 9):
         r = math.radians(a); px, py = cx + 19.6 * k * math.cos(r), cy + 24.9 * k * math.sin(r)
@@ -53,7 +53,7 @@ def coleccionista(frente):
     brillo = brillo.filter(ImageFilter.GaussianBlur(3 * k))
     capa = Image.alpha_composite(capa, Image.merge("RGBA", (Image.new("L", f.size, 255),) * 3 + (brillo,)))
     # esquineros (22 mm de pata), con borde festoneado
-    for (sx, sy) in ((1, 1), (-1, 1), (1, -1), (-1, -1)):
+    for (sx, sy) in ((-1, 1), (-1, -1)):          # solo las esquinas exteriores (canto delantero)
         ox = 0 if sx > 0 else w; oy = 0 if sy > 0 else h
         pts = [(ox, oy), (ox + sx * 22 * k, oy), (ox + sx * 15 * k, oy + sy * 7 * k), (ox + sx * 7 * k, oy + sy * 15 * k), (ox, oy + sy * 22 * k)]
         d2 = ImageDraw.Draw(capa)
@@ -130,6 +130,49 @@ def libro_3d(fondo, alto, x0, y0, coleccion=True, giro=0.16):
     # luz cálida desde la vela (izquierda) sobre la tapa
     return fondo
 
+# ── mockup 3D del responsable (generado en la web de mockups): se conserva su volumen, sombra y luz, y se sustituye
+#    la tapa por la cubierta real a 400 ppp y el canto blanco por el canto impreso del interior ──
+BASE3D = AQUI / "base/mockup_responsable.webp"
+Q_TAPA = [(432, 182.5), (984, 136), (984, 1207), (436, 1131)]
+Q_CANTO = [(987, 150), (1045, 160), (1045, 1171), (987, 1192)]
+
+def libro_mockup(coleccion=True):
+    base = Image.open(BASE3D).convert("RGBA"); size = base.size
+    b = np.asarray(base).astype(float)
+    # luz de la imagen original sobre la tapa (muy suavizada) para conservar el modelado
+    lum = Image.fromarray(np.clip(b[..., :3].mean(-1), 0, 255).astype("uint8")).filter(ImageFilter.GaussianBlur(60))
+    frente = coleccionista(FRENTE) if coleccion else FRENTE
+    # se reduce antes de deformar para evitar el moiré de la trama de la tela y el dentado de los textos
+    alto_q = int(max(Q_TAPA[2][1] - Q_TAPA[1][1], Q_TAPA[3][1] - Q_TAPA[0][1]) * 1.15)
+    frente = frente.resize((int(frente.width * alto_q / frente.height), alto_q), Image.LANCZOS)
+    cara = warp(frente, Q_TAPA, size)
+    masc_t = Image.new("L", size, 0); ImageDraw.Draw(masc_t).polygon(Q_TAPA, fill=255)
+    l = np.asarray(lum).astype(float); m = np.asarray(masc_t) > 0
+    ref = np.median(l[m]); luz = np.clip(l / max(ref, 1), 0.82, 1.18)
+    c = np.asarray(cara).astype(float); c[..., :3] *= luz[..., None]
+    cara = Image.fromarray(np.clip(c, 0, 255).astype("uint8"))
+    out = base.copy(); out.paste(cara, (0, 0), masc_t)
+    # canto: el color del interior multiplicado sobre las hojas del mockup (conserva sus líneas)
+    alto = int(Q_CANTO[3][1] - Q_CANTO[0][1]); can = canto_desde_pngs(alto, 120)
+    cw = np.asarray(warp(can, Q_CANTO, size)).astype(float)
+    masc_c = Image.new("L", size, 0); ImageDraw.Draw(masc_c).polygon(Q_CANTO, fill=255); mc = np.asarray(masc_c) > 0
+    o = np.asarray(out).astype(float)
+    hojas = o[..., :3] / 255
+    o[mc, :3] = np.clip(cw[mc, :3] * (0.55 + 0.45 * hojas[mc]), 0, 255)
+    return Image.fromarray(o.astype("uint8"))
+
+def sobre_fondo(fondo, libro, alto, cx, y_base):
+    """Coloca el mockup (RGBA) sobre un fondo, con sombra de contacto."""
+    bb = libro.getbbox(); lib = libro.crop(bb)
+    esc = alto / lib.height; lib = lib.resize((int(lib.width * esc), alto), Image.LANCZOS)
+    x = int(cx - lib.width / 2); y = int(y_base - alto)
+    fondo = fondo.convert("RGBA")
+    cont = Image.new("L", fondo.size, 0); ImageDraw.Draw(cont).ellipse((x + lib.width * 0.02, y_base - alto * 0.02, x + lib.width * 1.02, y_base + alto * 0.035), fill=200)
+    fondo = sombra(fondo, cont, desp=(int(alto * 0.03), 0), radio=int(alto * 0.03), fuerza=0.9)
+    capa = Image.new("RGBA", fondo.size, (0, 0, 0, 0)); capa.paste(lib, (x, y), lib)
+    fondo = sombra(fondo, capa.split()[3], desp=(int(alto * 0.05), int(alto * 0.01)), radio=int(alto * 0.04), fuerza=0.55)
+    return Image.alpha_composite(fondo, capa)
+
 def texto(lienzo, xy, t, fuente, tam, color, anchor="mm", tracking=0):
     d = ImageDraw.Draw(lienzo); f = ImageFont.truetype(fuente, tam)
     if tracking:
@@ -203,11 +246,19 @@ def main():
     # 1 · libro de pie sobre la mesa de biblioteca (con engaste y esquineros)
     fondo = Image.open(AQUI / "fondos/mesa_lateral.png").convert("RGB").resize((2400, 1600), Image.LANCZOS)
     fondo = ImageEnhance.Brightness(fondo).enhance(1.05)
-    a = libro_3d(fondo, 1180, 980, 300)
-    a = a.crop((400, 0, 2000, 1600)); nota(a)
+    M_COL = libro_mockup(True); M_AMZ = libro_mockup(False)
+    a = sobre_fondo(fondo, M_COL, 1250, 1200, 1480).crop((400, 0, 2000, 1600)); nota(a)
     a.convert("RGB").save(OUT / "01_libro_coleccionista_mesa.jpg", quality=92)
-    b = libro_3d(fondo, 1180, 980, 300, coleccion=False).crop((400, 0, 2000, 1600)); nota(b)
+    b = sobre_fondo(fondo, M_AMZ, 1250, 1200, 1480).crop((400, 0, 2000, 1600)); nota(b)
     b.convert("RGB").save(OUT / "02_libro_edicion_amazon_mesa.jpg", quality=92)
+    # fondo blanco, para la tienda (como el original del responsable, pero con la cubierta nítida)
+    for nombre, mk in (("09_libro_coleccionista_blanco.jpg", M_COL), ("10_libro_amazon_blanco.jpg", M_AMZ)):
+        w = Image.new("RGBA", (2000, 2000), (255, 255, 255, 255))
+        lib = mk.crop(mk.getbbox()); e = 1650 / lib.height; lib = lib.resize((int(lib.width * e), 1650), Image.LANCZOS)
+        w = sombra(w, Image.new("L", w.size, 0), desp=(0, 0))
+        cont = Image.new("L", w.size, 0); ImageDraw.Draw(cont).ellipse((1000 - lib.width * 0.55, 1825 - 40, 1000 + lib.width * 0.55, 1825 + 50), fill=110)
+        w = sombra(w, cont, desp=(40, 0), radio=40, fuerza=0.5)
+        w.alpha_composite(lib, (1000 - lib.width // 2, 1825 - 1650)); w.convert("RGB").save(OUT / nombre, quality=93)
 
     # 2 · pack de coleccionista desde arriba
     L = Image.open(AQUI / "fondos/mesa_cenital.png").convert("RGB").resize((2400, 2400), Image.LANCZOS).convert("RGBA")
@@ -243,8 +294,7 @@ def main():
         f = Image.open(AQUI / "fondos/mesa_lateral.png").convert("RGB")
         esc = max(w / f.width, h / f.height) * 1.0; f = f.resize((int(f.width * esc), int(f.height * esc)), Image.LANCZOS)
         x = (f.width - w) // 2; f = f.crop((x, f.height - h, x + w, f.height))
-        fw = int(alto * FRENTE.width / FRENTE.height)
-        im = libro_3d(f, alto, int(cx - fw / 2), y0); nota(im); return im
+        im = sobre_fondo(f, M_COL, alto, cx, y0 + alto); nota(im); return im
     escena(1600, 2000, 1250, 800, 560).convert("RGB").save(OUT / "_escena_4x5.jpg", quality=95)
     escena(1440, 2560, 1500, 720, 900).convert("RGB").save(OUT / "_escena_9x16.jpg", quality=95)
     cartel(OUT / "_escena_4x5.jpg", 1080, 1350, (0, 0, 1600, 2000), 70).convert("RGB").save(OUT / "04_preventa_libro_4x5.jpg", quality=92)

@@ -276,7 +276,8 @@ atribuirla a un artista.
 - **Ganchos**: «Veinticinco años antes que Drácula, hubo Carmilla.» · «Treinta ilustraciones a todo color y un cuervo
   escondido en cada una.» · «El canto del libro cambia de color con cada relato.»
 - **Imágenes** (`proyectos/edicion-iluminada-carmilla/promo/salida/`): 01 libro de coleccionista en la mesa, 02 edición de
-  Amazon, 03 pack desde arriba, 04-05 preventa 4:5, 06 story 9:16, 07 doble página interior, 08 portada ilustrada.
+  Amazon, 03 pack desde arriba, 04-05 preventa 4:5, 06 story 9:16, 07 doble página interior, 08 portada ilustrada,
+  09-10 libro sobre fondo blanco (tienda). Los libros en 3D parten del mockup del responsable (`promo/base/`).
   Todas llevan «Prototipo digital: el producto final puede variar ligeramente»; sustituir por fotos reales del
   prototipo en cuanto existan. Las ilustraciones son de Kazimir Vóronov, seudónimo del taller gráfico (creadas con IA):
   no presentarlo como una persona real.
