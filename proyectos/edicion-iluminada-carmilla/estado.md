@@ -25,6 +25,9 @@
   ≥ 7 pt, nada en vueltas ni bisagras (márgenes ≥ 0,34 in), halo dorado del camafeo visible fuera del engaste,
   plancha central ampliada. Lomo PROVISIONAL (270 págs.): ajustar con la plantilla de KDP.
 
+- 13-12-2026: **pausa en la generación de imágenes con la API de OpenAI** («no generes más imágenes por ahora»).
+  No se genera ninguna imagen nueva hasta que el responsable lo indique.
+
 ## Hecho (11-12-2026)
 - Traducciones de «El familiar» (≈ 15.000 palabras) y «El juez Harbottle» (≈ 13.000) con tres pasadas y revisión
   independiente (skill revision-traduccion): ambas «aptas con correcciones», correcciones aplicadas; informes en
