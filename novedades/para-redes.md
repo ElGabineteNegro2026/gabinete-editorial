@@ -262,3 +262,21 @@ atribuirla a un artista.
   3. Cuentos de cinco páginas que no se olvidan: para leer de uno en uno, con la luz encendida.
 - **Portada (aprobada el 3-12-2026):** `proyectos/bajo-la-luz-roja/cubierta/bajo-la-luz-roja_portada_ebook.jpg`
 
+
+---
+
+## Carmilla y los casos del doctor Hesselius · edición iluminada (PREVENTA, 13-12-2026)
+
+- **Formato**: tapa dura 7 × 10 in, todo color, 270 págs., cubierta de «encuadernación» negra con dorados; edición de
+  coleccionista con camafeo de bronce, esquineros, caja negra con el sello dorado, carta del general Spielsdorf lacrada y
+  amuleto contra el upiro. Fecha y precio: **pendientes del responsable**.
+- **Sinopsis breve**: En un castillo solitario de Estiria, una muchacha recibe a una invitada que llega una noche de luna
+  tras un accidente de carruaje. Es bella, lánguida, imprevisible… y se parece demasiado a un retrato pintado en 1698.
+  *Carmilla*, veinticinco años antes que *Drácula*, junto a los casos del doctor Hesselius.
+- **Ganchos**: «Veinticinco años antes que Drácula, hubo Carmilla.» · «Treinta ilustraciones a todo color y un cuervo
+  escondido en cada una.» · «El canto del libro cambia de color con cada relato.»
+- **Imágenes** (`proyectos/edicion-iluminada-carmilla/promo/salida/`): 01 libro de coleccionista en la mesa, 02 edición de
+  Amazon, 03 pack desde arriba, 04-05 preventa 4:5, 06 story 9:16, 07 doble página interior, 08 portada ilustrada.
+  Todas llevan «Prototipo digital: el producto final puede variar ligeramente»; sustituir por fotos reales del
+  prototipo en cuanto existan. Las ilustraciones son de Kazimir Vóronov, seudónimo del taller gráfico (creadas con IA):
+  no presentarlo como una persona real.
