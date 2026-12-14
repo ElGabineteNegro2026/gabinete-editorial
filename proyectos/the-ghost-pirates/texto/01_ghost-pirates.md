@@ -1,5 +1,7 @@
 # THE GHOST PIRATES
 
+## A Novel (1909)
+
 ## AUTHOR’S PREFACE
 
 ->*“Strange as the glimmer of the ghastly light*<-
