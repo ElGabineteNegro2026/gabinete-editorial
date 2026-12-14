@@ -265,6 +265,21 @@ atribuirla a un artista.
 
 ---
 
+## El tapón de cristal — Maurice Leblanc (El Archivo Lupin, Dossier V)
+
+- **Autor:** Maurice Leblanc (traducción de la casa, nombres de pila en francés).
+- **Colección:** Archivo Lupin, Dossier V.
+- **Fecha prevista:** envío a KDP la semana del 3 al 9 de enero de 2027 (corrección completa hecha el 14-12-2026).
+- **Precio:** 14,95 € tapa blanda (268 páginas) · 2,99 € ebook.
+- **Sinopsis breve:** un robo sin historia en Enghien termina con un criado apuñalado, dos hombres de Lupin detenidos y un
+  objeto insignificante en su bolsillo: un tapón de cristal. Para salvar de la guillotina al joven Gilbert, Lupin se enfrenta
+  al diputado Daubrecq, que tiene en un puño a media Francia con la lista de los Veintisiete.
+- **Ganchos para redes:**
+  1. El Lupin más vulnerable: por primera vez, el caballero ladrón va siempre un paso por detrás.
+  2. Una carrera contra la guillotina: Gilbert tiene veinte años y no ha matado a nadie.
+  3. «No se mata. Antes se deja uno matar.» — Arsène Lupin.
+- **Portada (aprobada el 3-12-2026):** `proyectos/el-tapon-de-cristal/cubierta/el-tapon-de-cristal_portada_ebook.jpg`
+
 ## Carmilla y los casos del doctor Hesselius · edición iluminada (PREVENTA, 13-12-2026)
 
 - **Formato**: tapa dura 7 × 10 in, todo color, 270 págs., cubierta de «encuadernación» negra con dorados; edición de
