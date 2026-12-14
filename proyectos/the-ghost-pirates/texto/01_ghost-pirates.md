@@ -16,7 +16,7 @@
 
 ***
 
-This book forms the last of three. The first published was “*The Boats of the ’Glen Carrig’*”; the second, “*The House on the Borderland*”; this, the third, completes what, perhaps, may be termed a trilogy; for, though very different in scope, each of the three books deals with certain conceptions that have an elemental kinship. With this book, the author believes that he closes the door, so far as he is concerned, on a particular phase of constructive thought.
+This book forms the last of three. The first published was “*The Boats of the ‘Glen Carrig’*”; the second, “*The House on the Borderland*”; this, the third, completes what, perhaps, may be termed a trilogy; for, though very different in scope, each of the three books deals with certain conceptions that have an elemental kinship. With this book, the author believes that he closes the door, so far as he is concerned, on a particular phase of constructive thought.
 
 ## THE HELL O! O! CHAUNTY
 
@@ -177,7 +177,7 @@ It was in the eight to twelve watch, and I was sitting on the steps, on the star
 
 I saw no reason for denying that, and he continued:
 
-“If this ole packet is ‘aunted, as some on ’em seems to think, well all as I can say is, let me ’ave the luck to tumble across another of the same sort. Good grub, an’ duff fer Sundays, an’ a decent crowd of ’em aft, an’ everythin’ comfertable like, so as yer can feel yer knows where yer are. As fer ’er bein’ ‘aunted, that’s all ‘ellish nonsense. I’ve comed ’cross lots of ’em before as was said to be ‘aunted, an’ so some on ’em was; but ‘twasn’t with ghostesses. One packet I was in, they was that bad yer couldn’t sleep a wink in yer watch below, until yer’d ‘ad every stitch out yer bunk an’ ’ad a reg’lar ’unt. Sometimes—“ At that moment, the relief, one of the ordinary seamen, went up the other ladder on to the fo’cas’le head, and the old chap turned to ask him “Why the ’ell” he’d not relieved him a bit smarter. The ordinary made some reply; but what it was, I did not catch; for, abruptly, away aft, my rather sleepy gaze had lighted on something altogether extraordinary and outrageous. It was nothing less than the form of a man stepping inboard over the starboard rail, a little abaft the main rigging. I stood up, and caught at the handrail, and stared.
+“If this ole packet is ’aunted, as some on ’em seems to think, well all as I can say is, let me ’ave the luck to tumble across another of the same sort. Good grub, an’ duff fer Sundays, an’ a decent crowd of ’em aft, an’ everythin’ comfertable like, so as yer can feel yer knows where yer are. As fer ’er bein’ ’aunted, that’s all ’ellish nonsense. I’ve comed ’cross lots of ’em before as was said to be ’aunted, an’ so some on ’em was; but ’twasn’t with ghostesses. One packet I was in, they was that bad yer couldn’t sleep a wink in yer watch below, until yer’d ’ad every stitch out yer bunk an’ ’ad a reg’lar ’unt. Sometimes—“ At that moment, the relief, one of the ordinary seamen, went up the other ladder on to the fo’cas’le head, and the old chap turned to ask him “Why the ’ell” he’d not relieved him a bit smarter. The ordinary made some reply; but what it was, I did not catch; for, abruptly, away aft, my rather sleepy gaze had lighted on something altogether extraordinary and outrageous. It was nothing less than the form of a man stepping inboard over the starboard rail, a little abaft the main rigging. I stood up, and caught at the handrail, and stared.
 
 Behind me, someone spoke. It was the look-out, who had come down off the fo’cas’le head, on his way aft to report the name of his relief to the second mate.
 
@@ -895,7 +895,7 @@ Williams jumped away from the rail, and ran aft a few steps. I followed him, and
 
 Williams sent me down for another pin, while he unbent the clewline, and overhauled it down to the sheet. When I returned with the fresh pin, I screwed it into the shackle, clipped on the clewline, and sung out to the men to take a pull on the rope. This they did, and at the second heave the shackle came away. When it was high enough, I went up on to the t’gallant yard, and held the chain, while Williams shackled it into the spectacle. Then he bent on the clewline afresh, and sung out to the Second Mate that we were ready to hoist away.
 
-“Yer’d better go down an’ give ’em a ‘aul,” he said. “I’ll sty an’ light up ther syle.”
+“Yer’d better go down an’ give ’em a ’aul,” he said. “I’ll sty an’ light up ther syle.”
 
 “Right ho, Williams,” I said, getting into the rigging. “Don’t let the ship’s bogy run away with you.”
 
@@ -1059,7 +1059,7 @@ Stubbins struck a match and proceeded to relight his pipe.
 
 “I never ’eard about that,” said Plummer. “’oo ’eard ’im?
 
-“I should think heverybody in ther bloomin’ ship heard him,” Stubbins answered. “All ther same, I hain’t sure he *was* swearin’ at ther Second Mate. I thought at first he’d gone dotty an’ was cussin’ him; but somehow it don’t seem likely, now I come to think. It don’t stand to reason he should go to cuss ther man. There was nothin’ to go cussin’ about. What’s more, he didn’t seem ter be talkin’ down to us on deck— what I could make hout. ‘sides, what would he want ter go talkin’ to ther Second about his pay-day?”
+“I should think heverybody in ther bloomin’ ship heard him,” Stubbins answered. “All ther same, I hain’t sure he *was* swearin’ at ther Second Mate. I thought at first he’d gone dotty an’ was cussin’ him; but somehow it don’t seem likely, now I come to think. It don’t stand to reason he should go to cuss ther man. There was nothin’ to go cussin’ about. What’s more, he didn’t seem ter be talkin’ down to us on deck— what I could make hout. ’sides, what would he want ter go talkin’ to ther Second about his pay-day?”
 
 He looked across to where I was sitting. Jock, who was smoking, quietly, on the chest next to me, took his pipe slowly out from between his teeth.
 
@@ -1093,7 +1093,7 @@ He paused. After a moment, he went on again.
 
 Old Jaskett took his pipe from his mouth, and sighed.
 
-“Things is going wrong ‘most every night,” he said, almost pathetically. “It’s as diff’rent as chalk ‘n’ cheese ter what it were w’en we started this ’ere trip. I thought it were all ‘ellish rot about ’er bein’ ’aunted; but it’s not, seem’ly.”
+“Things is going wrong ’most every night,” he said, almost pathetically. “It’s as diff’rent as chalk ’n’ cheese ter what it were w’en we started this ’ere trip. I thought it were all ’ellish rot about ’er bein’ ’aunted; but it’s not, seem’ly.”
 
 He stopped and expectorated.
 
@@ -1679,7 +1679,7 @@ I entered the fo’cas’le, through the port doorway, and went across to my che
 
 Quoin and Plummer were sitting close by, playing cards, and smoking. Stubbins lay in his bunk, watching them, and also smoking. As I sat down, he put his head forward over the bunk-board, and regarded me in a curious, meditative way.
 
-“What’s hup with ther Second hoffĂ¬cer?” he asked, after a short stare.
+“What’s hup with ther Second hofficer?” he asked, after a short stare.
 
 I looked at him, and the other two men looked up at me. I felt I should go off with a bang, if I did not say something, and I let out pretty stiffly, telling them the whole business. Yet, I had seen enough to know that it was no good trying to explain things; so I just told them the plain, bold facts, and left explanations as much alone as possible.
 
@@ -1779,7 +1779,7 @@ I looked up at the fo’cas’le head. There, I could faintly distinguish the ou
 
 “Where’s she got to, Jaskett?” I called out.
 
-“I can’t say, mate,” he answered. “It’s the most ‘ellishly funny thing I’ve ever comed across. She were there as plain as me ‘att one minnit, an’ ther next she were gone—clean gone.”
+“I can’t say, mate,” he answered. “It’s the most ’ellishly funny thing I’ve ever comed across. She were there as plain as me ’att one minnit, an’ ther next she were gone—clean gone.”
 
 I turned to Plummer.
 
@@ -1799,7 +1799,7 @@ The Second Mate passed us, and went up the starboard ladder.
 
 “Gone!” the Second Mate said. “Gone! What do you mean?”
 
-“She were there one minnit, Sir, as plain as me ‘att, an’ ther next, she’d gone.”
+“She were there one minnit, Sir, as plain as me ’att, an’ ther next, she’d gone.”
 
 “That’s a damn silly yarn to tell me!” the Second replied. “You don’t expect me to believe it, do you?”
 
@@ -2069,7 +2069,7 @@ As he spoke, several spots of rain fell, and I glanced up at the sky. It had bec
 
 “May be an all-hands job,” I remarked.
 
-“Yes,” he answered again. “‘Twon’t be no use their turnin’ in, if it is.”
+“Yes,” he answered again. “’Twon’t be no use their turnin’ in, if it is.”
 
 The man who was carrying the lantern, went into the fo’cas’le, and we followed.
 
@@ -2093,7 +2093,7 @@ The men in the other watch seemed to have no immediate intention of turning-in; 
 
 “Yes,” I replied. “Poor devil!”
 
-“Wot were ‘appenin’ w’en yer got hup *ther’*?” asked the man on the other side, indicating with a jerk of his head, the fore royal.
+“Wot were ’appenin’ w’en yer got hup *ther’*?” asked the man on the other side, indicating with a jerk of his head, the fore royal.
 
 Before I could reply, Stubbins jumped up from his sea-chest.
 
@@ -2235,7 +2235,7 @@ On our part, we made our way slowly aloft, keeping one hand for ourselves and th
 
 “You might have blarsted well sent me flyin’ down hon deck,” he shouted. “If you bl—dy well think it’s a joke, try it hon some one else—“
 
-“It wasn’t me!” interrupted Plummer. “I ‘aven’t touched yer. ’oo the ’ell are yer swearin’ at?”
+“It wasn’t me!” interrupted Plummer. “I ’aven’t touched yer. ’oo the ’ell are yer swearin’ at?”
 
 “At you—!” I heard him reply; but what more he may have said, was lost in a loud shout from Plummer.
 
@@ -2361,7 +2361,7 @@ Quoin stood out, and spoke for the crowd.
 
 “I dunno as we’re actin’ like cowyards, Sir; but just look at *’im*,” and he pointed at Plummer, who still stood full in the light from the Saloon doorway.
 
-“What sort of a Thing is it ‘as done that, Sir?” he went on. “An’ then yer arsks us ter go up agen! It aren’t likely as we’re in a ’urry.”
+“What sort of a Thing is it ’as done that, Sir?” he went on. “An’ then yer arsks us ter go up agen! It aren’t likely as we’re in a ’urry.”
 
 The Second Mate looked at Plummer, and surely, as I have before mentioned, the poor beggar was in a state; his ripped-up shirt was fairly flapping in the breeze that came through the doorway.
 
@@ -3269,7 +3269,7 @@ Quoin repeated his remark.
 
 “’ow would ’ee know?” asked Plummer.
 
-“I dunno,” said Quoin. “I ‘spect ’e’s ’eard ’em talkin’ ’bout it arft.”
+“I dunno,” said Quoin. “I ’spect ’e’s ’eard ’em talkin’ ’bout it arft.”
 
 Plummer turned to me.
 
@@ -3571,7 +3571,7 @@ At that, they seemed to understand that I was not ill-treating the youngster; fo
 
 “What?” asked the Second Mate. But before I could answer him, Tammy ceased suddenly to struggle, and flopped down upon the deck.
 
-“’e’s fainted,” said Plummer, with some sympathy. He looked at me, with a puzzled, suspicious air. “What’s ‘appened? What’s ’e been doin’?”
+“’e’s fainted,” said Plummer, with some sympathy. He looked at me, with a puzzled, suspicious air. “What’s ’appened? What’s ’e been doin’?”
 
 “Take him aft into the berth!” ordered the Second Mate, a bit abruptly. It struck me that he wished to prevent questions. He must have tumbled to the fact that we had seen something, about which it would be better not to tell the crowd.
 
@@ -3665,21 +3665,19 @@ He nodded his head, slowly, and went on, addressing the Captain more particularl
 
 “I’ll bet,” he said, deliberately, “that you’ll enter it in the log-book, something like this:
 
-“‘May l8th. Lat.—S. Long.—W. 2 p.m. Light winds from the South and East. Sighted a full-rigged ship on the starboard bow. Overhauled her in the first dog-watch. Signalled her; but received no response. During the second dog-watch she steadily refused to communicate. About eight bells, it was observed that she seemed to be settling by the head, and a minute later she foundered suddenly, bows foremost, with all her crew. Put out a boat and picked up one of the men, an A.B. by the name of Jessop. He was quite unable to give any explanation of the catastrophe.’
+“‘May 18th. Lat.—S. Long.—W. 2 p.m. Light winds from the South and East. Sighted a full-rigged ship on the starboard bow. Overhauled her in the first dog-watch. Signalled her; but received no response. During the second dog-watch she steadily refused to communicate. About eight bells, it was observed that she seemed to be settling by the head, and a minute later she foundered suddenly, bows foremost, with all her crew. Put out a boat and picked up one of the men, an A.B. by the name of Jessop. He was quite unable to give any explanation of the catastrophe.’
 
 “And you two,” he made a gesture at the First and Second Mates, “will probably sign your names to it, and so will I, and perhaps one of your A.B.s. Then when we get home they’ll print a report of it in the newspapers, and people will talk about the unseaworthy ships. Maybe some of the experts will talk rot about rivets and defective plates and so forth.”
 
 He laughed, cynically. Then he went on.
 
-“And you know, when you come to think of it, there’s no one except our own selves will ever know how it happened—really. The shellbacks don’t count. They’re only ’beastly, drunken brutes of *common sailors*’—poor devils! No one would think of taking anything they said, as anything more than a damned cuffer. Besides, the beggars only tell these things when they’re half-boozed. They wouldn’t then (for fear of being laughed at), only they’re not responsible—“
+“And you know, when you come to think of it, there’s no one except our own selves will ever know how it happened—really. The shellbacks don’t count. They’re only ‘beastly, drunken brutes of *common sailors*’—poor devils! No one would think of taking anything they said, as anything more than a damned cuffer. Besides, the beggars only tell these things when they’re half-boozed. They wouldn’t then (for fear of being laughed at), only they’re not responsible—“
 
 He broke off, and looked round at us.
 
 The Skipper and the two Mates nodded their heads, in silent assent.
 
-APPENDIX
-
-*The Silent Ship*
+## APPENDIX: THE SILENT SHIP
 
 I’m the Third Mate of the *Sangier*, the vessel that picked up Jessop, you know; and he’s asked us to write a short note of what we saw from our side, and sign it. The Old Man’s set me on the job, as he says I can put it better than he can.
 
@@ -3701,4 +3699,9 @@ It’s all right what Jessop says, and when we saw him swimming (I was the one w
 
 The Captain and the Mate and the Second and I are all going to sign this.
 
-(Signed) WILLIAM NAWSTON *Master*. J.E.G. ADAMS *First Mate*. ED. BROWN *Second Mate*. JACK T. EVAN *Third Mate*.
+(Signed)
+
+-->WILLIAM NAWSTON, *Master*.
+-->J. E. G. ADAMS, *First Mate*.
+-->ED. BROWN, *Second Mate*.
+-->JACK T. EVAN, *Third Mate*.
