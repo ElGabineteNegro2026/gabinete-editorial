@@ -76,7 +76,7 @@ Pero Nerval se había levantado. Con un gesto imperioso me ordenó silencio. Sus
 
 Ante mis reiteradas instancias, me pasó el objeto, de mala gana.
 
-Al principio solo distinguí un chisporroteo de espuma y, más lejos, el inmenso tumulto de alta mar, apenas perceptible. Sentí —por no sé qué— que el mar era muy azul y muy antiguo. Y luego, de pronto, cantaron unas mujeres que pasaban… unas mujeres sobrehumanas, cuyo himno era salvaje y voluptuoso como el grito de una Diosa enloquecida… Sí, así es, doctor: un grito, pero un himno a pesar de todo. Esos cantos —esos cantos insidiosos—, Circe aconsejaba no sorprenderlos a menos de estar atado al mástil de la galera y de haberse tapado con cera los oídos los remeros… ¿Bastaba eso de verdad para preservarse del peligro?…
+Al principio solo distinguí un chisporroteo de espuma y, más lejos, el inmenso tumulto de alta mar, apenas perceptible. Sentí —por no sé qué— que el mar era muy azul y muy antiguo. Y luego, de pronto, cantaron unas mujeres que pasaban… unas mujeres sobrehumanas, cuyo himno era salvaje y voluptuoso como el grito de una Diosa enloquecida… Sí, así es, doctor: un grito, pero un himno a pesar de todo. Esos cantos —esos cantos insidiosos—, Circe aconsejaba no sorprenderlos a menos que uno estuviera atado al mástil de la galera y los remeros se hubieran tapado los oídos con cera… ¿Bastaba eso de verdad para preservarse del peligro?…
 
 Yo seguía escuchando.
 

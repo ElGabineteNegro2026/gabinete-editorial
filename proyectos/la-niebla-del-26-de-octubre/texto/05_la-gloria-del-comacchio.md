@@ -30,7 +30,7 @@ Los aprendices, interrumpiendo el trabajo, miraban la cara estirada del visitant
 
 El artista, con una sonrisa, escuchaba hablar al funcionario. Este repasaba en largas frases oficiales lo que nadie ignoraba. El duque Alfonso de Este, queriendo dar un sucesor a Milanello «sin que —decía— la intriga y el favor tuvieran la menor parte en esa elección», había instituido un torneo de escultura cuyo vencedor obtendría el puesto codiciado. Él mismo había fijado el tema: *Andrómeda*, con toda libertad de ejecución. Y era al día siguiente cuando las obras de los concursantes debían reunirse en la plaza, donde, ante el pueblo de Ferrara, Su Alteza vendría a juzgarlas.
 
-—Os inscribisteis, messer Cesare Bordone. ¿Habéis perseverado? Tengo el encargo de medir las estatuas. Nuestro gran camarero, messer Fraschino, debe hacerlas transportar al lugar del concurso y desea conocer sus dimensiones. La vuestra mide…?
+—Os inscribisteis, messer Cesare Bordone. ¿Habéis perseverado? Tengo el encargo de medir las estatuas. Nuestro gran camarero, messer Fraschino, debe hacerlas transportar al lugar del concurso y desea conocer sus dimensiones. ¿La vuestra mide…?
 
 Con un gesto oratorio, Cesare mostró la gran estatua blanca, medio libre ya de andamios.
 
@@ -354,7 +354,7 @@ El castillo ducal, enorme mole cuadrada, ciudadela aislada por un cinturón de a
 
 Su vehemencia no se agotaba. La idea de su derrota, virulenta, hacía fermentar las demás.
 
-—¡Y eso no sería nada! Pero todas esas familias soberanas —haz la cuenta y compruébalo, Tubal: Sforza en Milán, Malatesta en Rímini, Médicis en Florencia, Este en Ferrara— tienen la costumbre hereditaria del asesinato. Alteza o prelado, excelentísimo o reverendísimo, todos, moldeados por Machiavelli a imagen de Cesare Borgia, manejan la cantarella y el curare tan bien como el cordelillo y el estilete. Se envenena, se estrangula, se degüella, luego se masculla una oración, ¡y no se hable más! Además, ¿te imaginas que solo se emplean el hierro y el fuego, el lazo y el veneno? ¡Ca! —Cesare se acercó a su confidente—: *¡Se sirven de maleficios!* Estoy seguro. Hace doce años, mi protector murió de consunción, ¡de un modo sobrenatural!
+—¡Y eso no sería nada! Pero todas esas familias soberanas —haz la cuenta y compruébalo, Tubal: Sforza en Milán, Malatesta en Rímini, Médicis en Florencia, Este en Ferrara— tienen la costumbre hereditaria del asesinato. Alteza o prelado, excelentísimo o reverendísimo, todos, moldeados por Machiavelli a imagen de Cesare Borgia, manejan la *cantarella* y el curare tan bien como el cordelillo y el estilete. Se envenena, se estrangula, se degüella, luego se masculla una oración, ¡y no se hable más! Además, ¿te imaginas que solo se emplean el hierro y el fuego, el lazo y el veneno? ¡Ca! —Cesare se acercó a su confidente—: *¡Se sirven de maleficios!* Estoy seguro. Hace doce años, mi protector murió de consunción, ¡de un modo sobrenatural!
 
 —¿Quién?
 
@@ -362,7 +362,7 @@ Su vehemencia no se agotaba. La idea de su derrota, virulenta, hacía fermentar 
 
 —¡Ah, el buen hombre! —deploró el judío—. Me acuerdo de él…
 
-—Piensa, Tubal, en todos los que han perecido de un modo singular desde entonces! ¡Cuántos poderosos aniquilados! El cardenal Gian Francesco Toria, confaloniero de la Santa Iglesia romana; Gismondo Poleoni, el *condottiero*; ¡y tantos, y tantos!…
+—¡Piensa, Tubal, en todos los que han perecido de un modo singular desde entonces! ¡Cuántos poderosos aniquilados! El cardenal Gian Francesco Toria, confaloniero de la Santa Iglesia romana; Gismondo Poleoni, el *condottiero*; ¡y tantos, y tantos!…
 
 —¡Oh! —protestó Tubal—. Este año no me parece que se haya muerto la gente con mucho celo…
 
@@ -432,7 +432,7 @@ El crepúsculo, ya oscurecido, les invitaba a darse prisa. La criada, a paso de 
 
 Atravesaron así el espacio sin árboles en cuyo centro se alzaba el horno, casita de ladrillo ahumada, llena de cenizas y escorias, de cabrestantes y de cuerdas. Cesare Bordone quiso entrar; el judío lo arrastró, y las cosas empezaron a desfilar como una fantasmagoría ante sus pupilas extraviadas.
 
-Primero, la fachada trasera del palacio, lisa esta, pero revestida por entero de losas policromas dispuestas en trampantojo con un arte tan maravilloso de la perspectiva que unas galerías ilusorias fingían adentrarse en ella y simulaban una multitud de fugas y salidas para placer de la vista. Luego, una *loggia* de entrada sostenida por atlantes de terracota esmaltada. Luego, la escalera de honor, tapizada de incrustaciones. Luego, unas salas altas y pomposas. Se entraba en ellas por puertas con frontón, enmarcadas por pilastras y coronadas de esculturas, en las que la joyería arquitectónica del exterior venía a afiligranarse hasta el extremo. Las chimeneas eran tan decorativas bajo el baldaquino de su campana que cada estancia parecía un salón del trono. Y por todas partes caían pesadas colgaduras sobre arcones de cordobán o mesas de malaquita cargadas de arquetas, de jarros y de esmaltes. Los espejos de Venecia, sobre los bargueños chapados de marfil y de nácar, reflejaban cuadros sin par. Unos gabinetes de ébano adornados de figurillas abrían sus preciosas hojas sobre hileras de libros acorazados de plata. Los asientos duros, ablandados con cojines, se miraban en los vastos suelos encerados. Todo aquello hecho para las conversaciones y los bailes. Y todo aquello desierto. Dos galgas blancas atraíllas juntas vinieron a olfatear los talones de los extraños; una quiso seguirlos, la otra apartarse de ellos. Las dejaron tironear de la traílla.
+Primero, la fachada trasera del palacio, lisa esta, pero revestida por entero de losas policromas dispuestas en trampantojo con un arte tan maravilloso de la perspectiva que unas galerías ilusorias fingían adentrarse en ella y simulaban una multitud de fugas y salidas para placer de la vista. Luego, una *loggia* de entrada sostenida por atlantes de terracota esmaltada. Luego, la escalera de honor, tapizada de incrustaciones. Luego, unas salas altas y pomposas. Se entraba en ellas por puertas con frontón, enmarcadas por pilastras y coronadas de esculturas, en las que la joyería arquitectónica del exterior venía a afiligranarse hasta el extremo. Las chimeneas eran tan decorativas bajo el baldaquino de su campana que cada estancia parecía un salón del trono. Y por todas partes caían pesadas colgaduras sobre arcones de cordobán o mesas de malaquita cargadas de arquetas, de jarros y de esmaltes. Los espejos de Venecia, sobre los bargueños chapados de marfil y de nácar, reflejaban cuadros sin par. Unos gabinetes de ébano adornados de figurillas abrían sus preciosas hojas sobre hileras de libros acorazados de plata. Los asientos duros, ablandados con cojines, se miraban en los vastos suelos encerados. Todo aquello hecho para las conversaciones y los bailes. Y todo aquello desierto. Dos galgas blancas atrailladas juntas vinieron a olfatear los talones de los extraños; una quiso seguirlos, la otra apartarse de ellos. Las dejaron tironear de la traílla.
 
 —¡Benditos sean los palacios de artistas! —masculló el judío—. En cualquier otro sitio las paredes estarían a la escucha y los ojos de las cerraduras al acecho. Messer, ¿no es verdad que la riqueza es una cosa bonita?
 
@@ -746,7 +746,7 @@ El mayordomo tosió fingidamente. La música se apagó al instante. Pero tres pu
 
 —¡Basta! —le dijo el duque—. No juegues con los herretes de tu agujeta; cálmate. Las mujeres siempre tienen algún adorno que se resiste justo a tiempo para retrasarlas…
 
-Pese a todo, el joven seguía enfurruñado. El centelleo de la mesa, cargada de lámparas, de centros cincelados, de frascos cristalinos y de copas con asas de dragón, le parecía de un deslucido que daba miedo. Los lacayos llevaban como unos patanes las aguamaniles de vino del Friuli. En sus fuentes finamente guilloqueadas, los platos de aparato, presentados sin embargo como es debido, ya no ofrecían más que algo burlesco. Aunque el cocinero se había esforzado en reproducir el amable templete que se ve en la catedral de Lucca, despreció el templo de ocho caras, con cúpula y columnas, que era un pastel. Menos, con todo, que a la campesina napolitana cuyos encantos aportaba un cochinillo. Pero declaró horrorosos los capones asados en forma de hombres. De los dulces secos que imitaban una gruta donde reposaba cierta Calipso de crema de almendra, la mandó retirar por ofender la vista; de modo que la nave de Ulises bogó en adelante sin rumbo, con su casco de pechugas de pavo real, sus velas de masa, sus remos de vainilla y su cargamento de especias.
+Pese a todo, el joven seguía enfurruñado. El centelleo de la mesa, cargada de lámparas, de centros cincelados, de frascos cristalinos y de copas con asas de dragón, le parecía de un deslucido que daba miedo. Los lacayos llevaban como unos patanes los aguamaniles de vino del Friuli. En sus fuentes finamente guilloqueadas, los platos de aparato, presentados sin embargo como es debido, ya no ofrecían más que algo burlesco. Aunque el cocinero se había esforzado en reproducir el amable templete que se ve en la catedral de Lucca, despreció el templo de ocho caras, con cúpula y columnas, que era un pastel. Menos, con todo, que a la campesina napolitana cuyos encantos aportaba un cochinillo. Pero declaró horrorosos los capones asados en forma de hombres. De los dulces secos que imitaban una gruta donde reposaba cierta Calipso de crema de almendra, la mandó retirar por ofender la vista; de modo que la nave de Ulises bogó en adelante sin rumbo, con su casco de pechugas de pavo real, sus velas de masa, sus remos de vainilla y su cargamento de especias.
 
 Se sentaron en las altivas cátedras.
 
@@ -768,7 +768,7 @@ Una alarma turbó la cena. Ercole Torrigiani, levantándose de un salto, desapar
 
 Ercole, saliendo de los tapices, refunfuñaba:
 
-—La plaza está negra de paletos. Piden ver la estatua… En todo caso, Magnífico, no temáis nada: nuestras medidas están tomadas, como de costumbre. —Daba golpecitos a un cuerno de marfil que le colgaba del cinto—. Lo que no quita que no me gusten los tumultos —terminó el escudero.
+—La plaza está negra de paletos. Piden ver la estatua… En todo caso, Magnífico, no temáis nada: nuestras medidas están tomadas, como de costumbre. —Daba golpecitos a un cuerno de marfil que le colgaba del cinto—. Con todo, no me gustan los tumultos —terminó el escudero.
 
 A través de los altos tapices flamencos y por el cielo abierto del *cortile* se oía un fragor sordo, realzado por apóstrofes distintos que eran como relámpagos de calor en un ocaso:
 

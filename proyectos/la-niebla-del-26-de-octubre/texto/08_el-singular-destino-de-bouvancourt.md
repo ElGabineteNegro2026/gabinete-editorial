@@ -1,6 +1,6 @@
 ## EL SINGULAR DESTINO DE BOUVANCOURT
 
-Durante mi ausencia de Pontargis, Bouvancourt había cambiado de criada. Por más que la nueva sirvienta me aseguró que su amo había salido, no me engañó, tanto menos cuanto que oía la voz de mi amigo resonar como un clarín en el laboratorio, al fondo del pasillo. Me decidí a gritar:
+Durante mi ausencia de Pontargis, Bouvancourt había cambiado de criada. Por más que la nueva sirvienta me asegurara que su amo había salido, no me engañó, tanto menos cuanto que oía la voz de mi amigo resonar como un clarín en el laboratorio, al fondo del pasillo. Me decidí a gritar:
 
 —¡Bouvancourt! ¡Eh, Bouvancourt! ¡Soy yo, Sambreuil! ¿Puedo entrar, a pesar de la consigna?
 
@@ -96,7 +96,7 @@ Por fin apareció Bouvancourt.
 
 Desde el primer momento su aspecto me había dejado desconcertado. La causa de mi sorpresa se fue precisando poco a poco.
 
-El físico parecía rodeado de una niebla muy tenue; una especie de tinte violeta, semejante a la vista al moho, lo envolvía por entero con su capa vaporosa y transparente. Se esparció un fuerte olor a ozono.
+El físico parecía rodeado de una niebla muy tenue; una especie de tinte violeta, semejante, a la vista, al moho, lo envolvía por entero con su capa vaporosa y transparente. Se esparció un fuerte olor a ozono.
 
 Bouvancourt no se inmutó.
 
@@ -132,7 +132,7 @@ Se había sentado ante el espejo vacío de su efigie y argumentaba, sin dejar po
 
 —Verá, doctor, lo entiendo a medias.
 
-»Por motivos que no le confiaré —por miedo a una buena reprimenda—, estoy impregnado de cierto fluido (de cuya tenacidad, por lo demás, estaba muy lejos de sospechar). Incluso estoy sobresaturado de él, probablemente, porque este nimbo me parece un exceso del fluido, que sobreabunda dentro de mí y se desborda.
+»Por motivos que no le confiaré —por miedo a una buena reprimenda—, estoy impregnado de cierto fluido (cuya tenacidad, por lo demás, estaba muy lejos de sospechar). Incluso estoy sobresaturado de él, probablemente, porque este nimbo me parece un exceso del fluido, que sobreabunda dentro de mí y se desborda.
 
 »Acabamos de descubrir en ese… gas, esa luz, si lo prefiere, un poder inesperado. Yo solo le atribuía la facultad de atravesar las sustancias ya permeables a los rayos ultravioletas: la carne, la madera, etc.… *más los huesos y el vidrio*. Desde luego, se perciben relaciones confusas entre la propiedad que yo le suponía y esta cualidad imprevista que acaba de manifestarse… Con todo, no me lo explico… Los rayos X, es verdad, no se reflejan, pero…
 
@@ -200,11 +200,11 @@ Para mi profunda estupefacción, me señaló a su amo inanimado, tendido en el s
 
 Declaro aquí que, el minuto anterior, cuando entré para coger el morillo, aquella habitación estaba absolutamente desierta.
 
-El físico vivía y recobró el conocimiento tras algunas tracciones rítmicas de la lengua y algunas maniobras de respiración artificial. Pero tuve que desempotrar la consola y tirar con todos mis músculos del trozo de madera antes de conseguir extraerlo. Su extracción dejó una herida singularmente limpia, que atravesaba la carne de parte a parte y rozaba el fémur; una herida que, a decir verdad, apenas merecía ese nombre: era más bien un agujero, cuyos bordes no presentaban rastro alguno de contusión. La pata de la consola no había sido, pues, clavada en el muslo. (Por lo demás, el empotramiento la inmovilizaba). Se habría dicho —y quizá esa sea la verdad— que el miembro se había vuelto a formar alrededor de la columnita, ciñéndola como un molde.
+El físico vivía y recobró el conocimiento tras algunas tracciones rítmicas de la lengua y algunas maniobras de respiración artificial. Pero tuve que desempotrar la consola y tirar con todos mis músculos del trozo de madera antes de conseguir extraerlo. Su extracción dejó una herida singularmente limpia, que atravesaba la carne de parte a parte y rozaba el fémur; una herida que, a decir verdad, apenas merecía ese nombre: era más bien un agujero, cuyos bordes no presentaban rastro alguno de contusión. La pata de la consola no había sido, pues, clavada en el muslo. (Por lo demás, el empotramiento la inmovilizaba.) Se habría dicho —y quizá esa sea la verdad— que el miembro se había vuelto a formar alrededor de la columnita, ciñéndola como un molde.
 
 Pero no tenía tiempo de detenerme en estas observaciones: el estado de Bouvancourt exigía todos mis cuidados.
 
-Sin embargo, no fue de la herida de la pierna de lo que estuvo a punto de morir, sino de unas úlceras que lo cubrieron, y también de extrañas quemaduras internas, de las que quizá nunca se curó. Me hizo la más hermosa dermatitis que he tratado jamás, acompañada de caída del cabello y de una enfermedad de las uñas; en suma, todos los accidentes, bien conocidos, consecutivos a un baño prolongado de luz oscura, y que he observado muchas veces en pacientes radiografiados, antes del uso de las instantáneas. Por otra parte, Bouvancourt me confesó su intento de fotografiar un candelabro de hierro a través de su propia persona, forrada con un panel de vidrio: experimento fallido, como he contado, y que fue el origen de esta aventura. «Había compuesto —me dijo— el metal de mis electrodos mezclando radio con platino». Me hablaba de ello continuamente desde la cama, con juramentos inocentes contra aquel mal que lo mantenía alejado de sus manipulaciones y, por consiguiente, de la solución del enigma.
+Sin embargo, no fue de la herida de la pierna de lo que estuvo a punto de morir, sino de unas úlceras que lo cubrieron, y también de extrañas quemaduras internas, de las que quizá nunca se curó. Presentó la más hermosa dermatitis que he tratado jamás, acompañada de caída del cabello y de una enfermedad de las uñas; en suma, todos los accidentes, bien conocidos, consecutivos a un baño prolongado de luz oscura, y que he observado muchas veces en pacientes radiografiados, antes del uso de las instantáneas. Por otra parte, Bouvancourt me confesó su intento de fotografiar un candelabro de hierro a través de su propia persona, forrada con un panel de vidrio: experimento fallido, como he contado, y que fue el origen de esta aventura. «Había compuesto —me dijo— el metal de mis electrodos mezclando radio con platino». Me hablaba de ello continuamente desde la cama, con juramentos inocentes contra aquel mal que lo mantenía alejado de sus manipulaciones y, por consiguiente, de la solución del enigma.
 
 Para calmarlo, le hablaba de las observaciones que yo había hecho, mostrándole la necesidad de reunir todas nuestras certezas para levantar sobre ellas suposiciones lógicas que nos permitieran trabajar más atinadamente. Incluso hice una investigación sobre el terreno, con la esperanza de que su examen reforzara nuestros documentos con nuevas comprobaciones. Solo hice una: la consola del salón estaba empotrada —respecto al plano del espejo destruido— en el lugar simétrico de aquel donde yo había depositado, en el gabinete, la imagen de Bouvancourt.
 

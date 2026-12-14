@@ -26,9 +26,9 @@ Llamo su atención sobre la parte izquierda del grupo. En la segunda fila, el jo
 
 Ahora me toca a mí. Yo figuro, con dos compañeros, en la escena de hipnotismo que ve usted debajo de Dupont-Lardin. No soy ni el pequeño paliducho que está sentado con los ojos cerrados, ni el gordo barbudo que parece rociarlo de pases magnéticos. Soy el alto moreno de nariz aguileña. Los otros dos, Juliot y Salpêtrier, eran de verdad un médium y un hipnotizador, y su exhibición constituía el número principal de nuestras fiestas. Por mi parte, simple aficionado en este tipo de ejercicios, nunca fui más que el ayudante de Salpêtrier. Y aun eso sin entusiasmo; y mi maestro se desesperaba, porque sostenía que con mi mirada, «más ganchuda que mi nariz», habría sido el primer magnetizador del universo. Es posible, después de todo… Pero el acto siempre me ha desagradado. Aquellos a quienes se duerme parpadean tan despavoridos, su cara se despoja hasta tal punto de toda expresión, que me da miedo, como si los estuvieran lisiando…
 
-Pasemos al segundo cliché. Ese, señor, le ruego por favor que lo queme en cuanto lo haya considerado lo suficiente. ¿Tiene usted algo de religión del recuerdo y de culto de los objetos? Entonces no dudo de que el atizador le temblará en la mano cuando mezcle con el polvo de un hogar la ceniza de esta fotografía. Nunca me he separado de ella desde que la robé…
+Pasemos al segundo cliché. Ese, señor, le ruego que lo queme en cuanto lo haya considerado lo suficiente. ¿Tiene usted algo de religión del recuerdo y de culto de los objetos? Entonces no dudo de que el atizador le temblará en la mano cuando mezcle con el polvo de un hogar la ceniza de esta fotografía. Nunca me he separado de ella desde que la robé…
 
-¡Ah, señor, si las cosas se gastaran con la mirada, si nuestras lágrimas supieran disolver las imágenes y nuestros besos borrarlas, no tendría usted delante el retrato de Gilette!… En lugar de eso… ya no es muy elegante, mi reliquia… Se diría que ha llovido sobre ella toda la noche… ¡Desgraciado! Podías llorar, todas las noches, sobre un retrato; ¿qué querías mejor? Poseías la única voluptuosidad que no se agota por sí misma, ¡y la has arruinado! Gozabas del Deseo infatigable, ¡y lo has satisfecho! ¿Es que ya no sabías de dónde vienen los pesares, y los arrepentimientos, y los remordimientos? ¡Imbécil! Son viejos deseos podridos que la saciedad ha descompuesto.
+¡Ah, señor, si las cosas se gastaran con la mirada, si nuestras lágrimas supieran disolver las imágenes y nuestros besos borrarlas, no tendría usted delante el retrato de Gilette!… En lugar de eso… ya no es muy elegante, mi reliquia… Se diría que ha llovido sobre ella toda la noche… ¡Desgraciado! Podías llorar, todas las noches, sobre un retrato; ¿qué más querías? Poseías la única voluptuosidad que no se agota por sí misma, ¡y la has arruinado! Gozabas del Deseo infatigable, ¡y lo has satisfecho! ¿Es que ya no sabías de dónde vienen los pesares, y los arrepentimientos, y los remordimientos? ¡Imbécil! Son viejos deseos podridos que la saciedad ha descompuesto.
 
 He sido estúpido y criminal, es verdad. Pero, también, ¡mírela! Y eso que usted solo percibe su forma silenciosa e inmóvil. Se dice usted: «Es una chica guapa. Tiene el tipo escandinavo». Y piensa en otra cosa. ¡Ah, si usted supiera!
 
@@ -126,7 +126,7 @@ Con voz blanca y mecánica, respondió:
 
 Palabra por palabra, sin inflexión, impasible y automática, repitió el reglamento infernal, como una colegiala que recita su fábula, y articuló sus promesas de amor como antaño habría salmodiado «tenía en el pico un queso». Escena odiosa. Tenía prisa por acabar con ella.
 
-La desperté. Por suerte, todo marchó con normalidad. Bajo mis pases transversales vi refluir el color y la animación a sus mejillas; los párpados se estremecieron, los ojos parpadearon, y la postura de Gilette se distendió, mientras un murmullo grave, escapado de sus labios, se aceleraba, subía, se acompasaba y se convertía en la fresca voz de siempre, que reanudaba en mitad la frase interrumpida:
+La desperté. Por suerte, todo marchó con normalidad. Bajo mis pases transversales vi refluir el color y la animación a sus mejillas; los párpados se estremecieron, los ojos parpadearon, y la postura de Gilette se distendió, mientras un murmullo grave, escapado de sus labios, se aceleraba, subía, se acompasaba y se convertía en la fresca voz de siempre, que reanudaba por la mitad la frase interrumpida:
 
 —……… de no decirle nunca nada a Guillaume. Si no, me vería obligada a contarle la verdad. ¡Oh, dígame que lo promete, vamos!
 
@@ -238,7 +238,7 @@ Otro martes —habiendo premeditado esta segunda prueba— fui a su casa un poco
 
 Sin saber lo bien que lo decía, así fue como me abandonó para ir a reunirse conmigo.
 
-¡Ah, qué extraña amante tenía! A veces, señor, pensando que era mi voluntad, la mía, la que la gobernaba, sentía la abominable sensación de poseerme a mí mismo.
+¡Ah, qué extraña amante tenía! A veces, señor, pensando que era mi voluntad, la mía, la que la gobernaba, experimentaba la abominable sensación de poseerme a mí mismo.
 
 Y, sin embargo, ¿es el amor otra cosa? En cada miserable pareja de amantes, ¿no está siempre uno dominado, sugestionado por el otro? Y cuando, de los dos, es al hombre al que se fascina, ¿no le parece a usted monstruoso, como si entonces la mujer usurpara las prerrogativas del macho? ¿Eh?… En suma, nuestros amores, los de Gilette y míos, no eran más que una transposición, al dominio experimental, de lo que ocurre en la naturaleza. No he hecho más que reproducir artificialmente un fenómeno de la naturaleza, y mi crimen se confunde con un experimento de laboratorio. ¡Quizá ni siquiera sería un crimen si lo hubiera cometido en nombre de la humanidad! ¿Qué es, a fin de cuentas? Seroterapia psicológica, y nada más. He inoculado la pasión, igual que se inyecta un virus. Dios hace los tísicos como hace los enamorados; en la primera ocupación, multitud de *tuberculizadores* de ratas y de cobayas lo sustituyen con ventaja; yo lo he suplido en la segunda.
 
@@ -256,7 +256,7 @@ Ante este anuncio, mis temores se disiparon.
 
 —¿Y bien? —repliqué—. ¡La neurastenia se trata! ¡Y se cura!
 
-—Ya lo sé, ya lo sé. El médico ha recetado sellos, vinos, inyecciones, duchas. Eso va solo. Pero la principal medicación… ¿Lo creerías? ¡Gilette no la quiere! Se niega a someterse a ella.
+—Ya lo sé, ya lo sé. El médico ha recetado sellos, vinos, inyecciones, duchas. Eso no tiene dificultad. Pero la principal medicación… ¿Lo creerías? ¡Gilette no la quiere! Se niega a someterse a ella.
 
 —¿En qué consiste…?
 
@@ -306,7 +306,7 @@ El primero de ellos caía el siete de enero.
 
 ¡El martes siete de enero de mil novecientos ocho!… Habría pensado que sería una de esas fechas cualesquiera y sin interés, lúgubres sin duda, pero cuyo aniversario no recuerda nada que haga llorar… ¡Fue un día terrible, señor! ¡Y sé de más de uno que sollozará, el siete de enero, todos los años de su pobre vida!…
 
-Eran más o menos las diez de la noche. Iba a despedirme de Guillaume. Por la mañana había recibido de Gilette una esquela impregnada de una serenidad sonriente y, para celebrar lo que él llamaba «el restablecimiento de su querida enferma», había querido festejarlo con champán.
+Eran más o menos las diez de la noche. Iba a despedirme de Guillaume. Por la mañana había recibido de Gilette una esquela impregnada de una serenidad sonriente y había querido celebrar con champán lo que él llamaba «el restablecimiento de su querida enferma».
 
 Aquella pequeña orgía había disipado mi *spleen*, acentuado su optimismo, e intercambiábamos, a fe mía, ocurrencias bastante pícaras, cuando le entregaron un telegrama.
 

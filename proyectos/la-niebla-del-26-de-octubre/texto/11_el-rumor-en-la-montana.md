@@ -54,7 +54,7 @@ No tenía prisa por llegar a la meta de su ascensión. Aquel día el más modest
 
 «Debe de ser un arroyo subterráneo —pensó—. Solo se oye por una grieta».
 
-El ruido había venido de la derecha. Allí se abría una torrentera atestada de bloques de roca y de vegetación. La trocha que seguía Florent Max bordeaba el borde del hoyo, más allá del cual se alzaba bruscamente una pared cortada a pico, grisácea y desnuda.
+El ruido había venido de la derecha. Allí se abría una torrentera atestada de bloques de roca y de vegetación. La trocha que seguía Florent Max bordeaba el hoyo, más allá del cual se alzaba bruscamente una pared cortada a pico, grisácea y desnuda.
 
 Florent Max dejó sus bártulos y bajó a la torrentera. En el fondo escuchó. La inmovilidad aumentaba el silencio. Un sordo habría podido ver que no había nada que oír. Ni un chirrido de insecto. Ni una mosca vibrando sobre un cáliz.
 
@@ -124,7 +124,7 @@ Se le ocurrió una idea. Gritó como en un teléfono. Gritó dando a sus llamada
 
 Desde entonces limitó sus esfuerzos a escuchar lo mejor que podía.
 
-Singular espectáculo el de aquel hombre rechoncho, parado al borde de una torrentera, en la pendiente de un noble abismo, con la mano en forma de concha alrededor de la oreja, inmóvil en aquel desierto y paseando por el paisaje la mirada estúpida de los que no ven nada porque todas sus potencias están orientadas hacia otro sentido que la vista.
+Singular espectáculo el de aquel hombre rechoncho, parado al borde de una torrentera, en la pendiente de un noble abismo, con la mano en forma de concha alrededor de la oreja, inmóvil en aquel desierto y paseando por el paisaje la mirada estúpida de los que no ven nada porque todas sus potencias están orientadas hacia un sentido distinto de la vista.
 
 «Haría falta —pensaba— un instrumento que permitiera usar las dos orejas…».
 
@@ -216,7 +216,7 @@ Pero ahora aceptaba envejecer.
 
 Al día siguiente partió, como todos los días, antes de que se disipara la sombra. Pero advirtió a Marie de que seguramente volvería muy entrada la noche, porque quería hacer estudios de claro de luna en la montaña.
 
-Llegó a la torrentera al despuntar el día. Venus brillaba todavía. Le latía el corazón; tenía en los miembros fríos y crispaciones, como un enamorado que se pregunta si no va a encontrarse la puerta cerrada.
+Llegó a la torrentera al despuntar el día. Venus brillaba todavía. Le latía el corazón; tenía en los miembros escalofríos y crispaciones, como un enamorado que se pregunta si no va a encontrarse la puerta cerrada.
 
 Tanteó el aire con la cabeza, palideció, sonrió…
 

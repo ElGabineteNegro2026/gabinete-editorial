@@ -116,7 +116,7 @@ El dueño de la casa se sentó a ruegos de su huésped. Dominado por una mirada 
 
 Este prosiguió:
 
-—Dos de mis empleados me han hecho un informe increíble. El martes, hacia medianoche, cerca del cementerio, se les infligió una extraña afrenta. Los brazos del primero, convertidos de pronto en yataganes, decapitaron a cierto paseante sin causarle el menor estropicio. En cuanto al segundo, pasó a través de aquel personaje sobrenatural, que apenas lo notó lo justo para desternillarse de la diablura.
+—Dos de mis empleados me han hecho un informe increíble. El martes, hacia medianoche, cerca del cementerio, se les infligió una extraña afrenta. Los brazos del primero, convertidos de pronto en yataganes, decapitaron a cierto paseante sin causarle el menor estropicio. En cuanto al segundo, pasó a través de aquel personaje sobrenatural, que lo notó justo lo suficiente para desternillarse de la diablura.
 
 »Aquel paseante trasnochador, señor, no podía ser otro que el mago Bouvancourt. Conozco el anuario de Pontargis: no contiene más que un nombre de brujo, el suyo. Y como la época de mi bachillerato en ciencias no queda todavía muy lejos, he comprendido que, por mediación de la radiografía, acababa usted de descubrir el modo de volverse tan atravesable, tan inasible como un hombre de gas… o de líquido…
 
@@ -124,7 +124,7 @@ Este prosiguió:
 
 —¡No tiene importancia! —declaró el perverso Adonis—. A mí no me interesa la causa, sino el efecto… La causa, sin embargo… Rayos X, ¿no?
 
-—Sí —reveló Bouvancourt, arrastrado por su manía favorita—. ¡Oh, nada más tonto en principio! El problema era este: dotar a los cuerpos sólidos —opacos o transparentes— de las cualidades de penetración de que goza la luz oscura. Dicho de otro modo, volver esos sólidos tales que pudieran atravesar los demás sólidos no tratados y, por consiguiente, que pudieran ser atravesados por ellos, que viene a ser lo mismo.
+—Sí —reveló Bouvancourt, arrastrado por su manía favorita—. ¡Oh, nada más tonto en principio! El problema era este: dotar a los cuerpos sólidos —opacos o transparentes— de las cualidades de penetración de que goza la luz oscura. Dicho de otro modo, hacer que esos sólidos pudieran atravesar los demás sólidos no tratados y, por consiguiente, que pudieran ser atravesados por ellos, que viene a ser lo mismo.
 
 »Para ello, había que conseguir impregnarlos, si se me permite la expresión, de luz oscura, de modo que quedaran profundamente modificados, hasta en sus moléculas más secretas, y adquirieran así la propiedad del fluido invasor, es decir, la propiedad de atravesar las masas sin apartarlas (sin apartarlas, quiero decir, como un nadador penetra en el agua y como nosotros hendimos la atmósfera), sino por una especie de *ósmosis inmediata*, como dos regimientos se cruzan el uno dentro del otro, hombre contra hombre, sin sufrir dilatación. Eso equivalía a jugar con la porosidad de la materia, que nunca es lo bastante densa como para que no pueda considerarse una tropa de átomos.
 

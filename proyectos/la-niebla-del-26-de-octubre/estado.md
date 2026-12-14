@@ -1,7 +1,7 @@
 # La niebla del 26 de octubre y otras historias singulares — Maurice Renard · Límite Abisal
 
-**Fase:** texto traducido completo, once relatos (borrador), y **maquetado** (3-12-2026, 286 págs.). Pendientes: lectura
-de corrección, cubierta (nueva, con la API de OpenAI) y ficha KDP. Envío a KDP: **semana del 27-12-2026 al 2-1-2027**.
+**Fase:** texto traducido completo, once relatos, **corregido** (lectura de corrección, 14-12-2026) y **maquetado**
+(286 págs.). Cubierta aprobada el 3-12-2026. `kdp.md` al día. Pendientes: dudas de la corrección (ver «Lectura de corrección»). Envío a KDP: **semana del 27-12-2026 al 2-1-2027**.
 
 ## Decisiones del responsable
 - 30-11-2026: aprueba el título (ficha `candidatos/2026-11-30_la-niebla-del-26-de-octubre.md`).
@@ -81,8 +81,23 @@ Propuesta **única** (instrucción del responsable del 3-12-2026: como máximo u
 - La portada muestra «por asignar» bajo «Colección Límite Abisal» hasta que se fije el volumen (propuesta XXI).
 - EPUB regenerado con portada; el PDF interior sigue en 240 páginas.
 
+## Lectura de corrección (14-12-2026)
+- **Hecha**: lectura completa de `texto/01`-`11` y del apéndice; prólogo aprobado leído sin cambios (sin erratas).
+  Detalle de cada cambio, recuento y dudas en `notas_traduccion/correccion_2026-12-14.md`.
+- **56 correcciones**: ortotipografía 14 (puntos dentro de paréntesis independientes, cursivas de extranjerismos, una
+  réplica de Borelli que se leía como narración de Hauval), calcos del francés y léxico 14 («creí deber», «En la
+  conclusión de un meteoro», «se iba ilustrando», «desde ya»…), estilo 10, gramática y concordancia 8 («su *bardas*»,
+  «las aguamaniles», «atraíllas», «por más que… aseguró»…), sentido cotejado con el francés 4 (p. ej. «progresivamente de
+  una vez» → «toda entera»; «Ya no lo oía… más que los mil alborotos», que decía lo contrario del original), ortografía
+  y erratas 3, coherencia 3 (tratamiento de «vosotros» en 02; nota sobre nombres propios en el apéndice).
+- Cotejo de párrafos con `fuente/`: los recuentos cuadran en los once relatos; no se han hallado omisiones.
+- Dudas para el responsable (no cambiadas): «la tarde de la tarde» (01), «rayos ultravioletas» del original (08),
+  «demasiado rarísima» (10), más las ya abiertas en `renard.md` (el unificado, tío Francisco, vampiros marinos).
+- Remaquetado: **286 páginas, sin cambio** (la cubierta de tapa blanda, lomo 0,715 in, sigue valiendo); fuentes
+  incrustadas (Caladea, Carlito); sin avisos de «did not converge». DOCX y EPUB regenerados.
+
 ## Pendiente
-- Lectura de corrección completa (ortografía, coherencia de nombres, cotejo de pasajes dudosos con el francés).
+- ~~Lectura de corrección completa~~: hecha el 14-12-2026 (ver arriba); quedan las dudas señaladas.
 - Cubierta: elección por el responsable (propuesta única, ver «Cubierta, 3-12-2026»); luego `kdp.md` y entrada en
   `novedades/para-redes.md`.
 - Revisar la sinopsis de contracubierta de `libro.toml` («diez historias» → «once»; quizá una línea sobre «El viaje

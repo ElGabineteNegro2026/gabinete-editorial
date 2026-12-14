@@ -42,7 +42,7 @@ Lo que me había dicho por la mañana lo recordaba de maravilla; y volví a ver 
 
 «Vamos a setenta y cinco kilómetros», declaró Fleury-Moor. Yo habría querido que dijese: «Navegamos a cuarenta nudos», tanta era la hermosa nostalgia del mar que hay en el corazón de los hombres y que yo sentía, y tantas añoranzas de baños y tantas ilusiones navales me despertaba a la vez aquel territorio.
 
-—¡Pardiez! —exclamó Fleury-Moor cuando se lo confesé—. La Champaña se parece al océano como una hija a su padre. La configuración del país revela su origen neptuniano: el mar prehistórico la modeló un día a su imagen, a fuerza de olas y remolinos. Y mire, allá a lo lejos están las colinas que emergieron primero, en la época eógena, cuando las aguas se retiraban siglo tras siglo. (Allí vienen a morir las lomas del Vesle y del Aisne, y allí vamos nosotros también). Pues bien, no vea usted en ellas otra cosa que montículos de sedimentos y aluviones, bancos de arena y de caliza, en otro tiempo submarinos, y que rebosan de conchas.
+—¡Pardiez! —exclamó Fleury-Moor cuando se lo confesé—. La Champaña se parece al océano como una hija a su padre. La configuración del país revela su origen neptuniano: el mar prehistórico la modeló un día a su imagen, a fuerza de olas y remolinos. Y mire, allá a lo lejos están las colinas que emergieron primero, en la época eógena, cuando las aguas se retiraban siglo tras siglo. (Allí vienen a morir las lomas del Vesle y del Aisne, y allí vamos nosotros también.) Pues bien, no vea usted en ellas otra cosa que montículos de sedimentos y aluviones, bancos de arena y de caliza, en otro tiempo submarinos, y que rebosan de conchas.
 
 Eso era lo que yo recordaba.
 
@@ -50,7 +50,7 @@ Eso era lo que yo recordaba.
 
 —¡Ningún peligro! Estos rincones, ¿sabe?, me los conozco de memoria. ¡Llegaría a mis camas de cultivo con los ojos cerrados! Además, aquí las nieblas nunca son densas… Pero, si quiere, apretando el paso, dejaremos pronto atrás esta…
 
-En efecto, enseguida, ya fuera del pasillo, el camino se empinó bruscamente y la atmósfera se libró de toda confusión. Aproveché para echar una ojeada de conjunto y comprobé —no sin asombro, tras la seguridad de Fleury-Moor— que ya no se veía en absoluto Cormonville. El valle se llenaba hasta media altura de volutas nebulosas; amueblaban hasta las últimas lejanías y sumergían la inmensidad.
+En efecto, enseguida, ya fuera de la trinchera, el camino se empinó bruscamente y la atmósfera se libró de toda confusión. Aproveché para echar una ojeada de conjunto y comprobé —no sin asombro, tras la seguridad de Fleury-Moor— que ya no se veía en absoluto Cormonville. El valle se llenaba hasta media altura de volutas nebulosas; amueblaban hasta las últimas lejanías y sumergían la inmensidad.
 
 —¡Eh! ¿Y sostiene usted que esa niebla no es densa?
 
@@ -124,7 +124,7 @@ Y añadió:
 
 Lo que nos rodeaba se volvía luminoso. La borra impalpable que nos tenía taponados se aligeró con un atisbo de aurora. Una débil claridad se extendía por ella, vacilante; pero la transparencia no volvía de buena gana.
 
-Primero vi reaparecer la sombra chinesca de Fleury-Moor, que se materializaba progresivamente de una vez, en lugar de reaparecer pedazo a pedazo, como había desaparecido. Mi excelente colega se asombraba así:
+Primero vi reaparecer la sombra chinesca de Fleury-Moor, que se materializaba progresivamente toda entera, en lugar de reaparecer pedazo a pedazo, como había desaparecido. Mi excelente colega se asombraba así:
 
 —¡Oh, diablos! ¿Dónde… Qué es…? Vamos a ver, vamos a ver, estoy seguro de haberme detenido en el sendero…
 
@@ -250,7 +250,7 @@ Dos rocas negras esbozaban su mole al borde de la resaca.
 
 —No es —repliqué— más que un espejismo en el tiempo. El espacio en que creemos estar es el mismo espacio en que estamos. Tenemos la ilusión de habernos movido en la duración; no nos hemos movido en la extensión. Fíjese.
 
-La niebla se iba ilustrando más y más. Relativamente baja, seguía pesando sobre las cosas como un techo nebuloso; pero en las demás dimensiones el paisaje se manifestaba de maravilla. Y se veía lo bastante para reconocer la conformación aproximada de la loma de Cormonville, con su bancal en voladizo por aquí y por allá su barranco, cuya curva seguía la playa antediluviana. Ya no cabía duda: un capricho anacrónico de la naturaleza nos permitía contemplar el Marne en su aspecto prehistórico. Aquellos robles, aquellos arces eran los primeros robles europeos, los primeros arces franceses; y aquella vid —¡oh, encanto enternecedor!— era la primera vid de Champaña…
+La niebla se iba aclarando más y más. Relativamente baja, seguía pesando sobre las cosas como un techo nebuloso; pero en las demás dimensiones el paisaje se manifestaba de maravilla. Y se veía lo bastante para reconocer la conformación aproximada de la loma de Cormonville, con su bancal en voladizo por aquí y por allá su barranco, cuya curva seguía la playa antediluviana. Ya no cabía duda: un capricho anacrónico de la naturaleza nos permitía contemplar el Marne en su aspecto prehistórico. Aquellos robles, aquellos arces eran los primeros robles europeos, los primeros arces franceses; y aquella vid —¡oh, encanto enternecedor!— era la primera vid de Champaña…
 
 Fue en ese instante, creo, cuando un grito horrible desgarró la nube por encima de nuestras cabezas. Alzamos los ojos, sin sorprender otra cosa que la huida de una sombra voladora y majestuosa. No pude comprender por qué aquel grito me había trastornado hasta el punto de saber, al oírlo, que ya no lo olvidaría jamás. Fleury-Moor tenía la cara descompuesta. Temblábamos. Y en vano volvimos a oír, al fondo de la niebla, el toque de trompeta que antes nos había turbado. No podíamos palidecer más. El horror del grito dominaba todos los demás.
 
@@ -378,7 +378,7 @@ Hubo un momento de ensueño, lleno del fragor de la marea.
 
 Aventuré:
 
-—Puestos a viajar por la prehistoria, me habría gustado más remontarme más atrás, hasta la era secundaria, que precedió a esta. ¡Qué espectáculo, Fleury-Moor, los dinosaurios! ¡Quizá el más extraño de toda la extensión y toda la duración terrestres!
+—Puestos a viajar por la prehistoria, habría preferido remontarme más atrás, hasta la era secundaria, que precedió a esta. ¡Qué espectáculo, Fleury-Moor, los dinosaurios! ¡Quizá el más extraño de toda la extensión y toda la duración terrestres!
 
 —¡Bah! —replicó Fleury-Moor—. Todos sus diplodocos, megaterios y demás iguanodontes… Era una población pelágica. Vivían en el agua, ¿sabe?, casi siempre, y no como nos los representan los libros y los museos… No se queje: el dinoterio que ha visto, ¿no es acaso un superviviente rezagado de la fauna gigante?
 
@@ -406,7 +406,7 @@ Pero él prosiguió:
 
 —Me extraña oírle hablar así. Mantell, Cuvier, el iguanodonte…
 
-—… ¡Y qué fémur! —continué—. ¡Qué muslo tan barroco! Lleno de nudos de protuberancias óseas que nunca se han explicado, salvo con la hipótesis, demasiado ingeniosa, de un reúma… ¡Ja, ja! ¡Reúma, Fleury-Moor! ¡El hombre-mono reumático! ¡Ja, ja! Pase para el hombre primitivo de las cavernas glaciares; ¡pero el hombre-mono del plioceno tropical! ¡Ja, ja! ¡Deje que me ría!
+—… ¡Y qué fémur! —continué—. ¡Qué muslo tan barroco! Nudoso, lleno de protuberancias óseas que nunca se han explicado, salvo con la hipótesis, demasiado ingeniosa, de un reúma… ¡Ja, ja! ¡Reúma, Fleury-Moor! ¡El hombre-mono reumático! ¡Ja, ja! Pase para el hombre primitivo de las cavernas glaciares; ¡pero el hombre-mono del plioceno tropical! ¡Ja, ja! ¡Deje que me ría!
 
 —No hay nada de risible en ello —gruñó el geólogo—, y los huesos de Java son huesos de pitecántropo. Por lo demás, ¿por qué no iban a ser las hipertrofias del fémur lesiones mecánicas, secuelas de un accidente? ¿Fracturas soldadas? Se ha dicho; lo sabe usted tan bien como yo… Y ahora basta, ¿quiere? Es irritante.
 
@@ -440,7 +440,7 @@ Y me abalancé sobre él.
 
 Pero yo lo sujetaba con firmeza, porque entonces me gobernaba un amo interior más autoritario que el sentido común. Tuvo que ceder a mi fuerza y acabó por conformarse con un examen a distancia.
 
-Los ojos fulguraban, parejas de estrellas sombrías, y parpadeaban de vez en cuando bajo unos párpados espantosamente desconocidos. Mi fantasía forjaba detrás de ellos una familia de osos espantosos, grandes como rinocerontes…
+Los ojos fulguraban, parejas de estrellas sombrías, y parpadeaban de vez en cuando bajo unos párpados terriblemente desconocidos. Mi fantasía forjaba detrás de ellos una familia de osos espantosos, grandes como rinocerontes…
 
 —¿No nota usted nada? —dije *ex abrupto*.
 
@@ -604,7 +604,7 @@ Nadie había tocado las dos cruces. La orientación de la primera indicaba la se
 
 Hacia las tres de la tarde detuve el trabajo. Ni rastro de caverna. Se habría hundido, imagino, en el curso de las vicisitudes geológicas. Pero, excavando con cuidado, descubrimos en la pasta margosa unos conglomerados de tierra roja mezclada con huesos.
 
-Aislé allí mismo fragmentos de esqueletos análogos al del pitecántropo de Java. Los huesos de los brazos y de las piernas presentaban todos las famosas excrecencias del fémur malayo, que no son ni lesiones mecánicas ni estigmas de artritismo, sino, ni más ni menos, apófisis naturales en las que venían a insertarse los tendones de las alas membranosas. (Estas piezas, ajustadas entre sí, forman un esqueleto compuesto casi entero, que el aficionado puede ver en el Museo bajo la denominación, tenida por fantasiosa, de *pteropithecanthropus erectus*. También se le llama *anthropopterix* o, más comúnmente, el *hombre alado de Cormonville*).
+Aislé allí mismo fragmentos de esqueletos análogos al del pitecántropo de Java. Los huesos de los brazos y de las piernas presentaban todos las famosas excrecencias del fémur malayo, que no son ni lesiones mecánicas ni estigmas de artritismo, sino, ni más ni menos, apófisis naturales en las que venían a insertarse los tendones de las alas membranosas. (Estas piezas, ajustadas entre sí, forman un esqueleto compuesto casi entero, que el aficionado puede ver en el Museo bajo la denominación, tenida por fantasiosa, de *pteropithecanthropus erectus*. También se le llama *anthropopterix* o, más comúnmente, el *hombre alado de Cormonville*.)
 
 Tal como yo había previsto, la excavación no sacó a la luz cerámica alguna, ni siquiera tosca, ni sílex alguno, ni siquiera en bruto; ni una tibia de elefante, maza ya hecha; ni un cuerno de narval que hubiera servido de venablo. Por eso fue grande mi sorpresa al exhumar una porción de cráneo, occipital, perforada por un agujero redondo que parecía atestiguar el uso del trépano entre los antropoides de la era neozoica. No ignoraba yo que el hombre cuaternario, el dueño del fuego, el fabricante de hachas, había practicado esa cirugía precoz; pero ¡el hombre terciario! ¡Un hamadríade! ¡Menos que un fauno de la leyenda!…
 

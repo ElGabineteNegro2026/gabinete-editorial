@@ -38,7 +38,7 @@ El viejo Hauval —que sigue siendo director de la Ópera Dramática— se pein�
 
 »Supuse que había firmado con la cantante una larga serie de funciones. Me sacó de mi error, pero no por ello dejó de jurar —siempre en tono zumbón— que la señora Borelli no pisaría jamás el escenario de mi teatro.
 
-»—¿Es que no sabe actuar? —pregunté—. ¡Bah! Aprenderá. Es un detalle. Su dicción, desde ya, no deja nada que desear. Querido amigo, preséntemela. Deprisa. Yo me encargo del resto.
+»—¿Es que no sabe actuar? —pregunté—. ¡Bah! Aprenderá. Es un detalle. Su dicción, por lo pronto, no deja nada que desear. Querido amigo, preséntemela. Deprisa. Yo me encargo del resto.
 
 »—¡Mire! ¡Ahí se va!… Ahí pasa, al fondo del pasillo, con su marido. ¿Qué, viene usted?…
 
@@ -78,7 +78,7 @@ El viejo Hauval —que sigue siendo director de la Ópera Dramática— se pein�
 
 »Cara a cara, los dos retrocedimos. Por mi parte, fue de sorpresa, al ver a aquel mocetón patibulario, asombrosamente mofletudo, atezado, de pelo rizado, una especie de hércules peligroso, apenas vestido con un pantalón y una blusa holgada, y que… La verdad, no sé cómo expresarlo… Tuve la sensación nebulosa de haberme cruzado ya con aquel hombre, y recientemente, ¡pardiez!, pero en una circunstancia tal que *no habría debido volver a verlo*. ¿Me siguen? El hecho de encontrarlo de nuevo me parecía —oscuramente— imposible. Impresión vaga; tan vaga que un poco de razonamiento la atribuyó enseguida al recuerdo de algún sueño.
 
-»La desconfianza de Borelli tardó más en disiparse. Una inquietud extraviaba sus pupilas; y yo no comprendía la razón, porque, lejos de explicar mi reminiscencia, la actitud de mi anfitrión parecía contradecirla. (Tenía de estas relaciones una conciencia sorda).
+»La desconfianza de Borelli tardó más en disiparse. Una inquietud extraviaba sus pupilas; y yo no comprendía la razón, porque, lejos de explicar mi reminiscencia, la actitud de mi anfitrión parecía contradecirla. (Tenía de estas relaciones una conciencia sorda.)
 
 »Saludé. La cara de Borelli se iluminó.
 
@@ -96,9 +96,7 @@ El viejo Hauval —que sigue siendo director de la Ópera Dramática— se pein�
 
 »Frunciendo el ceño, crispando los puños, refunfuñó:
 
-»—¡Mi suerte de siempre! —Y se puso a reír con sarcasmo—. Ya sabía yo —prosiguió— que me ofrecerían montones de oro y de plata. ¡Mi suerte de siempre!… *No puedo, ¡perbacco! No podemos aceptar*. No podemos ir a París, ¿sabe usted, señor director? Me veo obligado a negarme… ¡Ah, la existencia no es fácil en tierra! Hasta me pregunto si conseguiremos vivir por aquí…
-
-»¿Sabe usted, por lo menos, que la señora Borelli está lisiada?
+»—¡Mi suerte de siempre! —Y se puso a reír con sarcasmo—. Ya sabía yo —prosiguió— que me ofrecerían montones de oro y de plata. ¡Mi suerte de siempre!… *No puedo, ¡perbacco! No podemos aceptar*. No podemos ir a París, ¿sabe usted, señor director? Me veo obligado a negarme… ¡Ah, la existencia no es fácil en tierra! Hasta me pregunto si conseguiremos vivir por aquí… ¿Sabe usted, por lo menos, que la señora Borelli está lisiada?
 
 »—No quiero saberlo. Nadie querrá saberlo. Ella canta y uno es todo oídos. Ella canta y uno ya no tiene ojos…
 
@@ -114,7 +112,7 @@ El viejo Hauval —que sigue siendo director de la Ópera Dramática— se pein�
 
 »Me pareció un bruto bastante raro. Y mi opinión se afianzó cuando Borelli, al oír en el cuarto contiguo un chapoteo de abluciones —que, por cierto, debían de salpicar copiosamente los alrededores—, se abalanzó sobre la puerta de comunicación, la entreabrió e insultó a la autora de aquel chapoteo en una lengua bárbara y singular. Fue terrible de furia, de vehemencia.
 
-»No le respondieron nada. Pero la señora Borelli siguió tomando su baño en sordina. (Al menos, supongo que era eso).
+»No le respondieron nada. Pero la señora Borelli siguió tomando su baño en sordina. (Al menos, supongo que era eso.)
 
 »El otro, ya calmado, volvió a mi lado:
 
@@ -238,7 +236,7 @@ El viejo Hauval —que sigue siendo director de la Ópera Dramática— se pein�
 
 »—¡Váyase! —bramó el coloso—. ¡Paz! ¡Paz! ¡Paz! O si no…
 
-»Me batí en retirada a paso tranquilo, dominando unas ganas furiosas de echar a correr y salvarme a todo correr.
+»Me batí en retirada a paso tranquilo, dominando unas ganas furiosas de echar a correr y ponerme a salvo a toda prisa.
 
 »Al volver a Montecarlo me pregunté si no sería astuto aprovechar la ausencia del temible acompañante para intentar hablar con la señora Borelli. Lo avanzado de la hora me contuvo. Las dos ventanas de los aventureros estaban a oscuras; el sueño de la afligida me pareció una dicha que no había que romper sino a cambio de otra. Pasé de largo.
 

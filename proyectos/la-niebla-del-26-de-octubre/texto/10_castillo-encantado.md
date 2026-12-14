@@ -56,7 +56,7 @@ Pero, con la mano alzada, que era larga y lívida, el duque me impuso silencio y
 
 Como el señor de Castièvre había pronunciado de un modo singular una frase singular, creí conveniente continuar un instante sobre el mismo tema:
 
-—¡Lejos de mí la idea de sonsacarle, mi querido duque! (Así le gustaba que le llamara, a pesar de los usos). Pero le aseguro que las casas llamadas «encantadas» siempre han ejercido sobre mí el atractivo más poderoso. ¡Se lo ruego! ¿Cómo se comporta su espectro?
+—¡Lejos de mí la idea de sonsacarle, mi querido duque! (Así le gustaba que le llamara, a pesar de los usos.) Pero le aseguro que las casas llamadas «encantadas» siempre han ejercido sobre mí el atractivo más poderoso. ¡Se lo ruego! ¿Cómo se comporta su espectro?
 
 El duque se encogió de hombros y fue evasivo:
 
@@ -132,7 +132,7 @@ No pude contener un grito de admiración. Pero ya el duque me hacía pasar revis
 
 Entre armaduras, uno creería de buena gana que los hombres de aquella época fueron una especie de crustáceos y que esos son sus caparazones vacíos, que se conservan. Hay en la armadura un no sé qué de cadavérico y de momificado. La colección del señor de Castièvre, como los *Inválidos* y la *Armería Real*, tenía a la vez algo de museo de historia natural y de osario; y yo no podía ahuyentar la idea de que, al visitarla, visitaba los restos de unos antepasados barrocos, los esqueletos *exteriores* de una raza humana desaparecida.
 
-El duque, por su parte, solo parecía preocupado por exhibir una ciencia de la armería que yo no le sospechaba. Abrumaba mi ignorancia con nomenclaturas y términos técnicos; detallaba los arneses pieza por pieza, me enseñaba el papel de las *codales*, el empleo del *ristre*, y a veces citaba el nombre de los capitanes que habían vestido aquellas formas y animado aquellas inercias.
+El duque, por su parte, solo parecía preocupado por exhibir una ciencia de la armería que yo no le sospechaba. Abrumaba mi ignorancia con nomenclaturas y términos técnicos; detallaba los arneses pieza por pieza, me enseñaba el papel de los *codales*, el empleo del *ristre*, y a veces citaba el nombre de los capitanes que habían vestido aquellas formas y animado aquellas inercias.
 
 Algunos eran ilustres:
 
@@ -140,7 +140,7 @@ Algunos eran ilustres:
 
 —¡Qué buen mozo! —exclamé.
 
-El rey era el jinete del fondo. Era, cabalgando la estatua pintada de un percherón acorazado con su *bardas*, una armadura italiana, negra y damasquinada de oro. Formaba un hércules grandullón de articulaciones finas, derecho en la silla, que parecía reír en silencio por la única rendija de su yelmo, coronado por una flor de lis.
+El rey era el jinete del fondo. Era, cabalgando la estatua pintada de un percherón acorazado con sus *bardas*, una armadura italiana, negra y damasquinada de oro. Formaba un hércules grandullón de articulaciones finas, derecho en la silla, que parecía reír en silencio por la única rendija de su yelmo, coronado por una flor de lis.
 
 —La armadura que llevaba en la batalla de Pavía —afirmó el señor de Castièvre.
 

@@ -78,7 +78,7 @@ Yo había calculado un gran efecto de pasmo con lo de los cigarros, mencionado c
 
 »Pues bien, anteayer, viernes 19, entre esas dos comidas nocturnas, paseábamos a lo largo de la borda fumando a la luz de la luna. El cielo hormigueaba de constelaciones. Todos los astros, hasta los planetas, parecían centellear. Llovían sin cesar estrellas fugaces, y sobre el fondo de la noche sus estelas blancas persistían tanto tiempo que se habría dicho una tiza mística trazando parábolas en la pizarra de los cielos. Yo no me cansaba de seguir aquella lección de misteriosa y grandiosa geometría… Todo, por lo demás, contribuía a la majestad del espectáculo. Reinaba un silencio absoluto. Dormida la tripulación, ya no se oían más que nuestras suelas de caucho posándose en sordina sobre las tablas. Y era quizá la vigésima vez que dábamos la vuelta a la cubierta cuando nació un silbido en el fondo del espacio, hacia estribor. Casi al mismo tiempo, bastante alto en el cielo, vimos despuntar por aquel lado un débil resplandor. Venía hacia el yate, y el silbido lo acompañaba. Este creció, se hinchó, luego se alejó y se desvaneció, mientras el resplandor pasaba por encima de nosotros, animado de una velocidad relativamente moderada para un cuerpo celeste, y saltaba de un horizonte a otro como una estrella fugaz perezosa y cercana.
 
-»En la conclusión de un meteoro, por lo demás, nos detuvimos enseguida. El hombre de guardia fue de nuestra opinión, aunque nunca había observado nada parecido en treinta años de navegación; y el capitán, a quien el silbido había hecho salir, aceptó de entrada la evidencia de un bólido en cuanto hubo escuchado nuestras explicaciones. Consignó en el cuaderno de bitácora que el 20 de agosto, hacia las doce y media de la noche, un aerolito apenas luminoso había atravesado la atmósfera justo por encima del *Océanide*, describiendo su curva rigurosamente de este a oeste y siguiendo así el paralelo 40, donde nos encontrábamos fondeados.
+»Por lo demás, enseguida concluimos que era un meteoro. El hombre de guardia fue de nuestra opinión, aunque nunca había observado nada parecido en treinta años de navegación; y el capitán, a quien el silbido había hecho salir, aceptó de entrada la evidencia de un bólido en cuanto hubo escuchado nuestras explicaciones. Consignó en el cuaderno de bitácora que el 20 de agosto, hacia las doce y media de la noche, un aerolito apenas luminoso había atravesado la atmósfera justo por encima del *Océanide*, describiendo su curva rigurosamente de este a oeste y siguiendo así el paralelo 40, donde nos encontrábamos fondeados.
 
 Aquí miré al hombre fijamente. Apretó en torno a los tobillos el abrazo de sus brazos, cerró los ojos y esperó la continuación de mi historia.
 
@@ -148,11 +148,11 @@ El señor Archibald Clarke comió a conciencia y bebió otro tanto, sin articula
 
 ¿Era por el almuerzo o por el salvamento?… La pregunta sigue en pie.
 
-Luego dio a su cigarro unas cuantas chupadas de importancia (a dos *centavos* por lo menos la chupada) y empezó a hablar con lentitud, buscando sus expresiones y quizá incluso sus ideas. El lector no me tomará a mal que haya corregido, en su provecho, el francés más cómico, pero también el más oscuro, que un ciudadano de los libres Estados Unidos se haya permitido nunca elaborar. He creído deber también traducir a medidas francesas las estimaciones americanas de distancia, peso, volumen, superficie, etcétera, y no mencionar las innumerables pausas con que se cortó, por diversas razones, el discurso del señor Clarke.
+Luego dio a su cigarro unas cuantas chupadas de importancia (a dos *centavos* por lo menos la chupada) y empezó a hablar con lentitud, buscando sus expresiones y quizá incluso sus ideas. El lector no me tomará a mal que haya corregido, en su provecho, el francés más cómico, pero también el más oscuro, que un ciudadano de los libres Estados Unidos se haya permitido nunca elaborar. He creído oportuno también pasar a medidas francesas las estimaciones americanas de distancia, peso, volumen, superficie, etcétera, y no mencionar las innumerables pausas con que se cortó, por diversas razones, el discurso del señor Clarke.
 
 ***
 
-—Seguramente —dijo— conocen ustedes de nombre a los Corbett… ¿de Filadelfia?… ¿No?… Después de todo, es bastante natural. En Francia se puede ignorar la existencia de una pareja lejana que, a decir verdad, hizo todos los grandes descubrimientos de estos últimos años, pero que tuvo la mala suerte de hacerlos al mismo tiempo que otros sabios más prontos a divulgarlos. Edison, los Curie, Berthelot, Marconi, Renard no han encontrado nada que no hayan inventado mi cuñado Randolph y mi hermana Ethel Corbett; solo que ellos lo descubrieron un poco antes. De manera que mis infortunados parientes realizan fatalmente su proeza de genio mientras un rival inesperado proclama la suya, que es idéntica. «Demasiado tarde» parece ser su divisa. Por eso no los conocen ustedes.
+—Seguramente —dijo— conocen ustedes de nombre a los Corbett… ¿de Filadelfia?… ¿No?… Después de todo, es bastante natural. En Francia se puede ignorar la existencia de una pareja lejana que, a decir verdad, hizo todos los grandes descubrimientos de estos últimos años, pero que tuvo la mala suerte de hacerlos al mismo tiempo que otros sabios más prontos a divulgarlos. Edison, los Curie, Berthelot, Marconi, Renard no han encontrado nada que no hayan inventado mi cuñado Randolph y mi hermana Ethel Corbett; solo que aquellos lo descubrieron un poco antes. De manera que mis infortunados parientes realizan fatalmente su proeza de genio mientras un rival inesperado proclama la suya, que es idéntica. «Demasiado tarde» parece ser su divisa. Por eso no los conocen ustedes.
 
 En mi país, sin embargo, es un matrimonio célebre; y no hace mucho todavía los periódicos de allá no se cansaban de elogiar su audacia indomable. Fue a propósito de un experimento de inmersión submarina. Desde hace varios meses, en efecto, se les tiene sobre todo por apasionados de los sumergibles, de los aeróstatos, de los automóviles, en fin, de toda clase de locomoción insólita o vertiginosa. Y entonces… Y entonces… Discúlpenme si cuento con tanta pesadez; su lengua me estorba, me encoge el pensamiento… Y además, prométanme discreción: dentro de poco se tratará de un secreto que no me pertenece…
 
@@ -244,7 +244,7 @@ En efecto, el vehículo enigmático descansaba sobre unas ruedecillas rechonchas
 
 Como he dicho, el conjunto brillaba; sin embargo —si se pueden emparejar semejantes antónimos—, era con un brillo apagado.
 
-Ethel apartó con el pie unas herramientas tiradas por el suelo y abrió una puerta en el costado de aquella espada titánica, hacia la mitad. Entonces una bombilla, de pronto deslumbrante en el interior del objeto, me reveló la existencia de una cabina dispuesta en la base de su estrechez. Formaba un reducto sumamente exiguo. Precisemos: 4 metros de largo, 2 de alto, 1 justo de ancho. Aquel habitáculo contenía tres asientos, uno detrás de otro; eran cómodos baquets de automóvil. Delante de los dos primeros centelleaba todo un sistema de palancas, manivelas y pedales. Al tercero solo llegaban, por detrás, dos varillas con empuñadura, en las que adiviné los guardines del timón.
+Ethel apartó con el pie unas herramientas tiradas por el suelo y abrió una puerta en el costado de aquella espada titánica, hacia la mitad. Entonces una bombilla, de pronto deslumbrante en el interior del objeto, me reveló la existencia de una cabina dispuesta en la base de su estrechez. Formaba un reducto sumamente exiguo. Precisemos: 4 metros de largo, 2 de alto, 1 justo de ancho. Aquel habitáculo contenía tres asientos, uno detrás de otro; eran cómodos *baquets* de automóvil. Delante de los dos primeros centelleaba todo un sistema de palancas, manivelas y pedales. Al tercero solo llegaban, por detrás, dos varillas con empuñadura, en las que adiviné los guardines del timón.
 
 —Este es su sitio —me anunció Ethel—. Irá usted a la caña. Yo delante de usted; Jimmy delante de mí. ¡Oh, nada de falsa modestia! No se le pide un título de timonel, muchacho. No se trata de pilotarnos. El uso del timón es excepcional. Puede que ni siquiera tenga usted ocasión de tocarlo.
 
@@ -326,11 +326,11 @@ Jim se inclinó sobre una brújula. Ya no se reía.
 
 —Bien. ¡Atención!… ¡Suelten los pesos!
 
-El negro accionó dos pedales a la vez. Oí, bajo el aparato, dos chasquidos simultáneos, a proa y a popa; y algo cayó pesadamente sobre el césped con un ruido sordo. Entonces me pareció de pronto que una fuerza repugnante me apelmazaba sobre mí mismo, la cabeza en el busto, el busto en las piernas y las piernas en el suelo; en una palabra, sentí la sensación nauseabunda de telescopaje que produce, al arrancar, el impulso brutal de un ascensor. Pero no duró más que el tiempo de advertirlo. Ahora nada podía delatar el menor desplazamiento de nuestro vagón.
+El negro accionó dos pedales a la vez. Oí, bajo el aparato, dos chasquidos simultáneos, a proa y a popa; y algo cayó pesadamente sobre el césped con un ruido sordo. Entonces me pareció de pronto que una fuerza repugnante me apelmazaba sobre mí mismo, la cabeza en el busto, el busto en las piernas y las piernas en el suelo; en una palabra, experimenté la sensación nauseabunda de telescopaje que produce, al arrancar, el impulso brutal de un ascensor. Pero no duró más que el tiempo de advertirlo. Ahora nada podía delatar el menor desplazamiento de nuestro vagón.
 
 —¡Vaya! —exclamé—. ¿Qué es eso?
 
-(Algo brillaba a mis pies).
+(Algo brillaba a mis pies.)
 
 Me agaché. Y de pronto —¡ah, Señor!— cerré los ojos, y mis puños se crisparon sobre los guardines del timón, bajo el imperio enloquecedor del vértigo. El suelo de la celda estaba hecho de un cristal tan transparente que parecía no ser nada, y por aquel agujero abierto veía yo a Filadelfia hundirse… hundirse… a la velocidad de un desplome… Subíamos.
 
@@ -474,7 +474,7 @@ Los glaciares desbocados produjeron, bajo la luna, unas estelas opalescentes sem
 
 Luego todo bajó. Las cumbres, descendidas, volvieron a la zona invisible, y el firmamento, libre de nubes, llenó el periscopio con su magnificencia.
 
-Entonces el suelo de cristal me pareció chisporrotear con innumerables facetas y convertirse en una vidriera de diamantes, con, en sus fuegos móviles, una emoción de gema viva. Al negro le dio un acceso de alegría completamente idiota. (Su angina crecía en proporción a su júbilo, y era, por el momento, una hilarante difteria). Se atragantó, arqueó el lomo y cloqueó unas cuantas interjecciones en honor del Pacífico.
+Entonces el suelo de cristal me pareció chisporrotear con innumerables facetas y convertirse en una vidriera de diamantes, con una emoción de gema viva en sus fuegos móviles. Al negro le dio un acceso de alegría completamente idiota. (Su angina crecía en proporción a su júbilo, y era, por el momento, una hilarante difteria.) Se atragantó, arqueó el lomo y cloqueó unas cuantas interjecciones en honor del Pacífico.
 
 Ethel confirmó:
 
@@ -578,7 +578,7 @@ El negro se encorvó, arqueando el lomo; sus hombros se estremecían de un regoc
 
 —No, hombre: a 1500 metros del *nivel del mar*. La altitud media del desierto nos acerca a 500 metros de tierra.
 
-Luego volvió a caer el silencio. En verdad, puedo llamar silencio al estruendo perpetuamente igual del aire y del motor. Ya no lo oía, ahora, más que los mil alborotos de que se compone la tranquilidad de nuestras peores soledades.
+Luego volvió a caer el silencio. En verdad, puedo llamar silencio al estruendo perpetuamente igual del aire y del motor. Ahora ya no lo oía, como no se oyen los mil alborotos de que se compone la tranquilidad de nuestras peores soledades.
 
 Durante mucho tiempo luché contra el sueño. Para conseguirlo, procuré interesarme por todo: por las posturas de mis compañeros; por el lastre, soltado de hora en hora; por las fisonomías inciertas de la cabellera de Ethel; por todas aquellas comarcas aletargadas donde hombres singulares descansaban en lechos extraños y bajo techos estrafalarios… Pero la imaginación no suple en absoluto al saber, y yo lo ignoraba todo de aquellos países perdidos, ¡y no distinguía en ellos ni un árbol! Me veía reducido a inventar el mundo, a la manera de los niños que cabalgan un corcel de madera inerte y se quedan largos minutos pensativos, figurándose el camino recorrido.
 
@@ -624,7 +624,7 @@ Mientras formulaba esta exasperante decisión —ejecutada al punto—, una manc
 
 —¡Pobre Randolph! —suspiró Ethel—. ¡Qué inquieto va a estar!
 
-Y, sin tomar aliento, soltó un pequeño discurso locuaz y apretado, a la manera de la gente que teme un reproche de su interlocutor y no quiere dejarle hablar. Creyó deber informarme así de la mejor manera de regresar a Belmont tras el descenso del día siguiente. Según sus previsiones, el aparato no debía tocar tierra a más de veinte kilómetros de la ciudad; y desde allí un caballo cualquiera lo arrastraría hasta el cobertizo, adonde estaríamos de vuelta antes de la aurora.
+Y, sin tomar aliento, soltó un pequeño discurso locuaz y apretado, a la manera de la gente que teme un reproche de su interlocutor y no quiere dejarle hablar. Creyó oportuno informarme así de la mejor manera de regresar a Belmont tras el descenso del día siguiente. Según sus previsiones, el aparato no debía tocar tierra a más de veinte kilómetros de la ciudad; y desde allí un caballo cualquiera lo arrastraría hasta el cobertizo, adonde estaríamos de vuelta antes de la aurora.
 
 A pesar de su palabrería, esa palabra desencadenó mis lamentaciones.
 
@@ -654,7 +654,7 @@ Eran las 7 cuando, sobre las islas Baleares, Ethel ordenó zafarrancho de parada
 
 —¡Bien, señora Corbett! —dije con una sonrisa graciosa—. ¡A su disposición, señora Corbett!
 
-Tras volver a encender rápidamente la lámpara, mi hermana me midió con la mirada. Desde hacía un día entero que me presentaba el occipucio, ni siquiera había visto si yo dormía o no. El aire jovial de mi cara no le reveló más que una satisfacción intensa y muy legítima por llegar por fin a Belmont.
+Tras volver a encender rápidamente la lámpara, mi hermana me midió con la mirada. Como llevaba un día entero presentándome el occipucio, ni siquiera había visto si yo dormía o no. El aire jovial de mi cara no le reveló más que una satisfacción intensa y muy legítima por llegar por fin a Belmont.
 
 Los frenos gemían. El viento amainó. Mis compañeros, atareados, no cesaban de manipular, una tras otra, la infinidad de piezas reguladoras. Me avergonzaba de mi inacción. Pero un noble orgullo me hinchó el corazón al pensar en los servicios que iba a prestar con mi timón. ¡Ya verían mis talentos de piloto! ¡Ah, sí! ¡Seguro! ¡Iba a dejar pasmados de lo lindo a ese buen hombre de Ethel y a ese cretino de deshollinador!… ¡Una, dos, la caña a babor!… ¡Una, dos, la caña a estribor!…
 

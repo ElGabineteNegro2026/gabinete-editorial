@@ -80,7 +80,7 @@ Los espejismos del desierto y los ecos que se concentran en un solo punto, como 
 
 La traducción se ha hecho a partir de los textos franceses publicados en vida del autor, en las transcripciones de Wikisource en francés, cotejadas con los facsímiles de las ediciones de Mercure de France (1909), Louis-Michaud (1913) y Crès (1921).
 
-Mantenemos en francés los nombres de personas y lugares, y en cursiva las palabras extranjeras que el propio Renard deja en italiano, latín o inglés. Algunos juegos de palabras intraducibles se han glosado brevemente en el propio texto.
+Mantenemos en su lengua original los nombres de personas y lugares, salvo los históricos que tienen forma española consagrada (Francisco I, Carlos V, Margarita Gonzaga, Ferrara), y en cursiva las palabras extranjeras que el propio Renard deja en italiano, latín o inglés. Algunos juegos de palabras intraducibles se han glosado brevemente en el propio texto.
 
 Al cerrar el libro, quizá el lector recuerde la petición del amigo de Nerval: no se lo repita a nadie.
 
