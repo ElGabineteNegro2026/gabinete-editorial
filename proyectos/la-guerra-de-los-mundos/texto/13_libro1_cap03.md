@@ -1,5 +1,7 @@
 ## III. EN EL EJIDO DE HORSELL
 
+@lamina laminas/02_goble_el-cilindro-se-abre.jpg | Warwick Goble, «Por suerte, la sorda irradiación le detuvo». *Pearson’s Magazine*, 1897.
+
 Encontré un pequeño corro de quizá veinte personas alrededor del enorme foso en el que yacía el cilindro. Ya he descrito el aspecto de aquella mole colosal, hundida en el suelo. La hierba y la grava que la rodeaban parecían chamuscadas como por una explosión repentina. Sin duda, el impacto había provocado una llamarada. Henderson y Ogilvy no estaban allí. Creo que comprendieron que por el momento no había nada que hacer y se habían ido a desayunar a casa de Henderson.
 
 Había cuatro o cinco muchachos sentados al borde del Foso, con los pies colgando, que se divertían —hasta que se lo impedí— tirando piedras a la mole gigantesca. Después de que les llamara la atención, se pusieron a jugar a pillar, entrando y saliendo del grupo de curiosos.

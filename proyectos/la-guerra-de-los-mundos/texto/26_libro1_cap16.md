@@ -1,5 +1,7 @@
 ## XVI. EL ÉXODO DE LONDRES
 
+@lamina laminas/10_goble_los-soberanos.jpg | Warwick Goble, «Vomitó una masa de soberanos». *Pearson’s Magazine*, 1897.
+
 Ya comprenden, pues, la rugiente ola de miedo que barrió la mayor ciudad del mundo justo cuando amanecía el lunes: la corriente de la huida que crecía rápidamente hasta convertirse en un torrente, que se arremolinaba en un tumulto espumoso en torno a las estaciones de ferrocarril, se represaba en una lucha horrible en torno a los barcos del Támesis y se precipitaba hacia el norte y hacia el este por todos los cauces disponibles. A las diez, la organización policial y, a mediodía, incluso las organizaciones ferroviarias perdían su coherencia, perdían forma y eficacia, se consumían, se reblandecían y acababan por derretirse en aquella rápida licuefacción del cuerpo social.
 
 A medianoche del domingo ya se había avisado a todas las líneas de ferrocarril al norte del Támesis y a los del South-Eastern en Cannon Street, y se estaban llenando los trenes. A las dos de la madrugada la gente ya luchaba ferozmente por un sitio de pie en los vagones. A las tres, había gente pisoteada y aplastada incluso en Bishopsgate Street, a un par de centenares de yardas o más de la estación de Liverpool Street; se dispararon revólveres, hubo gente apuñalada, y los policías a los que se había enviado a dirigir el tráfico, agotados y enfurecidos, rompían la cabeza a las mismas personas a las que habían sido llamados a proteger.

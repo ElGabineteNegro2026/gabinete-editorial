@@ -1,5 +1,7 @@
 ## II. LA ESTRELLA FUGAZ
 
+@lamina laminas/01_goble_ogilvy-en-el-hoyo.jpg | Warwick Goble, «Y lo encontró, poco después del alba». *Pearson’s Magazine*, 1897.
+
 Llegó luego la noche de la primera estrella fugaz. Se la vio de madrugada, cruzando veloz sobre Winchester hacia el este, como una línea de fuego muy alta en la atmósfera. Cientos de personas debieron de verla y tomarla por una estrella fugaz corriente. Albin la describió diciendo que dejaba tras de sí una estela verdosa que resplandecía durante algunos segundos. Denning, nuestra mayor autoridad en meteoritos, afirmó que la altura a la que apareció por primera vez era de unas noventa o cien millas. Le pareció que había caído a tierra a unas cien millas al este de donde él se encontraba.
 
 Yo estaba a esa hora en casa, escribiendo en mi estudio, y, aunque mis puertaventanas dan hacia Ottershaw y la persiana estaba subida (pues en aquellos días me encantaba alzar la vista hacia el cielo nocturno), no vi nada. Y, sin embargo, aquella cosa, la más extraña de cuantas han llegado jamás a la Tierra desde el espacio exterior, debió de caer mientras yo estaba allí sentado, y la habría visto con solo levantar los ojos a su paso. Algunos de los que vieron su vuelo dicen que avanzaba con un silbido. Yo no oí nada parecido. Muchas personas de Berkshire, Surrey y Middlesex debieron de presenciar su caída y, a lo sumo, pensaron que había bajado otro meteorito. Al parecer, nadie se molestó aquella noche en buscar la masa caída.

@@ -1,5 +1,7 @@
 ## IV. LA MUERTE DEL COADJUTOR
 
+@lamina laminas/14_goble_el-gusano-negro.jpg | Warwick Goble, «Era como un gusano negro que balanceara su cabeza ciega». *Pearson’s Magazine*, 1897.
+
 Fue al sexto día de nuestro encierro cuando me asomé por última vez, y al poco me encontré solo. En lugar de quedarse pegado a mí e intentar desalojarme de la rendija, el coadjutor había vuelto al fregadero. Me asaltó una idea repentina. Volví al fregadero, deprisa y sin hacer ruido. En la oscuridad oí beber al coadjutor. Lancé la mano a ciegas y mis dedos atraparon una botella de borgoña.
 
 Durante unos minutos forcejeamos. La botella cayó al suelo y se rompió, y yo desistí y me levanté. Nos quedamos de pie, jadeando y amenazándonos. Al final me planté entre él y la comida y le comuniqué mi decisión de imponer una disciplina. Dividí la comida de la despensa en raciones que nos duraran diez días. No le dejé comer nada más aquel día. Por la tarde hizo un débil intento de llegar a la comida. Yo estaba dormitando, pero me desperté en un instante. Todo el día y toda la noche estuvimos sentados frente a frente, yo cansado pero resuelto, y él llorando y quejándose de su hambre inmediata. Fue, lo sé, una noche y un día, pero a mí me pareció —y aún me parece— un lapso de tiempo interminable.

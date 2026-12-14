@@ -1,5 +1,7 @@
 ## XIV. EN LONDRES
 
+@lamina laminas/08_goble_la-espuma-parda.jpg | Warwick Goble, «Unos cuantos ociosos contemplaban una curiosa espuma parda». *Pearson’s Magazine*, 1897.
+
 Mi hermano menor estaba en Londres cuando los marcianos cayeron en Woking. Era estudiante de medicina, preparaba un examen inminente y no se enteró de su llegada hasta el sábado por la mañana. Los periódicos matutinos del sábado traían, además de largos artículos especiales sobre el planeta Marte, sobre la vida en los planetas y otras cosas por el estilo, un telegrama breve y vagamente redactado, tanto más llamativo por su brevedad.
 
 Los marcianos, alarmados por la proximidad de una multitud, habían matado a varias personas con un cañón de tiro rápido, según decía la noticia. El telegrama concluía con estas palabras: «Por temibles que parezcan, los marcianos no se han movido del foso en el que cayeron y, de hecho, parecen incapaces de hacerlo. Probablemente se debe a la mayor intensidad relativa de la gravedad terrestre». Sobre este último texto, el editorialista se explayaba de un modo muy tranquilizador.

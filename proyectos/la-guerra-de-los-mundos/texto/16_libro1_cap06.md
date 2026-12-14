@@ -1,5 +1,7 @@
 ## VI. EL RAYO CALÓRICO EN EL CAMINO DE CHOBHAM
 
+@lamina laminas/04_goble_el-policia-a-caballo.jpg | Warwick Goble, «Un policía a caballo atravesó al galope la confusión». *Pearson’s Magazine*, 1897.
+
 Todavía es motivo de asombro cómo pueden los marcianos matar a los hombres con tanta rapidez y en tal silencio. Muchos piensan que, de algún modo, son capaces de generar un calor intenso en una cámara de una no conductividad prácticamente absoluta. Ese calor intenso lo proyectan en un haz paralelo contra cualquier objeto que elijan, por medio de un espejo parabólico pulido de composición desconocida, del mismo modo que el espejo parabólico de un faro proyecta un haz de luz. Pero nadie ha demostrado de manera concluyente estos detalles. Se haga como se haga, lo cierto es que un haz de calor es la esencia del asunto. Calor, y luz invisible en lugar de visible. Todo lo que es combustible estalla en llamas a su contacto; el plomo corre como el agua; reblandece el hierro, agrieta y funde el vidrio, y cuando cae sobre el agua, esta estalla al instante en vapor.
 
 Aquella noche, cerca de cuarenta personas yacían bajo la luz de las estrellas en torno al foso, carbonizadas y desfiguradas hasta resultar irreconocibles, y durante toda la noche el ejido, desde Horsell hasta Maybury, estuvo desierto y ardiendo con viva luz.

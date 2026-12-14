@@ -1,5 +1,7 @@
 ## II. LO QUE VIMOS DESDE LA CASA EN RUINAS
 
+@lamina laminas/13_goble_el-marciano.jpg | Warwick Goble, «El verdadero marciano». *Pearson’s Magazine*, 1897.
+
 Después de comer volvimos a gatas al fregadero, y allí debí de quedarme dormido otra vez, porque cuando al rato miré a mi alrededor estaba solo. La vibración de aquellos golpes sordos continuaba con una persistencia agotadora. Llamé varias veces al coadjutor en un susurro y por fin me dirigí a tientas hasta la puerta de la cocina. Todavía era de día, y le distinguí al otro lado de la habitación, tendido junto al agujero triangular que daba a los marcianos. Tenía los hombros encorvados, de modo que no le veía la cabeza.
 
 Se oían numerosos ruidos, casi como los de un depósito de locomotoras, y aquellos golpes sordos y acompasados hacían temblar el lugar. Por la abertura de la pared se veía la copa de un árbol, tocada de oro, y el azul cálido de un cielo crepuscular tranquilo. Durante un minuto, poco más o menos, me quedé observando al coadjutor, y luego avancé, agachado y pisando con extremo cuidado entre la loza rota que sembraba el suelo.

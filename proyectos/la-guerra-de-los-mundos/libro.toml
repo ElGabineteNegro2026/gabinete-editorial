@@ -1,11 +1,30 @@
-# Proyecto aprobado el 2-12-2026 (texto aún sin empezar). De momento, solo la maqueta de cubierta con la plantilla maestra.
+# Archivo Arcano VII · tapa dura (solo tapa dura, sin ebook; 27,95 €), aprobado el 2-12-2026. Envío a KDP: 10-16 de enero de 2027.
+# H. G. Wells murió el 13-8-1946: dominio público en España desde el 1-1-2027. Texto: Heinemann, 1898 (fuente/pg36.txt).
 coleccion = "archivo-arcano"
 titulo = "La guerra de los mundos"
+# subtitulo = "Edición ilustrada"   # CONSULTA: la cubierta lleva «Con los grabados originales de Warwick Goble»
 autor = "H. G. Wells"
-volumen = "VII"
+volumen = "VII"                    # aprobado por el responsable el 2-12-2026
+isbn = "En trámite"                # tapa dura: ISBN gratuito de KDP cuando lo dé el responsable
+isbn_ebook = ""                    # sin ebook (decisión del 2-12-2026)
+creditos_obra = [
+  "Título original: The War of the Worlds",
+  "H. G. Wells, 1897-1898 (por entregas en Pearson’s Magazine, Londres, abril-diciembre de 1897; libro, William Heinemann, Londres, 1898)",
+  "Ilustraciones: Warwick Goble (1862-1943), para Pearson’s Magazine (1897), según la edición de Harper & Brothers (Nueva York y Londres, 1898)",
+  "H. G. Wells (1866-1946): obra en dominio público en España desde el 1 de enero de 2027",
+]
+traduccion = "Traducción: El Gabinete Negro"
+capitulos_en_impar = false
+# Láminas: líneas `@lamina` en los capítulos (ver laminas/COLOCACION.md); el ex libris lo pone la colección.
+
+[cubierta]
+# Tapa dura (case laminate), papel crema (todas las colecciones, responsable 1-12-2026). La cubierta se genera con
+# scripts/cubierta_archivo_arcano_dracula.py a partir de [cubierta_maestra]; faltan las medidas de la plantilla de KDP
+# (ancho_total_in, alto_total_in, lomo_in) con el número real de páginas: hasta entonces, lomo PROVISIONAL.
+papel = "crema"
 
 [cubierta_maestra]
-paginas = 230            # estimación (62.000 palabras + 16 láminas): lomo PROVISIONAL
+paginas = 232            # maqueta del 14-12-2026 (16 láminas incluidas): lomo PROVISIONAL hasta tener la plantilla de KDP
 volumen = "VII"
 autores = "H. G. Wells"
 titulo = "La guerra|de los mundos"

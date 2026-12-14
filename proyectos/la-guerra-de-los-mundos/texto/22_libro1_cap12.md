@@ -1,5 +1,7 @@
 ## XII. LO QUE VI DE LA DESTRUCCIÓN DE WEYBRIDGE Y SHEPPERTON
 
+@lamina laminas/06_goble_aniquilados.jpg | Warwick Goble, «Nos habían barrido». *Pearson’s Magazine*, 1897.
+
 Cuando el alba se hizo más clara, nos retiramos de la ventana desde la que habíamos estado observando a los marcianos y bajamos muy sigilosamente.
 
 El artillero estuvo de acuerdo conmigo en que la casa no era lugar para quedarse. Se proponía, dijo, dirigirse hacia Londres y reincorporarse allí a su batería, la número 12 de la Artillería a Caballo. Mi plan era volver de inmediato a Leatherhead; y tanto me había impresionado el poderío de los marcianos que había decidido llevar a mi mujer a Newhaven y salir con ella del país sin más demora. Pues ya veía con claridad que la región en torno a Londres había de ser inevitablemente escenario de una lucha desastrosa antes de que fuera posible destruir a semejantes criaturas.

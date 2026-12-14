@@ -1,6 +1,6 @@
 # La guerra de los mundos (edición ilustrada) · Archivo Arcano (tapa dura ilustrada), vol. VII propuesto
 
-**Fase:** aprobado (2-12-2026)
+**Fase:** texto en curso (14-12-2026) · aprobado el 2-12-2026
 
 ## Decisiones del responsable
 - 2-12-2026: aprueba el título en Archivo Arcano (orden: primero *La guerra de los mundos*, después *El fantasma de la Ópera*; *Pactos* en febrero).
@@ -17,3 +17,43 @@
 ## 9-12-2026 · Maqueta de cubierta con la plantilla maestra (EJ-29)
 - `cubierta/la-guerra-de-los-mundos_cubierta_tapa_dura_maestra.pdf` (lomo provisional: 230 págs. estimadas). Grabado de Warwick
   Goble (1898), de dominio público (`cubierta/CREDITOS.md`). Pendiente de aprobación.
+
+## 14-12-2026 · Texto en curso
+- Traducción del inglés (Heinemann, 1898; `fuente/pg36.txt`) por capítulos en `texto/11_…27_` (Libro I) y `31_…40_`
+  (Libro II); notas de los traductores en `notas_traduccion/`. Pendiente: revisión y unificación de términos.
+- **Láminas**: las 16 ilustraciones de Warwick Goble (*Pearson’s Magazine*, 1897) de la edición de Harper (Nueva York, 1898),
+  del escaneo de la Univ. de Toronto en Internet Archive (`warofworld00well`): `laminas/01_…16_goble_*.jpg`, recortadas, en
+  grises, 1440-2085 × 2570-3140 px (366-530 ppp a 10 cm), sin reescalar. Créditos en `laminas/CREDITOS.md`; capítulo, frase y
+  pie de cada una en `laminas/COLOCACION.md` (una por capítulo). Dos apaisadas (05, 16), giradas como en 1898, con versión
+  `_horizontal`. Pendiente: insertar las líneas `@lamina`.
+- **Prólogo** `texto/00_prologo.md` (≈ 1.380 palabras): borrador. **CONSULTA** (prólogo firmado por «El Editor»).
+- **Apéndice** `texto/99_apendice.md` (≈ 1.900 palabras): cronología de Wells, el texto, la geografía, las ilustraciones de
+  Goble y esta edición.
+- `libro.toml` completado (créditos, traducción, ISBN «En trámite», papel crema); `[cubierta_maestra]` sin cambios.
+- Pendiente: `% LA GUERRA DE LOS MUNDOS` al principio de `texto/11_libro1_cap01.md`; dedicatoria («A mi hermano Frank Wells,
+  esta versión de su idea») y epígrafe de Kepler (no están en `pg36.txt`); maquetar, contar páginas y pedir la plantilla de
+  KDP para el lomo definitivo; ficha `kdp.md`; `novedades/para-redes.md`.
+
+## Pendiente (CONSULTA)
+- Prólogo de «El Editor» (borrador del 14-12-2026).
+- Cubierta definitiva (maqueta del 9-12-2026) y subtítulo de portadilla (¿«Edición ilustrada»?).
+- ISBN de tapa dura.
+
+## 14-12-2026 · Traducción completa y primera maqueta (Editor Jefe)
+- **Fase: texto → maquetado.** Traducción íntegra de los 27 capítulos (Libro I, 17; Libro II, 10; ≈ 62.700 palabras), del texto
+  de 1898 (Gutenberg n.º 36), cotejados párrafo a párrafo. Términos unificados en todo el libro: «el foso» (*the pit*),
+  «la caperuza» (*hood*), «el coche» (*dog cart*), rayo calórico, humo negro, hierba roja, máquina de combate.
+- 16 láminas de Warwick Goble (Harper, 1898; Internet Archive, 366-530 ppp) colocadas con `@lamina` frente a la apertura de
+  16 capítulos (`laminas/COLOCACION.md`, `laminas/CREDITOS.md`).
+- Interior: `interior/la-guerra-de-los-mundos_interior_6x9.pdf`, **232 págs.**; fuentes incrustadas; sin avisos; revisados
+  portadilla, créditos, ex libris, manifiesto, prólogo, aperturas con lámina, apéndice, reseña e índice. DOCX y EPUB generados
+  (el EPUB no se publica: solo tapa dura).
+- Cubierta de tapa dura regenerada para 232 págs. (lomo 0,769 in, total 14,344 × 10,417 in): **PROVISIONAL** hasta tener la
+  plantilla de KDP. Misma ilustración del 9-12 (no se ha generado ninguna imagen nueva).
+
+### Pendiente
+- CONSULTA: prólogo firmado (borrador); dedicatoria a Frank Wells y epígrafe de Kepler (¿en la página de título interior?);
+  subtítulo de cubierta «Con los grabados originales» → propuesta «Con las ilustraciones originales» (son aguadas, no grabados);
+  datos del prólogo por verificar (ver notas).
+- Lectura de corrección completa; dudas de `notas_traduccion/` (cap. XIV «about two», kopjes, Lisboa).
+- ISBN y plantilla de KDP (lomo definitivo). Envío: 10-16 ene. 2027 (Wells, DP en España desde el 1-1-2027).

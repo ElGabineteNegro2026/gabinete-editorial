@@ -1,5 +1,7 @@
 ## VIII. LONDRES MUERTO
 
+@lamina laminas/15_goble_silencio.jpg | Warwick Goble, «Nada más que aquella calma descarnada». *Pearson’s Magazine*, 1897.
+
 Después de separarme del artillero bajé la colina y, por la calle Mayor, crucé el puente hacia Fulham. La hierba roja crecía tumultuosa en aquel tiempo, y casi ahogaba la calzada del puente; pero sus frondas ya estaban blanqueadas a trechos por la enfermedad que se propagaba y que poco después iba a acabar con ella tan deprisa.
 
 En la esquina del camino que lleva a la estación de Putney Bridge encontré a un hombre tendido. Estaba negro como un deshollinador por el polvo negro; vivo, pero borracho perdido, sin poder valerse ni articular palabra. No conseguí sacarle más que maldiciones y furiosas acometidas contra mi cabeza. Creo que me habría quedado a su lado de no ser por la expresión brutal de su cara.

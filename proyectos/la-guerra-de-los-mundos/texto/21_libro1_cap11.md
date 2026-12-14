@@ -1,5 +1,7 @@
 ## XI. EN LA VENTANA
 
+@lamina laminas/05_goble_formas-negras.jpg | Warwick Goble, «Unas enormes formas negras, grotescas y extrañas». *Pearson’s Magazine*, 1897.
+
 Ya he dicho que mis tempestades emocionales tienen la costumbre de agotarse por sí solas. Al cabo de un rato me di cuenta de que estaba helado y mojado, y de que a mi alrededor, en la alfombra de la escalera, se habían formado charquitos de agua. Me levanté casi maquinalmente, fui al comedor y bebí un poco de whisky, y luego sentí el impulso de cambiarme de ropa.
 
 Hecho esto, subí a mi despacho, aunque no sé por qué lo hice. La ventana de mi despacho da, por encima de los árboles y del ferrocarril, hacia el ejido de Horsell. Con las prisas de nuestra partida, aquella ventana se había quedado abierta. El pasillo estaba a oscuras y, en contraste con el cuadro que encerraba el marco de la ventana, aquel lado de la habitación parecía de una oscuridad impenetrable. Me detuve en seco en el umbral.

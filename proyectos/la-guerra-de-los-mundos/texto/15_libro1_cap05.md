@@ -1,5 +1,7 @@
 ## V. EL RAYO CALÓRICO
 
+@lamina laminas/03_goble_el-rayo-calorico.jpg | Warwick Goble, «Por medio de un espejo parabólico». *Pearson’s Magazine*, 1897.
+
 Después de haber entrevisto a los marcianos saliendo del cilindro en el que habían venido a la Tierra desde su planeta, una especie de fascinación paralizó mis actos. Me quedé de pie, con el brezo hasta las rodillas, mirando fijamente el montículo que los ocultaba. Era un campo de batalla entre el miedo y la curiosidad.
 
 No me atrevía a volver hacia el foso, pero sentía un ansia apasionada de asomarme a él. Empecé, pues, a caminar describiendo una amplia curva, buscando algún punto ventajoso y mirando sin cesar los montones de arena que ocultaban a aquellos recién llegados a nuestra Tierra. En una ocasión, un manojo de finos látigos negros, como los brazos de un pulpo, cruzó como un relámpago ante la puesta de sol y se retiró de inmediato, y después se alzó, articulación tras articulación, una fina vara que sostenía en su extremo un disco circular que giraba con un movimiento bamboleante. ¿Qué podía estar ocurriendo allí?

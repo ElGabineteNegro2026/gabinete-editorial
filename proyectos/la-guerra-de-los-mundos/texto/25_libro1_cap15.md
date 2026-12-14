@@ -1,5 +1,7 @@
 ## XV. LO QUE HABÍA OCURRIDO EN SURREY
 
+@lamina laminas/09_goble_hacia-windsor.jpg | Warwick Goble, «Los marcianos parecían avanzar hacia Windsor». *Pearson’s Magazine*, 1897.
+
 Mientras el coadjutor estaba sentado hablándome de un modo tan desatinado bajo el seto, en los prados llanos cerca de Halliford, y mientras mi hermano contemplaba la riada de fugitivos que cruzaba el puente de Westminster, los marcianos habían reanudado la ofensiva. Por lo que puede deducirse de los relatos contradictorios que se han publicado, la mayoría de ellos siguió ocupada en preparativos en el foso de Horsell hasta las nueve de aquella noche, apresurando alguna operación que desprendía enormes volúmenes de humo verde.
 
 Pero tres, con toda seguridad, salieron hacia las ocho y, avanzando lenta y cautelosamente, atravesaron Byfleet y Pyrford hacia Ripley y Weybridge, y así aparecieron, recortados contra el sol poniente, a la vista de las baterías que los esperaban. Aquellos marcianos no avanzaban en grupo, sino en línea, cada uno a una milla y media, quizá, del más cercano. Se comunicaban entre sí por medio de aullidos semejantes a los de una sirena, que subían y bajaban por la escala de una nota a otra.
