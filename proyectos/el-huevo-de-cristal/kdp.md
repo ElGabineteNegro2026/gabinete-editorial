@@ -2,7 +2,7 @@
 
 Preparada por el Editor Jefe el 7-12-2026, en el orden de las pantallas de KDP. Mercado principal: Amazon.es.
 Límite Abisal, **vol. XXII (PROVISIONAL, CONSULTA)**. Traducción propia del inglés de trece relatos de H. G. Wells
-(1894-1906). Título aprobado el 2-12-2026; precio aprobado: **15,95 € tapa blanda · 3,99 € ebook**.
+(1894-1906). Título aprobado el 2-12-2026; precio aprobado: **14,95 € tapa blanda · 3,99 € ebook** (DC-11, 11-12-2026; antes 15,95 €).
 **Envío: semana de KDP del 10 al 16 de enero de 2027.** No crear el borrador antes del domingo 10.
 **Derechos: Wells murió el 13-8-1946; dominio público en España desde el 1-1-2027. No publicar en ningún territorio
 antes de esa fecha** (en EE. UU. los relatos, anteriores a 1931, ya son libres).
@@ -103,7 +103,7 @@ No se dice «primera traducción» ni «inédito»: varios relatos tienen traduc
 | Manuscrito | `interior/el-huevo-de-cristal_interior_6x9.pdf` (**218 páginas**) |
 | Cubierta | `cubierta/el-huevo-de-cristal_cubierta_kdp.pdf`: KDP debe pedir **12,795 × 9,250 in** (lomo 218 × 0,0025 = 0,545 in, crema). Si pide otra medida, no subirla y avisar. |
 | Territorios | Todos (con publicación a partir del 1-1-2027) |
-| Precio (aprobado) | **15,95 €** (Amazon.es, IVA incluido) · Amazon.com **16,99 $** · Reino Unido **13,99 £** · resto en euros: **15,95 €** (los no españoles, PROPUESTA) |
+| Precio (aprobado, DC-11, 11-12-2026) | **14,95 €** (Amazon.es, IVA incluido) · Amazon.com **14,99 $** · Reino Unido **12,99 £** · resto en euros: **14,95 €** |
 | Distribución ampliada | No |
 
 ---

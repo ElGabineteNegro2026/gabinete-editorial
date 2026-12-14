@@ -67,3 +67,6 @@ Tienda de curiosidades en penumbra con el huevo de cristal que muestra un paisaj
 - Lectura de corrección completa (cotejo con el inglés de los pasajes dudosos anotados en `notas_traduccion/`).
 - Comprobar en BNE / base ISBN las traducciones españolas vivas de los relatos (no afirmar «inédito»).
 - Entrada en `novedades/para-redes.md` cuando se acerque el lanzamiento.
+
+## 14-12-2026
+- **DC-11** (aprobada el 11-12-2026): tapa blanda **14,95 €** · 14,99 $ · 12,99 £; ebook sin cambios (3,99 € / 3,99 $ / 3,49 £). Aplicado en `kdp.md` y `titulos.csv`.

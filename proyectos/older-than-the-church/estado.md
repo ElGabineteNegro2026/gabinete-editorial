@@ -124,3 +124,6 @@ cabecera y notas; cotejo con Wikisource de los pasajes dudosos). **≈ 90 cambio
   los dos de Saki (1911); «The Festival» (enero de 1925) va antes de «A Warning to the Curious» (agosto de 1925).
   Corregidos la nota de cabecera de Benson, los créditos, la cronología, la introducción («in the order in which they
   first appeared») y `kdp.md`. Interior regenerado: **354 páginas** (la cubierta no cambia); DOCX y EPUB regenerados.
+
+## 14-12-2026
+- **DC-12** (aprobada el 11-12-2026): palabras clave n.º 5 y n.º 7 de `kdp.md` cambiadas (`folk horror books pagan ritual standing stones`; `christmas gift for horror fans paperback`).

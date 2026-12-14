@@ -1,11 +1,12 @@
-# Catálogo publicado (tienda, 7-12-2026)
+# Catálogo publicado (tienda, 14-12-2026)
 
 Se actualiza en cada revisión semanal desde la API de la tienda.
-Fuente: `https://elgabinetenegro.com/wp-json/wc/store/v1/products?per_page=100` (57 productos, 47 libros).
-Sin altas, bajas ni cambios de precio desde el 3-12-2026 (comprobado el 7-12-2026). Últimas altas (30-11 a 3-12): *Lo que yace
+Fuente: `https://elgabinetenegro.com/wp-json/wc/store/v1/products?per_page=100` (58 productos, 48 libros).
+Comprobado el 14-12-2026: una alta, *El libro de las momias* (24,95 €); sin bajas ni cambios de precio. Últimas altas (30-11 a 3-12): *Lo que yace
 eternamente*, *Noche de difuntos* y *El libro de los licántropos*.
 
-## Colección Archivo Arcano (5)
+## Colección Archivo Arcano (6)
+- El libro de las momias: Relatos de momias y maldiciones del antiguo Egipto, de Poe a Lovecraft — 24,95 € (alta 12-2026)
 - El libro de los licántropos: Historias de hombres lobo, de Petronio a Saki — 24,95 € (alta 12-2026)
 - Drácula: Los manuscritos perdidos — 29,49 €
 - El libro de las casas encantadas — 34,49 € (reedición revisada en KDP el 4-12-2026: traducciones propias, 396 págs.)
@@ -64,13 +65,14 @@ eternamente*, *Noche de difuntos* y *El libro de los licántropos*.
 - Objetos del Gabinete: 3 cuadernos, 1 incienso, 5 velas
 - Cursos: «Cómo escribir relatos de horror cósmico»
 
-## Anunciados y próximos envíos a KDP
-- *Lo que yace eternamente* (ASIN B0HTBNNZQK) y *Noche de difuntos* (ASIN B0HTC54NYS): ya en la tienda (arriba).
-  Sus ediciones en tapa dura con láminas, pendientes de cupo de KDP.
-- *El libro de los licántropos*: ya en la tienda; envío a KDP la semana del 6 al 12 de diciembre (ISBN 9798147558003).
-- *El libro de las momias* y *Older Than the Church*: semana del 13 al 19 de diciembre.
-- *El huésped de Drácula* y *The Witch's Mark*: semana del 20 al 26 de diciembre.
-- *Terror from the Deep* (Black Cabinet Classics n.º 1): envío la semana del 6 al 12 de diciembre (todos los territorios).
+## Anunciados y próximos envíos a KDP (14-12-2026)
+- A la venta en Amazon desde el 8-9 de diciembre: *El libro de los licántropos* (tapa dura), *El libro de las momias*
+  (tapa dura y ebook), *Terror from the Deep* (BCC 1), tapas duras ilustradas de *Noche de difuntos* y *Lo que yace
+  eternamente*. *Terror from the Deep* aún no está en la tienda web.
+- 13-19 dic.: *Older Than the Church* (BCC 2) y *El huésped de Drácula* (Cámara Sellada XVII).
+- 20-26 dic.: *The Witch's Mark* (BCC 3) y *Bajo la luz roja* (Cámara Sellada XVIII).
+- 27 dic.-2 ene.: *La niebla del 26 de octubre* (Límite Abisal XXI) y hueco libre.
+- Enero: ver `gabinete-coordinacion/calendario.md`.
 
 ## Derechos
 - 16-11-2026: el responsable confirma que tiene las licencias de Machen, Blackwood, Clark Ashton Smith y F. B. Long (aviso del informe del 16-11).

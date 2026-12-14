@@ -16,7 +16,7 @@ capitulos_en_impar = false
 
 [cubierta]
 # Propuesta única (7-12-2026): ilustración generada con la API de OpenAI; ver cubierta/CREDITOS.md.
-# Precio aprobado (2-12-2026): 15,95 € tapa blanda · 3,99 € ebook.
+# Precio aprobado (DC-11, 11-12-2026): 14,95 € tapa blanda · 3,99 € ebook.
 # H. G. Wells (†13-8-1946): dominio público en España desde el 1-1-2027. No publicar antes.
 ilustracion = "cubierta/ilustracion_20261207_0958_1_x2.png"   # propuesta única (OpenAI, 7-12-2026; ampliada ×2)
 grabado = false

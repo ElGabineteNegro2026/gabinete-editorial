@@ -82,9 +82,9 @@ Alternativa: «Fiction › Ghost» o «Literary Collections › Anthologies (mul
 | 2 | `pagan gods witchcraft rural english village tales` | subgénero y ambiente |
 | 3 | `m r james ghost stories antiquarian` | autor con búsqueda propia |
 | 4 | `dunwich horror lovecraft weird fiction` | Lovecraft |
-| 5 | `wicker man midsommar fans gothic horror books` | lector de cine *folk horror* |
+| 5 | `folk horror books pagan ritual standing stones` | *folk horror* (DC-12, 11-12-2026) |
 | 6 | `victorian edwardian supernatural stories hardy saki` | clásicos |
-| 7 | `halloween gift for horror fans paperback` | regalo y temporada |
+| 7 | `christmas gift for horror fans paperback` | regalo y temporada (DC-12; en septiembre, `halloween gift…`) |
 
 ---
 
