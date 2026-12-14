@@ -72,7 +72,7 @@ Hay, por último, un fondo de verdad histórica que da a la novela un sabor amar
 
 Los lectores de 1912 sabían perfectamente a qué se refería Leblanc cuando hablaba de diputados sobornados, de un canal y de una lista de nombres que podía hacer caer un gobierno. Veinte años antes, el escándalo de Panamá había mostrado a los franceses el rostro menos presentable de la Tercera República. El apéndice de esta edición recuerda aquel episodio.
 
-El tapón de cristal no es una novela política, pero respira el aire de una época en que los secretos se compraban y se vendían como cualquier otra mercancía.
+*El tapón de cristal* no es una novela política, pero respira el aire de una época en que los secretos se compraban y se vendían como cualquier otra mercancía.
 
 Y en que un chantajista podía ser más poderoso que un ministro.
 

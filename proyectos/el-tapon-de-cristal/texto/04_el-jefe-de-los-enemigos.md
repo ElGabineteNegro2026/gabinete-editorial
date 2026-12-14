@@ -10,7 +10,7 @@ Desde el primer día en que lo conoció había sentido afecto por aquel muchacho
 
 —¿No quieres?
 
-—No, jefe. Un hombre honrado trabaja, se desloma, y a mí eso es una afición que quizá tuve de crío, pero que me quitaron.
+—No, jefe. Un hombre honrado trabaja, se desloma, y esa afición quizá la tuve yo de crío, pero me la quitaron.
 
 —¿Quién te la quitó?
 
@@ -22,7 +22,7 @@ Pero tampoco parecía que ese misterio fuera para ella un motivo para entretener
 
 ¡Ay! Lupin no ignoraba que eso era imposible de probar y que debía dirigir sus esfuerzos hacia otro punto. Pero ¿hacia cuál? ¿Había que renunciar a la pista del tapón de cristal?
 
-No pudo decidirse. Su única distracción fue ir a Enghien, donde vivían Grognard y Le Ballu, y comprobar que habían desaparecido desde el asesinato de la villa María Teresa. Fuera de eso, se ocupó, y no quiso ocuparse más que de Daubrecq.
+No pudo decidirse. Su única distracción fue ir a Enghien, donde vivían Grognard y Le Ballu, y comprobar que habían desaparecido desde el asesinato de la villa María Teresa. Por lo demás, no se ocupó, ni quiso ocuparse, más que de Daubrecq.
 
 Se negó incluso a entregarse a la menor consideración sobre los enigmas que se le planteaban: sobre la traición de Grognard y Le Ballu, sobre su relación con la dama de los cabellos grises, sobre el espionaje del que era objeto él personalmente.
 
@@ -54,7 +54,7 @@ Y Lupin tuvo la visión súbita y profunda de su error. ¿Qué le importaba pose
 
 Pregunta imposible de resolver, pero que se le imponía con un rigor singular.
 
-«¡Nada de meteduras de pata! —se dijo, volviendo a guardarse el objeto—. En este endiablado asunto, las meteduras de pata son irreparables.»
+«¡Nada de meteduras de pata! —se dijo, volviendo a guardarse el objeto—. En este endiablado asunto, las meteduras de pata son irreparables».
 
 No había perdido de vista a Victoire. Acompañada de un dependiente, iba de un mostrador a otro entre la multitud de clientes. Se detuvo luego bastante rato delante de la caja y pasó junto a Lupin.
 
@@ -138,11 +138,11 @@ Otra sorpresa aguardaba a Lupin. Por la noche, su vieja criada le anunció que, 
 
 Lupin ya no estaba para conmoverse con estos incidentes milagrosos. Se dijo simplemente:
 
-«Así que lo han devuelto. Y la persona que lo ha devuelto y que se introduce en este palacete por medios inexplicables ha juzgado, como yo, que el tapón no debía desaparecer. Y, sin embargo, Daubrecq, que se sabe acosado hasta en su dormitorio, ha vuelto a dejar el tapón en un cajón, ¡como si no le diera ninguna importancia! ¡Vaya usted a formarse una opinión!…»
+«Así que lo han devuelto. Y la persona que lo ha devuelto y que se introduce en este palacete por medios inexplicables ha juzgado, como yo, que el tapón no debía desaparecer. Y, sin embargo, Daubrecq, que se sabe acosado hasta en su dormitorio, ha vuelto a dejar el tapón en un cajón, ¡como si no le diera ninguna importancia! ¡Vaya usted a formarse una opinión!…».
 
 Si Lupin no se formaba una opinión, tampoco podía sustraerse a ciertos razonamientos, a ciertas asociaciones de ideas que le daban ese presentimiento confuso de claridad que se tiene al final de un túnel.
 
-«En este caso —se decía—, es inevitable que pronto haya un encuentro entre “los otros” y yo. Y desde ese momento seré dueño de la situación.»
+«En este caso —se decía—, es inevitable que pronto haya un encuentro entre “los otros” y yo. Y desde ese momento seré dueño de la situación».
 
 Pasaron cinco días sin que Lupin advirtiera el menor detalle. El sexto día, Daubrecq recibió de buena mañana la visita de un caballero, el diputado Laybach, que, como sus colegas, se arrastró desesperado a sus pies y que, al fin y al cabo, le entregó veinte mil francos.
 
@@ -158,7 +158,7 @@ Evidentemente se estaba haciendo un trabajo, que Lupin percibía por unos ruidos
 
 Lupin no oyó el final de la frase. Los individuos ya bajaban a tientas. La puerta se cerró muy despacio; luego, la verja.
 
-«Curioso, de todos modos —pensó Lupin—. En esta casa, donde Daubrecq esconde cuidadosamente sus bajezas y desconfía, no sin razón, de los espionajes, todo el mundo entra como Pedro por su casa. Que Victoire me haga entrar a mí, que la portera deje pasar a los emisarios de la Prefectura… sea; pero esta gente, ¿quién la ayuda desde dentro? ¿Hay que suponer que actúan solos? ¡Pero qué osadía! ¡Qué conocimiento del lugar!»
+«Curioso, de todos modos —pensó Lupin—. En esta casa, donde Daubrecq esconde cuidadosamente sus bajezas y desconfía, no sin razón, de los espionajes, todo el mundo entra como Pedro por su casa. Que Victoire me haga entrar a mí, que la portera deje pasar a los emisarios de la Prefectura… sea; pero esta gente, ¿quién la ayuda desde dentro? ¿Hay que suponer que actúan solos? ¡Pero qué osadía! ¡Qué conocimiento del lugar!».
 
 Por la tarde, aprovechando la ausencia de Daubrecq, examinó la puerta del dormitorio del primer piso. A primera vista lo comprendió: uno de los cuarterones de abajo, hábilmente recortado, solo se sostenía ya por unas puntas invisibles. La gente que había hecho aquel trabajo era, pues, la misma que había operado en su casa, en la calle Matignon y en la calle Chateaubriand.
 
@@ -176,17 +176,17 @@ Y, a medida que subía, una impresión de malestar invadía a Lupin: no oía nad
 
 Y Lupin, a su pesar y contra el testimonio mismo de su razón, llegaba a creerlo, porque la barandilla ya no se movía, y era posible que hubiese sido juguete de una ilusión.
 
-Y aquello duró mucho tiempo. Vacilaba, sin saber qué hacer, sin saber qué suponer. Pero un detalle extraño le llamó la atención. Un reloj acababa de dar las dos. Por su campanilleo había reconocido el reloj de Daubrecq. Y aquel campanilleo había sido el de un reloj del que no te separa el obstáculo de una puerta.
+Y aquello duró mucho tiempo. Vacilaba, sin saber qué hacer, sin saber qué suponer. Pero un detalle extraño le llamó la atención. Un reloj acababa de dar las dos. Por su campanilleo había reconocido el reloj de Daubrecq. Y aquel campanilleo había sido el de un reloj del que a uno no lo separa el obstáculo de una puerta.
 
 Lupin bajó con rapidez y se acercó a la puerta. Estaba cerrada, pero había un hueco a la izquierda, abajo: el hueco que dejaba el cuarterón retirado.
 
 Escuchó. Daubrecq se daba la vuelta en la cama en ese momento, y su respiración se reanudó, un poco ronca. Y Lupin oyó con toda claridad que alguien manoseaba ropa. Sin duda alguna, el ser estaba allí, buscando, registrando las prendas que Daubrecq había dejado junto a la cama.
 
-«Esta vez —pensó Lupin— creo que el asunto va a aclararse un poco. Pero ¡caramba!, ¿cómo ha podido entrar el muy bribón? ¿Ha conseguido descorrer los cerrojos y entreabrir la puerta?… Pero, entonces, ¿por qué habría cometido la imprudencia de volver a cerrarla?»
+«Esta vez —pensó Lupin— creo que el asunto va a aclararse un poco. Pero ¡caramba!, ¿cómo ha podido entrar el muy bribón? ¿Ha conseguido descorrer los cerrojos y entreabrir la puerta?… Pero, entonces, ¿por qué habría cometido la imprudencia de volver a cerrarla?».
 
 Ni por un segundo —anomalía curiosa en un hombre como Lupin, que solo se explica por la especie de malestar que le provocaba aquella aventura—, ni por un segundo sospechó la verdad, sumamente sencilla, que iba a revelársele. Siguió bajando y se agazapó en uno de los primeros peldaños, al pie de la escalera, situándose así entre la puerta de Daubrecq y la del vestíbulo, camino inevitable que debía seguir el enemigo de Daubrecq para reunirse con sus cómplices.
 
-¡Con qué ansiedad interrogaba las tinieblas! ¡Aquel enemigo de Daubrecq, que era a la vez adversario suyo, estaba a punto de desenmascararlo! ¡Se cruzaba en sus planes! Y el botín robado a Daubrecq, se lo quitaría él a su vez, mientras Daubrecq dormía y los cómplices, agazapados tras la puerta del vestíbulo o tras la verja del jardín, esperaban en vano el regreso de su jefe.
+¡Con qué ansiedad interrogaba las tinieblas! ¡Estaba a punto de desenmascarar a aquel enemigo de Daubrecq, que era a la vez adversario suyo! ¡Iba a desbaratar sus planes! Y el botín robado a Daubrecq, se lo quitaría él a su vez, mientras Daubrecq dormía y los cómplices, agazapados tras la puerta del vestíbulo o tras la verja del jardín, esperaban en vano el regreso de su jefe.
 
 Y aquel regreso se produjo. Lupin lo supo de nuevo por la vibración de la barandilla. Y otra vez, con los nervios tensos y los sentidos exacerbados, trató de distinguir al ser misterioso que venía hacia él. De pronto lo divisó a unos metros. Él, oculto en un hueco más tenebroso, no podía ser descubierto. Y lo que veía —¡de qué manera tan confusa!— bajaba de peldaño en peldaño con precauciones infinitas, agarrándose a los barrotes de la barandilla.
 
@@ -238,7 +238,7 @@ Aquella mujer había salido de su garita y, de pie junto a la escalinata, suplic
 
 —¡Pero callen! ¡Callen de una vez! ¡Que va a venir!
 
-«¡Ah, perfecto! —se dijo Lupin—. La buena mujer es también cómplice de estos. ¡Diablos, acumula cargos!»
+«¡Ah, perfecto! —se dijo Lupin—. La buena mujer es también cómplice de estos. ¡Diablos, acumula cargos!».
 
 Se lanzó hacia ella y, agarrándola por el cuello, le espetó:
 
@@ -254,7 +254,7 @@ El niño parecía entumecido. Su pobre carita estaba como petrificada en una exp
 
 —Llora, pequeño —dijo Lupin—. Te sentará bien llorar.
 
-El niño no lloró, pero la voz era tan dulce y tan benévola que se iba relajando, y en sus ojos más tranquilos, en su boca menos crispada, Lupin, que lo examinaba con profunda atención, encontró algo que ya conocía, un parecido indudable.
+El niño no lloró, pero la voz de Lupin era tan dulce y tan benévola que el pequeño se iba relajando, y en sus ojos más tranquilos, en su boca menos crispada, Lupin, que lo examinaba con profunda atención, encontró algo que ya conocía, un parecido indudable.
 
 También aquello fue para él la confirmación de ciertos hechos que sospechaba y que se iban encadenando unos con otros en su mente.
 
@@ -278,7 +278,7 @@ Sin preguntar más, demostrando así que conocía el camino, se precipitó en el
 
 Se acercó a la ventana y levantó la cortina. Dos hombres recorrían de un lado a otro la acera de enfrente: Grognard y Le Ballu.
 
-—Y ni siquiera se esconden —añadió—. Buena señal. Consideran que hay que obedecer al jefe. Queda la linda dama de los cabellos grises. Esto será más difícil. ¡Ahora nosotros dos, mamá!
+—Y ni siquiera se esconden —añadió—. Buena señal. Consideran que hay que obedecer al jefe. Queda la linda dama de los cabellos grises. Esto será más difícil. ¡Y ahora, mamá, usted y yo!
 
 Encontró a la madre y al hijo abrazados, y a la madre muy inquieta, con los ojos húmedos de lágrimas, que decía:
 
@@ -358,6 +358,6 @@ Ella se arrojó sobre él y lo agarró por los hombros con verdadero frenesí:
 
 Ella cogió ávidamente el papel y leyó balbuceando:
 
-«¡Socorro, jefe!… Estoy perdido… Tengo miedo… Socorro…»
+«¡Socorro, jefe!… Estoy perdido… Tengo miedo… Socorro…».
 
 Soltó el papel. Sus manos se agitaron en el vacío. Se habría dicho que sus ojos extraviados veían la siniestra visión que tantas veces había espantado ya a Lupin. Lanzó un grito de horror, intentó levantarse y cayó desmayada.

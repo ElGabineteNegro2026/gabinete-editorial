@@ -14,7 +14,7 @@ La suerte cambiaba. Esta vez se trataba de un asesinato, de un acto contra el qu
 
 Una breve nota que copié de uno de los cuadernos en que suele exponer y resumir las situaciones que lo ponen en apuros nos muestra el curso de sus reflexiones:
 
-«Ante todo, una certeza: Gilbert y Vaucheray me han tomado el pelo. La expedición de Enghien, destinada en apariencia a desvalijar la villa María Teresa, tenía un fin oculto. Durante todas las operaciones, ese fin los obsesionó, y, debajo de los muebles como al fondo de los armarios, no buscaban más que una cosa, y ninguna otra: el tapón de cristal. Por tanto, si quiero ver claro en estas tinieblas, es preciso que antes que nada sepa a qué atenerme sobre ese punto. Es seguro que, por razones secretas, ese misterioso pedazo de vidrio tiene a sus ojos un valor inmenso… Y no solo a sus ojos, puesto que esta noche alguien ha tenido la audacia y la habilidad de introducirse en mi piso para robar el objeto en cuestión.»
+«Ante todo, una certeza: Gilbert y Vaucheray me han tomado el pelo. La expedición de Enghien, destinada en apariencia a desvalijar la villa María Teresa, tenía un fin oculto. Durante todas las operaciones, ese fin los obsesionó, y, debajo de los muebles como al fondo de los armarios, no buscaban más que una cosa, y ninguna otra: el tapón de cristal. Por tanto, si quiero ver claro en estas tinieblas, es preciso que antes que nada sepa a qué atenerme sobre ese punto. Es seguro que, por razones secretas, ese misterioso pedazo de vidrio tiene a sus ojos un valor inmenso… Y no solo a sus ojos, puesto que esta noche alguien ha tenido la audacia y la habilidad de introducirse en mi piso para robar el objeto en cuestión».
 
 Aquel robo, del que era víctima, intrigaba singularmente a Lupin.
 
@@ -80,7 +80,7 @@ Prasville exclamó:
 
 Pero sin duda no renunciaba a encontrarlo, porque de pronto cogió los cuatro frascos de una antigua licorera, les quitó los cuatro tapones y los examinó.
 
-«¡Vaya por Dios! —pensó Lupin—. Ahora también él la emprende con los tapones de garrafa. ¿Así que no se trata de un papel? La verdad es que ya no entiendo nada.»
+«¡Vaya por Dios! —pensó Lupin—. Ahora también él la emprende con los tapones de garrafa. ¿Así que no se trata de un papel? La verdad es que ya no entiendo nada».
 
 Después Prasville levantó y escudriñó diversos objetos, y dijo:
 
@@ -246,13 +246,13 @@ Sin más tardanza abrió la carta que Daubrecq le había entregado para el secre
 
 «¡Al alcance de la mano, mi buen Prasville! ¡Lo has tocado! Un poco más y lo tenías… Pero eres demasiado tonto. Y pensar que no han encontrado nada mejor que tú para hacerme morder el polvo. ¡Pobre Francia! ¡Hasta la vista, Prasville! Pero, si te pillo con las manos en la masa, peor para ti: disparo.
 
-»Firmado: Daubrecq.»
+»Firmado: Daubrecq».
 
 —Al alcance de la mano… —se repitió Lupin después de leer—. Puede que este bribón escriba la verdad. Los escondites más elementales son los más seguros. Con todo, con todo, tendremos que verlo… Y habrá que ver también por qué el tal Daubrecq es objeto de una vigilancia tan estrecha, e informarse un poco sobre el individuo.
 
 Los informes que Lupin había encargado a una agencia especializada se resumían así:
 
-«Alexis Daubrecq, diputado por Bouches-du-Rhône desde hace dos años, se sienta entre los independientes; opiniones bastante mal definidas, pero situación electoral muy sólida gracias a las enormes sumas que gasta en su candidatura. Sin fortuna. No obstante, palacete en París, villas en Enghien y en Niza, fuertes pérdidas en el juego, sin que se sepa de dónde sale el dinero. Muy influyente, consigue lo que quiere, aunque no frecuenta los ministerios ni parece tener amistades ni relaciones en los círculos políticos…»
+«Alexis Daubrecq, diputado por Bouches-du-Rhône desde hace dos años, se sienta entre los independientes; opiniones bastante mal definidas, pero situación electoral muy sólida gracias a las enormes sumas que gasta en su candidatura. Sin fortuna. No obstante, palacete en París, villas en Enghien y en Niza, fuertes pérdidas en el juego, sin que se sepa de dónde sale el dinero. Muy influyente, consigue lo que quiere, aunque no frecuenta los ministerios ni parece tener amistades ni relaciones en los círculos políticos…».
 
 —Ficha comercial —se dijo Lupin, releyendo la nota—. Lo que me haría falta es una ficha íntima, una ficha policial, que me informe sobre la vida privada del caballero y me permita maniobrar más a gusto en estas tinieblas y saber si no estoy dando palos de ciego al ocuparme del tal Daubrecq. ¡Diablos! ¡Es que el tiempo corre!
 
@@ -276,7 +276,7 @@ De vuelta en casa, Lupin se enteró con gran asombro de que una obrera lo espera
 
 —Me dijo solamente que era por el asunto de Enghien… Entonces pensé…
 
-—¡Cómo! ¡El asunto de Enghien! ¡Así que sabe que estoy metido en ese asunto!… ¡Así que sabe que dirigiéndose aquí!…
+—¡Cómo! ¡El asunto de Enghien! ¡Así que sabe que estoy metido en ese asunto!… ¡Así que sabe que, si se dirige aquí…!
 
 —No he podido sacarle nada, pero de todos modos me pareció que había que recibirla.
 
@@ -430,4 +430,4 @@ Y era cierto: una mala suerte increíble se encarnizaba con él y lo reducía a 
 
 Y ya no era, como había podido creer hasta entonces, una serie de circunstancias fortuitas, independientes unas de otras. No. Era a todas luces obra de una voluntad adversa que perseguía un fin definido con una habilidad prodigiosa y una audacia inconcebible, que lo atacaba a él, a Lupin, en el fondo mismo de sus refugios más seguros, y lo desconcertaba con golpes tan rudos e imprevistos que ni siquiera sabía contra quién tenía que defenderse. Nunca, en el curso de sus aventuras, había tropezado con obstáculos semejantes.
 
-Y en lo más hondo de su ser crecía poco a poco un miedo obsesivo al porvenir. Una fecha relucía ante sus ojos, la fecha espantosa que, sin darse cuenta, fijaba a la justicia para cumplir su obra de venganza: la fecha en que, una mañana de abril, subirían al cadalso dos hombres que habían caminado a su lado, dos camaradas que sufrirían el espantoso castigo.
+Y en lo más hondo de su ser crecía poco a poco un miedo obsesivo al porvenir. Una fecha relucía ante sus ojos, la fecha espantosa que, sin darse cuenta, le asignaba a la justicia para cumplir su obra de venganza, la fecha en que, una mañana de abril, subirían al cadalso dos hombres que habían caminado a su lado, dos camaradas que sufrirían el espantoso castigo.

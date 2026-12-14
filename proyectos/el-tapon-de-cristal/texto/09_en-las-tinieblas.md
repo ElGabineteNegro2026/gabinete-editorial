@@ -4,7 +4,7 @@ Una habitación de hotel, en Amiens… Por primera vez, Arsène Lupin recobra un
 
 Los dos conversan y Lupin, sin abrir los ojos, escucha. Se entera de que se ha temido por su vida, pero de que todo peligro ha pasado. Luego, en el curso de la conversación, capta ciertas palabras que le revelan lo que ocurrió en la noche trágica de Mortepierre: el descenso de Daubrecq, el desconcierto de los cómplices, que no reconocen al jefe, después la lucha breve, Clarisse que se arroja sobre Daubrecq y a quien una bala hiere en el hombro, Daubrecq que salta a la orilla, Grognard que dispara dos veces el revólver y se lanza en su persecución, Le Ballu que trepa por la escala y encuentra al jefe desmayado.
 
-—¡Y de verdad! —explica Le Ballu—, todavía me pregunto cómo no se cayó rodando. Había, sí, una oquedad en aquel sitio, pero una oquedad en pendiente, y tuvo que agarrarse con los diez dedos, aun medio muerto. ¡Rediez, ya era hora!
+—Y la verdad —explica Le Ballu— es que todavía me pregunto cómo no se cayó rodando. Había, sí, una oquedad en aquel sitio, pero una oquedad en pendiente, y tuvo que agarrarse con los diez dedos, aun medio muerto. ¡Rediez, ya era hora!
 
 Lupin escucha, escucha desesperadamente. Reúne sus fuerzas para recoger y comprender las palabras. Pero de pronto se pronuncia una frase terrible: Clarisse, llorando, habla de los dieciocho días que acaban de transcurrir, dieciocho días más perdidos para la salvación de Gilbert.
 
@@ -32,7 +32,7 @@ Una mañana, Arsène Lupin se despertó más despejado. La herida estaba cerrada
 
 Sentía que la vida volvía a él con la claridad del sol, con un aire más tibio que anunciaba la proximidad de la primavera. Recobraba el encadenamiento de sus ideas, y los hechos se ordenaban en su cerebro según su orden lógico y según sus relaciones secretas.
 
-Por la tarde recibió de Clarisse un telegrama en el que le anunciaba que las cosas iban mal y que ella se quedaba en París, junto con Grognard y Le Ballu. Muy atormentado por aquel despacho, pasó una noche peor. ¿Qué noticias podían haber motivado el despacho de Clarisse?
+Por la tarde recibió de Clarisse un telegrama en el que le anunciaba que las cosas iban mal y que ella se quedaba en París, junto con Grognard y Le Ballu. Muy atormentado por aquel mensaje, pasó una noche peor. ¿Qué noticias podían haber motivado el despacho de Clarisse?
 
 Pero al día siguiente ella entró en su habitación, muy pálida, con los ojos enrojecidos por las lágrimas, y se dejó caer, sin fuerzas.
 
@@ -54,7 +54,7 @@ Lupin insinuó:
 
 —¿El indulto? ¿Cree usted que van a indultar a los cómplices de Arsène Lupin?
 
-Ella lanzó aquellas palabras con un arrebato y una amargura que él no pareció advertir, y dijo:
+Ella lanzó aquellas palabras con un arrebato y una amargura que él no pareció advertir. Lupin respondió:
 
 —A Vaucheray, quizá no… Pero tendrán piedad de Gilbert, de su juventud…
 
@@ -188,7 +188,7 @@ Había entre ellos una incomodidad que crecía a medida que se acercaba el día 
 
 Tras un silencio, ella se levantó y lo dejó solo.
 
-Al día siguiente estuvo bastante débil. Pero el otro, que era miércoles, como su médico exigía que se quedara todavía hasta el final de la semana, respondió:
+Al día siguiente estuvo bastante débil. Pero el miércoles, como su médico exigía que se quedara todavía hasta el final de la semana, respondió:
 
 —Si no, ¿qué tengo que temer?
 
@@ -294,7 +294,7 @@ Lupin sintió que palidecía.
 
 Guardó silencio bastante rato, y se repetía para sus adentros:
 
-«Ha vuelto a buscarlo… Ha tenido miedo de que lo encontraran y se lo ha llevado… ¡Pardiez! Era inevitable… Detenido d’Albufex, d’Albufex acusado y acusador, Daubrecq tenía que defenderse. La partida se le pone dura. Después de meses y meses de misterio, el público se entera por fin de que el ser infernal que ha urdido todo el drama de los Veintisiete, y que deshonra y que mata, es él, Daubrecq. ¿Qué sería de él si, por milagro, su talismán dejara de protegerlo? Se lo ha llevado.»
+«Ha vuelto a buscarlo… Ha tenido miedo de que lo encontraran y se lo ha llevado… ¡Pardiez! Era inevitable… Detenido d’Albufex, d’Albufex acusado y acusador, Daubrecq tenía que defenderse. La partida se le pone dura. Después de meses y meses de misterio, el público se entera por fin de que el ser infernal que ha urdido todo el drama de los Veintisiete, y que deshonra y que mata, es él, Daubrecq. ¿Qué sería de él si, por milagro, su talismán dejara de protegerlo? Se lo ha llevado».
 
 Dijo con una voz que procuraba que sonara firme:
 
@@ -330,11 +330,11 @@ La comprobación era fácil. Se trataba simplemente de examinar la mesa, puesto 
 
 Lupin miró. Y fue inmediato. Su memoria había registrado tan fielmente la imagen de la mesa, con la totalidad de los objetos colocados sobre ella, que la ausencia de uno de ellos le llamó la atención al instante, como si aquel objeto, y solo aquel, hubiera sido la señal característica que distinguía aquella mesa de todas las demás mesas.
 
-«¡Oh! —pensó con un temblor de alegría—, todo concuerda… todo… ¡hasta ese principio de palabra que la tortura le arrancaba a Daubrecq en la torre de Mortepierre! El enigma está descifrado. Esta vez ya no cabe vacilación posible, ya no hay tanteos. Tocamos el objetivo.»
+«¡Oh! —pensó con un temblor de alegría—, todo concuerda… todo… ¡hasta ese principio de palabra que la tortura le arrancaba a Daubrecq en la torre de Mortepierre! El enigma está descifrado. Esta vez ya no cabe vacilación posible, ya no hay tanteos. Tocamos el objetivo».
 
 Y, sin responder a las preguntas del inspector, pensaba en la sencillez del escondite y recordaba la maravillosa historia de Edgar Poe en la que la carta robada, buscada con tanta avidez, está, por así decirlo, ofrecida a los ojos de todos. No se sospecha de lo que no parece ocultarse.
 
-«Vamos —se dijo Lupin al salir, muy excitado por su descubrimiento—, está escrito que en esta condenada aventura toparé hasta el final con los peores desengaños. Todo lo que construyo se derrumba enseguida. Toda conquista acaba en desastre.»
+«Vamos —se dijo Lupin al salir, muy excitado por su descubrimiento—, está escrito que en esta condenada aventura toparé hasta el final con los peores desengaños. Todo lo que construyo se derrumba enseguida. Toda conquista acaba en desastre».
 
 Sin embargo, no se dejaba abatir. Por una parte, conocía la manera en que el diputado Daubrecq escondía el tapón de cristal. Por otra, había que averiguar, por Clarisse Mergy, el refugio mismo de Daubrecq. El resto, a partir de ahí, no sería para él más que un juego de niños.
 
@@ -372,7 +372,7 @@ La carta contenía estas líneas:
 
 «Daubrecq ha pasado la semana en el hotel Central. Esta mañana ha mandado llevar su equipaje a la estación de ——— y ha telefoneado para que le reserven una plaza en coche cama para ———.
 
-»No sé la hora del tren. Pero estaré toda la tarde en la estación. Vengan los tres lo antes posible. Prepararemos el rapto.»
+»No sé la hora del tren. Pero estaré toda la tarde en la estación. Vengan los tres lo antes posible. Prepararemos el rapto».
 
 —¿Y ahora qué? —dijo Le Ballu—. ¿A qué estación? ¿Y para dónde el coche cama? Ha recortado justo el sitio de las palabras.
 
@@ -446,7 +446,7 @@ Conocía, sí, el secreto del tapón de cristal. Pero ¿cómo saber si Daubrecq 
 
 ¡Ah, el juego de Daubrecq estaba claro! ¿No conocía Lupin las vacilaciones de la desdichada mujer? ¿No sabía —y Grognard y Le Ballu se lo confirmaron de la manera más formal— que Clarisse consideraba posible, aceptable, el trato infame que proyectaba Daubrecq? En ese caso, ¿cómo podía triunfar él? La lógica de los acontecimientos, dirigidos de manera tan poderosa por Daubrecq, desembocaba en el desenlace fatal: la madre tenía que sacrificarse y, por la salvación de su hijo, inmolar sus escrúpulos, sus repugnancias, su honor mismo.
 
-—¡Ah, bandido! —rechinaba Lupin, en arrebatos de rabia—. ¡Como te agarre por el cuello, vas a bailar una giga fuera de lo corriente! ¡De verdad que no querría estar en tu pellejo ese día!
+—¡Ah, bandido! —mascullaba Lupin, en arrebatos de rabia—. ¡Como te agarre por el cuello, vas a bailar una giga fuera de lo corriente! ¡De verdad que no querría estar en tu pellejo ese día!
 
 Llegaron a las tres de la tarde. Lupin sufrió enseguida un desengaño al no ver a Clarisse en el andén de la estación de Montecarlo.
 

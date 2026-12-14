@@ -124,7 +124,7 @@ Los dos hombres estaban inclinados sobre el paciente: Sebastiani, con el palo en
 
 Arsène Lupin masculló un juramento. ¡Daubrecq hablaba y él, Lupin, no podía oírlo! Por más que aguzaba el oído, que ahogaba los latidos de su corazón y el zumbido de sus sienes, no le llegaba ningún sonido.
 
-«¡Maldita sea! —pensó—. Esto no lo había previsto. ¿Qué hago?»
+«¡Maldita sea! —pensó—. Esto no lo había previsto. ¿Qué hago?».
 
 Estuvo a punto de apuntar el revólver y enviarle a Daubrecq una bala que cortara en seco toda explicación. Pero pensó que tampoco él sabría nada más, y que valía más fiarse de los acontecimientos para sacarles el mejor partido.
 
@@ -138,7 +138,7 @@ Y puntuaba las frases con exclamaciones de aprobación:
 
 Era el final. Hubo un cuchicheo bastante largo, que d’Albufex escuchó sin interrumpir y del que Arsène Lupin no pudo captar ni una sílaba; luego el marqués se levantó y exclamó con voz alegre:
 
-—¡Ya está!… Gracias, Daubrecq. Y puedes creer que jamás olvidaré lo que acabas de hacer. Cuando pases necesidad no tendrás más que llamar a mi puerta: siempre habrá para ti un pedazo de pan en la cocina y un vaso de agua filtrada. Sebastiani, cuida al señor diputado exactamente como si fuera uno de tus hijos. Y, antes que nada, quítale las ataduras. Hay que no tener corazón para atar así a un semejante, como a un pollo en el asador.
+—¡Ya está!… Gracias, Daubrecq. Y puedes creer que jamás olvidaré lo que acabas de hacer. Cuando pases necesidad no tendrás más que llamar a mi puerta: siempre habrá para ti un pedazo de pan en la cocina y un vaso de agua filtrada. Sebastiani, cuida al señor diputado exactamente como si fuera uno de tus hijos. Y, antes que nada, quítale las ataduras. Hace falta no tener corazón para atar así a un semejante, como a un pollo en el asador.
 
 —¿Y si le diéramos de beber? —propuso el guarda.
 
@@ -176,19 +176,19 @@ El plan era sencillo: descolgarse con ayuda de la cuerda hasta el pie del acanti
 
 Tiró de la cuerda que llevaba consigo y buscó a tientas un saliente de la roca alrededor del cual pudiera pasarla, de modo que colgaran dos cabos iguales que agarraría a manos llenas. Pero, cuando hubo encontrado lo que necesitaba, en lugar de actuar, y deprisa, porque la tarea apremiaba, se quedó inmóvil, reflexionando. En el último momento, su proyecto ya no le satisfacía.
 
-«Absurdo —se decía—, lo que voy a hacer es absurdo e ilógico. ¿Qué me demuestra que d’Albufex y Sebastiani no se me escaparán? ¿Qué me demuestra siquiera que, una vez en mi poder, hablarán? No, me quedo. Hay algo mejor que intentar… mucho mejor. No es a esos dos a quienes debo atacar, sino a Daubrecq. Está exhausto, al límite de su resistencia. Si le ha dicho su secreto al marqués, no hay ninguna razón para que no me lo diga a mí cuando Clarisse y yo empleemos los mismos procedimientos. ¡Adjudicado! Raptemos al tal Daubrecq.»
+«Absurdo —se decía—, lo que voy a hacer es absurdo e ilógico. ¿Qué me demuestra que d’Albufex y Sebastiani no se me escaparán? ¿Qué me demuestra siquiera que, una vez en mi poder, hablarán? No, me quedo. Hay algo mejor que intentar… mucho mejor. No es a esos dos a quienes debo atacar, sino a Daubrecq. Está exhausto, al límite de su resistencia. Si le ha dicho su secreto al marqués, no hay ninguna razón para que no me lo diga a mí cuando Clarisse y yo empleemos los mismos procedimientos. ¡Adjudicado! Raptemos al tal Daubrecq».
 
 Y añadió para sus adentros:
 
-«Además, ¿qué arriesgo? Si fallo el golpe, Clarisse Mergy y yo nos vamos volando a París y, de acuerdo con Prasville, organizamos en la casa del *square* Lamartine una vigilancia minuciosa para que d’Albufex no pueda aprovecharse de las revelaciones que le ha hecho Daubrecq. Lo esencial es que Prasville esté avisado del peligro. Lo estará.»
+«Además, ¿qué arriesgo? Si fallo el golpe, Clarisse Mergy y yo nos vamos volando a París y, de acuerdo con Prasville, organizamos en la casa del *square* Lamartine una vigilancia minuciosa para que d’Albufex no pueda aprovecharse de las revelaciones que le ha hecho Daubrecq. Lo esencial es que Prasville esté avisado del peligro. Lo estará».
 
 Daban entonces las doce en la iglesia de un pueblo vecino. Aquello le dejaba a Lupin seis o siete horas para llevar a cabo su nuevo plan. Empezó enseguida.
 
 Al apartarse del orificio en cuyo fondo se abría la ventana, había tropezado, en una de las oquedades del acantilado, con una mata de arbustos pequeños. Con su navaja cortó una docena de ramas y las redujo todas a la misma medida. Luego, de su cuerda, sacó dos tramos iguales. Fueron los largueros de la escala. Entre esos largueros sujetó los doce palitos y confeccionó así una escala de cuerda de unos seis metros.
 
-Cuando volvió a su puesto, en la sala de los tormentos, junto a la cama de Daubrecq, ya no quedaba más que uno de los tres hijos. Fumaba en pipa junto a la lámpara. Daubrecq dormía.
+Cuando volvió a su puesto, en la sala de los tormentos ya no quedaba, junto a la cama de Daubrecq, más que uno de los tres hijos. Fumaba en pipa junto a la lámpara. Daubrecq dormía.
 
-«¡Demonios! —pensó Lupin—. ¿Se va a pasar este chico toda la noche en vela? En ese caso, no hay más que hacer que escabullirme…»
+«¡Demonios! —pensó Lupin—. ¿Se va a pasar este chico toda la noche en vela? En ese caso, no me queda más remedio que escabullirme…».
 
 La idea de que d’Albufex fuese dueño del secreto lo atormentaba vivamente. De la entrevista que había presenciado le quedaba la impresión muy clara de que el marqués «trabajaba por su cuenta» y de que no solo quería, al robar la lista, sustraerse a la acción de Daubrecq, sino también conquistar el poder de Daubrecq y reconstruir su fortuna con los mismos medios que Daubrecq había empleado.
 
@@ -206,7 +206,7 @@ Pero el hijo que velaba en la sala de los tormentos, como había vaciado su paqu
 
 Y Lupin se quedó estupefacto. Aún no se había cerrado la puerta cuando Daubrecq, que dormía tan profundamente, se sentó en su lecho, escuchó, puso un pie en el suelo, luego el otro y, de pie, algo vacilante, pero más firme, con todo, de lo que se habría podido creer, probó sus fuerzas.
 
-«Vaya —se dijo Lupin—, el mozo tiene aguante. Podrá muy bien contribuir él mismo a su rapto. Solo hay un punto que me inquieta… ¿Se dejará convencer? ¿Querrá seguirme? ¿No creerá que este socorro milagroso que le llega por vía celestial es una trampa del marqués?»
+«Vaya —se dijo Lupin—, el mozo tiene aguante. Podrá muy bien contribuir él mismo a su rapto. Solo hay un punto que me inquieta… ¿Se dejará convencer? ¿Querrá seguirme? ¿No creerá que este socorro milagroso que le llega por vía celestial es una trampa del marqués?».
 
 Pero de pronto Lupin se acordó de aquella carta que había hecho escribir a las ancianas primas de Daubrecq, aquella carta de recomendación, por así decirlo, que la mayor de las dos hermanas Rousselot había firmado con su nombre de pila, Euphrasie.
 
@@ -274,7 +274,7 @@ Lupin aguardó y dijo en voz baja:
 
 Lupin se puso manos a la obra. Llevaba una lima muy potente, y el hierro de los barrotes, oxidado y carcomido por el tiempo, era en algunos puntos casi quebradizo. Por dos veces se detuvo Lupin, con el oído al acecho. Pero era el trotecillo de una rata entre los escombros del piso de arriba, o el vuelo de un ave nocturna, y proseguía su tarea, alentado por Daubrecq, que escuchaba junto a la puerta y que lo habría avisado a la menor alarma.
 
-«¡Uf! —se dijo, dando el último golpe de lima—. Ya era hora, porque, la verdad, se está un poco estrecho en este maldito túnel… Sin contar el frío…»
+«¡Uf! —se dijo, dando el último golpe de lima—. Ya era hora, porque, la verdad, se está un poco estrecho en este maldito túnel… Sin contar el frío…».
 
 Hizo fuerza con todo su peso sobre el barrote que había serrado por abajo y consiguió apartarlo lo suficiente para que un hombre pudiera deslizarse entre los dos barrotes que quedaban. Luego tuvo que retroceder hasta el extremo del pasadizo, a la parte más ancha, donde había dejado la escala de cuerda. Después de sujetarla a los barrotes, llamó:
 
@@ -290,7 +290,7 @@ Lupin la desenrolló y dijo:
 
 En efecto, llegó bastante deprisa al orificio del pasadizo y se metió en él detrás de su salvador. El aire libre, sin embargo, pareció aturdirlo. Además, para darse fuerzas, se había bebido la mitad de la botella de vino, y tuvo un desfallecimiento que lo dejó tendido sobre la piedra del pasadizo durante media hora. Lupin, perdiendo la paciencia, lo estaba atando ya a uno de los extremos de la cuerda, cuyo otro extremo estaba anudado alrededor de los barrotes, y se disponía a deslizarlo hacia abajo como un fardo cuando Daubrecq se despertó, más despejado.
 
-—Ya pasó —murmuró—, me siento en buen estado. ¿Tardaremos mucho?
+—Ya pasó —murmuró—, ya me encuentro bien. ¿Tardaremos mucho?
 
 —Bastante; estamos a cincuenta metros de altura.
 

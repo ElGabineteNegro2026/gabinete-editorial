@@ -12,7 +12,7 @@ Examinaba el despacho y las huellas de la lucha que se había desarrollado en é
 
 Hicieron entrar entonces a Clarisse Mergy, que enseguida presentó al caballero que la acompañaba: un caballero de levita negra demasiado estrecha, bastante desaseado, de aire tímido, y que parecía muy apurado con su viejo sombrero hongo, con su paraguas de algodón, con su único guante, ¡con toda su persona!
 
-—El señor Nicole —dijo ella—, profesor particular y repetidor de mi pequeño Jacques. El señor Nicole me ha ayudado mucho con sus consejos desde hace un año. Fue él, en particular, quien reconstruyó toda la historia del tapón de cristal. Querría que conociera, igual que yo, si no tiene usted inconveniente en contármelos, los detalles de ese rapto… que me inquieta, que trastorna mis planes… y también los suyos, ¿no es así?
+—El señor Nicole —dijo ella—, profesor particular y repetidor de mi pequeño Jacques. El señor Nicole me ha ayudado mucho con sus consejos desde hace un año. Fue él, en particular, quien reconstruyó toda la historia del tapón de cristal. Querría que conociera, igual que yo, si no tiene usted inconveniente en contárnoslos, los detalles de ese rapto… que me inquieta, que trastorna mis planes… y también los suyos, ¿no es así?
 
 Prasville tenía plena confianza en Clarisse Mergy, cuyo odio implacable contra Daubrecq conocía y cuya colaboración en aquel asunto apreciaba. No puso, pues, ninguna dificultad en contar lo que sabía, gracias a ciertos indicios y, sobre todo, a la declaración de la portera.
 
@@ -22,7 +22,7 @@ Daubrecq, que había asistido como testigo al proceso de Gilbert y de Vaucheray,
 
 —¿No había siempre dos agentes de guardia? —preguntó Clarisse.
 
-—Estaban allí —afirmó Prasville—, pero a ciento cincuenta metros de distancia, y el rapto fue tan rápido que, por mucha prisa que se dieron, no pudieron interponerse.
+—Estaban allí —afirmó Prasville—, pero a ciento cincuenta metros de distancia, y el rapto fue tan rápido que, por mucha prisa que se dieran, no pudieron interponerse.
 
 —¿Y no sorprendieron nada? ¿No encontraron nada?
 
@@ -124,9 +124,9 @@ La señora Mergy, menos pronta a la esperanza, objetó:
 
 —¡Pero si todavía no la ha recuperado! Daubrecq resistirá… al menos el tiempo suficiente para que lleguemos hasta él. Piense usted: Prasville está a mis órdenes.
 
-—¿Y si le desenmascara? La más pequeña investigación demostrará que el tal Nicole no existe.
+—¿Y si lo desenmascara? La más pequeña investigación demostrará que el tal Nicole no existe.
 
-—Pero no demostrará que el tal Nicole no es otro que Arsène Lupin. Y además, esté tranquila: Prasville, que, por lo demás, como policía es una nulidad, Prasville no tiene más que un objetivo, hundir a su viejo enemigo Daubrecq. Para eso le vale cualquier medio, y no perderá el tiempo comprobando la identidad de un señor Nicole que le promete la cabeza de Daubrecq. Sin contar con que ha sido usted quien me ha llevado y con que, a fin de cuentas, mis pequeños talentos no han dejado de deslumbrarle. Así que adelante, y con audacia.
+—Pero no demostrará que el tal Nicole no es otro que Arsène Lupin. Y además, esté tranquila: Prasville, que, por lo demás, como policía es una nulidad, Prasville no tiene más que un objetivo, hundir a su viejo enemigo Daubrecq. Para eso le vale cualquier medio, y no perderá el tiempo comprobando la identidad de un señor Nicole que le promete la cabeza de Daubrecq. Sin contar con que ha sido usted quien me ha llevado y con que, a fin de cuentas, mis pequeños talentos no han dejado de deslumbrarlo. Así que adelante, y con audacia.
 
 A su pesar, Clarisse recobraba siempre la confianza junto a Lupin. El porvenir le pareció menos espantoso y admitió, se esforzó en admitir, que las posibilidades de salvar a Gilbert no habían disminuido con aquella horrible condena a muerte. Pero él no consiguió que Clarisse volviera a Bretaña. Quería estar allí y tomar parte en todas las esperanzas y en todas las angustias.
 
@@ -152,7 +152,7 @@ Solo una vez fue, durante el día, a casa del duque de Montmaur, cuya jauría ca
 
 —No cabe suponer —dijo Prasville— que el riquísimo duque de Montmaur, que no se ocupa más que de sus tierras y de sus cacerías y no hace política, se preste a que el diputado Daubrecq esté secuestrado en su castillo.
 
-Lupin fue de la misma opinión pero, como no quería dejar nada al azar, a la semana siguiente, una mañana, al ver a d’Albufex salir en traje de montar, lo siguió hasta la estación del Norte y tomó el mismo tren.
+Lupin fue de la misma opinión, pero, como no quería dejar nada al azar, a la semana siguiente, una mañana, al ver a d’Albufex salir en traje de montar, lo siguió hasta la estación del Norte y tomó el mismo tren.
 
 Se apeó en la estación de Aumale, donde d’Albufex encontró un carruaje que lo condujo hacia el castillo de Montmaur.
 
@@ -170,7 +170,7 @@ Un nombre le llamó la atención entre los de los monteros. Telegrafió en el ac
 
 La respuesta de Le Ballu no se hizo esperar.
 
-«Sebastiani (corso) fue recomendado al duque de Montmaur por el marqués d’Albufex. Vive, a una legua del castillo, en un pabellón de caza levantado entre las ruinas de la fortaleza feudal que fue la cuna de la familia de Montmaur.»
+«Sebastiani (corso) fue recomendado al duque de Montmaur por el marqués d’Albufex. Vive, a una legua del castillo, en un pabellón de caza levantado entre las ruinas de la fortaleza feudal que fue la cuna de la familia de Montmaur».
 
 —Ya está —le dijo Lupin a Clarisse Mergy, enseñándole la carta de Le Ballu—. Ese nombre de Sebastiani me había recordado enseguida que d’Albufex es de origen corso. Había ahí una relación…
 
@@ -298,7 +298,7 @@ Seguía hojeando el libro. Clarisse le preguntó:
 
 Recorría algunos pasajes del libro. Le llamó la atención un capítulo titulado «La torre de los Dos Amantes». Leyó las primeras líneas:
 
-«Antaño, las gentes del lugar llamaban al torreón la torre de los Dos Amantes, en recuerdo de un drama que lo ensangrentó en la Edad Media. El conde de Mortepierre, que había tenido la prueba de la infidelidad de su mujer, la había encerrado en la cámara de los tormentos. Pasó allí, según parece, veinte años. Una noche, su amante, el señor de Tancarville, tuvo la loca audacia de plantar una escala en el río y trepar después a lo largo del acantilado hasta la abertura de su cámara. Tras serrar los barrotes, logró liberar a la que amaba y bajó con ella con ayuda de una cuerda. Llegaban los dos a lo alto de la escala, que vigilaban unos amigos, cuando partió un disparo del camino de ronda y alcanzó al hombre en el hombro. Los dos amantes se precipitaron en el vacío…»
+«Antaño, las gentes del lugar llamaban al torreón la torre de los Dos Amantes, en recuerdo de un drama que lo ensangrentó en la Edad Media. El conde de Mortepierre, que había tenido la prueba de la infidelidad de su mujer, la había encerrado en la cámara de los tormentos. Pasó allí, según parece, veinte años. Una noche, su amante, el señor de Tancarville, tuvo la loca audacia de plantar una escala en el río y trepar después a lo largo del acantilado hasta la abertura de su cámara. Tras serrar los barrotes, logró liberar a la que amaba y bajó con ella con ayuda de una cuerda. Llegaban los dos a lo alto de la escala, que vigilaban unos amigos, cuando partió un disparo del camino de ronda y alcanzó al hombre en el hombro. Los dos amantes se precipitaron en el vacío…».
 
 Hubo un silencio tras aquella lectura, un largo silencio en el que cada cual reconstruía la trágica evasión. Así pues, tres o cuatro siglos antes, un hombre, arriesgando la vida para salvar a una mujer, había intentado aquella proeza inconcebible, y habría llegado a realizarla de no ser por la vigilancia de algún centinela atraído por el ruido. ¡Un hombre se había atrevido a aquello! ¡Un hombre había hecho aquello!
 
@@ -348,7 +348,7 @@ Por fortuna había, de trecho en trecho, pequeños huecos donde podía apoyar lo
 
 Al encontrar un hueco profundo, descansó en él. Estaba exhausto y, a punto de renunciar a la empresa, se preguntó si de veras valía la pena exponerse a semejantes peligros.
 
-«¡Caramba! —pensó—. Me parece que flaqueas, mi viejo Lupin. ¿Renunciar a la empresa? Entonces Daubrecq susurrará su secreto. El marqués será dueño de la lista. Lupin se volverá con las manos vacías, y Gilbert…»
+«¡Caramba! —pensó—. Me parece que flaqueas, mi viejo Lupin. ¿Renunciar a la empresa? Entonces Daubrecq susurrará su secreto. El marqués será dueño de la lista. Lupin se volverá con las manos vacías, y Gilbert…».
 
 Como la larga cuerda que se había atado alrededor de la cintura le causaba una molestia y un cansancio inútiles, Lupin se limitó a sujetar uno de los extremos a la hebilla del pantalón. Así la cuerda se iría desenrollando a lo largo de la subida, y a la vuelta le serviría de pasamanos.
 

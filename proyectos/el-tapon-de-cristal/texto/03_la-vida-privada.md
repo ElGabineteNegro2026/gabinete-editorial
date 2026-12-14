@@ -112,7 +112,7 @@ Tuvo que sentarse, y solo después de muchos esfuerzos logró tartamudear:
 
 —¿Y te quejas? ¡Una declaración de amor, evidentemente!
 
-—No… «Es para su señor», me dijo. «¿Mi señor?», le dije yo. «Sí, para el caballero que vive en su habitación.»
+—No… «Es para su señor», me dijo. «¿Mi señor?», le dije yo. «Sí, para el caballero que vive en su habitación».
 
 —¡Cómo!
 
@@ -130,7 +130,7 @@ Pero dentro había otro, en el que leyó:
 
 Rasgó el segundo sobre. Contenía una hoja de papel con estas palabras escritas en gruesas mayúsculas:
 
-«TODO LO QUE USTED HACE ES INÚTIL Y PELIGROSO… ABANDONE LA PARTIDA…»
+«TODO LO QUE USTED HACE ES INÚTIL Y PELIGROSO… ABANDONE LA PARTIDA…».
 
 Victoire soltó un gemido y se desmayó. En cuanto a Lupin, se sintió enrojecer hasta las orejas, como si lo hubieran ultrajado de la manera más grosera. Experimentaba la humillación de un duelista cuyas intenciones más secretas anunciase en voz alta un adversario burlón.
 
@@ -154,7 +154,7 @@ Unos postigos tapaban aquellas ventanas. Pero, como eran redondeadas por arriba,
 
 Enseguida comprobó que la persona a quien había tomado por un hombre era una mujer: una mujer aún joven, aunque en su cabellera negra se mezclaban algunas canas, una mujer de una elegancia muy sencilla, alta, cuyo hermoso rostro tenía esa expresión cansada y melancólica que da la costumbre de sufrir.
 
-«¿Dónde diablos la he visto? —se preguntó Lupin—. Porque, sin duda, conozco esos rasgos, esa mirada, esa fisonomía.»
+«¿Dónde diablos la he visto? —se preguntó Lupin—. Porque, sin duda, conozco esos rasgos, esa mirada, esa fisonomía».
 
 De pie, apoyada en la mesa, impasible, ella escuchaba a Daubrecq. Este, también de pie, le hablaba con animación. Le daba la espalda a Lupin, pero Lupin, inclinándose, vio un espejo en el que se reflejaba la imagen del diputado. Y se asustó al ver con qué ojos tan extraños, con qué aire de deseo brutal y salvaje miraba a su visitante.
 
@@ -168,9 +168,9 @@ Ella ya no se movía. Lo dominaba desde lo alto de su busto altivo, distraída, 
 
 Y el brazo se apartaba del busto, y Lupin vio que en el extremo de aquella mesa había una garrafa con un tapón de cabeza dorada. La mano alcanzó la garrafa, tanteó, se elevó suavemente y cogió el tapón. Un rápido movimiento de cabeza, una ojeada, y el tapón volvió a su sitio. Sin duda no era aquello lo que la mujer esperaba.
 
-«¡Pardiez! —se dijo Lupin—. También ella anda detrás del tapón de cristal. Decididamente, el asunto se complica cada día más.»
+«¡Pardiez! —se dijo Lupin—. También ella anda detrás del tapón de cristal. Decididamente, el asunto se complica cada día más».
 
-Pero, al observar de nuevo a la visitante, le dejó estupefacto la expresión súbita e imprevista de su rostro, una expresión terrible, implacable, feroz. Y vio que la mano proseguía su maniobra alrededor de la mesa y que, con un deslizamiento ininterrumpido, con una maniobra solapada, apartaba unos libros y, lenta, segura, se acercaba a un puñal cuya hoja brillaba entre las hojas de papel dispersas.
+Pero, al observar de nuevo a la visitante, le dejó estupefacto la expresión súbita e imprevista de su rostro, una expresión terrible, implacable, feroz. Y vio que la mano proseguía su maniobra alrededor de la mesa y que, con un deslizamiento ininterrumpido, solapado, apartaba unos libros y, lenta, segura, se acercaba a un puñal cuya hoja brillaba entre los papeles dispersos.
 
 Nerviosamente agarró el mango.
 
@@ -200,7 +200,7 @@ Y la acompañó a la salida.
 
 Dos minutos más tarde la verja del jardín volvía a cerrarse.
 
-«Lástima no poder salir corriendo tras esta extraña persona y charlar un poco con ella sobre el tal Daubrecq. Me da en la nariz que entre los dos haríamos un buen trabajo.»
+«Lástima no poder salir corriendo tras esta extraña persona y charlar un poco con ella sobre el tal Daubrecq. Me da en la nariz que entre los dos haríamos un buen trabajo».
 
 En todo caso, había un punto que aclarar. El diputado Daubrecq, cuya vida era tan ordenada y en apariencia tan ejemplar, ¿no recibía ciertas visitas por la noche, cuando la policía ya no vigilaba el palacete?
 
@@ -244,11 +244,11 @@ Leyó:
 
 Los acontecimientos dieron nueva fuerza a la suposición de Lupin. Tres días después llegó otro visitante, que entregó a Daubrecq una suma importante. Y dos días más tarde, otro, que dejó un collar de perlas.
 
-El primero se llamaba Dechaumont, senador, antiguo ministro. El segundo era el marqués de Albufex, diputado bonapartista, antiguo jefe de la oficina política del príncipe Napoleón.
+El primero se llamaba Dechaumont, senador, antiguo ministro. El segundo era el marqués d’Albufex, diputado bonapartista, antiguo jefe de la oficina política del príncipe Napoleón.
 
 Con estos dos, la escena fue más o menos parecida a la entrevista del diputado Langeroux: una escena violenta y trágica que terminó con la victoria de Daubrecq.
 
-«Y así sucesivamente —pensó Lupin cuando tuvo estos informes—. He asistido a cuatro visitas. No sabré más si hay diez, veinte o treinta… Me basta con conocer, por mis amigos de guardia, el nombre de los visitantes. ¿Iré a verlos?… ¿Para qué? No tienen ninguna razón para confiarse a mí. Por otra parte, ¿debo entretenerme aquí en pesquisas que no avanzan y que Victoire puede proseguir perfectamente sola?»
+«Y así sucesivamente —pensó Lupin cuando tuvo estos informes—. He asistido a cuatro visitas. No sabré más si hay diez, veinte o treinta… Me basta con conocer, por mis amigos de guardia, el nombre de los visitantes. ¿Iré a verlos?… ¿Para qué? No tienen ninguna razón para confiarse a mí. Por otra parte, ¿debo entretenerme aquí en pesquisas que no avanzan y que Victoire puede proseguir perfectamente sola?».
 
 Estaba en un gran aprieto. Las noticias de la instrucción contra Gilbert y Vaucheray eran cada vez peores, los días pasaban y no transcurría una hora sin que se preguntase —¡y con qué angustia!— si todos sus esfuerzos no conducirían, aun admitiendo que tuviera éxito, a resultados irrisorios y absolutamente ajenos al fin que perseguía.
 
@@ -278,7 +278,7 @@ En aquel momento Achille, el criado, le trajo un telegrama dirigido al señor Mi
 
 Sobre la chimenea, a su lado, había un jarrón con flores. Lupin lo agarró y lo hizo añicos.
 
-—Entendido, entendido —rechinó—. Juegan conmigo como yo acostumbro a jugar con los demás. Los mismos procedimientos. Los mismos artificios. Solo que hay una diferencia…
+—Entendido, entendido —masculló entre dientes—. Juegan conmigo como yo acostumbro a jugar con los demás. Los mismos procedimientos. Los mismos artificios. Solo que hay una diferencia…
 
 ¿Qué diferencia? No lo sabía muy bien. La verdad es que también él estaba desconcertado, turbado hasta lo más hondo de su ser, y que solo seguía actuando por obstinación, por deber, por así decirlo, sin poner en la tarea su buen humor y su brío habituales.
 
@@ -290,7 +290,7 @@ No contaba con la habilidad de Daubrecq.
 
 A las siete y media se abrió de par en par la verja del jardín, brotó un resplandor vivo y una motocicleta cruzó rápidamente la acera, bordeó el *square*, giró delante del automóvil y salió disparada hacia el Bois a tal velocidad que habría sido absurdo lanzarse en su persecución.
 
-—Buen viaje, señor Dumollet —dijo Lupin, que intentó bromear, pero que en el fondo no se le pasaba la rabia.
+—Buen viaje, señor Dumollet —dijo Lupin, que intentaba bromear, aunque en el fondo no se le pasaba la rabia.
 
 Observó a sus cómplices con la esperanza de que alguno se permitiese una sonrisa burlona. ¡Qué feliz habría sido descargando los nervios sobre él!
 
@@ -308,7 +308,7 @@ Durante el entreacto, a una luz más viva, distinguió el perfil de Daubrecq. La
 
 Los dos hablaban en voz baja y, cuando volvió a alzarse el telón, siguieron hablando, pero de tal modo que Lupin no distinguía ni una palabra.
 
-Pasaron diez minutos. Llamaron a su puerta. Era un inspector del teatro.
+Pasaron diez minutos. Llamaron a la puerta del palco vecino. Era un inspector del teatro.
 
 —El señor diputado Daubrecq, ¿verdad? —preguntó.
 
@@ -318,7 +318,7 @@ Pasaron diez minutos. Llamaron a su puerta. Era un inspector del teatro.
 
 —Pero ¿quién?
 
-—El señor marqués de Albufex.
+—El señor marqués d’Albufex.
 
 —¿Eh?… ¿Qué?
 
@@ -360,7 +360,7 @@ Ella hizo un movimiento para huir. Él la retuvo y le dijo con viveza:
 
 Ella se asustó.
 
-—¡Cómo! ¿Entonces no es el marqués de Albufex?
+—¡Cómo! ¿Entonces no es el marqués d’Albufex?
 
 —No, es uno de mis cómplices.
 
@@ -458,9 +458,9 @@ No tardó mucho. El diputado se asfixiaba. De un golpe en la mandíbula lo dejó
 
 Pero, cuando se volvió, vio que la mujer se había marchado.
 
-No podía estar lejos. Saltó fuera del palco y echó a correr, sin preocuparse de acomodadoras ni de revisores.
+No podía estar lejos. Saltó fuera del palco y echó a correr, sin preocuparse de acomodadoras ni de porteros.
 
-En efecto, al llegar a la rotonda de la planta baja, la divisó a través de una puerta abierta: cruzaba la acera de la calle de la Chaussée-d'Antin.
+En efecto, al llegar a la rotonda de la planta baja, la divisó a través de una puerta abierta: cruzaba la acera de la calle de la Chaussée-d’Antin.
 
 Subía a un automóvil cuando la alcanzó.
 
@@ -482,7 +482,7 @@ Maquinalmente, para distraerse, cogió el correo de la tarde y rasgó la faja de
 
 »No cabe duda de que se acabará descubriendo también el verdadero nombre de su cómplice Gilbert. En cualquier caso, el juez de instrucción está resuelto a remitir el caso cuanto antes a la sala de acusación.
 
-»Nadie se quejará de la lentitud de la justicia.»
+»Nadie se quejará de la lentitud de la justicia».
 
 Entre otros periódicos y prospectos había una carta.
 
@@ -492,6 +492,6 @@ Al verla, Lupin dio un respingo. Iba dirigida al señor de Beaumont (Michel).
 
 Contenía estas pocas palabras:
 
-«¡Jefe, socorro! Tengo miedo… tengo miedo…»
+«¡Jefe, socorro! Tengo miedo… tengo miedo…».
 
 Aquella noche fue también para Lupin una noche de insomnio y de pesadillas. Aquella noche, una vez más, lo torturaron visiones abominables, aterradoras.

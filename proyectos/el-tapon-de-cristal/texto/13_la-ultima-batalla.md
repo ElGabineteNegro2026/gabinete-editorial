@@ -2,7 +2,7 @@
 
 Al volver a su despacho, Prasville reconoció en la sala de espera, sentado en un banco, al tal Nicole, con su espalda encorvada, su aire enfermizo, su paraguas de algodón, su sombrero abollado y su único guante.
 
-«Es él, sin duda —se dijo Prasville, que había temido un instante que Lupin le hubiera despachado a otro señor Nicole—. Y, si viene en persona, es que no sospecha en absoluto que lo han desenmascarado.»
+«Es él, sin duda —se dijo Prasville, que había temido un instante que Lupin le hubiera despachado a otro señor Nicole—. Y, si viene en persona, es que no sospecha en absoluto que lo han desenmascarado».
 
 Y, por tercera vez, dijo:
 
@@ -18,7 +18,7 @@ Volvió a cerrar la puerta de su despacho e hizo venir a su secretario.
 
 En cuanto se quedó solo, Prasville ocultó con unos papeles el botón del timbre eléctrico dispuesto sobre su escritorio y colocó, detrás de una muralla de libros, dos revólveres de dimensiones respetables.
 
-«Ahora —se dijo—, juguemos con cuidado. Si tiene la lista, cojámosla. Si no la tiene, cojámoslo a él. Y, si es posible, cojamos a los dos. Lupin y la lista de los Veintisiete en el mismo día, y sobre todo después del escándalo de esta mañana: eso me pondría singularmente en primer plano.»
+«Ahora —se dijo—, juguemos con cuidado. Si tiene la lista, cojámosla. Si no la tiene, cojámoslo a él. Y, si es posible, cojamos a los dos. Lupin y la lista de los Veintisiete en el mismo día, y sobre todo después del escándalo de esta mañana: eso me pondría singularmente en primer plano».
 
 Llamaban a la puerta. Gritó:
 
@@ -142,11 +142,11 @@ Sin atreverse todavía a atacarlo de frente, casi intimidado, Prasville dijo:
 
 —Dios mío, no —dijo el señor Nicole riendo—. ¡Ah, desde luego, estaba resuelto a todo! Y, cuando el bueno de Daubrecq fue exhumado por mis cuidados del baúl en el que viajaba a toda velocidad, con unas gotas de cloroformo por todo alimento, yo lo había preparado todo para que el baile empezara en el acto. ¡Oh, nada de torturas inútiles!… Nada de sufrimientos vanos… No… La muerte, simplemente… La punta de una aguja larga que se coloca sobre el pecho, en el sitio del corazón, y que se va hundiendo poco a poco, suavemente, delicadamente. Nada más… Pero esa punta la habría dirigido la señora Mergy… Comprenderá usted… una madre es despiadada… ¡una madre cuyo hijo va a morir!… «Habla, Daubrecq, o la hundo… ¿No quieres hablar? Entonces gano un milímetro… y luego otro más…». Y el corazón del paciente deja de latir, ese corazón que siente acercarse la aguja… Y luego un milímetro más… y luego otro más… ¡Ah, le juro por Dios que habría hablado, el bandido! E, inclinados sobre él, esperábamos que se despertara, temblando de impaciencia, tanta prisa teníamos… ¿Se lo imagina usted, señor secretario general? El bandido tendido en un diván, bien atado, con el pecho desnudo, y haciendo esfuerzos por librarse de los vapores del cloroformo que lo aturden. Respira más deprisa… resopla… Recobra el conocimiento… Mueve los labios… Ya Clarisse Mergy murmura:
 
-»“Soy yo… soy yo, Clarisse… ¿Vas a responder, miserable?”
+»“Soy yo… soy yo, Clarisse… ¿Vas a responder, miserable?”.
 
 »Ha puesto el dedo sobre el pecho de Daubrecq, en el sitio donde el corazón se mueve como un animalito escondido bajo la piel. Pero me dice:
 
-»“Sus ojos… sus ojos… no los veo bajo las gafas… Quiero verlos…”
+»“Sus ojos… sus ojos… no los veo bajo las gafas… Quiero verlos…”.
 
 »Y yo también quiero verlos, esos ojos que no conozco… Quiero ver su angustia y quiero leer en ellos, antes incluso de oír una palabra, el secreto que brotará del fondo del ser aterrorizado. Quiero ver. Estoy ávido de ver. El acto que voy a realizar me excita ya. Me parece que, cuando haya visto, el velo se rasgará. Sabré. Es un presentimiento. Es la intuición profunda de la verdad lo que me trastorna. Los quevedos ya no están, pero las gruesas gafas opacas siguen ahí. Y se las arranco bruscamente. Y, bruscamente, sacudido por una visión desconcertante, deslumbrado por la claridad súbita que me golpea, y riendo, pero riendo hasta desencajarme la mandíbula, de un golpe de pulgar, ¡hala!, ¡le hago saltar el ojo izquierdo!
 
@@ -170,7 +170,7 @@ Prasville estaba anonadado. ¿Adónde quería ir a parar su extraño visitante? 
 
 —¿Qué?
 
-—En su ojo, se lo repito. Y es una verdad que lógicamente habría tenido que venirme a la mente, en lugar de serme revelada por el azar. Y he aquí por qué. Daubrecq, sabiendo que Clarisse Mergy había sorprendido una carta suya en la que pedía a un fabricante inglés que «vaciara el cristal por dentro de modo que quedara un hueco que fuera imposible sospechar», tenía que desviar las pesquisas, por prudencia. Y así fue como mandó hacer, según un modelo proporcionado, un tapón de cristal «vaciado por dentro». Y es detrás de ese tapón de cristal detrás del que usted y yo corremos desde hace meses, y es ese tapón de cristal el que yo desenterré del fondo de un paquete de tabaco… cuando lo que había que hacer…
+—En su ojo, se lo repito. Y es una verdad que lógicamente habría tenido que venirme a la mente, en lugar de serme revelada por el azar. Y he aquí por qué. Daubrecq, sabiendo que Clarisse Mergy había sorprendido una carta suya en la que pedía a un fabricante inglés que «vaciara el cristal por dentro de modo que quedara un hueco que fuera imposible sospechar», tenía que desviar las pesquisas, por prudencia. Y así fue como mandó hacer, según un modelo proporcionado, un tapón de cristal «vaciado por dentro». Y ese es el tapón de cristal tras el que usted y yo corremos desde hace meses, y ese es el tapón de cristal que yo desenterré del fondo de un paquete de tabaco… cuando lo que había que hacer…
 
 —¿Cuando lo que había que hacer…? —preguntó Prasville, intrigado.
 
@@ -224,7 +224,7 @@ El señor Nicole, que lo miraba, le dijo:
 
 Hubo un silencio, durante el cual los dos hombres se observaban sin aparentarlo. El señor Nicole parecía esperar la continuación de la conversación. Prasville, que, al abrigo de los libros amontonados sobre la mesa, empuñaba con una mano el revólver y con la otra rozaba el botón del timbre eléctrico, Prasville sentía con un placer áspero toda la fuerza de su posición. Era dueño de la lista. ¡Era dueño de Lupin!
 
-«Si se mueve —pensaba—, le apunto con el revólver y llamo. Si me ataca, disparo.»
+«Si se mueve —pensaba—, le apunto con el revólver y llamo. Si me ataca, disparo».
 
 Por fin, el señor Nicole prosiguió:
 
@@ -258,7 +258,7 @@ Prasville meneó la cabeza.
 
 —Así, sin más. Considero que, tal como están las cosas, después del escándalo de esta noche, es imposible intentar nada en favor de Gilbert. Además, una gestión en ese sentido ante el Elíseo, en la forma en que se presenta, constituye un verdadero chantaje, al que decididamente me niego a prestarme.
 
-—Es usted muy libre, caballero. Esos escrúpulos, aunque tardíos, puesto que ayer no los tenía, esos escrúpulos le honran. Pero entonces, señor secretario general, roto el pacto que concluimos, devuélvame la lista de los Veintisiete.
+—Es usted muy libre, caballero. Esos escrúpulos, aunque tardíos, puesto que ayer no los tenía, esos escrúpulos lo honran. Pero entonces, señor secretario general, roto el pacto que concluimos, devuélvame la lista de los Veintisiete.
 
 —¿Para qué?
 
@@ -296,7 +296,7 @@ El señor Nicole arrimó la silla al escritorio, apoyó los dos codos sobre los 
 
 —¿Qué puedo hacer? —repitió el señor Nicole con ironía.
 
-—¡Pues sí! Como el talismán ya no le protege, ya no vale usted más de lo que puede valer un hombre solo que se ha aventurado en el corazón mismo de la Prefectura de Policía, entre unas cuantas docenas de mocetones que esperan detrás de cada una de estas puertas y unos cuantos centenares más que acudirán a la primera señal.
+—¡Pues sí! Como el talismán ya no lo protege, ya no vale usted más de lo que puede valer un hombre solo que se ha aventurado en el corazón mismo de la Prefectura de Policía, entre unas cuantas docenas de mocetones que esperan detrás de cada una de estas puertas y unos cuantos centenares más que acudirán a la primera señal.
 
 El señor Nicole se encogió de hombros y miró a Prasville con mucha lástima.
 
@@ -330,9 +330,9 @@ Se inclinó hacia Prasville y, con mucha suavidad, en un tono de confidencia, am
 
 —Louis Prasville.
 
-—¿Qué está usted diciendo? —balbuceó Prasville.
+—¿Qué cuento es ese? —balbuceó Prasville.
 
-—No estoy diciendo: estoy hablando. Y digo que, si usted me ha desenmascarado, su propia máscara ya no se sostiene mucho, y que lo que se ve debajo no es nada bonito, nada bonito.
+—No es ningún cuento: hablo en serio. Y digo que, si usted me ha desenmascarado, su propia máscara ya no se sostiene mucho, y que lo que se ve debajo no es nada bonito, nada bonito.
 
 Prasville se había levantado. El señor Nicole dio un violento puñetazo sobre la mesa y exclamó:
 
@@ -392,7 +392,7 @@ Y, más bajo, pero de manera que el señor Nicole lo oyera:
 
 Cogió el sombrero, el bastón y el gabán que le tendía el señor Nicole, y salió.
 
-«Mis más sinceras felicitaciones, caballero —murmuró Lupin cuando la puerta se hubo cerrado—: se ha mostrado usted de una corrección perfecta… Y yo también, por lo demás… con una pizca de desprecio quizá demasiado visible… y un poco demasiado de brutalidad. Pero ¡bah!, estos asuntos hay que llevarlos a tambor batiente. Hay que aturdir al enemigo. Y además, qué demonios, cuando uno tiene la conciencia de un armiño, nunca se trata con demasiada altivez a esa clase de gente. Levanta la cabeza, Lupin. Has sido el paladín de la moral ultrajada. Siéntete orgulloso de tu obra. Y ahora, coge una silla, estírate y duerme. Bien te lo has ganado.»
+«Mis más sinceras felicitaciones, caballero —murmuró Lupin cuando la puerta se hubo cerrado—: se ha mostrado usted de una corrección perfecta… Y yo también, por lo demás… con una pizca de desprecio quizá demasiado visible… y un poco demasiado de brutalidad. Pero ¡bah!, estos asuntos hay que llevarlos a tambor batiente. Hay que aturdir al enemigo. Y además, qué demonios, cuando uno tiene la conciencia de un armiño, nunca se trata con demasiada altivez a esa clase de gente. Levanta la cabeza, Lupin. Has sido el paladín de la moral ultrajada. Siéntete orgulloso de tu obra. Y ahora, coge una silla, estírate y duerme. Bien te lo has ganado».
 
 Cuando Prasville volvió, encontró a Lupin profundamente dormido y tuvo que darle unos golpecitos en el hombro para despertarlo.
 
@@ -456,7 +456,7 @@ Daubrecq tuvo un arrebato de rabia.
 
 —No vale la pena —dijo Prasville—. Estás acabado. Privado de la lista, sin defensa alguna, te vas a hundir tú solo. Y yo asistiré a tu derrumbe. Esa es mi venganza.
 
-—¡Y te lo crees! —exclamó Daubrecq, exasperado—. Te crees que se me estrangula como a un pollo, que no sabré defenderme, que ya no tengo garras ni colmillos para morder. Pues bien, amiguito, si me quedo en la estacada, siempre habrá uno que caiga conmigo… y ese será el señor Prasville, el socio de Stanislas Vorenglade, el cual Stanislas Vorenglade va a entregarme todas las pruebas posibles contra él, con qué meterte en la cárcel en el acto. ¡Ah, te tengo cogido, amigo mío! Con esas cartas irás derecho, ¡rediez! Y todavía habrá días felices para el diputado Daubrecq. ¿Qué? ¿Te ríes? ¿Es que acaso esas cartas no existen?
+—¡Y te lo crees! —exclamó Daubrecq, exasperado—. Te crees que se me estrangula como a un pollo, que no sabré defenderme, que ya no tengo garras ni colmillos para morder. Pues bien, amiguito, si me quedo en la estacada, siempre habrá uno que caiga conmigo… y ese será el señor Prasville, el socio de Stanislas Vorenglade, el cual Stanislas Vorenglade va a entregarme todas las pruebas posibles contra él, con las que meterte en la cárcel en el acto. ¡Ah, te tengo cogido, amigo mío! Con esas cartas andarás derechito, ¡rediez! Y todavía habrá días felices para el diputado Daubrecq. ¿Qué? ¿Te ríes? ¿Es que acaso esas cartas no existen?
 
 Prasville se encogió de hombros.
 
@@ -478,11 +478,11 @@ Se marchó riéndose a carcajadas y dejando a Prasville completamente hundido.
 
 ¡Así que Arsène Lupin no poseía ninguna prueba, y cuando amenazaba, y cuando ordenaba, y cuando lo trataba a él, a Prasville, con aquella desenvoltura insolente, todo aquello era comedia, un farol!
 
-«Pero no… pero no, no es posible —repetía el secretario general—… Tengo el sobre lacrado… Aquí está… No tengo más que abrirlo.»
+«Pero no… pero no, no es posible —repetía el secretario general—… Tengo el sobre lacrado… Aquí está… No tengo más que abrirlo».
 
 No se atrevía a abrirlo. Lo manoseaba, lo sopesaba, lo escrutaba… Y la duda le penetró tan deprisa en la mente que no tuvo la menor sorpresa, después de abrirlo, al comprobar que contenía cuatro hojas de papel en blanco.
 
-«Vamos —se dijo—, no estoy a la altura de estos mozos. Pero no todo ha terminado.»
+«Vamos —se dijo—, no estoy a la altura de estos mozos. Pero no todo ha terminado».
 
 En efecto, no todo había terminado. Si Lupin había actuado con tanta audacia, era porque las cartas existían y porque contaba con comprárselas a Stanislas Vorenglade. Pero, puesto que, por otra parte, Vorenglade no se encontraba en París, la tarea de Prasville consistía sencillamente en adelantarse a la gestión de Lupin ante Vorenglade y en obtener de Vorenglade, costara lo que costase, la devolución de aquellas cartas tan peligrosas.
 
@@ -548,7 +548,7 @@ Vorenglade miró a los dos hombres, reconoció a Prasville y a Daubrecq, y sonri
 
 El caballero de edad, un anciano arrebujado en pieles y encorvado sobre un bastón, saludó.
 
-«Es Lupin —pensó Prasville—, no cabe duda de que es Lupin.»
+«Es Lupin —pensó Prasville—, no cabe duda de que es Lupin».
 
 Y echó una ojeada hacia los inspectores, dispuesto a llamarlos. Pero el caballero de edad explicó:
 
@@ -614,7 +614,7 @@ Extraña evasión, cuyos menores detalles siguen siendo inexplicables y que, tan
 
 Lupin vaciló unos segundos y luego me dijo sonriendo:
 
-—Querido amigo, voy a revelarle un secreto que me cubrirá de ridículo a sus ojos. Pero ya sabe usted que siempre he sido sentimental como un colegial e ingenuo como una colegiala. Pues bien, la noche en que volví junto a Clarisse Mergy y le anuncié las noticias del día —parte de las cuales, por lo demás, ya conocía—, sentí dos cosas, muy profundamente. Primero, que sentía por ella un afecto mucho más vivo de lo que creía; y luego, en cambio, que ella sentía por mí un sentimiento que no estaba exento ni de desprecio, ni de rencor, ni siquiera de cierta aversión.
+—Querido amigo, voy a revelarle un secreto que me cubrirá de ridículo a sus ojos. Pero ya sabe usted que siempre he sido sentimental como un colegial e ingenuo como una colegiala. Pues bien, la noche en que volví junto a Clarisse Mergy y le anuncié las noticias del día —parte de las cuales, por lo demás, ya conocía—, comprendí dos cosas, muy profundamente. Primero, que sentía por ella un afecto mucho más vivo de lo que creía; y luego, en cambio, que ella sentía por mí un sentimiento que no estaba exento ni de desprecio, ni de rencor, ni siquiera de cierta aversión.
 
 —¡Bah! ¿Y por qué?
 
@@ -628,7 +628,7 @@ Comprendí que la herida era más profunda de lo que confesaba, y le dije:
 
 —Entonces, ¿la amó usted?
 
-—Creo incluso —dijo en tono burlón— que la pedí en matrimonio. ¿No es así? Acababa de salvar a su hijo… Entonces… me imaginaba… ¡Qué jarro de agua fría!… Aquello enfrió las cosas entre nosotros… Desde entonces…
+—Creo incluso —dijo en tono burlón— que la pedí en matrimonio. ¿No es así? Acababa de salvar a su hijo… Entonces… me imaginaba… ¡Qué jarro de agua fría!… Aquello nos distanció… Desde entonces…
 
 —Pero desde entonces, ¿la ha olvidado?
 

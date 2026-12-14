@@ -6,7 +6,7 @@ La noche misma de aquel sábado en que Lupin, Grognard y Le Ballu se adentraban 
 
 Aquella habitación estaba separada de la 129 por una doble puerta. En cuanto se quedó sola, Clarisse apartó la cortina que ocultaba la primera hoja, descorrió sin ruido el cerrojo y pegó la oreja a la segunda hoja.
 
-«Está aquí —pensó—… Se está vistiendo para ir al círculo… como ayer.»
+«Está aquí —pensó—… Se está vistiendo para ir al círculo… como ayer».
 
 Cuando su vecino hubo salido, ella pasó al pasillo y, aprovechando un segundo en que el pasillo estaba desierto, se acercó a la puerta de la 129. La puerta estaba cerrada con llave.
 
@@ -28,7 +28,7 @@ Revolvió los compartimentos de un baúl y los bolsillos de una maleta. Registr�
 
 Se estremeció al ver en el balcón un trozo de papel arrugado, tirado allí como al azar.
 
-«¿Y si, por una astucia de Daubrecq —pensó Clarisse—, ese trozo de papel contuviera…?»
+«¿Y si, por una astucia de Daubrecq —pensó Clarisse—, ese trozo de papel contuviera…?».
 
 —No —dijo una voz detrás de ella, en el momento en que ponía la mano en la falleba.
 
@@ -74,9 +74,9 @@ Luego los dos criados se retiraron.
 
 Y, sin parecer advertir que Clarisse no daba muestra alguna de querer hacer honor a su invitación, se sentó y empezó a comer, sin dejar de hablar:
 
-—Pues sí, a fe mía, esperaba que acabaría por concederme este *tête-à-tête*. Desde hace casi ocho días que me rodea usted con su vigilancia asidua, me decía: «Veamos… ¿qué preferirá? ¿El champán dulce? ¿El champán seco? ¿El *extra-dry*?». La verdad, estaba perplejo. Sobre todo desde que salimos de París. Le había perdido la pista; es decir, que temía mucho que usted hubiera perdido la mía y hubiese renunciado a esa persecución que me resultaba tan agradable. Sus bonitos ojos negros, tan brillantes de odio bajo sus cabellos algo grises, me faltaban en mis paseos. Pero esta mañana lo he comprendido: la habitación contigua a esta estaba libre por fin, y mi amiga Clarisse había podido instalarse, ¿cómo diría yo?…, a mi cabecera. Desde ese momento me quedé tranquilo. Al volver aquí, en lugar de almorzar en el restaurante como es mi costumbre, contaba con encontrarla a usted ordenando mis cosillas a su manera y según sus gustos particulares. De ahí que encargara dos cubiertos… uno para su servidor y otro para su bella amiga.
+—Pues sí, a fe mía, esperaba que acabaría por concederme este *tête-à-tête*. Desde hace casi ocho días, mientras usted me rodeaba con su vigilancia asidua, me decía: «Veamos… ¿qué preferirá? ¿El champán dulce? ¿El champán seco? ¿El *extra-dry*?». La verdad, estaba perplejo. Sobre todo desde que salimos de París. Le había perdido la pista; es decir, que temía mucho que usted hubiera perdido la mía y hubiese renunciado a esa persecución que me resultaba tan agradable. Sus bonitos ojos negros, tan brillantes de odio bajo sus cabellos algo grises, me faltaban en mis paseos. Pero esta mañana lo he comprendido: la habitación contigua a esta estaba libre por fin, y mi amiga Clarisse había podido instalarse, ¿cómo diría yo?…, a mi cabecera. Desde ese momento me quedé tranquilo. Al volver aquí, en lugar de almorzar en el restaurante como es mi costumbre, contaba con encontrarla a usted ordenando mis cosillas a su manera y según sus gustos particulares. De ahí que encargara dos cubiertos… uno para su servidor y otro para su bella amiga.
 
-Ahora ella le escuchaba, ¡y con qué terror! ¡Así que Daubrecq se sabía espiado! ¡Así que desde hacía ocho días se burlaba de ella y de todas sus maniobras!
+Ahora ella lo escuchaba, ¡y con qué terror! ¡Así que Daubrecq se sabía espiado! ¡Así que desde hacía ocho días se burlaba de ella y de todas sus maniobras!
 
 En voz baja, con la mirada ansiosa, le dijo:
 
@@ -124,7 +124,7 @@ El insulto de aquel tuteo le infundió una energía imprevista y la hizo estreme
 
 Él se encogió de hombros y prosiguió:
 
-—Vamos, veo que todavía no está usted del todo a punto. Será, sin duda, porque le queda la esperanza de algún socorro. ¿Prasville, quizá? Ese excelente Prasville, de quien es usted el brazo derecho… Mi buena amiga, va usted mal encaminada. Figúrese que Prasville está comprometido en el asunto del canal. No directamente… Es decir, su nombre no está en la lista de los Veintisiete, pero figura en ella con el nombre de uno de sus amigos, el antiguo diputado Vorenglade, Stanislas Vorenglade, su testaferro, por lo visto, un pobre diablo al que yo dejaba en paz, y con razón. Yo no sabía nada de todo eso, y he aquí que esta mañana me anuncian, por carta, la existencia de un paquete de documentos que prueban la complicidad de nuestro señor Prasville. ¿Y quién me lo anuncia? ¡El propio Vorenglade! Vorenglade, que, harto de arrastrar su miseria, quiere hacerle chantaje a Prasville, a riesgo de que lo detengan a él también, y que no pide otra cosa que entenderse conmigo. ¡Y Prasville salta! ¡Ja, ja! Esta sí que es buena… ¡Y le juro que va a saltar, el bandido! ¡Rediez, con lo que me ha fastidiado! ¡Ah, Prasville, amigo mío, bien merecido lo tienes!…
+—Vamos, veo que todavía no está usted del todo a punto. Será, sin duda, porque le queda la esperanza de algún socorro. ¿Prasville, quizá? Ese excelente Prasville, de quien es usted el brazo derecho… Mi buena amiga, va usted mal encaminada. Figúrese que Prasville está comprometido en el asunto del canal. No directamente… Es decir, su nombre no está en la lista de los Veintisiete, pero figura en ella con el nombre de uno de sus amigos, el antiguo diputado Vorenglade, Stanislas Vorenglade, su testaferro, por lo visto, un pobre diablo al que yo dejaba en paz, y con razón. Yo no sabía nada de todo eso, y he aquí que esta mañana me anuncian, por carta, la existencia de un paquete de documentos que prueban la complicidad de nuestro señor Prasville. ¿Y quién me lo anuncia? ¡El propio Vorenglade! Vorenglade, que, harto de arrastrar su miseria, quiere hacerle chantaje a Prasville, a riesgo de que lo detengan a él también, y que no pide otra cosa que entenderse conmigo. ¡Y Prasville salta por los aires! ¡Ja, ja! Esta sí que es buena… ¡Y le juro que va a saltar, el bandido! ¡Rediez, con lo que me ha fastidiado! ¡Ah, Prasville, amigo mío, bien merecido lo tienes!…
 
 Se frotaba las manos, feliz con aquella nueva venganza que se anunciaba. Y prosiguió:
 
@@ -148,15 +148,15 @@ El tal Jacob sacó del bolsillo interior de la chaqueta una libreta, la hojeó y
 
 »*Jueves.* — Montecarlo. Esos tres señores registran los hoteles.
 
-»*Viernes.* — Excursiones rápidas a La Turbie, al Cap-d’Ail, al Cap-Martin. El señor Daubrecq me telefonea. Juzga más prudente enviar a esos señores a Italia. Les hago, pues, dirigir por el mozo del hotel Franklin un despacho que los cita en San Remo.
+»*Viernes.* — Excursiones rápidas a La Turbie, al Cap-d’Ail, al Cap-Martin. El señor Daubrecq me telefonea. Juzga más prudente enviar a esos señores a Italia. Hago, pues, que el mozo del hotel Franklin les dirija un despacho que los cita en San Remo.
 
-»*Sábado.* — San Remo, andén de la estación. Por diez francos tomo prestada la gorra del conserje del Ambassadeurs Palace. Llegada de esos tres señores. Nos abordamos. Les explico de parte de una viajera, la señora Mergy, que se va hasta Génova, hotel Continental. Vacilación de esos señores. El señor Nicole quiere bajarse. Lo retienen. El tren arranca. Buena suerte, señores. Una hora después tomo un tren para Francia y me detengo en Niza, donde espero nuevas órdenes.»
+»*Sábado.* — San Remo, andén de la estación. Por diez francos tomo prestada la gorra del conserje del Ambassadeurs Palace. Llegada de esos tres señores. Nos abordamos. Les explico de parte de una viajera, la señora Mergy, que se va hasta Génova, hotel Continental. Vacilación de esos señores. El señor Nicole quiere bajarse. Lo retienen. El tren arranca. Buena suerte, señores. Una hora después tomo un tren para Francia y me detengo en Niza, donde espero nuevas órdenes».
 
 El tal Jacob cerró la libreta y concluyó:
 
 —Eso es todo. La jornada de hoy no se anotará hasta esta noche.
 
-—Puede anotarla desde ahora, señor Jacob. «*Mediodía.* — El señor Daubrecq me envía a la Compañía de Coches Cama. Reservo dos plazas para París en el tren de las dos y cuarenta y ocho y se las envío al señor Daubrecq por un mensajero. Después tomo el tren de las doce y cincuenta y ocho para Ventimiglia, estación fronteriza donde paso el día en la estación, vigilando a todos los viajeros que entran en Francia. Si a los señores Nicole, Grognard y Le Ballu se les ocurriera salir de Italia, volver por Niza y regresar a París, tengo orden de telegrafiar a la Prefectura de Policía que el tal Arsène Lupin y dos de sus cómplices viajan en el tren número tal.»
+—Puede anotarla desde ahora, señor Jacob. «*Mediodía.* — El señor Daubrecq me envía a la Compañía de Coches Cama. Reservo dos plazas para París en el tren de las dos y cuarenta y ocho y se las envío al señor Daubrecq por un mensajero. Después tomo el tren de las doce y cincuenta y ocho para Ventimiglia, estación fronteriza donde paso el día en la estación, vigilando a todos los viajeros que entran en Francia. Si a los señores Nicole, Grognard y Le Ballu se les ocurriera salir de Italia, volver por Niza y regresar a París, tengo orden de telegrafiar a la Prefectura de Policía que el tal Arsène Lupin y dos de sus cómplices viajan en el tren número tal».
 
 Sin dejar de hablar, Daubrecq había acompañado al tal Jacob hasta la puerta. La cerró tras él, dio vuelta a la llave, echó el cerrojo y, acercándose a Clarisse, le dijo:
 
@@ -258,7 +258,7 @@ Esbozó un último trenzado, dio la vuelta a la habitación haciendo la rueda y 
 
 Y aquello resultaba tanto más cómico cuanto que Lupin se presentaba bajo la especie del señor Nicole, con su máscara y sus ropas de repetidor apocado, almidonado y como embutido en un traje que le venía estrecho.
 
-Una sonrisa triste iluminó el rostro de la señora Mergy, su primera sonrisa desde hacía meses y meses. Pero enseguida, recuperada por la realidad, imploró:
+Una sonrisa triste iluminó el rostro de la señora Mergy, su primera sonrisa desde hacía meses y meses. Pero enseguida, devuelta a la realidad, imploró:
 
 —Se lo suplico… pensemos en Gilbert.
 

@@ -50,13 +50,13 @@ Recorrió el periódico que Clarisse había leído y que aún tenía en la mano 
 
 »La calma de Gilbert es más impresionante todavía, sobre todo cuando se recuerda su hundimiento ante el tribunal. Él conserva una confianza inquebrantable en la omnipotencia de Arsène Lupin. “El jefe me gritó delante de todo el mundo que no tuviera miedo, que estaba allí, que respondía de todo. Pues bien, no tengo miedo. Hasta el último día, hasta el último minuto, al pie mismo del cadalso, cuento con él. ¡Es que yo lo conozco, al jefe! Con ese, no hay nada que temer. Lo ha prometido y lo cumplirá. Aunque me saltara la cabeza, se las arreglaría para volver a plantármela sobre los hombros, y bien firme. ¿Arsène Lupin, dejar morir a su pequeño Gilbert? ¡Ah, no, permítanme que me ría!”.
 
-»Hay en ese entusiasmo algo conmovedor e ingenuo que no carece de nobleza. Veremos si Arsène Lupin merece una confianza tan ciega.»
+»Hay en ese entusiasmo algo conmovedor e ingenuo que no carece de nobleza. Veremos si Arsène Lupin merece una confianza tan ciega».
 
 Lupin apenas pudo terminar el artículo, tanto le velaban los ojos las lágrimas: lágrimas de enternecimiento, lágrimas de piedad, lágrimas de desamparo.
 
 No, no la merecía, la confianza de su pequeño Gilbert. Desde luego, había hecho lo imposible, pero hay circunstancias en que hay que hacer más que lo imposible, en que hay que ser más fuerte que el destino, y esta vez el destino era más fuerte que él. Desde el primer día, y a todo lo largo de aquella lamentable aventura, los acontecimientos habían marchado en un sentido contrario a sus previsiones, contrario a la lógica misma. Clarisse y él, aun persiguiendo un objetivo idéntico, habían perdido semanas combatiéndose. Luego, en el instante mismo en que unían sus esfuerzos, se producían uno tras otro los desastres pasmosos: el rapto del pequeño Jacques, la desaparición de Daubrecq, su cautiverio en la torre de los Dos Amantes, la herida de Lupin, su inacción, y luego las falsas maniobras que arrastraban a Clarisse, y tras ella a Lupin, hacia el Mediodía, hacia Italia. Y luego, catástrofe suprema, cuando, después de prodigios de voluntad, de milagros de obstinación, se podía creer conquistado el vellocino de oro, todo se derrumbaba. La lista de los Veintisiete no tenía más valor que el más insignificante de los papelotes.
 
-«¡Abajo las armas! —dijo Lupin—. La derrota está consumada. Por más que me vengue de Daubrecq, que lo arruine y lo aniquile… el verdadero vencido soy yo, puesto que Gilbert va a morir…»
+«¡Abajo las armas! —dijo Lupin—. La derrota está consumada. Por más que me vengue de Daubrecq, que lo arruine y lo aniquile… el verdadero vencido soy yo, puesto que Gilbert va a morir…».
 
 Lloró de nuevo, no de despecho ni de rabia, sino de desesperación. ¡Gilbert iba a morir! Aquel a quien llamaba su pequeño, el mejor de sus compañeros, dentro de unas horas iba a desaparecer para siempre. Ya no podía salvarlo. Había agotado sus recursos. Ni siquiera buscaba ya un último expediente. ¿Para qué?
 
@@ -262,7 +262,7 @@ El capellán protestaba, mientras dos guardias y unos agentes vigilaban a Gilber
 
 —¡Adelante! —gritaba el ejecutor, despavorido, con la voz ronca—… Adelante… Y luego el otro… Démonos prisa…
 
-No terminó. Resonaba una segunda detonación. Giró sobre sí mismo y cayó, gimiendo:
+No terminó. Resonó una segunda detonación. Giró sobre sí mismo y cayó, gimiendo:
 
 —No es nada… una herida en el hombro… Continuad… ¡Le toca al otro!…
 
@@ -294,7 +294,7 @@ Se resumía así:
 
 La víspera por la noche, un poco antes de las doce, habían llamado a la casa del bulevar Arago. La portera, que dormía en un cuartucho de la planta baja, detrás de la tienda, la portera abrió la puerta tirando del cordón.
 
-Un hombre vino a llamar a la suya. Decía que lo enviaba la policía por un asunto urgente relacionado con la ejecución del día siguiente. Cuando ella abrió, la asaltó, la amordazó y la ató.
+Un hombre llamó a la puerta de su cuarto. Decía que lo enviaba la policía por un asunto urgente relacionado con la ejecución del día siguiente. Cuando ella abrió, la asaltó, la amordazó y la ató.
 
 Diez minutos después, un caballero y una señora que vivían en el primer piso y que volvían a su casa fueron igualmente reducidos a la impotencia por el mismo individuo y encerrados cada uno en una de las dos tiendas vacías. El inquilino del tercer piso sufrió una suerte análoga, pero a domicilio, en su propio dormitorio, donde el hombre pudo introducirse sin que lo oyeran.
 
@@ -314,7 +314,7 @@ Era dueño de la casa.
 
 —Pues que nuestro hombre se había llevado la escalera del desván, que le sirvió así de pasarela. Una vez alcanzada la otra manzana de casas, no le quedaba más que inspeccionar los tragaluces y encontrar una buhardilla vacía para introducirse en una casa de la calle de la Glacière y marcharse tranquilamente con las manos en los bolsillos. Así es como su huida, debidamente preparada, se efectuó de la manera más fácil del mundo y sin el menor obstáculo.
 
-—¿Sin embargo, usted había tomado las medidas necesarias?
+—Sin embargo, ¿usted había tomado las medidas necesarias?
 
 —Las que usted me había prescrito, señor prefecto. Mis agentes pasaron tres horas anoche visitando cada una de las casas, para estar seguros de que no se escondía en ellas ningún extraño. En el momento en que salían de la última casa, yo mandaba establecer los cordones. Fue durante ese intervalo de unos minutos cuando nuestro hombre debió de colarse.
 

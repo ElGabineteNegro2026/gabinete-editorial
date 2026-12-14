@@ -18,7 +18,7 @@ Lupin cogió una cartera que habían sacado de la chaqueta de Daubrecq y encontr
 
 Los dos hombres se marcharon por la habitación de Clarisse. Lupin aprovechó un momento en que Clarisse Mergy no lo miraba para embolsarse la cartera, y lo hizo con una satisfacción profunda.
 
-«El negocio no saldrá del todo mal —se dijo—. Pagados todos los gastos, saldré ganando con creces, y esto no ha terminado.»
+«El negocio no saldrá del todo mal —se dijo—. Pagados todos los gastos, saldré ganando con creces, y esto no ha terminado».
 
 Dirigiéndose a Clarisse Mergy, le preguntó:
 
@@ -102,11 +102,11 @@ Esta vez el trayecto le pareció corto a Lupin. A preguntas suyas, Clarisse le c
 
 —¿Así que conocía usted el escondite?
 
-—Un registro en el despacho de Daubrecq en París me había hecho constatar la desaparición de aquel paquete de tabaco. Además…
+—Un registro en el despacho de Daubrecq en París me había permitido comprobar la desaparición de aquel paquete de tabaco. Además…
 
 —¿Además?
 
-—Sabía, por ciertas confesiones arrancadas a Daubrecq en la torre de los Dos Amantes, que la palabra Marie tenía la clave del enigma. Ahora bien, no era más que el principio de otra palabra que adiviné, por así decirlo, en el instante mismo en que me llamó la atención la ausencia del paquete de tabaco.
+—Sabía, por ciertas confesiones arrancadas a Daubrecq en la torre de los Dos Amantes, que la palabra Marie encerraba la clave del enigma. Ahora bien, no era más que el principio de otra palabra que adiviné, por así decirlo, en el instante mismo en que me llamó la atención la ausencia del paquete de tabaco.
 
 —¿Qué palabra?
 
@@ -118,9 +118,9 @@ Y Lupin se echó a reír.
 
 Y Lupin concluyó:
 
-—Así es como ese demonio de Daubrecq deja rodar desde hace meses sobre su mesa, entre sus pipas y entre otros paquetes de tabaco sin abrir, ese paquete de tabaco intacto. Y ninguna potencia del mundo habría podido suscitar en mente alguna la idea, siquiera confusa, de interrogar a ese pequeño cubo inofensivo. Le haré observar además…
+—Así es como ese demonio de Daubrecq deja tirado desde hace meses sobre su mesa, entre sus pipas y entre otros paquetes de tabaco sin abrir, ese paquete de tabaco intacto. Y ninguna potencia del mundo habría podido suscitar en mente alguna la idea, siquiera confusa, de interrogar a ese pequeño cubo inofensivo. Le haré observar además…
 
-Lupin prosiguió bastante rato sus consideraciones sobre el paquete de Maryland y el tapón de cristal, pues el ingenio y la clarividencia de su adversario le interesaban tanto más cuanto que había acabado por vencerle. Pero Clarisse, a quien aquellas cuestiones importaban mucho menos que la preocupación por los actos que había que llevar a cabo para salvar a su hijo, apenas le escuchaba, absorta por entero en sus pensamientos.
+Lupin prosiguió bastante rato sus consideraciones sobre el paquete de Maryland y el tapón de cristal, pues el ingenio y la clarividencia de su adversario le interesaban tanto más cuanto que había acabado por vencerlo. Pero Clarisse, a quien aquellas cuestiones importaban mucho menos que la preocupación por los actos que había que llevar a cabo para salvar a su hijo, apenas lo escuchaba, absorta por entero en sus pensamientos.
 
 —¿Está usted seguro —repetía sin cesar— de que va a conseguirlo?
 
@@ -166,13 +166,13 @@ Sacó de un armario un frasquito y, poniéndole la mano en el hombro a Clarisse,
 
 —¿Qué es?
 
-—Algo para hacerla dormir unas horas… y olvidar. Siempre es eso que se ahorra.
+—Algo para hacerla dormir unas horas… y olvidar. Siempre son unas horas menos de sufrimiento.
 
 —No, no —protestó Clarisse—, no quiero. Gilbert no duerme… Él no olvida.
 
 —Beba —dijo Lupin, insistiendo con dulzura.
 
-Ella cedió de pronto, por flaqueza, por exceso de sufrimiento, y se tendió dócilmente en el canapé y cerró los ojos. Al cabo de unos minutos dormía.
+Ella cedió de pronto, por flaqueza, por exceso de sufrimiento, se tendió dócilmente en el canapé y cerró los ojos. Al cabo de unos minutos dormía.
 
 Lupin llamó a su criado.
 
@@ -184,7 +184,7 @@ Lupin desplegó uno de ellos y enseguida vio estas líneas:
 
 ->**LOS CÓMPLICES DE ARSÈNE LUPIN**<-
 
-«Sabemos de fuente segura que los cómplices de Arsène Lupin, Gilbert y Vaucheray, serán ejecutados mañana, martes, por la mañana. El señor Deibler ha inspeccionado la guillotina. Todo está preparado.»
+«Sabemos de fuente segura que los cómplices de Arsène Lupin, Gilbert y Vaucheray, serán ejecutados mañana, martes, por la mañana. El señor Deibler ha inspeccionado la guillotina. Todo está preparado».
 
 Levantó la cabeza con una expresión de desafío.
 
@@ -344,7 +344,7 @@ Prasville se había puesto en pie, con aire absolutamente atónito.
 
 —No hace falta pretexto. El derecho de gracia es absoluto. Se ejerce sin control, sin motivo, sin pretexto, sin explicación. Es una prerrogativa regia. Que el presidente de la República lo use a su antojo, o más bien según su conciencia, en el mejor interés del Estado.
 
-—¡Pero es demasiado tarde! Todo está preparado. La ejecución tiene que tener lugar dentro de unas horas.
+—¡Pero es demasiado tarde! Todo está preparado. La ejecución debe tener lugar dentro de unas horas.
 
 —Le basta a usted una hora para tener la respuesta: acaba de decírnoslo.
 
@@ -370,7 +370,7 @@ Cerró con llave la puerta de salida y se puso a caminar de un lado a otro, con 
 
 Y Lupin, que no había dicho esta boca es mía en toda la escena y que, por prudencia, se había limitado a un papel discreto, Lupin se decía:
 
-«¡Cuánta historia! ¡Cuántos remilgos para llegar al desenlace inevitable! ¿Cómo iba el señor Prasville, que no es un lince, pero que tampoco es un zoquete, a renunciar a vengarse de su enemigo mortal? ¡Vaya! ¿Qué decía yo? La idea de precipitar a Daubrecq al fondo del abismo le hace sonreír. Vamos, la partida está ganada.»
+«¡Cuánta historia! ¡Cuántos remilgos para llegar al desenlace inevitable! ¿Cómo iba el señor Prasville, que no es un lince, pero que tampoco es un zoquete, a renunciar a vengarse de su enemigo mortal? ¡Vaya! ¿Qué decía yo? La idea de precipitar a Daubrecq al fondo del abismo le hace sonreír. Vamos, la partida está ganada».
 
 En aquel momento, Prasville abría una puertecita interior que daba al despacho de su secretario particular.
 
@@ -390,7 +390,7 @@ Hubo un largo silencio. El rostro de Clarisse expresaba una alegría tan profund
 
 Lupin volvió ligeramente la cabeza.
 
-«¡Ay!… ¡Ay!… Una idea atraviesa ese cráneo de funcionario… una idea confusa que no llega a expresarse… ¡Demonios! No convendría que adivinara al señor Lupin bajo el señor Nicole. Basta de complicaciones…»
+«¡Ay!… ¡Ay!… Una idea atraviesa ese cráneo de funcionario… una idea confusa que no llega a expresarse… ¡Demonios! No convendría que adivinara al señor Lupin bajo el señor Nicole. Basta de complicaciones…».
 
 Pero se produjo una distracción. El secretario de Prasville vino a anunciar que la audiencia tendría lugar al cabo de una hora.
 
@@ -408,7 +408,7 @@ Y, reanudando la entrevista sin más rodeos, como un hombre que quiere llevar la
 
 —¿Y ese objeto?
 
-—No es otro que un paquete de tabaco, de tabaco de Maryland, que andaba por esa mesa.
+—No es otro que un paquete de tabaco, de tabaco de Maryland, que estaba tirado en esa mesa.
 
 Prasville se quedó petrificado. Ingenuamente murmuró:
 

@@ -42,13 +42,13 @@ Y, empujándola a un rincón del vestíbulo, le dijo:
 
 Ella giró el interruptor de la luz eléctrica y dejó solo a Lupin.
 
-«Es aquí —pensaba él, mientras se sentaba—, es aquí donde está el tapón de cristal. A no ser que Daubrecq lo lleve siempre encima… Pero no: cuando uno tiene un buen escondite, se sirve de él. Y este es excelente, puesto que nadie… hasta ahora…»
+«Es aquí —pensaba él, mientras se sentaba—, es aquí donde está el tapón de cristal. A no ser que Daubrecq lo lleve siempre encima… Pero no: cuando uno tiene un buen escondite, se sirve de él. Y este es excelente, puesto que nadie… hasta ahora…».
 
 Con toda su atención escrutaba los objetos de la habitación, y recordaba la nota que Daubrecq le había escrito a Prasville: «Al alcance de la mano, mi buen amigo… Lo has tocado… Un poco más… y lo tenías…».
 
-Nada parecía haberse movido desde aquel día. Las mismas cosas andaban por la mesa: libros, registros, un tintero, una caja de sellos, tabaco, pipas, todas ellas registradas y auscultadas una y mil veces.
+Nada parecía haberse movido desde aquel día. Las mismas cosas seguían esparcidas por la mesa: libros, registros, un tintero, una caja de sellos, tabaco, pipas, todas ellas registradas y auscultadas una y mil veces.
 
-«¡Ah, el muy bribón! —pensó Lupin—. ¡Qué bien montado tiene su negocio! Se sostiene como un drama de buen oficio.»
+«¡Ah, el muy bribón! —pensó Lupin—. ¡Qué bien montado tiene su negocio! Se sostiene como un drama de buen oficio».
 
 En el fondo, Lupin, aun sabiendo exactamente a qué venía y cómo iba a actuar, no ignoraba lo que su visita tenía de incierto y de arriesgado con un adversario de semejante fuerza. Muy bien podía ser que Daubrecq siguiera dueño del campo de batalla y que la conversación tomara un rumbo absolutamente distinto del que Lupin esperaba.
 
@@ -90,7 +90,7 @@ Daubrecq prosiguió al cabo de un instante:
 
 —Así que la señora Mergy está a salvo… Y le envía a usted a verme… No acabo de comprender… Apenas conozco a esa señora.
 
-«Este es el momento delicado —pensó Lupin—. Adelante.»
+«Este es el momento delicado —pensó Lupin—. Adelante».
 
 Y, con un tono campechano en el que asomaba el apuro de un hombre tímido, dijo:
 
@@ -110,7 +110,7 @@ Daubrecq reflexionó bastante rato y dijo:
 
 Otro largo silencio. Lupin se decía:
 
-«¿Se tragará por casualidad esta historia? ¿Bastará la amenaza de esa muerte? No, vamos… no es posible… Y, sin embargo… sin embargo… parece vacilar.»
+«¿Se tragará por casualidad esta historia? ¿Bastará la amenaza de esa muerte? No, vamos… no es posible… Y, sin embargo… sin embargo… parece vacilar».
 
 —¿Me permite? —dijo Daubrecq, acercándose el teléfono que había sobre la mesa—. Es para una comunicación urgente…
 
@@ -132,7 +132,7 @@ Lupin sonrió:
 
 Y, en su fuero interno, Lupin se preguntaba:
 
-«¿Qué diablos significa todo esto? El secretario general es Prasville… Entonces, ¿qué?»
+«¿Qué diablos significa todo esto? El secretario general es Prasville… Entonces, ¿qué?».
 
 Daubrecq se puso los dos auriculares en las orejas y dijo, articulando con claridad:
 
@@ -144,7 +144,7 @@ Daubrecq se puso los dos auriculares en las orejas y dijo, articulando con clari
 
 E, interrumpiéndose:
 
-—Oiga… ¿El señor Prasville?… ¡Ah! Eres tú, mi viejo Prasville. Pero bueno, ¿qué pasa? Pareces desconcertado… Sí, es verdad, hace mucho que no nos vemos los dos… Pero, en el fondo, nunca nos hemos separado del todo con el pensamiento… Y hasta he tenido muy a menudo tu visita y la de tus artistas… Pero, en fin… Oiga… ¿Qué? ¿Tienes prisa? ¡Ah, te pido perdón!… Yo también, por lo demás. Así que vamos al grano… Es un pequeño favor que quiero hacerte… Espera, animal… No te arrepentirás… Te va en ello la gloria… Oiga… ¿Me escuchas? Pues bien, toma media docena de hombres… De la Sûreté, mejor, los encontrarás en la Permanencia… Subid a unos automóviles y presentaos aquí a toda máquina… Te ofrezco una pieza de primera, amigo mío… un gran señor. El mismísimo Napoleón… En una palabra: Arsène Lupin.
+—Oiga… ¿El señor Prasville?… ¡Ah! Eres tú, mi viejo Prasville. Pero bueno, ¿qué pasa? Pareces desconcertado… Sí, es verdad, hace mucho que no nos vemos los dos… Pero, en el fondo, nunca nos hemos separado del todo con el pensamiento… Y hasta he tenido muy a menudo tu visita y la de tus artistas… Pero, en fin… Oiga… ¿Qué? ¿Tienes prisa? ¡Ah, te pido perdón!… Yo también, por lo demás. Así que vamos al grano… Es un pequeño favor que quiero hacerte… Espera, animal… No te arrepentirás… Te va en ello la gloria… Oiga… ¿Me escuchas? Pues bien, toma media docena de hombres… De la Sûreté, mejor, los encontrarás en el retén de guardia… Subid a unos automóviles y presentaos aquí a toda máquina… Te ofrezco una pieza de primera, amigo mío… un gran señor. El mismísimo Napoleón… En una palabra: Arsène Lupin.
 
 Lupin se puso en pie de un salto. Se esperaba cualquier cosa menos aquel desenlace. Pero algo fue en él más fuerte que la sorpresa, un impulso de toda su naturaleza que le hizo decir, riéndose:
 
@@ -318,7 +318,7 @@ Se había puesto a caminar con extrema agitación, con aquel paso tan extraño q
 
 Y, con voz ronca y el rostro convulso, exclamó:
 
-—¡Que venga aquí! ¡Que venga a implorar la gracia de su hijo! ¡Pero que venga sin arma y sin propósito criminal, como la última vez! Que venga como suplicante, como mujer domada, sumisa, que comprende, que acepta… Y entonces ya veremos… ¿Gilbert? ¿La condena de Gilbert? ¿El cadalso? ¡Pero si ahí está toda mi fuerza! ¡Cómo! Llevo más de veinte años esperando mi hora, y cuando suena, cuando el azar me trae esta oportunidad inesperada, cuando por fin voy a conocer la alegría de la revancha completa… ¡y qué revancha!… ¿ahora iba a renunciar a eso, a lo que persigo desde hace veinte años? ¡Salvar yo a Gilbert, por nada!, ¡por la gloria!, ¡yo, Daubrecq!… ¡Ah, no, no, tú no me has mirado bien!
+—¡Que venga aquí! ¡Que venga a implorar la gracia de su hijo! ¡Pero que venga sin arma y sin propósito criminal, como la última vez! Que venga como suplicante, como mujer domada, sumisa, que comprende, que acepta… Y entonces ya veremos… ¿Gilbert? ¿La condena de Gilbert? ¿El cadalso? ¡Pero si ahí está toda mi fuerza! ¡Cómo! Llevo más de veinte años esperando mi hora, y cuando suena, cuando el azar me trae esta oportunidad inesperada, cuando por fin voy a conocer la alegría de la revancha completa… ¡y qué revancha!… ¿ahora iba a renunciar a eso, a lo que persigo desde hace veinte años? ¡Salvar yo a Gilbert, por nada!, ¡por la gloria!, ¡yo, Daubrecq!… ¡Ah, no, no, tú no sabes con quién hablas!
 
 Se reía con una risa abominable y feroz. Visiblemente veía ante sí, al alcance de la mano, la presa que perseguía desde hacía tanto tiempo. Y también Lupin evocó a Clarisse tal como la había visto unos días antes, desfallecida, vencida ya, conquistada sin remedio, puesto que todas las fuerzas enemigas se coaligaban contra ella.
 
@@ -394,11 +394,11 @@ Transcurrió medio minuto. Lupin se llevó la mano al bolsillo del chaleco. Daub
 
 Y, aprovechando el leve desconcierto en que aquella ocurrencia dejaba a Daubrecq, cogió rápidamente el sombrero y se escabulló.
 
-«Evidentemente —se decía mientras cruzaba el vestíbulo—, me han derrotado en toda regla. Pero, con todo, esa bromita de viajante de comercio tenía, en este caso, algo de nuevo. Esperar una bala y recibir una pastilla Géraudel… es una especie de decepción. ¡Se ha quedado de una pieza, el viejo chimpancé!»
+«Evidentemente —se decía mientras cruzaba el vestíbulo—, me han derrotado en toda regla. Pero, con todo, esa bromita de viajante de comercio tenía, en este caso, algo de nuevo. Esperar una bala y recibir una pastilla Géraudel… es una especie de decepción. ¡Se ha quedado de una pieza, el viejo chimpancé!».
 
 Cuando cerraba la verja, se detuvo un automóvil y un hombre se apeó rápidamente, seguido de varios más. Lupin reconoció a Prasville.
 
-«Señor secretario general —murmuró—, le saludo. Tengo la idea de que un día el destino nos pondrá frente a frente, y lo siento por usted, porque no me inspira sino una estima muy mediocre, y va a pasar un mal cuarto de hora. Hoy, si no tuviera tanta prisa, esperaría a que usted se marchara y seguiría a Daubrecq para saber a quién ha confiado el niño que va a devolverme. Pero tengo prisa. Además, nada me asegura que Daubrecq no vaya a actuar por teléfono. Así que no nos desgastemos en esfuerzos vanos y vayamos a reunirnos con Victoire, con Achille y con nuestra preciosa maleta.»
+«Señor secretario general —murmuró—, le saludo. Tengo la idea de que un día el destino nos pondrá frente a frente, y lo siento por usted, porque no me inspira sino una estima muy mediocre, y va a pasar un mal cuarto de hora. Hoy, si no tuviera tanta prisa, esperaría a que usted se marchara y seguiría a Daubrecq para saber a quién ha confiado el niño que va a devolverme. Pero tengo prisa. Además, nada me asegura que Daubrecq no vaya a actuar por teléfono. Así que no nos desgastemos en esfuerzos vanos y vayamos a reunirnos con Victoire, con Achille y con nuestra preciosa maleta».
 
 Dos horas después, apostado en su cobertizo de Neuilly y tomadas todas sus medidas, Lupin veía a Daubrecq desembocar de una calle vecina y acercarse con desconfianza.
 
@@ -412,19 +412,19 @@ Lupin, a su vez, llevó al niño hasta su automóvil, donde lo esperaba Victoire
 
 Todo se hizo con rapidez, sin palabras inútiles, como si los papeles estuvieran aprendidos y las idas y venidas reguladas de antemano, igual que las entradas y salidas de un teatro.
 
-A las diez de la noche, como había prometido, Lupin devolvía el pequeño Jacques a su madre. Pero hubo que llamar a toda prisa al médico, tal era la agitación y el espanto que mostraba el niño, conmocionado por todos aquellos sucesos.
+A las diez de la noche, como había prometido, Lupin devolvía al pequeño Jacques a su madre. Pero hubo que llamar a toda prisa al médico, tal era la agitación y el espanto que mostraba el niño, conmocionado por todos aquellos sucesos.
 
 Necesitó más de dos semanas para restablecerse y soportar las fatigas de un viaje que Lupin juzgaba necesario. Por lo demás, apenas si la propia señora Mergy se había restablecido en el momento de aquella partida, que tuvo lugar de noche, con todas las precauciones posibles y bajo la dirección de Lupin.
 
 Llevó a la madre y al hijo a una pequeña playa bretona y los confió a los cuidados y a la vigilancia de Victoire.
 
-«¡Por fin! —se dijo cuando los hubo instalado—. ¡Ya no hay nadie entre el tal Daubrecq y yo! Ya no puede nada contra la señora Mergy ni contra el crío, y ella, por su parte, ya no corre el riesgo de desviar la lucha con su intervención. ¡Caramba, ya hemos cometido bastantes tonterías! Primero, he tenido que descubrirme ante Daubrecq; segundo, he tenido que soltar mi parte del mobiliario de Enghien. Desde luego, la recuperaré un día u otro, de eso no cabe la menor duda. Pero, aun así, no avanzamos, y dentro de ocho días Gilbert y Vaucheray comparecen ante el tribunal.»
+«¡Por fin! —se dijo cuando los hubo instalado—. ¡Ya no hay nadie entre el tal Daubrecq y yo! Ya no puede nada contra la señora Mergy ni contra el crío, y ella, por su parte, ya no corre el riesgo de desviar la lucha con su intervención. ¡Caramba, ya hemos cometido bastantes tonterías! Primero, he tenido que descubrirme ante Daubrecq; segundo, he tenido que soltar mi parte del mobiliario de Enghien. Desde luego, la recuperaré un día u otro, de eso no cabe la menor duda. Pero, aun así, no avanzamos, y dentro de ocho días Gilbert y Vaucheray comparecen ante el tribunal».
 
 Lo que más le dolía a Lupin de toda la aventura era la denuncia de Daubrecq sobre su domicilio de la calle Chateaubriand. La policía había invadido la casa. Se había descubierto que Lupin y Michel Beaumont eran la misma persona, se habían encontrado algunos papeles, y Lupin, sin dejar de perseguir su objetivo, sin dejar de llevar adelante ciertas empresas ya iniciadas, sin dejar de esquivar las pesquisas de la policía, más apremiantes que nunca, tenía que proceder, sobre otras bases, a una reorganización completa de sus asuntos.
 
 Por eso su rabia contra Daubrecq crecía en proporción a los quebraderos de cabeza que le causaba el diputado. Ya no tenía más que un deseo: echárselo al bolsillo, como él decía, tenerlo a su disposición y, de grado o por fuerza, sacarle su secreto. Soñaba con torturas capaces de soltar la lengua del hombre más taciturno. Borceguíes, potro, tenazas al rojo vivo, tablas erizadas de clavos… le parecía que el enemigo era digno de todos los suplicios y que el fin que había que alcanzar justificaba todos los medios.
 
-«¡Ah! —se decía—. Una buena cámara de tormento, con unos cuantos verdugos que no se arrugaran… Haríamos un buen trabajo.»
+«¡Ah! —se decía—. Una buena cámara de tormento, con unos cuantos verdugos que no se arrugaran… Haríamos un buen trabajo».
 
 Todas las tardes, Grognard y Le Ballu estudiaban el recorrido que hacía Daubrecq entre el *square* Lamartine, la Cámara de los Diputados y el círculo al que pertenecía. Había que elegir la calle más desierta, la hora más propicia y, una noche, meterlo a empujones en un automóvil.
 
@@ -450,7 +450,7 @@ En cuanto a Gilbert, cuyo rostro franco y cuyos ojos soñadores y melancólicos 
 
 Lupin, que tuvo la audacia inconcebible de asistir a la última jornada de los debates, el jueves, no dudó del resultado. La doble condena era segura.
 
-Era segura porque todos los esfuerzos de la justicia, corroborando así la táctica de Vaucheray, habían tendido a hacer estrechamente solidarios a los dos acusados. Era segura, además y sobre todo, porque se trataba de los dos cómplices de Lupin. Desde la apertura de la instrucción hasta el pronunciamiento de la sentencia, y aunque la justicia, a falta de pruebas suficientes y también para no dispersar sus esfuerzos, no había querido implicar a Lupin en el caso, todo el proceso se dirigió contra Lupin. Era a él al adversario al que se quería alcanzar; a él, al jefe al que había que castigar en la persona de sus amigos; a él, al bandido célebre y simpático, cuyo prestigio había que destruir a los ojos de la multitud. Ejecutados Gilbert y Vaucheray, la aureola de Lupin se desvanecía. La leyenda tocaba a su fin.
+Era segura porque todos los esfuerzos de la justicia, corroborando así la táctica de Vaucheray, habían tendido a hacer estrechamente solidarios a los dos acusados. Era segura, además y sobre todo, porque se trataba de los dos cómplices de Lupin. Desde la apertura de la instrucción hasta el pronunciamiento de la sentencia, y aunque la justicia, a falta de pruebas suficientes y también para no dispersar sus esfuerzos, no había querido implicar a Lupin en el caso, todo el proceso se dirigió contra Lupin. Era a él, al adversario, a quien se quería alcanzar; a él, al jefe al que había que castigar en la persona de sus amigos; a él, al bandido célebre y simpático, cuyo prestigio había que destruir a los ojos de la multitud. Ejecutados Gilbert y Vaucheray, la aureola de Lupin se desvanecía. La leyenda tocaba a su fin.
 
 Lupin… Lupin… Arsène Lupin… No se oyó otro nombre durante los cuatro días. El fiscal, el presidente, los jurados, los abogados, los testigos no tenían otra palabra en la boca. A cada instante se invocaba a Lupin para maldecirlo, para escarnecerlo, para ultrajarlo, para hacerlo responsable de todas las faltas cometidas. Se habría dicho que Gilbert y Vaucheray solo figuraban como comparsas y que se juzgaba a él, al señor Lupin: ¡Lupin ladrón, jefe de banda, falsificador, incendiario, reincidente, antiguo presidiario! ¡Lupin asesino, Lupin manchado con la sangre de su víctima, Lupin que se quedaba cobardemente en la sombra después de haber empujado a sus amigos hasta el pie del cadalso!
 
@@ -492,7 +492,7 @@ Entonces, entre la multitud, en medio de la emoción general, se alzó una voz q
 
 —No tengas miedo, chico. El jefe está aquí.
 
-Se armó un tumulto. Hubo empujones. Los guardias municipales y los agentes invadieron la sala, y se agarró a un hombre grueso de rostro rubicundo al que los asistentes señalaban como autor de aquel apóstrofe y que se debatía a puñetazos y a patadas.
+Se armó un tumulto. Hubo empujones. Los guardias municipales y los agentes invadieron la sala, y agarraron a un hombre grueso de rostro rubicundo al que los asistentes señalaban como autor de aquel apóstrofe y que se debatía a puñetazos y a patadas.
 
 Interrogado en el acto, dio su nombre, Philippe Banel, empleado de pompas fúnebres, y declaró que uno de sus vecinos le había ofrecido un billete de cien francos si consentía en lanzar, en el momento oportuno, una frase que aquel vecino le escribió en una hoja de cuaderno. ¿Podía negarse?
 
@@ -500,7 +500,7 @@ Como prueba, enseñó el billete de cien francos y la hoja de cuaderno.
 
 Soltaron a Philippe Banel.
 
-Entretanto, Lupin, que, por supuesto, había contribuido poderosamente a la detención del personaje y lo había puesto en manos de los guardias, Lupin salía del Palacio de Justicia con el corazón encogido de angustia. En el muelle encontró su automóvil. Se arrojó dentro, desesperado, asaltado por una pena tan grande que tuvo que hacer un esfuerzo para contener las lágrimas. La llamada de Gilbert, su voz enloquecida de angustia, su rostro descompuesto, su silueta tambaleante, todo eso le obsesionaba, y le parecía que nunca más podría olvidar, ni por un segundo, semejantes impresiones.
+Entretanto, Lupin, que, por supuesto, había contribuido poderosamente a la detención del personaje y lo había puesto en manos de los guardias, Lupin salía del Palacio de Justicia con el corazón encogido de angustia. En el muelle encontró su automóvil. Se arrojó dentro, desesperado, asaltado por una pena tan grande que tuvo que hacer un esfuerzo para contener las lágrimas. La llamada de Gilbert, su voz enloquecida de angustia, su rostro descompuesto, su silueta tambaleante, todo eso lo obsesionaba, y le parecía que nunca más podría olvidar, ni por un segundo, semejantes impresiones.
 
 Volvió a su casa, al nuevo domicilio que había elegido entre sus diversas viviendas y que ocupaba una de las esquinas de la plaza Clichy. Allí esperó a Grognard y a Le Ballu, con quienes debía proceder aquella noche al rapto de Daubrecq.
 
@@ -510,7 +510,7 @@ Al instante, por su actitud, por su palidez, comprendió que lo sabía. Y al ins
 
 —Pues sí, sí… pero eso no tiene importancia. Estaba previsto. No podíamos impedirlo. Lo que hay que hacer es conjurar el mal. Y esta noche, ¿me oye?, esta noche quedará hecho.
 
-Inmóvil, espantosa de dolor, ella balbuceó:
+Inmóvil, terrible en su dolor, ella balbuceó:
 
 —¿Esta noche?
 

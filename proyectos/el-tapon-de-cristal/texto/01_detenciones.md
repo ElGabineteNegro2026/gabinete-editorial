@@ -96,7 +96,7 @@ Atracaron en una pequeña ensenada donde, al abrigo de un tejadillo carcomido, s
 
 Grognard se quedó junto a las barcas, con el encargo de vigilar, mientras Le Ballu, el otro remero, se apostaba en la verja de la avenida de Ceinture, y Lupin y sus dos compañeros avanzaban a rastras, entre las sombras, hasta el pie de la escalinata.
 
-Gilbert subió el primero. Tras buscar a tientas, introdujo primero la llave de la cerradura y luego la del cerrojo de seguridad. Las dos funcionaron sin dificultad, de modo que la hoja de la puerta pudo entornarse y dar paso a los tres hombres.
+Gilbert subió delante. Tras buscar a tientas, introdujo primero la llave de la cerradura y luego la del cerrojo de seguridad. Las dos funcionaron sin dificultad, de modo que la hoja de la puerta pudo entornarse y dar paso a los tres hombres.
 
 En el vestíbulo ardía un mechero de gas.
 
@@ -130,7 +130,7 @@ Cruzó primero un comedor donde aún había, junto a una lámpara, unos platos y
 
 —¡Quieto, artista! ¡Nada de bromas!… ¡Ah, el muy bruto!
 
-Se había arrojado al suelo de un salto al ver que Léonard levantaba el brazo hacia él. Tres detonaciones estallaron en la penumbra del antecomedor; luego el criado se vino abajo, agarrado por las piernas por Lupin, que le arrancó el arma y le apretó la garganta.
+Se había arrojado al suelo de un salto al ver que Léonard levantaba el brazo hacia él. Tres detonaciones estallaron en la penumbra del antecomedor; luego el criado se vino abajo, derribado por Lupin, que lo agarró por las piernas, le arrancó el arma y le apretó la garganta.
 
 —¡Maldito bruto! —gruñó—. Un poco más y me deja tieso… Vaucheray, átame a este caballero.
 
@@ -162,7 +162,7 @@ Gilbert y Vaucheray, por orden de Lupin y siguiendo sus indicaciones, procediero
 
 Lupin vigiló su partida. Al volver a la casa, cuando pasaba por el vestíbulo, le pareció oír un rumor de palabras hacia el antecomedor. Fue allí. Léonard estaba completamente solo, tendido boca abajo y con las manos atadas a la espalda.
 
-—Conque eres tú quien gruñe, lacayo de confianza. No te inquietes, que esto casi está. Solo que, si gritas demasiado, nos obligarás a tomar medidas más severas… ¿Te gustan las peras? Podríamos meterte una en la boca: una pera de la angustia…
+—Conque eres tú quien gruñe, lacayo de confianza. No te inquietes, que esto ya casi está. Solo que, si gritas demasiado, nos obligarás a tomar medidas más severas… ¿Te gustan las peras? Podríamos meterte una en la boca: una pera de la angustia…
 
 Cuando iba a subir de nuevo, volvió a oír el mismo rumor de palabras y, aguzando el oído, percibió estas frases, pronunciadas con voz ronca y quejumbrosa, que venían sin duda alguna del antecomedor:
 
@@ -266,7 +266,7 @@ Habían vuelto al comedor, y Gilbert se inclinaba sobre el herido, cuando Lupin 
 
 —¡Escucha!
 
-Cruzaron una misma mirada de inquietud… Alguien hablaba en el antecomedor… una voz muy baja, extraña, lejanísima… Sin embargo, se cercioraron enseguida, en la habitación no había nadie, nadie salvo el muerto, cuya silueta oscura veían.
+Cruzaron una misma mirada de inquietud… Alguien hablaba en el antecomedor… una voz muy baja, extraña, lejanísima… Sin embargo —se cercioraron enseguida—, en la habitación no había nadie, nadie salvo el muerto, cuya silueta oscura veían.
 
 Y la voz habló de nuevo, unas veces aguda y otras ahogada, temblona, desigual, chillona, aterradora. Pronunciaba palabras indistintas, sílabas entrecortadas.
 
@@ -290,7 +290,7 @@ Era, en el mismo sitio que acababa de dejar al descubierto, el auricular de un a
 
 Lupin se aplicó el auricular a la oreja. Casi enseguida empezó de nuevo el ruido, pero ahora era un ruido múltiple, hecho de llamadas diversas, de exclamaciones, de voces entrecruzadas: el ruido de varias personas que se hablan a la vez.
 
-«¿Está usted ahí?… Ya no contesta… Es horrible… Lo habrán matado… ¿Está usted ahí?… ¿Qué ocurre?… Valor… El socorro está en camino… agentes… soldados…»
+«¿Está usted ahí?… Ya no contesta… Es horrible… Lo habrán matado… ¿Está usted ahí?… ¿Qué ocurre?… Valor… El socorro está en camino… agentes… soldados…».
 
 —¡Rediós! —exclamó Lupin, soltando el auricular.
 
@@ -316,7 +316,7 @@ Lupin se detuvo, a pesar del peligro, y con ayuda de Gilbert levantaba ya al her
 
 —¡Demasiado tarde! —dijo.
 
-En aquel instante, unos golpes sacudieron la puerta del vestíbulo que daba a la fachada trasera. Corrió a la puerta de la escalinata: unos hombres habían rodeado ya la casa y se abalanzaban hacia allí. Quizá habría logrado tomar ventaja y alcanzar la orilla, igual que Gilbert. Pero ¿cómo embarcar y huir bajo el fuego del enemigo?
+En aquel instante, unos golpes sacudieron la puerta del vestíbulo que daba a la fachada trasera. Corrió a la puerta de la escalinata: unos hombres habían rodeado ya la casa y se abalanzaban hacia allí. Quizá habría logrado tomar ventaja y alcanzar la orilla, junto con Gilbert. Pero ¿cómo embarcar y huir bajo el fuego del enemigo?
 
 Cerró la puerta y echó el cerrojo.
 
@@ -358,7 +358,7 @@ Gilbert forcejeaba, furioso, demasiado trastornado para comprender el plan de Lu
 
 De repente, Lupin se acordó del objeto que Gilbert se había guardado en el bolsillo tras arrebatárselo a Vaucheray. Quiso apoderarse de él a su vez.
 
-—¡Ah, eso nunca! —rechinó Gilbert, que consiguió zafarse.
+—¡Ah, eso nunca! —masculló Gilbert entre dientes, que consiguió zafarse.
 
 Lupin lo derribó de nuevo. Pero súbitamente, cuando dos hombres aparecieron en la ventana, Gilbert cedió y, pasándole el objeto a Lupin, que se lo guardó sin mirarlo, murmuró:
 
