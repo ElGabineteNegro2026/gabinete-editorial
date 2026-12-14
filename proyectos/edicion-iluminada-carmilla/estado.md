@@ -1,6 +1,6 @@
 # Carmilla y los casos del doctor Hesselius · edición iluminada (7 × 10, tapa dura, color prémium)
 
-**Fase**: maquetado completo (270 págs.); cubierta B en tela NEGRA (elegida 12-12-2026), revisada para imprenta; prueba impresa cuando el diseño sea definitivo. Libro base también para la edición de coleccionista.
+**Fase**: maquetado completo (270 págs.); cubierta B negra con las medidas de la plantilla de KDP; ISBN 9798152362671; ficha `kdp.md`; falta el precio (CONSULTA) y la prueba impresa; prueba impresa cuando el diseño sea definitivo. Libro base también para la edición de coleccionista.
 
 ## Decisiones del responsable
 - 9-12-2026: formato 7 × 10 in; primer volumen *Carmilla y los casos del doctor Hesselius*; estilo de ilustración propio
@@ -27,6 +27,10 @@
 
 - 13-12-2026: **pausa en la generación de imágenes con la API de OpenAI** («no generes más imágenes por ahora»).
   No se genera ninguna imagen nueva hasta que el responsable lo indique.
+
+- 14-12-2026: ISBN de KDP 9798152362671 y plantilla de cubierta (16,397 × 11,417 in, lomo 0,823 in, 270 págs.).
+  Cubierta ajustada a la milésima y comprobada sobre la plantilla (0 píxeles de oro en zona no segura):
+  `cubierta/carmilla_iluminada_cubierta_tapa_dura_KDP.pdf`. Interior regenerado con el ISBN. Ficha `kdp.md` preparada.
 
 ## Hecho (11-12-2026)
 - Traducciones de «El familiar» (≈ 15.000 palabras) y «El juez Harbottle» (≈ 13.000) con tres pasadas y revisión

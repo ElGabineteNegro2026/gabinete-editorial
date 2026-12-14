@@ -23,8 +23,8 @@ ARGS = [a for a in sys.argv[1:] if not a.startswith("--")]
 PAG = int(ARGS[0]) if ARGS else 270
 NEGRO = "--negro" in sys.argv          # variante en tela negra
 PPI = 400                             # 400 ppp: dorados y textos pequeños del lomo más limpios
-LOMO = 0.189 + 0.00235 * PAG          # PROVISIONAL: confirmar con la plantilla de KDP
-V, TAPA, BIS = 0.709, 7.0785, 0.394
+LOMO = 0.823                          # plantilla de KDP (14-12-2026): 270 págs., color prémium, papel blanco
+V, TAPA, BIS = 0.7085, 7.0785, 0.394     # plantilla de KDP: 16,397 × 11,417 in
 W, H = 2 * V + 2 * TAPA + LOMO, 10 + 2 * V
 XL = V + TAPA                         # comienzo del lomo
 XF = XL + LOMO                        # borde del lomo en la tapa delantera
@@ -113,8 +113,9 @@ ORO = GEO + r"""
 // ── LOMO ──
 #let nervios = (0.95in, 2.35in, 4.2in, 6.05in, 7.9in)
 #for y in nervios {
-  place(top + left, dx: XL, dy: V + y - 1.1mm, line(length: LOMO, stroke: 0.7pt + b))
-  place(top + left, dx: XL, dy: V + y + 4.3mm, line(length: LOMO, stroke: 0.7pt + b))
+  // filetes dentro de la zona segura del lomo de KDP (0,065 in a cada lado del pliegue)
+  place(top + left, dx: XL + 0.07in, dy: V + y - 1.1mm, line(length: LOMO - 0.14in, stroke: 0.7pt + b))
+  place(top + left, dx: XL + 0.07in, dy: V + y + 4.3mm, line(length: LOMO - 0.14in, stroke: 0.7pt + b))
 }
 #let centro-lomo(y, cuerpo) = place(top + left, dx: XL, dy: V + y, box(width: LOMO, align(center, cuerpo)))
 #let lx = 0.06in
@@ -180,7 +181,7 @@ def main():
     SUF = "_negro" if NEGRO else "_granza"
     out.save(AQUI / f"cubierta_B{SUF}_300ppp.png", dpi=(PPI, PPI))
     pdf = typst.compile(str(_envoltorio(f"cubierta_B{SUF}_300ppp.png")), root=str(AQUI))
-    (AQUI / f"carmilla_iluminada_cubierta_B{SUF}_PROVISIONAL.pdf").write_bytes(pdf)
+    (AQUI / ("carmilla_iluminada_cubierta_tapa_dura_KDP.pdf" if NEGRO else f"carmilla_iluminada_cubierta_B{SUF}_PROVISIONAL.pdf")).write_bytes(pdf)
     print(f"{W:.3f} × {H:.3f} in · lomo {LOMO:.3f} in ({PAG} págs.)")
 
 def _envoltorio(png):
