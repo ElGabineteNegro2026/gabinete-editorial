@@ -1,0 +1,17 @@
+# Maqueta de prueba (14-12-2026): sin prólogo ni apéndice; sumario pendiente de CONSULTA (edición viva de Valdemar, 2025).
+coleccion = "camara-sellada"
+titulo = "El ojo invisible"
+subtitulo = "y otros cuentos fantásticos"
+autor = "Erckmann-Chatrian"
+volumen = ""                       # PROVISIONAL (CONSULTA)
+isbn = "En trámite"
+creditos_obra = [
+  "Émile Erckmann (1822-1899) y Alexandre Chatrian (1826-1890): obra en dominio público",
+  "Cuentos procedentes de Contes fantastiques (1860), Contes de la montagne (1860), Contes des bords du Rhin (1862), L’Illustre Docteur Mathéus (1859) y Le Juif polonais (1867)",
+]
+traduccion = "Traducción: El Gabinete Negro"
+capitulos_en_impar = false
+
+[cubierta]
+papel = "crema"
+paginas = 0
