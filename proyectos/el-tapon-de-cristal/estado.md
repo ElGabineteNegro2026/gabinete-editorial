@@ -1,6 +1,6 @@
 # El tapón de cristal · Archivo Lupin, Dossier V
 
-**Fase:** maquetado (traducción completa; 1.ª maqueta, 3-12-2026)
+**Fase:** revisión (lectura de corrección hecha el 14-12-2026; interior 268 págs.; cubierta aprobada)
 
 ## Decisiones del responsable
 - 2-12-2026: aprueba el título (ficha `candidatos/2026-12-02_el-tapon-de-cristal.md`) como novedad de enero. Envío a KDP: semana del 3-9 de enero de 2027.
@@ -96,3 +96,16 @@ Párrafos cotejados con la fuente en VII-XIII: coinciden (XI: dirección del tel
 - Apéndice: la nota sobre el texto de base menciona ahora el cotejo con la edición de Lafitte (cambio mínimo, por exactitud).
 - Interior regenerado: **268 páginas**. Cubierta recompuesta: **12,920 × 9,250 in** (lomo 0,670 in). DOCX y EPUB regenerados.
 - 3-12-2026: revisión humana de la traducción confirmada por el responsable (declaración de IA de KDP).
+
+## Lectura de corrección (14-12-2026)
+- Lectura completa de los caps. I-XIII con cotejo del francés en los pasajes dudosos: **138 correcciones** (77 puntuales:
+  24 calcos, 22 frases torpes, 9 de claridad, 12 gramaticales —sobre todo leísmo de 3.ª persona—, 3 de puntuación,
+  3 de coherencia «d’Albufex», 2 léxicas, 2 ortotipográficas; y 61 sistemáticas de punto tras comilla de cierre, norma RAE
+  como en *813*). Prólogo y apéndice: solo una errata (cursiva de título en el prólogo). Detalle y dudas:
+  `notas_correccion_2026-12-14.md`.
+- Ningún nombre de pila hispanizado. Párrafos por capítulo frente al francés: sin pasajes omitidos.
+- Maqueta regenerada: **268 páginas (sin cambios; la cubierta sigue valiendo)**, fuentes incrustadas, sin avisos de
+  convergencia; DOCX y EPUB regenerados. `kdp.md`: precio 14,95 € (DC-6) comprobado.
+- CONSULTAS: (1) «villa María Teresa» → ¿«villa Marie-Thérèse»?; (2) frase del prólogo sobre la forma francesa de los
+  nombres «como en los volúmenes anteriores» (inexacta respecto a *813*).
+- Pendiente: ISBN; `novedades/para-redes.md`; envío a KDP semana del 3-9 de enero de 2027.
