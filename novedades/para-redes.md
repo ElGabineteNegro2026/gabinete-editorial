@@ -265,6 +265,24 @@ atribuirla a un artista.
 
 ---
 
+## La guerra de los mundos — *edición ilustrada con las láminas de Warwick Goble*
+
+- **Autor:** H. G. Wells (traducción nueva de la casa).
+- **Colección:** Archivo Arcano, vol. VII (tapa dura, sin ebook).
+- **Fecha prevista:** envío a KDP **esta semana, 13-19 de diciembre de 2026** (adelantado por el responsable el 15-12).
+- **Precio:** 27,95 € tapa dura (232 páginas, 16 láminas).
+- **Sinopsis breve:** una noche cae un cilindro en un arenal de Surrey. Lo que sale de él avanza hacia Londres sobre trípodes
+  de metal y deja tras de sí el rayo calórico, el humo negro y la hierba roja. La novela que inventó la invasión de otro
+  mundo, con las 16 ilustraciones que Warwick Goble dibujó para su primera publicación (1897).
+- **Ganchos para redes:**
+  1. «Nadie habría creído, en los últimos años del siglo XIX, que este mundo estaba siendo observado…»: la primera frase,
+     sobre una lámina de Goble.
+  2. Las ilustraciones originales de 1897 que fijaron para siempre el aspecto de los trípodes marcianos.
+  3. Antes de la emisión de Orson Welles (1938), estuvo el libro: el original, íntegro y en tapa dura.
+- **Portada:** `proyectos/la-guerra-de-los-mundos/cubierta/la-guerra-de-los-mundos_portada_ebook.jpg` (cubierta completa:
+  `…/la-guerra-de-los-mundos_cubierta_tapa_dura.jpg`). Láminas para redes: `proyectos/la-guerra-de-los-mundos/laminas/`
+  (dominio público).
+
 ## El tapón de cristal — Maurice Leblanc (El Archivo Lupin, Dossier V)
 
 - **Autor:** Maurice Leblanc (traducción de la casa, nombres de pila en francés).

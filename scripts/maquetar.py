@@ -124,6 +124,8 @@ def lee_proyecto(dir_proy: Path):
         def vuelca():
             if actual is not None and actual["tipo"] == "capitulo":
                 actual["bloques"] = bloques_de(buf, dir_proy)
+            elif actual is not None and actual["tipo"] == "titulo-obra" and any(x.strip() for x in buf):
+                actual["bloques"] = bloques_de(buf, dir_proy)   # dedicatoria / epígrafe bajo el título interior
         for l in lineas:
             if l.startswith("% "):
                 vuelca(); buf = []
@@ -305,6 +307,7 @@ def hace_docx(dir_proy, slug, meta, col, datos):
         if s["tipo"] == "titulo-obra":
             salto(); centrado(s["titulo"], 12, True, 70)
             if s.get("subtitulo"): centrado(s["subtitulo"], 11)
+            if s.get("bloques"): bloques(s["bloques"])
         elif s["tipo"] == "parte":
             d.add_heading(s["titulo"], level=1)
             if s["subtitulo"]: centrado(s["subtitulo"], 14, True)

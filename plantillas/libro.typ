@@ -205,6 +205,12 @@
       v(0.25cm)
       align(center, text(font: sans, size: 11pt, s.subtitulo))
     }
+    // Dedicatoria o epígrafe del autor (líneas entre «% TÍTULO» y la primera parte): la parte pasa a la impar siguiente
+    let bl = s.at("bloques", default: ())
+    if bl.len() > 0 {
+      v(3cm)
+      for b in bl { bloque(b) }
+    }
   } else {
     let lam = s.at("lamina", default: none)
     if lam != none {
@@ -214,7 +220,7 @@
     heading(level: 2, s.titulo)
     for b in s.bloques { bloque(b) }
   }
-  previo = s.tipo
+  previo = if s.tipo == "titulo-obra" and s.at("bloques", default: ()).len() > 0 { "titulo-obra-texto" } else { s.tipo }
 }
 
 // ======================= APÉNDICE =======================
