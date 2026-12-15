@@ -1,10 +1,47 @@
-# El libro de los objetos malditos · Archivo Arcano III (tapa dura, publicado; ISBN 9798166010254; 25,49 €).
+# El libro de los objetos malditos · Archivo Arcano III (tapa dura; publicado; ISBN 9798166010254; 25,49 €).
 # 15-12-2026: el responsable entrega el interior y la cubierta publicados (fuente/) y pide revisión y cubierta con el
-# nuevo diseño de Archivo Arcano (estándar del 9-12-2026, EJ-30/EJ-31). El interior no se ha rehecho.
+# nuevo diseño de Archivo Arcano (estándar del 9-12-2026, EJ-30/EJ-31).
+# 15-12-2026: reedición con las traducciones actuales (con licencia), revisadas, y la plantilla de la casa, como la de
+# *El libro de los cultos prohibidos* (9-12-2026). Texto extraído de la edición publicada con fuente/extraer.py y
+# fuente/comillas.py; láminas con fuente/extraer_laminas.py; apéndice con fuente/preparar_apendice.py.
 coleccion = "archivo-arcano"
 titulo = "El libro de los objetos malditos"
+subtitulo = ""
+autor = "Jacobs, Stevenson, Poe, M. R. James y otros"
 volumen = "III"
-isbn = "9798166010254"
+isbn = "9798166010254"        # mismo ISBN que la edición publicada (reedición, 15-12-2026)
+isbn_ebook = ""
+creditos_obra = [
+  "Contenido y títulos originales:",
+  "W. W. Jacobs: «La pata del mono» (The Monkey's Paw, 1902) · Robert Louis Stevenson: «El diablo de la botella» (The Bottle Imp, 1891) · Edgar Allan Poe: «El retrato oval» (The Oval Portrait, 1845) · Théophile Gautier: «El pie de la momia» (Le Pied de momie, 1840) · Prosper Mérimée: «La Venus de Ille» (La Vénus d'Ille, 1837) · M. R. James: «El grabado» (The Mezzotint, 1904), «El libro del canon Alberico» (Canon Alberic's Scrap-Book, 1895), «El tesoro del abad Thomas» (The Treasure of Abbot Thomas, 1904), «Silba y acudiré» (“Oh, Whistle, and I'll Come to You, My Lad”, 1904), «La casa de muñecas embrujada» (The Haunted Dolls' House, 1923), «El diario del señor Poynter» (The Diary of Mr. Poynter, 1919) · F. Marion Crawford: «La calavera aullante» (The Screaming Skull, 1908) · Arthur Conan Doyle: «El embudo de cuero» (The Leather Funnel, 1902) · H. G. Wells: «El huevo de cristal» (The Crystal Egg, 1897)",
+  "Edición revisada, 2026.",
+]
+# Sin datos de traducción (como en Cultos prohibidos, EJ-26)
+nota_dp = "Los textos de esta antología se publican en dominio público o con la licencia correspondiente."
+capitulos_en_impar = false
+pagina_resena = true
+# Apéndice «Expedientes reservados»: las 15 páginas en imagen de la edición publicada (portada y fichas AA-001 a AA-014),
+# sin su pie propio y con el folio de la casa (fuente/preparar_apendice.py → fuente/expedientes_reservados.pdf);
+# en el ebook, como imágenes
+apendice_titulo = "EXPEDIENTES RESERVADOS"
+apendice_pdf = "fuente/expedientes_reservados.pdf"
+apendice_imagenes = [
+  "fuente/apendice_ebook/exp-01.png",
+  "fuente/apendice_ebook/exp-02.png",
+  "fuente/apendice_ebook/exp-03.png",
+  "fuente/apendice_ebook/exp-04.png",
+  "fuente/apendice_ebook/exp-05.png",
+  "fuente/apendice_ebook/exp-06.png",
+  "fuente/apendice_ebook/exp-07.png",
+  "fuente/apendice_ebook/exp-08.png",
+  "fuente/apendice_ebook/exp-09.png",
+  "fuente/apendice_ebook/exp-10.png",
+  "fuente/apendice_ebook/exp-11.png",
+  "fuente/apendice_ebook/exp-12.png",
+  "fuente/apendice_ebook/exp-13.png",
+  "fuente/apendice_ebook/exp-14.png",
+  "fuente/apendice_ebook/exp-15.png",
+]
 
 [cubierta_maestra]
 # Medida de la cubierta publicada (plantilla de KDP): 14,579 × 10,417 in → lomo 1,004 in para 326 págs. en crema.

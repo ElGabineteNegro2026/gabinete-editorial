@@ -1,0 +1,8 @@
+# Traducciones con licencia: el texto, el interior, el ebook y el PDF publicado NO van en este repositorio público.
+# Se guardan en el repositorio privado gabinete-coordinacion/privado/el-libro-de-los-objetos-malditos/
+texto/
+interior/
+ebook/
+build/
+fuente/publicado_interior_6x9.pdf
+fuente/publicado_cubierta_kdp.pdf
