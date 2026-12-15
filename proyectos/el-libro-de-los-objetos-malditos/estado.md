@@ -23,3 +23,11 @@
 - CONSULTA (EJ-49): ¿licencia para las traducciones? ¿Reedición con traducciones propias y la plantilla de la casa, como
   *Cultos prohibidos*, con el mismo ISBN y después del 1-1-2027?
 - Aprobación de la cubierta por el responsable y resubida en KDP (no consume cupo).
+
+## 15-12-2026 · Decisiones del responsable (EJ-49)
+- **Cubierta nueva aprobada**: lista para resubir en KDP (`cubierta/el-libro-de-los-objetos-malditos_cubierta_tapa_dura.pdf`,
+  14,579 × 10,417 in). Si la reedición cambia el número de páginas, habrá que rehacer el lomo con la plantilla nueva.
+- **Hay licencia para todas las traducciones incluidas.**
+- **Reedición**: se mantienen esas traducciones, revisadas (estilo y ortotipografía unificados, restos de traducción
+  automática corregidos), con la plantilla de la casa, como la de *Cultos prohibidos*. Mismo ISBN.
+- **Fase: reedición en curso** (extracción del texto publicado).
