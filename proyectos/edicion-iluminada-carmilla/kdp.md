@@ -32,7 +32,6 @@ Tapa dura en color prémium, 7 × 10 in. Preparada el 14-12-2026. Los campos mar
 <ul>
 <li>Traducción propia, revisada sobre el texto original de 1872, con prólogo y notas.</li>
 <li>Más de treinta ilustraciones a todo color de Kazimir Vóronov, al estilo de los grabados coloreados a mano de la Europa central, con una doble página, capitulares ilustradas y guardas impresas.</li>
-<li>Canto impreso en color, con una banda distinta para cada relato.</li>
 <li>Tapa dura de 7 × 10 pulgadas con diseño de encuadernación clásica.</li>
 </ul>
 ```
@@ -51,8 +50,8 @@ Tapa dura en color prémium, 7 × 10 in. Preparada el 14-12-2026. Los campos mar
 | Tinta y papel | Color prémium · papel blanco |
 | Tamaño | 7 × 10 in, **con sangrado** |
 | Acabado | **Mate** (imprescindible: la cubierta imita tela y dorado) |
-| Interior | `interior/edicion-iluminada-carmilla_iluminada_7x10.pdf` (270 págs., 7,125 × 10,25 in con sangrado) |
-| Cubierta | `cubierta/carmilla_iluminada_cubierta_tapa_dura_KDP.pdf` (16,397 × 11,417 in, lomo 0,823 in, plantilla de KDP de 270 págs.) |
+| Interior | `interior/edicion-iluminada-carmilla_iluminada_7x10.pdf` (266 págs., 7,125 × 10,25 in con sangrado; sin enlaces) |
+| Cubierta | `cubierta/carmilla_iluminada_cubierta_tapa_dura_KDP.pdf` (266 págs.: lomo y ancho recalculados, **confirmar con la plantilla de KDP de 266 págs.**) |
 | Código de barras | El de KDP (recuadro blanco abajo a la derecha de la contracubierta) |
 | Precio | **CONSULTA**. Propuesta: 49,95 € (.es) · 49,99 $ (.com) · 44,99 £ (.co.uk). La regalía es 60 % del precio sin IVA menos la impresión: comprobar el coste de impresión exacto en la calculadora de KDP al subir los archivos (estimación: 21-24 € → 5-8 € por ejemplar) |
 | Distribución ampliada | No |
@@ -63,6 +62,6 @@ No previsto por ahora: la edición se concibe como objeto impreso. Si se quiere,
 
 ## 4. Después de publicar
 
-- **Prueba impresa** antes de abrir la venta: bandas en los negros, dorado bajo el laminado mate, canto, doble página, colocación del camafeo y de los esquineros con la plantilla.
+- **Prueba impresa** antes de abrir la venta: bandas en los negros, dorado bajo el laminado mate, doble página, colocación del camafeo y de los esquineros con la plantilla.
 - **Promoción en Amazon**: Author Central (Le Fanu), contenido A+ con la doble página y el pack, enlaces desde *Noche de difuntos* y *Casas encantadas*.
 - **Seguimiento**: reseñas sin incentivos; revisar categorías y palabras clave a los 30 y a los 90 días.

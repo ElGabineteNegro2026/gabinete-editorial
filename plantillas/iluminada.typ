@@ -56,7 +56,7 @@
     background: context {
       banda-canto(s)
       let r = relato-actual.get()
-      if r == none { return }
+      if r == none or CANTO.get() == none { return }   // sin canto impreso tampoco hay pestañas
       let par = calc.even(here().page())
       // pestaña de 30 mm a sangre en el canto exterior; entra 6 mm en la página para absorber la tolerancia de corte
       place(top + (if par { left } else { right }), dy: s + r.pestana * 1mm, rect(width: 6mm + s, height: 30mm, fill: rgb(r.at("tab", default: r.color))))
@@ -176,8 +176,8 @@
 }
 // índice
 #let indice() = {
-  show outline.entry.where(level: 2): it => { v(6mm); text(font: "Cormorant Garamond", size: 15pt, weight: "semibold", link(it.element.location(), it.body())); h(1fr); text(size: 10pt, it.page()) }
-  show outline.entry.where(level: 3): it => pad(left: 6mm, block(spacing: 2.4mm, { link(it.element.location(), text(size: 10pt, style: "italic", it.body())); box(width: 1fr, repeat[#h(2pt).#h(2pt)]); text(size: 10pt, it.page()) }))
+  show outline.entry.where(level: 2): it => { v(6mm); text(font: "Cormorant Garamond", size: 15pt, weight: "semibold", it.body()); h(1fr); text(size: 10pt, it.page()) }
+  show outline.entry.where(level: 3): it => pad(left: 6mm, block(spacing: 2.4mm, { text(size: 10pt, style: "italic", it.body()); box(width: 1fr, repeat[#h(2pt).#h(2pt)]); text(size: 10pt, it.page()) }))
   outline(title: none, depth: 3)
 }
 

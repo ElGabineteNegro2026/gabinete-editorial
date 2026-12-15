@@ -278,6 +278,13 @@ def main():
     if len(pypdf.PdfReader(io.BytesIO(pdf)).pages) % 2:   # el total de páginas debe ser par
         with open(proy / "build/libro.typ", "a", encoding="utf-8") as f: f.write("\n#page[#sin-folio()]\n")
         pdf = compila()
+    # sin enlaces ni anotaciones: KDP elimina las «marcas no imprimibles» y avisa en el previewer (norma de la casa)
+    import io, pypdf
+    r = pypdf.PdfReader(io.BytesIO(pdf)); w = pypdf.PdfWriter()
+    for pg in r.pages:
+        if "/Annots" in pg: del pg[pypdf.generic.NameObject("/Annots")]
+        w.add_page(pg)
+    buf = io.BytesIO(); w.write(buf); pdf = buf.getvalue()
     out = proy / "interior" / f"{proy.name}_iluminada_7x10.pdf"
     out.write_bytes(pdf); print(out.relative_to(RAIZ))
 

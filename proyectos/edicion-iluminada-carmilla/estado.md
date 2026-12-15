@@ -32,6 +32,12 @@
   Cubierta ajustada a la milésima y comprobada sobre la plantilla (0 píxeles de oro en zona no segura):
   `cubierta/carmilla_iluminada_cubierta_tapa_dura_KDP.pdf`. Interior regenerado con el ISBN. Ficha `kdp.md` preparada.
 
+- 15-12-2026: previewer de KDP: «marcas no imprimibles» en págs. 61, 136, 265-267 (enlaces de notas al pie e índice)
+  → PDF sin enlaces ni anotaciones. KDP no imprime guardas → retiradas del interior; el responsable las monta a mano
+  (`coleccionista/guardas/guarda_A3.pdf`). Cantos pintados a mano con spray granza → retirados el canto impreso y las
+  pestañas. Interior: **266 págs.**; cubierta: lomo 0,814 in, 16,388 × 11,417 in (**confirmar con la plantilla de KDP
+  de 266 págs.**). Prólogo: quitada la mención al canto. No se regeneran imágenes de promoción (indicación del responsable).
+
 ## Hecho (11-12-2026)
 - Traducciones de «El familiar» (≈ 15.000 palabras) y «El juez Harbottle» (≈ 13.000) con tres pasadas y revisión
   independiente (skill revision-traduccion): ambas «aptas con correcciones», correcciones aplicadas; informes en
