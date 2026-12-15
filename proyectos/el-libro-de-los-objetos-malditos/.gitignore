@@ -6,3 +6,5 @@ ebook/
 build/
 fuente/publicado_interior_6x9.pdf
 fuente/publicado_cubierta_kdp.pdf
+notas_revision/*
+!notas_revision/criterios.md
