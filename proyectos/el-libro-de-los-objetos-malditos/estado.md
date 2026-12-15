@@ -1,6 +1,6 @@
 # El libro de los objetos malditos · Archivo Arcano III (tapa dura, publicado)
 
-**Fase:** publicado (ISBN 9798166010254, 25,49 €). **Cubierta nueva hecha y revisión del interior hecha** (15-12-2026): propuesta de reedición (CONSULTA).
+**Fase:** reedición maquetada (15-12-2026; 306 págs.), a falta de la plantilla de KDP. Publicado: ISBN 9798166010254, 25,49 €.
 
 ## Decisiones del responsable
 - 15-12-2026: entrega el interior y la cubierta publicados (`fuente/`, no se suben) y pide una revisión del libro y la
@@ -31,3 +31,27 @@
 - **Reedición**: se mantienen esas traducciones, revisadas (estilo y ortotipografía unificados, restos de traducción
   automática corregidos), con la plantilla de la casa, como la de *Cultos prohibidos*. Mismo ISBN.
 - **Fase: reedición en curso** (extracción del texto publicado).
+
+## 15-12-2026 · Reedición: texto revisado y maquetado
+- Extraído el texto publicado a `texto/` (14 relatos + prólogo), con láminas (`laminas/`) y el apéndice «Expedientes
+  reservados» sin el doble pie (`fuente/preparar_apendice.py` → `fuente/expedientes_reservados.pdf`).
+- **Revisión completa de las traducciones** con criterios comunes (`notas_revision/criterios.md`), cotejadas con los
+  originales: ortotipografía unificada (« », raya, …, ortografía de 2010, cursivas restituidas), nombres de pila en
+  original, cientos de errores de sentido y omisiones corregidos (detalle en las notas, en `privado/`).
+  - **07 y 08 (M. R. James) han quedado prácticamente retraducidos** sobre el original: la versión publicada estaba
+    resumida y con restos de traducción automática. 02 (Stevenson) tenía 16 pasajes omitidos, repuestos.
+  - Títulos: «La pata de mono» (antes «del mono»), «El álbum del canónigo Alberic» (antes «El libro del canon Alberico»),
+    «La calavera que grita» (antes «aullante»). Créditos actualizados; Poe con «The Oval Portrait» (1845).
+- Interior: **306 págs.** (antes 326), plantilla de la casa, página de reseña, índice completo con el apéndice; fuentes
+  incrustadas. DOCX y EPUB generados.
+- Cubierta ajustada a 306 págs.: 14,529 × 10,417 in, lomo 0,954 in (**provisional** hasta la plantilla de KDP; la fórmula
+  cuadró al milésimo con las plantillas de 232 y 326). La versión de 326 págs., para resubir solo la cubierta con el
+  interior antiguo: `cubierta/…_cubierta_tapa_dura_326pags.pdf`.
+- Texto, interior, ebook y notas, **solo en `gabinete-coordinacion/privado/el-libro-de-los-objetos-malditos/`**
+  (traducciones con licencia; este repositorio es público).
+
+### Pendiente
+- Plantilla de KDP para 306 págs. (crema) y resubida de interior y cubierta (mismo ISBN; no consume cupo).
+- Origen de las 14 viñetas interiores (¿generadas con IA para la 1.ª edición?) para la declaración de IA de KDP.
+- «La pata de mono» es una versión abreviada (falta ≈ un tercio del original): ¿traducción íntegra? (CONSULTA).
+- En las imágenes del apéndice, la ficha de Jacobs sigue diciendo «La pata del mono».

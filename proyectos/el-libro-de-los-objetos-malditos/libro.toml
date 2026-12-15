@@ -13,7 +13,7 @@ isbn = "9798166010254"        # mismo ISBN que la edición publicada (reedición
 isbn_ebook = ""
 creditos_obra = [
   "Contenido y títulos originales:",
-  "W. W. Jacobs: «La pata del mono» (The Monkey's Paw, 1902) · Robert Louis Stevenson: «El diablo de la botella» (The Bottle Imp, 1891) · Edgar Allan Poe: «El retrato oval» (The Oval Portrait, 1845) · Théophile Gautier: «El pie de la momia» (Le Pied de momie, 1840) · Prosper Mérimée: «La Venus de Ille» (La Vénus d'Ille, 1837) · M. R. James: «El grabado» (The Mezzotint, 1904), «El libro del canon Alberico» (Canon Alberic's Scrap-Book, 1895), «El tesoro del abad Thomas» (The Treasure of Abbot Thomas, 1904), «Silba y acudiré» (“Oh, Whistle, and I'll Come to You, My Lad”, 1904), «La casa de muñecas embrujada» (The Haunted Dolls' House, 1923), «El diario del señor Poynter» (The Diary of Mr. Poynter, 1919) · F. Marion Crawford: «La calavera aullante» (The Screaming Skull, 1908) · Arthur Conan Doyle: «El embudo de cuero» (The Leather Funnel, 1902) · H. G. Wells: «El huevo de cristal» (The Crystal Egg, 1897)",
+  "W. W. Jacobs: «La pata de mono» (The Monkey’s Paw, 1902) · Robert Louis Stevenson: «El diablo de la botella» (The Bottle Imp, 1891) · Edgar Allan Poe: «El retrato oval» (The Oval Portrait, 1845) · Théophile Gautier: «El pie de la momia» (Le Pied de momie, 1840) · Prosper Mérimée: «La Venus de Ille» (La Vénus d’Ille, 1837) · M. R. James: «El grabado» (The Mezzotint, 1904), «El álbum del canónigo Alberic» (Canon Alberic’s Scrap-Book, 1895), «El tesoro del abad Thomas» (The Treasure of Abbot Thomas, 1904), «Silba y acudiré» (“Oh, Whistle, and I’ll Come to You, My Lad”, 1904), «La casa de muñecas embrujada» (The Haunted Dolls’ House, 1923), «El diario del señor Poynter» (The Diary of Mr. Poynter, 1919) · F. Marion Crawford: «La calavera que grita» (The Screaming Skull, 1908) · Arthur Conan Doyle: «El embudo de cuero» (The Leather Funnel, 1902) · H. G. Wells: «El huevo de cristal» (The Crystal Egg, 1897)",
   "Edición revisada, 2026.",
 ]
 # Sin datos de traducción (como en Cultos prohibidos, EJ-26)
@@ -44,8 +44,8 @@ apendice_imagenes = [
 ]
 
 [cubierta_maestra]
-# Medida de la cubierta publicada (plantilla de KDP): 14,579 × 10,417 in → lomo 1,004 in para 326 págs. en crema.
-paginas = 326
+# Edición publicada: 14,579 × 10,417 in, lomo 1,004 in, 326 págs. (cubierta guardada como …_326pags.pdf).
+paginas = 306            # reedición (15-12-2026): lomo PROVISIONAL hasta tener la plantilla de KDP de 306 págs.
 volumen = "III"
 autores = "Jacobs · Stevenson · Poe · Gautier · Mérimée|M. R. James · Crawford · Conan Doyle · Wells"
 titulo = "~El libro de los|Objetos malditos"
