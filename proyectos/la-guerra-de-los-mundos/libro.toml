@@ -24,7 +24,7 @@ capitulos_en_impar = false
 papel = "crema"
 
 [cubierta_maestra]
-paginas = 232            # maqueta del 14-12-2026 (16 láminas incluidas): lomo PROVISIONAL hasta tener la plantilla de KDP
+paginas = 232            # plantilla de KDP (15-12-2026): 14,344 × 10,417 in, lomo 0,769 in, 232 págs. crema — coincide
 volumen = "VII"
 autores = "H. G. Wells"
 titulo = "La guerra|de los mundos"

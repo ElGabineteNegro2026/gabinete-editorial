@@ -87,7 +87,7 @@ Revisión: a los 30 y a los 90 días.
 | Tamaño | 6 × 9 in, **sin sangrado** |
 | Acabado | **Mate** |
 | Manuscrito | `interior/la-guerra-de-los-mundos_interior_6x9.pdf` (**232 páginas**, con 16 láminas) |
-| Cubierta | `cubierta/la-guerra-de-los-mundos_cubierta_tapa_dura.pdf`: **PROVISIONAL** (14,344 × 10,417 in, lomo 0,769 in). Antes de subirla, pasar al Editor Jefe las medidas de la plantilla de KDP para 232 págs. en crema y regenerarla. |
+| Cubierta | `cubierta/la-guerra-de-los-mundos_cubierta_tapa_dura.pdf`: **14,344 × 10,417 in, lomo 0,769 in**, igual que la plantilla de KDP para 232 págs. en crema (15-12-2026, `cubierta/plantilla_kdp_232_crema.webp`). 300 ppp; zona del código de barras libre. |
 | Territorios | Todos |
 | Precio | **27,95 €** (aprobado) · Amazon.com **29,99 $** · Reino Unido **24,99 £** · resto de mercados en euros: **27,95 €** (dólares y libras: PROPUESTA del Editor Jefe) |
 

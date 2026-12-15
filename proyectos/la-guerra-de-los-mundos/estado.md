@@ -62,3 +62,10 @@
 - **ISBN de la tapa dura: 9798152804218** (KDP, dado por el responsable). Interior regenerado con él en los créditos
   (232 págs.; fuentes incrustadas). La cubierta no cambia (KDP pone el código de barras), pero su lomo sigue **provisional**:
   falta la medida de la plantilla de KDP (`ancho_total_in`, `alto_total_in`, `lomo_in`).
+
+## 15-12-2026 · Envío adelantado a esta semana
+- **Decisión del responsable (15-12-2026): se adelanta el envío a la semana del 13 al 19 de diciembre**, aceptando publicar
+  antes del 1-1-2027 (Wells, DP en España desde esa fecha), como con *Terror from the Deep*.
+- Plantilla de KDP recibida: 14,344 × 10,417 in, lomo 0,769 in (232 págs., crema): **coincide con la cubierta**, que pasa a
+  definitiva en medidas. Ficha `kdp.md` y entrada en `novedades/para-redes.md` hechas.
+- La página de título interior admite ahora dedicatoria o epígrafe (cambio en `scripts/maquetar.py` y `plantillas/libro.typ`).
