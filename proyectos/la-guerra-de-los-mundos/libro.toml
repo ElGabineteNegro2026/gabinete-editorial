@@ -1,4 +1,4 @@
-# Archivo Arcano VII · tapa dura (solo tapa dura, sin ebook; 27,95 €), aprobado el 2-12-2026. Envío a KDP: 10-16 de enero de 2027.
+# Archivo Arcano VII · tapa dura (solo tapa dura, sin ebook; 27,95 €), aprobado el 2-12-2026. Envío a KDP adelantado a 13-19 dic. 2026 (decisión del responsable, 15-12-2026).
 # H. G. Wells murió el 13-8-1946: dominio público en España desde el 1-1-2027. Texto: Heinemann, 1898 (fuente/pg36.txt).
 coleccion = "archivo-arcano"
 titulo = "La guerra de los mundos"
@@ -11,7 +11,6 @@ creditos_obra = [
   "Título original: The War of the Worlds",
   "H. G. Wells, 1897-1898 (por entregas en Pearson’s Magazine, Londres, abril-diciembre de 1897; libro, William Heinemann, Londres, 1898)",
   "Ilustraciones: Warwick Goble (1862-1943), para Pearson’s Magazine (1897), según la edición de Harper & Brothers (Nueva York y Londres, 1898)",
-  "H. G. Wells (1866-1946): obra en dominio público en España desde el 1 de enero de 2027",
 ]
 traduccion = "Traducción: El Gabinete Negro"
 capitulos_en_impar = false

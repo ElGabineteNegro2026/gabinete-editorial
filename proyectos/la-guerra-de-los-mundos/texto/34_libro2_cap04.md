@@ -12,7 +12,7 @@ Por ciertos recuerdos vagos, me inclino a pensar que también mi mente desvariab
 
 Al octavo día empezó a hablar en voz alta en lugar de susurrar, y nada de lo que yo hiciera conseguía moderar sus palabras.
 
-—¡Es justo, oh, Dios! —decía una y otra vez—. Es justo. Caiga el castigo sobre mí y sobre los míos. Hemos pecado, hemos quedado cortos. Había pobreza, había dolor; los pobres eran pisoteados en el polvo, y yo callé. Prediqué necedades aceptables —¡Dios mío, qué necedades!— cuando debería haberme alzado, aunque me costara la vida, y haberles llamado al arrepentimiento… ¡Al arrepentimiento!… ¡Opresores del pobre y del menesteroso!… ¡El lagar de Dios!
+—¡Es justo, oh, Dios! —decía una y otra vez—. Es justo. Caiga el castigo sobre mí y sobre los míos. Hemos pecado, hemos faltado. Había pobreza, había dolor; los pobres eran pisoteados en el polvo, y yo callé. Prediqué necedades aceptables —¡Dios mío, qué necedades!— cuando debería haberme alzado, aunque me costara la vida, y haberles llamado al arrepentimiento… ¡Al arrepentimiento!… ¡Opresores del pobre y del menesteroso!… ¡El lagar de Dios!
 
 Luego volvía de pronto al asunto de la comida que yo le negaba, rezando, suplicando, llorando y, por último, amenazando. Empezó a alzar la voz; yo le rogué que no lo hiciera. Vio que así me tenía en sus manos y amenazó con gritar y atraer a los marcianos sobre nosotros. Durante un rato aquello me asustó; pero cualquier concesión habría reducido nuestras posibilidades de escapar más de lo que puede calcularse. Le desafié, aunque no tenía ninguna seguridad de que no fuera a hacerlo. Pero aquel día, al menos, no lo hizo. Habló, alzando la voz poco a poco, durante la mayor parte de los días octavo y noveno: amenazas y súplicas mezcladas con un torrente de arrepentimiento medio cuerdo y siempre espumoso por su hueco simulacro de servicio a Dios, que me inspiraba lástima. Luego durmió un rato y volvió a empezar con fuerzas renovadas, tan alto que no tuve más remedio que hacerle callar.
 
@@ -36,7 +36,7 @@ De pronto oí un ruido fuera, el deslizamiento y el chasquido de yeso que se des
 
 Me volví con esfuerzo, tropecé con el coadjutor y me detuve en la puerta del fregadero. El tentáculo había entrado ya un buen trecho, dos yardas o más, en la habitación, y se retorcía y giraba de acá para allá con extraños movimientos bruscos. Durante un rato me quedé fascinado por aquel avance lento y caprichoso. Luego, con un grito débil y ronco, me obligué a cruzar el fregadero. Temblaba violentamente; apenas podía tenerme en pie. Abrí la puerta de la carbonera y me quedé allí, en la oscuridad, mirando fijamente el vano débilmente iluminado de la puerta de la cocina y escuchando. ¿Me había visto el marciano? ¿Qué estaba haciendo ahora?
 
-Algo se movía allí de un lado a otro, muy quedamente; de cuando en cuando golpeaba contra la pared, o reanudaba sus movimientos con un leve tintineo metálico, como el de unas llaves en una anilla. Luego un cuerpo pesado —demasiado bien sabía yo cuál— fue arrastrado por el suelo de la cocina hacia la abertura. Atraído irresistiblemente, me deslicé hasta la puerta y me asomé a la cocina. En el triángulo de luz solar que entraba de fuera vi al marciano, en su máquina manipuladora de Briareo, examinando la cabeza del coadjutor. Pensé enseguida que deduciría mi presencia por la marca del golpe que le había dado.
+Algo se movía allí de un lado a otro, muy quedamente; de cuando en cuando golpeaba contra la pared, o reanudaba sus movimientos con un leve tintineo metálico, como el de unas llaves en una anilla. Luego un cuerpo pesado —demasiado bien sabía yo cuál— fue arrastrado por el suelo de la cocina hacia la abertura. Atraído irresistiblemente, me deslicé hasta la puerta y me asomé a la cocina. En el triángulo de luz solar que entraba de fuera vi al marciano, en su máquina manipuladora, un Briareo de cien brazos, examinando la cabeza del coadjutor. Pensé enseguida que deduciría mi presencia por la marca del golpe que le había dado.
 
 Volví a rastras a la carbonera, cerré la puerta y empecé a cubrirme cuanto pude, y con el menor ruido posible en la oscuridad, con la leña y el carbón que había allí. De cuando en cuando me detenía, rígido, para escuchar si el marciano había vuelto a meter los tentáculos por la abertura.
 
@@ -48,7 +48,7 @@ En la oscuridad alcanzaba a ver aquella cosa —parecida más que a nada a la tr
 
 Una vez llegó incluso a tocarme el tacón de la bota. Estuve a punto de gritar; me mordí la mano. Durante un rato el tentáculo quedó en silencio. Habría podido imaginar que se había retirado. Al poco, con un chasquido brusco, agarró algo —¡creí que me había atrapado!— y pareció salir de nuevo de la carbonera. Durante un minuto no estuve seguro. Al parecer, se había llevado un trozo de carbón para examinarlo.
 
-Aproveché la ocasión para cambiar un poco de postura, pues se me había quedado entumecida, y luego escuché. Susurré oraciones apasionadas pidiendo salvarme.
+Aproveché la ocasión para cambiar un poco de postura, pues se me había quedado entumecida, y luego escuché. Susurré oraciones fervientes por mi salvación.
 
 Entonces oí que el sonido lento y deliberado volvía a acercarse a mí arrastrándose. Despacio, muy despacio, se fue aproximando, arañando las paredes y golpeando los muebles.
 

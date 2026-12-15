@@ -28,7 +28,7 @@
 
 **1938.** El 30 de octubre, el Mercury Theatre de Orson Welles emite por la CBS su adaptación radiofónica de la novela, situada en Nueva Jersey.
 
-**1940.** Wells y Orson Welles coinciden en una emisora de radio de San Antonio, en Texas, y hablan con buen humor de la famosa noche.
+**1940.** El 28 de octubre, Wells y Orson Welles, ambos de gira de conferencias por los Estados Unidos, coinciden en la emisora KTSA de San Antonio, en Texas, y hablan con buen humor de la famosa noche.
 
 **1946.** Wells muere en su casa de Hanover Terrace, junto a Regent’s Park, en Londres, el 13 de agosto. Su obra entra en el dominio público en España el 1 de enero de 2027.
 
@@ -52,7 +52,7 @@ Algunos términos de la novela merecen una aclaración. El *rayo calórico* (*He
 
 **III. LA GEOGRAFÍA DE LA NOVELA**
 
-Wells escribió *La guerra de los mundos* en Woking y situó la llegada de los marcianos a un paseo de su casa. En una carta de la época contaba a una amiga que estaba recorriendo el distrito en bicicleta para elegir los lugares más adecuados y que luego mataba a sus vecinos de las maneras más dolorosas y excéntricas. Casi todos los nombres del Libro Primero corresponden a lugares reales y pueden seguirse todavía en el mapa.
+Wells escribió *La guerra de los mundos* en Woking y situó la llegada de los marcianos a un paseo de su casa. En 1896, mientras la escribía, contaba en una carta a Elizabeth Healey, antigua compañera de estudios, que en el folletín que preparaba para Pearson destruía Woking «matando a mis vecinos de maneras dolorosas y excéntricas»; y en su autobiografía recordaría que recorría la comarca en bicicleta escogiendo los lugares y las personas que iban a destruir sus marcianos. Casi todos los nombres del Libro Primero corresponden a lugares reales y pueden seguirse todavía en el mapa.
 
 *Woking*, a unos cuarenta kilómetros al suroeste de Londres, era a finales del siglo XIX una población nueva, nacida alrededor de la estación del ferrocarril de Southampton y de un enorme cementerio, el de Brookwood, adonde llegaban por tren los muertos de Londres. El narrador vive en *Maybury*, uno de sus barrios residenciales. Al norte se extiende el *ejido de Horsell* (*Horsell Common*), un brezal con arenales donde cae el primer cilindro; los caminos de *Chobham* y de *Horsell* lo bordean, y en *Ottershaw*, a pocos kilómetros, sitúa Wells el observatorio de Ogilvy. El *Oriental College* existió: era el Instituto Oriental fundado por el orientalista Gottlieb Wilhelm Leitner, junto al que se levantó en 1889 la mezquita Shah Jahan, la primera construida como tal en Gran Bretaña. En el capítulo IX, el narrador ve que el pináculo de la mezquita ha desaparecido.
 
@@ -60,7 +60,7 @@ Desde Woking, la huida del narrador sigue el valle del Wey hacia el Támesis: *B
 
 La otra mitad del relato es la del hermano: el Londres de la mañana del domingo, la estación de Waterloo, el éxodo hacia el norte por Edgware y Barnet, y la huida hacia la costa de Essex, donde miles de fugitivos se apiñan en barcos de todas clases y donde el *Thunder Child* se enfrenta a tres máquinas de combate.
 
-En 1998, en el centenario de la novela, Woking levantó en su centro un marciano de acero de siete metros, obra del escultor Michael Condron, y señaló con placas los lugares de la invasión.
+En 1998, en el centenario de la novela, Woking levantó en su centro un marciano de acero de siete metros, obra del escultor Michael Condron.
 
 ***
 
@@ -68,7 +68,7 @@ En 1998, en el centenario de la novela, Woking levantó en su centro un marciano
 
 Warwick Goble (1862-1943) nació en Londres, estudió en la Westminster School of Art y empezó a trabajar como ilustrador para la *Pall Mall Gazette* y la *Westminster Gazette*. *La guerra de los mundos* fue uno de sus primeros grandes encargos. Sus dibujos, hechos a la aguada, en tinta y blanco, se reprodujeron por el procedimiento del medio tono, que permitía imprimir las gradaciones de gris junto al texto; de ahí sus humos densos, sus cielos de tormenta y la masa oscura de las máquinas. Años después, ya en color, Goble se hizo un nombre con los cuentos de hadas: *The Water-Babies* de Charles Kingsley (1909), *Green Willow and Other Japanese Fairy Tales* (1910), los cuentos del *Pentamerón* de Basile (1911) o *Folk-Tales of Bengal* (1912).
 
-Goble fue el primero en dibujar a los marcianos, y en buena medida lo hizo con lo que le daba el texto: los trípodes «más altos que muchas casas», la capucha que gira como una cabeza, los tentáculos metálicos, las criaturas redondas, del tamaño de un oso, con dos grandes ojos oscuros y una especie de pico carnoso. Wells, que tenía una idea más orgánica de sus máquinas, hizo decir al narrador, en el capítulo II del Libro Segundo, que las ilustraciones de cierto folleto las representaban «como trípodes inclinados y rígidos», y que se parecían a los verdaderos tanto como una muñeca holandesa a un ser humano. La pulla no impidió que la imagen de Goble se impusiera.
+Goble fue el primero en dibujar a los marcianos, y en buena medida lo hizo con lo que le daba el texto: los trípodes «más altos que muchas casas», la caperuza que gira como una cabeza, los tentáculos metálicos, las criaturas redondas, del tamaño de un oso, con dos grandes ojos oscuros y una especie de pico carnoso. Wells, que tenía una idea más orgánica de sus máquinas, hizo decir al narrador, en el capítulo II del Libro Segundo, que las ilustraciones de cierto folleto las representaban «como trípodes inclinados y rígidos», y que se parecían a los verdaderos tanto como una muñeca holandesa a un ser humano. La pulla no impidió que la imagen de Goble se impusiera.
 
 Esta edición reproduce las dieciséis ilustraciones que eligió Harper & Brothers para su edición de 1898, tomadas de un ejemplar de la Biblioteca de la Universidad de Toronto digitalizado en Internet Archive. Se han limpiado y recortado, pero no retocado: conservan la firma del dibujante y el grano de la impresión original. Dos de ellas, apaisadas, se reproducen giradas, como en el libro de 1898. Cada una va en la página par, frente a la apertura del capítulo que ilustra o del más cercano a la escena; los pies citan la frase correspondiente de nuestra traducción.
 

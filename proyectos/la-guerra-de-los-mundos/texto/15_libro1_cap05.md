@@ -6,7 +6,7 @@ Después de haber entrevisto a los marcianos saliendo del cilindro en el que hab
 
 No me atrevía a volver hacia el foso, pero sentía un ansia apasionada de asomarme a él. Empecé, pues, a caminar describiendo una amplia curva, buscando algún punto ventajoso y mirando sin cesar los montones de arena que ocultaban a aquellos recién llegados a nuestra Tierra. En una ocasión, un manojo de finos látigos negros, como los brazos de un pulpo, cruzó como un relámpago ante la puesta de sol y se retiró de inmediato, y después se alzó, articulación tras articulación, una fina vara que sostenía en su extremo un disco circular que giraba con un movimiento bamboleante. ¿Qué podía estar ocurriendo allí?
 
-La mayoría de los espectadores se habían reunido en uno o dos grupos: uno, una pequeña multitud en dirección a Woking; el otro, un corrillo de gente hacia Chobham. Era evidente que compartían mi conflicto interior. Había pocos cerca de mí. Me acerqué a un hombre —era, según advertí, un vecino mío, aunque no sabía su nombre— y le abordé. Pero no era momento para una conversación articulada.
+La mayoría de los espectadores se habían reunido en uno o dos grupos: uno, una pequeña multitud en dirección a Woking; el otro, un corrillo de gente hacia Chobham. Era evidente que compartían mi conflicto interior. Había pocos cerca de mí. Me acerqué a un hombre —era, según advertí, un vecino mío, aunque no sabía su nombre— y le abordé. Pero no era momento de mantener una conversación coherente.
 
 —¡Qué *bestias* tan horribles! —dijo—. ¡Dios mío! ¡Qué bestias tan horribles! —Lo repitió una y otra vez.
 

@@ -8,7 +8,7 @@ Debí de permanecer allí algún tiempo.
 
 Me incorporé, extrañamente perplejo. Durante un momento, quizá, no pude comprender con claridad cómo había llegado hasta allí. El terror se me había caído como una prenda de vestir. Había perdido el sombrero, y el cuello de la camisa se había soltado del botón. Unos minutos antes, solo había tres cosas reales ante mí: la inmensidad de la noche, del espacio y de la naturaleza; mi propia debilidad y angustia, y la proximidad de la muerte. Ahora era como si algo se hubiera dado la vuelta y el punto de vista hubiera cambiado bruscamente. No hubo transición perceptible de un estado de ánimo a otro. Volví a ser de inmediato el de todos los días: un ciudadano corriente y respetable. El ejido silencioso, el impulso de mi huida, las llamas que brotaban, eran como si hubieran sido un sueño. Me pregunté si de veras habían ocurrido aquellas cosas. No podía creerlo.
 
-Me levanté y subí con paso inseguro la empinada cuesta del puente. Tenía la mente en blanco, llena de asombro. Mis músculos y mis nervios parecían vaciados de fuerza. Diría que me tambaleaba como un borracho. Por encima del arco asomó una cabeza y apareció la figura de un obrero que llevaba una cesta. A su lado corría un niño. Pasó junto a mí y me dio las buenas noches. Tuve intención de hablarle, pero no lo hice. Respondí a su saludo con un murmullo sin sentido y seguí cruzando el puente.
+Me levanté y subí con paso inseguro la empinada cuesta del puente. Tenía la mente vacía de todo salvo de asombro. Mis músculos y mis nervios parecían vaciados de fuerza. Diría que me tambaleaba como un borracho. Por encima del arco asomó una cabeza y apareció la figura de un obrero que llevaba una cesta. A su lado corría un niño. Pasó junto a mí y me dio las buenas noches. Tuve intención de hablarle, pero no lo hice. Respondí a su saludo con un murmullo sin sentido y seguí cruzando el puente.
 
 Sobre el arco de Maybury, un tren —un tumulto ondulante de humo blanco iluminado por el fuego y una larga oruga de ventanillas encendidas— pasó volando hacia el sur, traqueteando, y desapareció. Un grupo de gente, apenas visible, hablaba junto a la cancela de una de las casas de la bonita hilera de hastiales que llamaban Oriental Terrace. Todo era tan real y tan familiar… ¡Y lo que dejaba atrás! ¡Era frenético, fantástico! Cosas así, me dije, no podían ser.
 
@@ -30,7 +30,7 @@ Había dos hombres y una mujer junto a la cancela.
 
 —¿No han oído hablar de los hombres de Marte? —dije—. ¿De las criaturas de Marte?
 
-—Más que de sobra —dijo la mujer por encima de la cancela—. Grasias —y los tres se echaron a reír.
+—Ya hemos oído bastante —dijo la mujer por encima de la cancela—. Gracias. —Y los tres se echaron a reír.
 
 Me sentí ridículo y furioso. Lo intenté y descubrí que no era capaz de contarles lo que había visto. Volvieron a reírse de mis frases entrecortadas.
 
@@ -56,7 +56,7 @@ Empecé a consolarla, y a consolarme, repitiendo todo lo que Ogilvy me había di
 
 La atmósfera de la Tierra, ahora lo sabemos, contiene mucho más oxígeno o mucho menos argón (como se prefiera decirlo) que la de Marte. El efecto vigorizante de este exceso de oxígeno sobre los marcianos contribuyó sin duda en gran medida a contrarrestar el aumento de peso de sus cuerpos. Y, en segundo lugar, todos pasamos por alto el hecho de que una inteligencia mecánica como la que poseían los marcianos era muy capaz de prescindir del esfuerzo muscular en caso de necesidad.
 
-Pero en aquel momento no tuve en cuenta estas cuestiones, de modo que mi razonamiento era del todo contrario a las posibilidades de los invasores. Con el vino y la comida, la confianza de mi propia mesa y la necesidad de tranquilizar a mi mujer, fui cobrando, por grados insensibles, valor y seguridad.
+Pero en aquel momento no tuve en cuenta estas cuestiones, de modo que mi razonamiento descartaba por completo las posibilidades de los invasores. Con el vino y la comida, la confianza de mi propia mesa y la necesidad de tranquilizar a mi mujer, fui cobrando, por grados insensibles, valor y seguridad.
 
 —Han cometido una necedad —dije, jugueteando con la copa—. Son peligrosos porque, sin duda, están locos de terror. Quizá no esperaban encontrar seres vivos; desde luego, no seres vivos inteligentes.
 

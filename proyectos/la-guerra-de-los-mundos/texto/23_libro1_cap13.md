@@ -14,7 +14,7 @@ Vi una barca abandonada, muy pequeña y lejana, que iba a la deriva río abajo; 
 
 El agua caliente de la caída del marciano bajaba a la deriva conmigo, de modo que durante casi una milla apenas pude ver ninguna de las dos orillas. Una vez, sin embargo, distinguí una fila de figuras negras que cruzaban a toda prisa los prados desde la dirección de Weybridge. Halliford parecía desierto, y varias de las casas que daban al río estaban ardiendo. Era extraño ver el lugar tan tranquilo, tan desolado bajo el cálido cielo azul, con el humo y los finos hilos de llama que subían derechos hacia el calor de la tarde. Nunca había visto arder casas sin el acompañamiento de una multitud que estorbase. Un poco más adelante, los juncos secos de la orilla humeaban y ardían sin llama, y tierra adentro una línea de fuego avanzaba sin pausa a través de un campo de heno tardío.
 
-Durante largo rato me dejé llevar por la corriente, tan dolorido y agotado estaba después de la violencia que había sufrido y tan intenso era el calor sobre el agua. Luego el miedo volvió a apoderarse de mí y reanudé el remo. El sol me abrasaba la espalda desnuda. Por fin, cuando el puente de Walton empezaba a aparecer tras el recodo, la fiebre y el desfallecimiento vencieron a mis temores, y desembarqué en la orilla de Middlesex y me tumbé, mortalmente enfermo, en la hierba alta. Supongo que serían entonces las cuatro o las cinco. Al poco me levanté, caminé quizá media milla sin encontrarme con nadie y luego volví a tumbarme a la sombra de un seto. Me parece recordar que durante aquel último esfuerzo iba hablando solo, delirando. También tenía mucha sed y lamentaba amargamente no haber bebido más agua. Es curioso que me sintiera enfadado con mi mujer; no sé explicarlo, pero mi impotente deseo de llegar a Leatherhead me inquietaba sobremanera.
+Durante largo rato me dejé llevar por la corriente, tan dolorido y agotado estaba después de la violencia que había sufrido y tan intenso era el calor sobre el agua. Luego el miedo volvió a apoderarse de mí y volví a bogar. El sol me abrasaba la espalda desnuda. Por fin, cuando el puente de Walton empezaba a aparecer tras el recodo, la fiebre y el desfallecimiento vencieron a mis temores, y desembarqué en la orilla de Middlesex y me tumbé, mortalmente enfermo, en la hierba alta. Supongo que serían entonces las cuatro o las cinco. Al poco me levanté, caminé quizá media milla sin encontrarme con nadie y luego volví a tumbarme a la sombra de un seto. Me parece recordar que durante aquel último esfuerzo iba hablando solo, delirando. También tenía mucha sed y lamentaba amargamente no haber bebido más agua. Es curioso que me sintiera enfadado con mi mujer; no sé explicarlo, pero mi impotente deseo de llegar a Leatherhead me inquietaba sobremanera.
 
 No recuerdo con claridad la llegada del coadjutor, así que probablemente me adormilé. Tomé conciencia de él como de una figura sentada, en mangas de camisa manchadas de hollín, con el rostro, bien afeitado, vuelto hacia arriba, mirando un débil parpadeo que danzaba en el cielo. Era lo que se llama un cielo aborregado: hileras e hileras de tenues plumones de nube, apenas teñidos por la puesta de sol de pleno verano.
 
@@ -62,7 +62,7 @@ Para entonces empezaba a hacerme una idea de él. La tremenda tragedia en que se
 
 —¿Estamos lejos de Sunbury?
 
-—Esta misma mañana he oficiado el servicio temprano…
+—Esta misma mañana he celebrado el oficio temprano…
 
 —Las cosas han cambiado —dije tranquilamente—. Tiene que conservar la cabeza. Todavía hay esperanza.
 

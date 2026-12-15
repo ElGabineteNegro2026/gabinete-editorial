@@ -69,3 +69,14 @@
 - Plantilla de KDP recibida: 14,344 × 10,417 in, lomo 0,769 in (232 págs., crema): **coincide con la cubierta**, que pasa a
   definitiva en medidas. Ficha `kdp.md` y entrada en `novedades/para-redes.md` hechas.
 - La página de título interior admite ahora dedicatoria o epígrafe (cambio en `scripts/maquetar.py` y `plantillas/libro.typ`).
+
+## 15-12-2026 · Lectura de corrección y versión para KDP
+- **Corrección completa** (90 cambios: calcos, estilo, coherencia entre traductores, gramática, 5 errores de sentido; datos del
+  prólogo y del apéndice verificados: carta a Elizabeth Healey de 1896, Wells y Welles en KTSA el 28-10-1940, estatua de
+  Woking de 1998; retirada la mención no confirmada a las placas). Detalle: `notas_traduccion/correccion_2026-12-15.md`.
+- Añadidas la **dedicatoria de Wells a su hermano Frank** y el **epígrafe de Kepler**, en la página de título interior
+  (texto de la edición de 1898; pendientes de visto bueno en EJ-45).
+- Créditos: retirada la frase «obra en dominio público en España desde el 1 de enero de 2027», que contradecía la fecha de
+  publicación adelantada. El prólogo y el apéndice mantienen la fecha como dato.
+- **Interior definitivo: 232 págs.** (igual que la plantilla de KDP), ISBN en créditos, fuentes incrustadas, sin avisos.
+- **Fase: listo para KDP** (tapa dura). Pendiente solo de que el responsable dé por bueno el prólogo firmado (EJ-45).
