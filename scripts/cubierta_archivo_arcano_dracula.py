@@ -127,7 +127,8 @@ def main():
     sub = " \\ ".join(esc(x.upper()) for x in cfg.get("subtitulo", "").split("|")) if cfg.get("subtitulo") else ""
     lineas_sub = cfg.get("subtitulo", "x").split("|")
     tam_sub = min(14.0, bw * 72 / (0.74 * max(len(x) for x in lineas_sub)))   # cada línea del subtítulo cabe entera
-    tit_typ = f'''#set page(width: {bw}in, height: auto, margin: 0pt, fill: none)
+    # margen superior de 0,06 in: sin él, las tildes de la primera línea (MÉRIMÉE) se cortaban (15-12-2026)
+    tit_typ = f'''#set page(width: {bw}in, height: auto, margin: (top: 0.06in, rest: 0pt), fill: none)
 #set text(lang: "es", hyphenate: false)
 #set par(justify: false)
 #align(center, {{
@@ -180,12 +181,21 @@ def main():
     # «ARCHIVO ARCANO» del lomo: «ARCHIVO» (la línea más ancha, ≈ 5,5 em en Cinzel) cabe con 0,06 in de aire por lado
     tam_aa = min(8.5, (interior - 0.08) * 72 / 5.4)
     tam_aut_lomo = min(10.0, (interior - 0.08) * 72 / (0.80 * max([len(x) for x in cfg.get("autor_lomo", "x").split("|")])))
+    # Título del lomo: centrado en el lomo; si es tan largo que pisaría los bloques de arriba o abajo (15-12-2026,
+    # «El libro de los objetos malditos»), se centra en el hueco libre entre ambos y se reduce lo necesario.
+    tam_tit_lomo = min(20, lomo * 72 * 0.30); centro_tit = (Y0 + Y1) / 2 + 0.05
+    sup = Y0 + 0.30 + 0.16 + (0.55 if autor_lomo else 0)          # fin del bloque superior (separador, autor)
+    inf = Y1 - 0.06 - grosor - 0.14 - 1.05                         # comienzo del bloque inferior (ARCHIVO ARCANO, n.º)
+    largo = len(lomo_tit) * 0.74 * tam_tit_lomo / 72               # longitud estimada en Cinzel Bold (in)
+    if centro_tit - largo / 2 < sup + 0.12 or centro_tit + largo / 2 > inf - 0.12:
+        centro_tit = (sup + inf) / 2
+        tam_tit_lomo = min(tam_tit_lomo, (inf - sup - 0.30) * 72 / (0.74 * len(lomo_tit)))
     typ = f'''#set page(width: {W}in, height: 10.417in, margin: 0pt)
 #set text(font: "Libertinus Serif", lang: "es", hyphenate: false)
 #set par(justify: false)
 #place(top + left, image("{base.name}", width: {W}in, height: 10.417in))
 // ---- portada ----
-#place(top + left, dx: {fx_p + (fw - bw)/2}in, dy: {fy + Y_TIT}in, image("_titulo{sal}.png", width: {bw}in))
+#place(top + left, dx: {fx_p + (fw - bw)/2}in, dy: {fy + Y_TIT - 0.06}in, image("_titulo{sal}.png", width: {bw}in))
 #place(top + left, dx: {fx_p}in, dy: {fy + fh - 0.66}in, box(width: {fw}in, align(center,
   text(font: "Cinzel", weight: "bold", size: 10pt, fill: rgb("{ORO_D}"), tracking: 0.12em)[ARCHIVO ARCANO · {esc(cfg["volumen"])}])))
 // ---- contracubierta ----
@@ -209,8 +219,8 @@ def main():
   {"text(font: \"Cinzel\", weight: \"bold\", size: " + f"{tam_aut_lomo:.1f}" + "pt, fill: rgb(\"" + ORO_D + "\"))[" + autor_lomo + "] ; v(0.08in) ; " if autor_lomo else ""}
   {separador(min(0.46, interior - 0.08))}
 }})))
-#place(top + left, dx: {(l0+l1)/2}in, dy: {(Y0 + Y1)/2 + 0.05}in, place(center + horizon, rotate(90deg, reflow: false,
-  text(font: "Cinzel", weight: "bold", size: {min(20, lomo*72*0.30):.1f}pt, fill: rgb("{ORO_D}"), tracking: 0.02em)[{lomo_tit}])))
+#place(top + left, dx: {(l0+l1)/2}in, dy: {centro_tit:.3f}in, place(center + horizon, rotate(90deg, reflow: false,
+  text(font: "Cinzel", weight: "bold", size: {tam_tit_lomo:.1f}pt, fill: rgb("{ORO_D}"), tracking: 0.02em)[{lomo_tit}])))
 #place(bottom + left, dx: {l0}in, dy: -{10.417 - (Y1 - 0.06 - grosor - 0.14):.3f}in, box(width: {lomo}in, align(center, {{   // anclado abajo, dentro del marco
   set par(leading: 0.3em)
   {separador(min(0.46, interior - 0.08))}

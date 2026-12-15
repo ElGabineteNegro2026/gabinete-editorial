@@ -1,0 +1,20 @@
+# El libro de los objetos malditos · Archivo Arcano III (tapa dura, publicado; ISBN 9798166010254; 25,49 €).
+# 15-12-2026: el responsable entrega el interior y la cubierta publicados (fuente/) y pide revisión y cubierta con el
+# nuevo diseño de Archivo Arcano (estándar del 9-12-2026, EJ-30/EJ-31). El interior no se ha rehecho.
+coleccion = "archivo-arcano"
+titulo = "El libro de los objetos malditos"
+volumen = "III"
+isbn = "9798166010254"
+
+[cubierta_maestra]
+# Medida de la cubierta publicada (plantilla de KDP): 14,579 × 10,417 in → lomo 1,004 in para 326 págs. en crema.
+paginas = 326
+volumen = "III"
+autores = "Jacobs · Stevenson · Poe · Gautier · Mérimée|M. R. James · Crawford · Conan Doyle · Wells"
+titulo = "~El libro de los|Objetos malditos"
+lomo = "El libro de los|objetos malditos"
+ilustracion = "cubierta/ilustracion_20261215_1042_1.png"   # API de OpenAI (gpt-image-2), 15-12-2026 (1 imagen)
+gancho = "Hay objetos que nunca deberían haber llegado a nuestras manos"
+sinopsis = "Una pata de mono seca que concede tres deseos. Una botella con un diablillo dentro que cumple cualquier capricho, pero que condena a quien muera con ella. Un grabado antiguo en el que, cada vez que alguien lo mira, la figura se ha movido un poco. Una Venus de bronce que no devuelve el anillo que le pusieron en el dedo. Una calavera que grita. Un silbato hallado en unas ruinas que, al soplarlo, llama a algo que viene.\n\nCatorce relatos clásicos de Jacobs, Stevenson, Poe, Gautier, Mérimée, M. R. James, Marion Crawford, Conan Doyle y Wells, en los que las antigüedades dejan de ser simples objetos y se convierten en testimonio de lo inexplicable. Porque, a veces, lo más inquietante no es lo que vemos, sino lo que los objetos conservan."
+relatos_de = ["W. W. Jacobs", "Robert Louis Stevenson", "Edgar Allan Poe", "Théophile Gautier", "Prosper Mérimée", "M. R. James", "F. Marion Crawford", "Arthur Conan Doyle", "H. G. Wells"]
+pie_contra = "Edición ilustrada"
