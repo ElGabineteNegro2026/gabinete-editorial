@@ -3,7 +3,7 @@
 Preparada por el Editor Jefe el 15-12-2026, en el orden de las pantallas de KDP. Mercado principal: Amazon.es.
 **Formato: solo tapa dura** (Archivo Arcano, vol. VII; sin ebook, decisión del 2-12-2026). **Envío: adelantado a la semana de
 KDP del 13 al 19 de diciembre de 2026** (decisión del responsable, 15-12-2026).
-Volumen, formato y precio aprobados (2-12-2026). Prólogo, dedicatoria y subtítulo de cubierta: pendientes de aprobación (EJ-45).
+Volumen, formato y precio aprobados (2-12-2026). Prólogo, dedicatoria, epígrafe, subtítulo de cubierta y precios en dólares y libras aprobados por el responsable el 15-12-2026 (EJ-45).
 
 **Derechos.** Wells murió el 13-8-1946: su obra es de dominio público en España desde el 1-1-2027. El responsable acepta
 publicar antes de esa fecha, como con *Terror from the Deep* (30-11-2026). Las ilustraciones de Goble (†1943) y el texto
@@ -17,7 +17,7 @@ de 1898 son libres en EE. UU. y en el resto de mercados de la regla de 70 años.
 |---|---|
 | Idioma | Español |
 | Título | `La guerra de los mundos` |
-| Subtítulo | `Edición ilustrada con las ilustraciones originales de Warwick Goble` |
+| Subtítulo | `Con las ilustraciones originales de Warwick Goble` (como en la cubierta; aprobado el 15-12-2026) |
 | Serie | `Archivo Arcano (El Gabinete Negro)`, volumen **7** |
 | Número de edición | (vacío) |
 | Autor principal | `H. G.` `Wells` |
@@ -89,7 +89,7 @@ Revisión: a los 30 y a los 90 días.
 | Manuscrito | `interior/la-guerra-de-los-mundos_interior_6x9.pdf` (**232 páginas**, con 16 láminas) |
 | Cubierta | `cubierta/la-guerra-de-los-mundos_cubierta_tapa_dura.pdf`: **14,344 × 10,417 in, lomo 0,769 in**, igual que la plantilla de KDP para 232 págs. en crema (15-12-2026, `cubierta/plantilla_kdp_232_crema.webp`). 300 ppp; zona del código de barras libre. |
 | Territorios | Todos |
-| Precio | **27,95 €** (aprobado) · Amazon.com **29,99 $** · Reino Unido **24,99 £** · resto de mercados en euros: **27,95 €** (dólares y libras: PROPUESTA del Editor Jefe) |
+| Precio | **27,95 €** (aprobado) · Amazon.com **29,99 $** · Reino Unido **24,99 £** · resto de mercados en euros: **27,95 €** (aprobado el 15-12-2026) |
 
 ---
 

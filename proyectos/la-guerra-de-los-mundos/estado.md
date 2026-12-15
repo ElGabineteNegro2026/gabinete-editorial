@@ -79,4 +79,10 @@
 - Créditos: retirada la frase «obra en dominio público en España desde el 1 de enero de 2027», que contradecía la fecha de
   publicación adelantada. El prólogo y el apéndice mantienen la fecha como dato.
 - **Interior definitivo: 232 págs.** (igual que la plantilla de KDP), ISBN en créditos, fuentes incrustadas, sin avisos.
-- **Fase: listo para KDP** (tapa dura). Pendiente solo de que el responsable dé por bueno el prólogo firmado (EJ-45).
+- **Fase: listo para KDP** (tapa dura). Prólogo aprobado el 15-12-2026 (EJ-45).
+
+## 15-12-2026 · Aprobaciones del responsable (EJ-45)
+- **Aprobados**: prólogo firmado por «El Editor», dedicatoria a Frank Wells y epígrafe de Kepler, subtítulo de cubierta
+  «Con las ilustraciones originales de Warwick Goble» y precios de `kdp.md` (27,95 € · 29,99 $ · 24,99 £).
+- Cubierta regenerada con el subtítulo nuevo (14,344 × 10,417 in, lomo 0,769 in; misma ilustración, ninguna imagen nueva).
+- **Fase: listo para KDP**, sin pendientes. Envío: semana del 13 al 19 de diciembre.

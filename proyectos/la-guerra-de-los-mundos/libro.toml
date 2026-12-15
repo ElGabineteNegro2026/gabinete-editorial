@@ -2,7 +2,7 @@
 # H. G. Wells murió el 13-8-1946: dominio público en España desde el 1-1-2027. Texto: Heinemann, 1898 (fuente/pg36.txt).
 coleccion = "archivo-arcano"
 titulo = "La guerra de los mundos"
-# subtitulo = "Edición ilustrada"   # CONSULTA: la cubierta lleva «Con los grabados originales de Warwick Goble»
+# Sin subtítulo de portadilla. Subtítulo de cubierta aprobado el 15-12-2026: «Con las ilustraciones originales de Warwick Goble».
 autor = "H. G. Wells"
 volumen = "VII"                    # aprobado por el responsable el 2-12-2026
 isbn = "9798152804218"        # tapa dura (ISBN gratuito de KDP, dado por el responsable el 15-12-2026)
@@ -27,12 +27,12 @@ paginas = 232            # plantilla de KDP (15-12-2026): 14,344 × 10,417 in, l
 volumen = "VII"
 autores = "H. G. Wells"
 titulo = "La guerra|de los mundos"
-subtitulo = "Con los grabados originales|de Warwick Goble"
+subtitulo = "Con las ilustraciones originales|de Warwick Goble"
 lomo = "La guerra de los mundos"
 ilustracion = "cubierta/ilustracion_20261209_1157_1.png"   # API de OpenAI (gpt-image-2), 9-12-2026
 ventana = [318.0, 640.0]
 gancho = "La Tierra estaba siendo observada"
 sinopsis = "En los últimos años del siglo XIX, nadie habría creído que los asuntos humanos eran observados con atención por inteligencias más vastas que la nuestra. Una noche cae un cilindro en un arenal de Surrey. Lo que sale de él avanza hacia Londres sobre trípodes de metal y deja tras de sí el rayo calórico, el humo negro y la hierba roja.\n\nLa novela que inventó la invasión de otro mundo, en traducción nueva y con las ilustraciones que Warwick Goble dibujó para su primera publicación en *Pearson's Magazine* (1897)."
-pie_contra = "Edición ilustrada · Grabados de Warwick Goble"
+pie_contra = "Edición ilustrada · Ilustraciones de Warwick Goble"
 
 autor_lomo = "H. G.|WELLS"
