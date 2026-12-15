@@ -57,3 +57,8 @@
   datos del prólogo por verificar (ver notas).
 - Lectura de corrección completa; dudas de `notas_traduccion/` (cap. XIV «about two», kopjes, Lisboa).
 - ISBN y plantilla de KDP (lomo definitivo). Envío: 10-16 ene. 2027 (Wells, DP en España desde el 1-1-2027).
+
+## 15-12-2026 · ISBN
+- **ISBN de la tapa dura: 9798152804218** (KDP, dado por el responsable). Interior regenerado con él en los créditos
+  (232 págs.; fuentes incrustadas). La cubierta no cambia (KDP pone el código de barras), pero su lomo sigue **provisional**:
+  falta la medida de la plantilla de KDP (`ancho_total_in`, `alto_total_in`, `lomo_in`).

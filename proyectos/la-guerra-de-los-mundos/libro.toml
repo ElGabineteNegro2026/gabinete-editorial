@@ -5,7 +5,7 @@ titulo = "La guerra de los mundos"
 # subtitulo = "Edición ilustrada"   # CONSULTA: la cubierta lleva «Con los grabados originales de Warwick Goble»
 autor = "H. G. Wells"
 volumen = "VII"                    # aprobado por el responsable el 2-12-2026
-isbn = "En trámite"                # tapa dura: ISBN gratuito de KDP cuando lo dé el responsable
+isbn = "9798152804218"        # tapa dura (ISBN gratuito de KDP, dado por el responsable el 15-12-2026)
 isbn_ebook = ""                    # sin ebook (decisión del 2-12-2026)
 creditos_obra = [
   "Título original: The War of the Worlds",
