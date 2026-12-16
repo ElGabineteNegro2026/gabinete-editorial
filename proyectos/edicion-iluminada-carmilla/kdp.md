@@ -1,4 +1,4 @@
-# Ficha KDP — *Carmilla y los casos del doctor Hesselius* (edición iluminada)
+# Ficha KDP — *Carmilla y los casos del doctor Hesselius* (Bibliotheca Arcana · I)
 
 Tapa dura en color prémium, 7 × 10 in. Preparada el 14-12-2026. Los campos marcados **CONSULTA** los decide el responsable.
 
@@ -9,7 +9,7 @@ Tapa dura en color prémium, 7 × 10 in. Preparada el 14-12-2026. Los campos mar
 | Idioma | Español |
 | Título | Carmilla |
 | Subtítulo | y los casos del doctor Hesselius. Edición ilustrada a color de los clásicos de vampiros y fantasmas de Le Fanu |
-| Serie | **CONSULTA** (nombre de la línea, EJ-35): propuesta «Ediciones iluminadas (El Gabinete Negro)», n.º 1 |
+| Serie | Bibliotheca Arcana (El Gabinete Negro), n.º 1 (nombre aprobado el 16-12-2026) |
 | Autor principal | J. Sheridan Le Fanu (igual que en *Noche de difuntos* y *Casas encantadas*) |
 | Colaboradores | Ilustrador: Kazimir Vóronov (seudónimo del taller gráfico de la casa) · Traductor: ninguno (traducción de la casa, sin firma) |
 | Contenido explícito | No |

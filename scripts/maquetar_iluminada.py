@@ -253,7 +253,10 @@ def main():
   #align(center)[#floron(sepia)
   #v(4mm)
   #text(size: 9pt, style: "italic")[Este libro se compuso en Libertinus Serif, Cormorant Garamond y Cinzel.\\
-  Primera edición iluminada, {cfg.get("anio", 2027)}.]]
+  Primera edición, {cfg.get("anio", 2027)}.]
+  #v(5mm)
+  #text(font: "Cinzel", size: 8pt, tracking: 0.25em, fill: sepia)[BIBLIOTHECA ARCANA]\\
+  #text(size: 9pt, style: "italic", fill: sepia)[{esc(cfg.get("lema", ""))}]]
 ]
 #page[#sin-folio()
   #v(40mm)

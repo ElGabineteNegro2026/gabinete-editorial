@@ -1,4 +1,4 @@
-# Carmilla y los casos del doctor Hesselius · edición iluminada (7 × 10, tapa dura, color prémium)
+# Carmilla y los casos del doctor Hesselius · Bibliotheca Arcana I (antes «edición iluminada») (7 × 10, tapa dura, color prémium)
 
 **Fase**: maquetado completo (270 págs.); cubierta B negra con las medidas de la plantilla de KDP; ISBN 9798152362671; ficha `kdp.md`; falta el precio (CONSULTA) y la prueba impresa; prueba impresa cuando el diseño sea definitivo. Libro base también para la edición de coleccionista.
 
@@ -42,6 +42,11 @@
   superpuesto. Corregido: cada capítulo en página nueva (las aperturas de relato conservan la cabecera), títulos
   centrados, índice sin solapes. Interior **286 págs.**; cubierta: lomo 0,861 in, 16,435 × 11,417 in (**confirmar con la
   plantilla de KDP de 286 págs.**).
+
+- 16-12-2026: **nombre de la línea: «BIBLIOTHECA ARCANA. Ediciones de coleccionista»**, lema «Hay libros que merecen ser
+  custodiados». Aplicado: pie de la cubierta «BIBLIOTHECA ARCANA · I», lema en la contracubierta, créditos, colofón,
+  prólogo («edición ilustrada»), serie en KDP. «De coleccionista» solo para la versión numerada y hecha a mano (web);
+  la de Amazon es «Bibliotheca Arcana». Pendiente: comprobar la marca en OEPM/EUIPO. No se tocan las imágenes de promoción.
 
 ## Hecho (11-12-2026)
 - Traducciones de «El familiar» (≈ 15.000 palabras) y «El juez Harbottle» (≈ 13.000) con tres pasadas y revisión

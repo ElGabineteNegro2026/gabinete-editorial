@@ -1,10 +1,11 @@
-# Edición iluminada · Carmilla y los casos del doctor Hesselius
+# Bibliotheca Arcana I · Carmilla y los casos del doctor Hesselius
 # Interior: python3 scripts/maquetar_iluminada.py proyectos/edicion-iluminada-carmilla
 titulo = "Carmilla"
 subtitulo = "y los casos del doctor Hesselius"
 autor = "J. Sheridan Le Fanu"
 ilustrador = "Kazimir Vóronov"        # seudónimo de taller (EJ-42, pendiente)
-coleccion = "Edición iluminada"       # nombre de la línea pendiente (EJ-35/EJ-37)
+coleccion = "Bibliotheca Arcana · I"   # nombre de la línea (responsable, 16-12-2026)
+lema = "Hay libros que merecen ser custodiados"
 isbn = "9798152362671"        # tapa dura, ISBN gratuito de KDP (14-12-2026)
 anio = 2027
 sangrado = true                        # PDF de imprenta con 0,125 in de sangrado (hay láminas a sangre)

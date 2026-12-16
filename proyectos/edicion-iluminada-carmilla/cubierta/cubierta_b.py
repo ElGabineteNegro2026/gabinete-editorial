@@ -108,7 +108,7 @@ ORO = GEO + r"""
 #place(top + left, dx: CX - 43mm, dy: CY - 62mm, image(D + "m_centro.png", width: 86mm, height: 124mm))
 #place(top + left, dx: CX - 25mm, dy: CY - 31mm, ellipse(width: 50mm, height: 62mm, stroke: 1.4pt + b))
 #place(top + left, dx: CX - 21mm, dy: CY - 27mm, ellipse(width: 42mm, height: 54mm, stroke: 0.8pt + b))
-#fila(8.72in, text(font: "Cinzel", size: 8pt, tracking: 0.42em)[EDICIÓN ILUMINADA])
+#fila(8.72in, text(font: "Cinzel", size: 8pt, tracking: 0.42em)[BIBLIOTHECA ARCANA · I])
 
 // ── LOMO ──
 #let nervios = (0.95in, 2.35in, 4.2in, 6.05in, 7.9in)
@@ -136,6 +136,7 @@ ORO = GEO + r"""
 
 // ── CONTRACUBIERTA: solo ornamento (la sinopsis va en la ficha del producto) ──
 #let cxb = V + CW / 2
+#place(top + left, dx: V, dy: V + 7.15in, box(width: CW, align(center, text(font: "Cormorant Garamond", style: "italic", size: 13pt)[Hay libros que merecen ser custodiados])))
 #place(top + left, dx: cxb - 0.85in, dy: V + 5in - 0.85in, image("../../../colecciones/recursos/sello-casa/sello_casa_vector.svg", width: 1.7in))
 #place(top + left, dx: V, dy: V + 3.25in, box(width: CW, align(center, box(grid(columns: 5, column-gutter: 4pt, align: horizon,
   line(length: 12mm, stroke: 0.8pt + b), rombo(4pt), image(D + "m_luna.png", height: 5mm), rombo(4pt), line(length: 12mm, stroke: 0.8pt + b))))))
