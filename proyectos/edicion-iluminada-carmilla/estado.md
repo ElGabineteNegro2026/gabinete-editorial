@@ -67,6 +67,13 @@
   descartada (`cubierta_b.py` ya no escribe el PDF de KDP). Camafeo: 85 mm del canto, 97 mm de la cabeza (plantilla de
   colocación actualizada). Medidas: 16,445 × 11,417 in, lomo 0,871 in (290 págs.; confirmar con la plantilla de KDP).
 
+- 17-12-2026 (tarde): **cubierta D, una sola escena continua de contracubierta a portada** (petición del responsable):
+  schloss con Laura en la ventana (contracubierta), gato negro cruzando el lomo sobre un muro, Carmilla en el bosque con la
+  capilla de los Karnstein y la luna (portada), donde va el camafeo. 2 ilustraciones + 3 ediciones con máscara (OpenAI),
+  `ilustraciones/cubierta_d/`; script `cubierta/cubierta_d.py` (escribe el PDF de KDP; C queda descartada).
+  Camafeo: 72 mm del canto, 75 mm de la cabeza (plantilla de colocación actualizada). Textos a ≥ 0,5 in de cortes y
+  pliegues. 16,445 × 11,417 in, lomo 0,871 in (290 págs.; confirmar con la plantilla de KDP).
+
 ## Hecho (11-12-2026)
 - Traducciones de «El familiar» (≈ 15.000 palabras) y «El juez Harbottle» (≈ 13.000) con tres pasadas y revisión
   independiente (skill revision-traduccion): ambas «aptas con correcciones», correcciones aplicadas; informes en

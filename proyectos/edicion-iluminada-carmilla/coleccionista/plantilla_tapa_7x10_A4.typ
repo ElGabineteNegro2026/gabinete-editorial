@@ -10,8 +10,8 @@
 #let TW = 180mm
 #let TH = 254mm
 // cotas del camafeo, medidas desde el canto delantero (borde derecho) y desde la cabeza (borde superior)
-#let CX = 85mm   // centro del panel entre el canto y la bisagra (10 mm desde el lomo)
-#let CY = 97mm   // centro de la luna de la cubierta C (17-12-2026)
+#let CX = 72mm   // centro de la luna de la cubierta D (17-12-2026)
+#let CY = 75mm   // centro de la luna de la cubierta D (17-12-2026)
 #place(top + left, dx: TX, dy: 6mm, text(size: 9pt)[*Plantilla de colocación · Carmilla, edición de coleccionista (tapa delantera 7 × 10 in)* — imprimir al 100 %.])
 // contorno de la tapa: cabeza y canto delantero son los bordes de referencia (línea continua)
 #place(top + left, dx: TX, dy: TY, rect(width: TW, height: TH, stroke: (paint: gris, thickness: 0.4pt, dash: "dashed")))
@@ -33,9 +33,9 @@
 #place(top + left, dx: cx + 21mm, dy: cy - 34mm, text(fill: gris)[engaste: ≈ 45 × 56 mm])
 // cotas
 #place(top + left, dx: cx, dy: cy - 44mm, line(length: CX, stroke: 0.3pt))
-#place(top + left, dx: cx + 30mm, dy: cy - 48mm, text[85 mm hasta el canto delantero])
+#place(top + left, dx: cx + 30mm, dy: cy - 48mm, text[72 mm hasta el canto delantero])
 #place(top + left, dx: cx - 2mm, dy: TY, line(angle: 90deg, length: CY - 20mm, stroke: 0.3pt))
-#place(top + left, dx: cx - 44mm, dy: TY + 40mm, text[97 mm desde la cabeza hasta el centro])
+#place(top + left, dx: cx - 44mm, dy: TY + 40mm, text[75 mm desde la cabeza hasta el centro])
 // esquineros: zona que cubren (3 × 2,2 cm)
 #for (x, y, r) in ((TX + TW, TY, 90deg), (TX + TW, TY + TH, 180deg)) {
   place(top + left, dx: x, dy: y, rotate(r, origin: top + left, polygon(fill: luma(225), stroke: 0.3pt + gris, (0mm, 0mm), (15.5mm, 0mm), (0mm, 15.5mm))))

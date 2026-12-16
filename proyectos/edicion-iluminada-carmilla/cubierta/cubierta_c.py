@@ -170,7 +170,7 @@ def main():
         src = src.replace("{" + k + "}", f"{v:.5f}")
     p = AQUI / "cubierta_c.typ"; p.write_text(src, encoding="utf-8")
     F = [str(RAIZ / "fuentes")]
-    (AQUI / "carmilla_iluminada_cubierta_tapa_dura_KDP.pdf").write_bytes(typst.compile(str(p), root=str(AQUI), font_paths=F))
+    (AQUI / "carmilla_iluminada_cubierta_C_descartada.pdf").write_bytes(typst.compile(str(p), root=str(AQUI), font_paths=F))
     png = typst.compile(str(p), root=str(AQUI), font_paths=F, format="png", ppi=60)
     Image.open(io.BytesIO(png)).convert("RGB").save(RAIZ / "informes/2026-12-07_vistas/carmilla_cubierta_C.jpg", quality=88)
     print(f"{W:.3f} × {H:.3f} in · lomo {LOMO:.3f} in ({PAG} págs.) · camafeo: {(W - V) - (PX_P + 512 * S):.3f} in del canto, "
