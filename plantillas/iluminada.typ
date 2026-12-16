@@ -138,7 +138,7 @@
   #align(center)[
     #text(size: 9pt, tracking: 0.3em, fill: c)[EXPEDIENTE N.º #r.expediente]
     #v(5mm)
-    #place(hide(heading(level: 2, r.titulo)))
+    #place(hide(heading(level: 2, text(fill: c, r.titulo))))
     #text(font: "Cormorant Garamond", size: 40pt, weight: "semibold", fill: c, r.titulo)
     #v(4mm)
     #floron(c)
