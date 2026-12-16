@@ -107,10 +107,19 @@ RESENA = [
     "Gracias por su lectura.",
 ]
 
-def lee_proyecto(dir_proy: Path):
+def lee_proyecto(dir_proy: Path, tapa_dura=False):
     meta = tomllib.loads((dir_proy / "libro.toml").read_text(encoding="utf-8"))
+    if tapa_dura:
+        # [tapa_dura] puede cambiar subtítulo, volumen, créditos y traducción, y añadir textos propios de esa edición
+        # (`texto_extra = "texto_tapa_dura"`: ficheros .md que se intercalan por nombre con los de texto/), 16-12-2026
+        td = meta.get("tapa_dura", {})
+        for k in ("subtitulo", "volumen", "creditos_obra", "traduccion", "nota_dp"):
+            if k in td: meta[k] = td[k]
     col = json.loads((RAIZ / "colecciones" / f"{meta['coleccion']}.json").read_text(encoding="utf-8"))
-    ficheros = sorted((dir_proy / "texto").glob("*.md"))
+    ficheros = list((dir_proy / "texto").glob("*.md"))
+    if tapa_dura and meta.get("tapa_dura", {}).get("texto_extra"):
+        ficheros += list((dir_proy / meta["tapa_dura"]["texto_extra"]).glob("*.md"))
+    ficheros = sorted(ficheros, key=lambda f: f.name)
     prologo, apendice, cuerpo = [], [], []
     capitulos_impar = meta.get("capitulos_en_impar", False)
     for f in ficheros:
@@ -358,8 +367,8 @@ def main():
     dir_proy = (Path.cwd() / sys.argv[1]).resolve()
     solo = sys.argv[sys.argv.index("--solo") + 1] if "--solo" in sys.argv else None
     slug = dir_proy.name
-    meta, col, datos = lee_proyecto(dir_proy)
     tapa_dura = "--tapa-dura" in sys.argv
+    meta, col, datos = lee_proyecto(dir_proy, tapa_dura)
     if tapa_dura:
         # Edición en tapa dura de un libro de tapa blanda: mismo texto + láminas de [tapa_dura] e ISBN propio.
         # Solo genera el PDF interior_tapa_dura; la tapa blanda y el ebook no cambian.
