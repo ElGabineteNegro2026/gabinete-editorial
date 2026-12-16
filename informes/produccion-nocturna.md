@@ -30,4 +30,4 @@ retoma la primera tarea no terminada de esta cola. Al terminar una tarea, se mar
 - Al acabar la noche, una sola notificación al responsable con lo hecho.
 
 ## Registro
-- 16-12-2026: cola creada; tarea programada cada noche a las 23:03 (hora peninsular).
+- 16-12-2026: cola creada. La producción nocturna la lanza la rutina programada del Editor Jefe en claude.ai (creada por el responsable el 16-12-2026, cada noche desde las 23:00, hora peninsular).
