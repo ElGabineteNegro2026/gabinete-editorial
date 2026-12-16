@@ -66,3 +66,4 @@
   0,959 in (**provisional** hasta la plantilla de KDP de 308 págs.).
 - Pendiente: plantilla de KDP de 308 págs. y resubida (mismo ISBN).
 - 16-12-2026: **las 14 viñetas interiores se generaron con IA para la primera edición** (responsable). Ficha de resubida y declaración de IA en `kdp.md`.
+- 16-12-2026: el responsable decide **no añadir** a los créditos la traducción de «La pata de mono»: los créditos siguen sin datos de traducción, como en *Cultos prohibidos*.
