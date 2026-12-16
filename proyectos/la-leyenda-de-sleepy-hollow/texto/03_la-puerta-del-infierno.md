@@ -2,10 +2,11 @@
 
 ->*Hallado entre los papeles del difunto Diedrich Knickerbocker*<-
 
-> *Ahora recuerdo las palabras de aquellas viejas*
-> *que en mi juventud me contaban cuentos de invierno*
-> *y hablaban de espíritus y fantasmas que se deslizan de noche*
-> *en torno al lugar donde se escondió un tesoro.*
+| *Ahora recuerdo las palabras de aquellas viejas*
+| *que en mi juventud me contaban cuentos de invierno*
+| *y hablaban de espíritus y fantasmas que se deslizan de noche*
+| *en torno al lugar donde se escondió un tesoro.*
+
 -->*Marlowe, El judío de Malta*
 
 A unas seis millas de la célebre ciudad de los Manhattoes, en ese estrecho o brazo de mar que corre entre tierra firme y Nassau, o Long Island, hay un paso angosto donde la corriente se ve violentamente comprimida entre promontorios que se le echan encima, y horriblemente irritada y desconcertada por rocas y bajíos. Como es, aun en sus mejores momentos, una corriente muy violenta y arrebatada, se toma estos estorbos con un enojo descomunal: hierve en remolinos, alborota y rezonga en rizos y rompientes y, en suma, se entrega a toda clase de paroxismos desatinados. En tales ocasiones, ¡ay de la nave desventurada que se aventure entre sus garras!
