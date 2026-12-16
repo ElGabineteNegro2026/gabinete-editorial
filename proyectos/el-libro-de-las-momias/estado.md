@@ -97,3 +97,6 @@
   (1 imagen). `cubierta/<slug>_cubierta_tapa_dura.pdf` (medida de la plantilla de KDP, 300 ppp, fuentes incrustadas) y
   portada de ebook nueva. La cubierta anterior queda como `…_anterior.pdf/.jpg`.
 - **Pendiente**: resubir en KDP la cubierta de tapa dura y la portada del ebook (no consume cupo). El interior no cambia.
+
+## 16-12-2026
+- **Cubierta nueva de Archivo Arcano (EJ-31) SUBIDA a KDP** por el responsable.

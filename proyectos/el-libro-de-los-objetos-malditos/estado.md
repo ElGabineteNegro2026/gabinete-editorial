@@ -1,6 +1,6 @@
 # El libro de los objetos malditos · Archivo Arcano III (tapa dura, publicado)
 
-**Fase:** reedición maquetada (16-12-2026; 308 págs.), a falta de la plantilla de KDP. Publicado: ISBN 9798166010254, 25,49 €.
+**Fase:** **reedición subida a KDP** (16-12-2026; 308 págs., cubierta nueva). ISBN 9798166010254, 25,49 €.
 
 ## Decisiones del responsable
 - 15-12-2026: entrega el interior y la cubierta publicados (`fuente/`, no se suben) y pide una revisión del libro y la
@@ -67,3 +67,4 @@
 - Pendiente: plantilla de KDP de 308 págs. y resubida (mismo ISBN).
 - 16-12-2026: **las 14 viñetas interiores se generaron con IA para la primera edición** (responsable). Ficha de resubida y declaración de IA en `kdp.md`.
 - 16-12-2026: el responsable decide **no añadir** a los créditos la traducción de «La pata de mono»: los créditos siguen sin datos de traducción, como en *Cultos prohibidos*.
+- **16-12-2026: reedición SUBIDA a KDP por el responsable** (interior de 308 págs. y cubierta nueva, mismo ISBN).

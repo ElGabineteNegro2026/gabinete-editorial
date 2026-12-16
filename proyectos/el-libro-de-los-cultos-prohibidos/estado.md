@@ -116,3 +116,6 @@ ISBN 9798163698226 (el mismo de la edición publicada).
   - Cubierta rehecha para 450 págs. con `cubierta/cubierta_n.py 450`: lomo de 1,314 in y ancho de **14,889 × 10,417 in**,
     calculados con la misma fórmula que cuadró con la plantilla de 448.
   - **Hay que descargar de KDP la plantilla de 450 págs. para confirmarlo.**
+
+## 16-12-2026
+- La reedición (450 págs.) sigue **lista pero NO subida** a KDP (confirmado por el responsable). Falta la cubierta con la nueva imagen de Archivo Arcano (EJ-31), que ya se puede generar.
