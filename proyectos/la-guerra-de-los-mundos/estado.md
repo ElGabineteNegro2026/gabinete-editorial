@@ -86,3 +86,6 @@
   «Con las ilustraciones originales de Warwick Goble» y precios de `kdp.md` (27,95 € · 29,99 $ · 24,99 £).
 - Cubierta regenerada con el subtítulo nuevo (14,344 × 10,417 in, lomo 0,769 in; misma ilustración, ninguna imagen nueva).
 - **Fase: listo para KDP**, sin pendientes. Envío: semana del 13 al 19 de diciembre.
+
+## 16-12-2026 · A la venta
+- **Publicado**: tapa dura en Amazon, **ASIN B0HW7ZKGH9** (dato del responsable).

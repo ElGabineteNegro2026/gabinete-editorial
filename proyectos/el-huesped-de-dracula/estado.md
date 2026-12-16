@@ -109,3 +109,6 @@ Lectura completa del texto en español (prólogo, 6 relatos, apéndice). **≈ 3
 
 ## 16-12-2026 · ISBN
 - **ISBN de la tapa blanda: 9798153266534** (KDP, dado por el responsable). Interior regenerado (106 págs., igual que antes: la cubierta no cambia); fuentes incrustadas. **Fase: listo para KDP.**
+
+## 16-12-2026 · Enviado
+- Tapa blanda creada en KDP: **ASIN B0HWFS35JP** (dato del responsable). Ebook: sin ASIN todavía.

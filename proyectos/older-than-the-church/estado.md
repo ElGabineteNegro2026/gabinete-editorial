@@ -131,3 +131,6 @@ cabecera y notas; cotejo con Wikisource de los pasajes dudosos). **≈ 90 cambio
 ## 16-12-2026 · ISBN
 - **ISBN de la tapa blanda: 9798153236605** (KDP, dado por el responsable). Interior regenerado con él en los créditos;
   fuentes incrustadas. **Fase: listo para KDP.**
+
+## 16-12-2026 · Enviado
+- Tapa blanda creada en KDP: **ASIN B0HWFJ14TJ** (dato del responsable).
