@@ -24,7 +24,11 @@ out = fitz.open()
 for i, p in enumerate(ORIG):
     pg = s[p - 1]
     (info,) = pg.get_image_info(xrefs=True)
-    im = Image.open(io.BytesIO(fitz.Pixmap(s, info["xref"]).tobytes("png"))).convert("L")
+    corr = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fichas_corregidas", "p%d.png" % p)
+    if os.path.exists(corr):                         # fichas con los títulos de la reedición (16-12-2026)
+        im = Image.open(corr).convert("L")
+    else:
+        im = Image.open(io.BytesIO(fitz.Pixmap(s, info["xref"]).tobytes("png"))).convert("L")
     a = np.array(im)
     # filete de cierre: la fila oscura más larga del último sexto de la página; se blanquea todo lo que hay debajo
     filas = (a < 128).sum(1); y0 = a.shape[0] * 5 // 6
