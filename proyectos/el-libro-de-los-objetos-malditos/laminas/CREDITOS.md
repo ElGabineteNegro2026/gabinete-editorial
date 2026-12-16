@@ -5,9 +5,8 @@ viñetas de apertura de la **primera edición** (Archivo Arcano III, 28-10-2026)
 (`fuente/publicado_interior_6x9.pdf`) con `pdfimages` a su resolución original (`fuente/extraer_laminas.py`, 15-12-2026),
 en escala de grises y guardadas como JPEG (calidad 95).
 
-**Origen**: no consta en el repositorio quién las hizo ni con qué. Por el estilo (grabado a pluma imitado, fondos limpios,
-sin firma) parecen ilustraciones generadas para la primera edición, no grabados históricos. **Hay que confirmarlo con el
-responsable** (y, si son de IA, declararlo en KDP). Las mismas figuras aparecen en las fichas del apéndice.
+**Origen** (confirmado por el responsable el 16-12-2026): **ilustraciones generadas con IA para la primera edición**. No son
+grabados históricos. Las mismas figuras aparecen en las fichas del apéndice. En KDP se declaran como imágenes generadas con IA.
 
 | Nº | Archivo | Relato | Página en la 1.ª ed. | Píxeles | ppp a 318,6 pt (ancho de caja) | Pie |
 |---|---|---|---|---|---|---|

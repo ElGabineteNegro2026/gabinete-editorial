@@ -64,4 +64,5 @@
   tipografía original: `fuente/fichas_corregidas/`.
 - Interior: **308 págs.**; apéndice en las págs. 291-305; fuentes incrustadas. Cubierta ajustada: 14,534 × 10,417 in, lomo
   0,959 in (**provisional** hasta la plantilla de KDP de 308 págs.).
-- Pendiente: plantilla de KDP de 308 págs. y resubida (mismo ISBN); origen de las 14 viñetas (declaración de IA).
+- Pendiente: plantilla de KDP de 308 págs. y resubida (mismo ISBN).
+- 16-12-2026: **las 14 viñetas interiores se generaron con IA para la primera edición** (responsable). Ficha de resubida y declaración de IA en `kdp.md`.
