@@ -106,3 +106,6 @@ Lectura completa del texto en español (prólogo, 6 relatos, apéndice). **≈ 3
 ## Decisión del responsable (3-12-2026)
 - **La traducción es de la casa** (respuesta a la consulta sobre el origen): se mantiene «Traducción: El Gabinete Negro». Fase: listo salvo ISBN.
 - 9-12-2026: el responsable adelanta el envío a la semana del 13 al 19 de diciembre. Al crear el título, KDP da el ISBN → regenerar el interior.
+
+## 16-12-2026 · ISBN
+- **ISBN de la tapa blanda: 9798153266534** (KDP, dado por el responsable). Interior regenerado (106 págs., igual que antes: la cubierta no cambia); fuentes incrustadas. **Fase: listo para KDP.**

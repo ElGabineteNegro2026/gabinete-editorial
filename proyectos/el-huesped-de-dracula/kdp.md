@@ -79,7 +79,7 @@ antes del domingo 20.
 
 | Campo | Valor |
 |---|---|
-| ISBN | ISBN gratuito de KDP. Pasárselo al Editor Jefe para ponerlo en los créditos (`isbn`; `isbn_ebook = ""`) y regenerar el interior antes de subirlo. |
+| ISBN | **9798153266534** (ISBN gratuito de KDP, dado por el responsable el 16-12-2026). Interior regenerado con él; el ebook no lleva ISBN. |
 | Tinta y papel | Blanco y negro, **papel crema** |
 | Tamaño | 6 × 9 in, **sin sangrado** |
 | Acabado | **Mate** |
