@@ -1,4 +1,4 @@
-## LA NOVIA DEL ESPECTRO
+## EL NOVIO ESPECTRAL
 
 > *¿Es que no he de estar a mis anchas en mi posada?*
 -->*Falstaff*

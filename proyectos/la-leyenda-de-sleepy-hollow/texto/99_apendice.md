@@ -8,7 +8,7 @@ Washington Irving (1783-1859) ocupa una posición decisiva en la formación del 
 
 **III. APARICIÓN Y RELATO EUROPEO**
 
-«La novia del espectro» pertenece a la vertiente europea de Irving. El aparecido y la promesa amorosa convocan una tradición germánica de castillos, bosques y ceremonias interrumpidas. Lo importante no es únicamente la posibilidad de que un muerto cumpla una cita, sino la manera en que el relato se transmite: alguien cuenta una historia dentro de otra historia, y el lector queda situado en la misma posición del oyente que decide, sin pruebas concluyentes, cuánto desea creer.
+«El novio espectral» pertenece a la vertiente europea de Irving. El aparecido y la promesa amorosa convocan una tradición germánica de castillos, bosques y ceremonias interrumpidas. Lo importante no es únicamente la posibilidad de que un muerto cumpla una cita, sino la manera en que el relato se transmite: alguien cuenta una historia dentro de otra historia, y el lector queda situado en la misma posición del oyente que decide, sin pruebas concluyentes, cuánto desea creer.
 
 **IV. HELL GATE, DINERO Y PACTO**
 
@@ -24,5 +24,5 @@ La nueva selección no está unida por una sola criatura ni por una única tradi
 
 **VII. LOS TEXTOS DE ESTA EDICIÓN**
 
-«La leyenda de Sleepy Hollow» («The Legend of Sleepy Hollow») y «Rip Van Winkle» proceden de *The Sketch Book of Geoffrey Crayon, Gent.* (1819-1820), como «La novia del espectro» («The Spectre Bridegroom»). «La puerta del infierno» («Hell-Gate») y «El diablo y Tom Walker» («The Devil and Tom Walker») forman parte de *Tales of a Traveller* (1824). «La leyenda del soldado encantado» («Legend of the Enchanted Soldier») y «La leyenda del astrólogo árabe» («Legend of the Arabian Astrologer») pertenecen a *The Alhambra* (1832). Las traducciones son de la casa y se han revisado para esta edición sobre los textos originales.
+«La leyenda de Sleepy Hollow» («The Legend of Sleepy Hollow») y «Rip Van Winkle» proceden de *The Sketch Book of Geoffrey Crayon, Gent.* (1819-1820), como «El novio espectral» («The Spectre Bridegroom»). «La puerta del infierno» («Hell-Gate») y «El diablo y Tom Walker» («The Devil and Tom Walker») forman parte de *Tales of a Traveller* (1824). «La leyenda del soldado encantado» («Legend of the Enchanted Soldier») y «La leyenda del astrólogo árabe» («Legend of the Arabian Astrologer») pertenecen a *The Alhambra* (1832). Las traducciones son de la casa y se han revisado para esta edición sobre los textos originales.
 
