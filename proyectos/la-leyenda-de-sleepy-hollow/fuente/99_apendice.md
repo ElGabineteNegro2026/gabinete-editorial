@@ -1,0 +1,31 @@
+Washington Irving y la forma breve
+
+Washington Irving (1783–1859) ocupa una posición decisiva en la formación del relato breve estadounidense. Con The Sketch Book of Geoffrey Crayon, Gent. alcanzó una notoriedad internacional que le permitió trabajar con una voz híbrida: cronista, viajero, humorista y narrador de leyendas. «La leyenda de Sleepy Hollow» pertenece a ese horizonte de 1820 y sitúa su acción cerca de Tarrytown, hacia 1790, en torno a Ichabod Crane, Katrina Van Tassel y la figura del jinete sin cabeza.[1] La precisión local no reduce el misterio; lo hace posible. El valle queda suficientemente identificado para que una vieja historia pueda imponerse sobre la experiencia inmediata.
+
+Sueño, tiempo y regreso
+
+«Rip Van Winkle» prolonga esa atención al paisaje del Hudson desde otro ángulo. El relato usa el sueño como una forma de discontinuidad histórica. Cuando Rip despierta, el mundo doméstico y político se ha desplazado sin él. La maravilla no procede de un monstruo visible, sino de la imposibilidad de recuperar la medida del tiempo. En la presente selección, su presencia junto a Sleepy Hollow establece una primera constelación: el paisaje no solo alberga leyendas, también altera la relación de los personajes con su propia memoria.
+
+Aparición y relato europeo
+
+«La novia del espectro» pertenece a la vertiente europea de Irving. El aparecido y la promesa amorosa convocan una tradición germánica de castillos, bosques y ceremonias interrumpidas. Lo importante no es únicamente la posibilidad de que un muerto cumpla una cita, sino la manera en que el relato se transmite: alguien cuenta una historia dentro de otra historia, y el lector queda situado en la misma posición del oyente que decide, sin pruebas concluyentes, cuánto desea creer.
+
+Hell Gate, dinero y pacto
+
+«La puerta del infierno» y «El diablo y Tom Walker» proceden de Tales of a Traveller (1824), obra que reúne cuentos de procedencia europea y neoyorquina. La tabla de contenidos de la colección sitúa «Hell Gate» y «The Devil and Tom Walker» en la sección de los «Money Diggers».[2] Ambos relatos convierten el espacio americano en terreno de codicia, peligro y superstición. En uno, una geografía real se carga de amenaza; en el otro, el pacto diabólico funciona como una sátira de la avaricia y de la falsa respetabilidad. Irving sabe que el diablo resulta más convincente cuando se presenta como socio de negocios.
+
+Granada y la imaginación de la Alhambra
+
+Las leyendas del astrólogo árabe y del soldado encantado remiten a The Alhambra, obra nacida de la estancia de Irving en Granada en 1829 y publicada en 1832. En el prefacio de la edición revisada, el autor explica que quiso preservar el color local de aquel mundo «medio español, medio oriental», junto con las tradiciones heroicas, poéticas, grotescas y supersticiosas de sus habitantes.[3] La Alhambra de Irving no pretende ser una descripción neutral: es un espacio literario donde la ruina permite oír muchas capas de historia y donde el pasado se vuelve materia de relato.
+
+Lo sobrenatural como umbral
+
+La nueva selección no está unida por una sola criatura ni por una única tradición. Su coherencia reside en la figura del umbral. El jinete sin cabeza aparece en un camino; Rip cruza la frontera del sueño; Tom Walker entra en una negociación que ya no puede deshacer; las leyendas de Granada se abren dentro de un palacio que parece custodiar una memoria encantada. El relato sobrenatural de Irving no cancela lo cotidiano: lo vuelve poroso. Esa porosidad, más que el sobresalto, es la que todavía sostiene su poder.
+
+Referencias
+
+[1] Project Gutenberg, The Legend of Sleepy Hollow. https://www.gutenberg.org/ebooks/41
+
+[2] Library of America, Bracebridge Hall, Tales of a Traveller, The Alhambra. https://www.loa.org/books/55-bracebridge-hall-tales-of-a-traveller-thealhambra/
+
+[3] Project Gutenberg, The Alhambra. https://www.gutenberg.org/files/49947/49947-h/49947-h.htm

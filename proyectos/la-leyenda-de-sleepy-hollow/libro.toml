@@ -1,0 +1,24 @@
+coleccion = "camara-sellada"
+titulo = "La leyenda de Sleepy Hollow"
+subtitulo = "y otros relatos sobrenaturales"
+autor = "Washington Irving"
+volumen = "X"
+isbn = "9798193882381"        # tapa blanda, el de la edición publicada (ASIN B0HFXQFB3V); reedición 18-12-2026
+isbn_ebook = ""
+creditos_obra = [
+  "Contenido y títulos originales:",
+  "«La leyenda de Sleepy Hollow» (The Legend of Sleepy Hollow, 1820) · «Rip Van Winkle» (1819) · «La puerta del infierno» (Hell-Gate, 1824) · «La novia del espectro» (The Spectre Bridegroom, 1819) · «La leyenda del soldado encantado» (Legend of the Enchanted Soldier, 1832) · «La leyenda del astrólogo árabe» (Legend of the Arabian Astrologer, 1832) · «El diablo y Tom Walker» (The Devil and Tom Walker, 1824)",
+]
+traduccion = "Traducción: El Gabinete Negro"   # traducción de la casa (confirmado por el responsable, 18-12-2026)
+
+[cubierta]
+papel = "crema"
+ilustracion = "cubierta/ilustracion_20261216_1831_1_x2.png"   # OpenAI, 18-12-2026 (ampliada ×2)
+encuadre = [0.5, 0.5]
+titulo_portada = "LA LEYENDA|DE SLEEPY HOLLOW"
+subtitulo_portada = "y otros relatos sobrenaturales"
+autor_portada = "Washington Irving"
+paginas = 160   # provisional hasta maquetar
+sinopsis = "En el valle brumoso del Hudson, un jinete sin cabeza cabalga por un camino nocturno. En las montañas de Catskill, un hombre despierta después de un sueño imposible. En los bosques de Nueva Inglaterra, la codicia abre un pacto con el diablo. Y, en las torres de la Alhambra, los guardianes del pasado todavía vigilan tesoros, secretos y encantamientos.\n\n*La leyenda de Sleepy Hollow y otros relatos sobrenaturales* reúne siete cuentos esenciales de Washington Irving, una de las voces fundadoras de la ficción fantástica norteamericana. Con humor, melancolía y una inquietud que nunca necesita gritar, Irving convierte cada paisaje en un umbral hacia lo inexplicable."
+cita = "«Dicen que el jinete sin cabeza sigue cabalgando por el valle.»"
+cita_autor = "«La leyenda de Sleepy Hollow»"
