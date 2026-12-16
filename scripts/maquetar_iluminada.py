@@ -97,7 +97,7 @@ def cuerpo_relato(md, c, progresion=None, cabecera=None, capitulares=None):
             if progresion:
                 col = mezcla(progresion[0], progresion[1], icap / max(ncap - 1, 1))
                 out.append(f'#let c = rgb("{col}")'); out.append(f'#relato-actual.update(r => (..r, color: "{col}"))')
-            cab = (f', cab: "../{cabecera}"' if cabecera else "") if icap == 0 else ", nueva: false"
+            cab = (f', cab: "../{cabecera}"' if cabecera else "") if icap == 0 else ""   # cada capítulo en página nueva (16-12-2026)
             out.append(f'#capitulo({tstr(num.strip())}, [{inline(tit.strip())}], c{cab})'); tras_titulo = True
             ncapnum = sum(1 for x in out if x.startswith("#capitulo(") and not x.startswith('#capitulo(""'))
             fondo_actual = capitulares[ncapnum - 1] if (capitulares and num.strip() and ncapnum - 1 < len(capitulares)) else None

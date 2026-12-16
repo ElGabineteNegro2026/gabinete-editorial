@@ -50,8 +50,8 @@ Tapa dura en color prémium, 7 × 10 in. Preparada el 14-12-2026. Los campos mar
 | Tinta y papel | Color prémium · papel blanco |
 | Tamaño | 7 × 10 in, **con sangrado** |
 | Acabado | **Mate** (imprescindible: la cubierta imita tela y dorado) |
-| Interior | `interior/edicion-iluminada-carmilla_iluminada_7x10.pdf` (266 págs., 7,125 × 10,25 in con sangrado; sin enlaces) |
-| Cubierta | `cubierta/carmilla_iluminada_cubierta_tapa_dura_KDP.pdf` (266 págs.: lomo y ancho recalculados, **confirmar con la plantilla de KDP de 266 págs.**) |
+| Interior | `interior/edicion-iluminada-carmilla_iluminada_7x10.pdf` (286 págs., 7,125 × 10,25 in con sangrado; sin enlaces) |
+| Cubierta | `cubierta/carmilla_iluminada_cubierta_tapa_dura_KDP.pdf` (286 págs.: 16,435 × 11,417 in, lomo 0,861 in; **confirmar con la plantilla de KDP de 286 págs.**) |
 | Código de barras | El de KDP (recuadro blanco abajo a la derecha de la contracubierta) |
 | Precio | **CONSULTA**. Propuesta: 49,95 € (.es) · 49,99 $ (.com) · 44,99 £ (.co.uk). La regalía es 60 % del precio sin IVA menos la impresión: comprobar el coste de impresión exacto en la calculadora de KDP al subir los archivos (estimación: 21-24 € → 5-8 € por ejemplar) |
 | Distribución ampliada | No |

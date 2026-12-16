@@ -20,7 +20,7 @@ sys.path.insert(0, str(RAIZ / "scripts"))
 from cubierta_archivo_arcano import bucaran
 
 ARGS = [a for a in sys.argv[1:] if not a.startswith("--")]
-PAG = int(ARGS[0]) if ARGS else 266
+PAG = int(ARGS[0]) if ARGS else 286
 NEGRO = "--negro" in sys.argv          # variante en tela negra
 PPI = 400                             # 400 ppp: dorados y textos pequeños del lomo más limpios
 LOMO = 0.823 if PAG == 270 else round(0.189 + 0.00235 * PAG, 3)   # 270 págs.: plantilla de KDP (0,823); resto: fórmula que la reproduce exacta

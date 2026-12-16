@@ -138,7 +138,8 @@
   #align(center)[
     #text(size: 9pt, tracking: 0.3em, fill: c)[EXPEDIENTE N.º #r.expediente]
     #v(5mm)
-    #heading(level: 2, text(font: "Cormorant Garamond", size: 40pt, weight: "semibold", fill: c, r.titulo))
+    #place(hide(heading(level: 2, r.titulo)))
+    #text(font: "Cormorant Garamond", size: 40pt, weight: "semibold", fill: c, r.titulo)
     #v(4mm)
     #floron(c)
     #v(12mm)
@@ -154,10 +155,11 @@
     sin-cabeza()
     if cab != none { v(2mm); image(cab, width: 100%); v(6mm) } else { v(28mm) }
   } else { v(9mm, weak: true) }
-  block(sticky: true, breakable: false, align(center)[
+  block(sticky: true, breakable: false, width: 100%, align(center)[
     #if num != "" { text(size: 9pt, tracking: 0.3em, fill: c)[CAPÍTULO #num] }
     #v(if nueva { 3mm } else { 2mm })
-    #heading(level: 3, outlined: true, text(font: "Cormorant Garamond", style: "italic", weight: "regular", size: if nueva { 19pt } else { 16pt }, fill: negro, titulo))
+    #place(hide(heading(level: 3, outlined: true, titulo)))
+    #align(center, text(font: "Cormorant Garamond", style: "italic", weight: "regular", size: if nueva { 19pt } else { 16pt }, fill: negro, titulo))
     #v(if nueva { 5mm } else { 3mm })
     #floron(c)
     #v(if nueva { 12mm } else { 6mm })
@@ -176,7 +178,7 @@
 }
 // índice
 #let indice() = {
-  show outline.entry.where(level: 2): it => { v(6mm); text(font: "Cormorant Garamond", size: 15pt, weight: "semibold", it.body()); h(1fr); text(size: 10pt, it.page()) }
+  show outline.entry.where(level: 2): it => block(above: 7mm, below: 3mm, width: 100%, { text(font: "Cormorant Garamond", size: 15pt, weight: "semibold", it.body()); h(1fr); text(size: 10pt, it.page()) })
   show outline.entry.where(level: 3): it => pad(left: 6mm, block(spacing: 2.4mm, { text(size: 10pt, style: "italic", it.body()); box(width: 1fr, repeat[#h(2pt).#h(2pt)]); text(size: 10pt, it.page()) }))
   outline(title: none, depth: 3)
 }
