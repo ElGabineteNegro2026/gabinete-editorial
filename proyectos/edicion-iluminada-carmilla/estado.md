@@ -80,6 +80,10 @@
   de Carmilla ni el castillo fantasma, el gato cruza el lomo), contracubierta limpia (lema, colección, editorial y código
   de barras), rótulos del lomo discretos sobre un velo translúcido. 4 ediciones con máscara de OpenAI.
 
+- 18-12-2026: KDP no detectaba el código de barras (era de 1,28 in, por debajo del mínimo de 1,4 × 0,8 in). Rehecho según
+  la ayuda de KDP: caja blanca de 2 × 1,2 in (tamaño sugerido), barras vectoriales en 100 % negro K, ≥ 0,25 in de bordes;
+  lectura verificada. Cartela centrada en la cara de la portada (≈ 0,6 in a cada lado; antes 0,13 in al canto).
+
 ## Hecho (11-12-2026)
 - Traducciones de «El familiar» (≈ 15.000 palabras) y «El juez Harbottle» (≈ 13.000) con tres pasadas y revisión
   independiente (skill revision-traduccion): ambas «aptas con correcciones», correcciones aplicadas; informes en

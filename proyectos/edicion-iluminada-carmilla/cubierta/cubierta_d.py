@@ -96,18 +96,29 @@ TYP = r"""
   linebreak()
   text(font: "Cinzel", size: 7.2pt, tracking: 0.16em, fill: papel)[EL GABINETE NEGRO]
 }))
-#let lw2 = 1.5in
-#let lh2 = 0.8in
+// Código de barras según KDP: 100 % negro (K), fondo blanco sólido, 2 × 1,2 in (tamaño sugerido), horizontal,
+// ≥ 0,25 in de bordes y lomo. Barras dibujadas como rectángulos vectoriales en negro K puro.
+#let K = cmyk(0%, 0%, 0%, 100%)
+#let lw2 = 2in
+#let lh2 = 1.2in
 #let ex = {CX2}in - lw2
 #let ey = {CY2}in - lh2
-#place(top + left, dx: ex, dy: ey, rect(width: lw2, height: lh2, fill: rgb("#FBF8F1"), radius: 0.6mm))
-#place(top + left, dx: ex, dy: ey + 0.05in, box(width: lw2, align(center, text(font: "Libertinus Serif", size: 7pt, fill: black)[ISBN 9798152362671])))
-#let bcw = 1.28in
-#place(top + left, dx: ex + (lw2 - bcw) / 2, dy: ey + 0.17in, image("isbn_ean13.svg", width: bcw))
-#let dig(x, t) = place(top + left, dx: ex + (lw2 - bcw) / 2 + x * bcw / 117 - 0.5in, dy: ey + 0.17in + 41 * bcw / 117, box(width: 1in, align(center, text(font: "Libertinus Serif", size: 7pt, tracking: 0.06em, fill: black, t))))
-#dig(6, [9])
-#dig(35, [798152])
-#dig(72, [362671])
+#place(top + left, dx: ex, dy: ey, rect(width: lw2, height: lh2, fill: cmyk(0%, 0%, 0%, 0%)))
+#place(top + left, dx: ex, dy: ey + 0.06in, box(width: lw2, align(center, text(font: "Libertinus Serif", size: 8pt, fill: K)[ISBN 979-8-15236-267-1])))
+#let mod = 1.6in / 95
+#let bx0 = ex + (lw2 - 95 * mod) / 2
+#let by0 = ey + 0.24in
+#let barras = "{BARRAS}"
+#for (i, c) in barras.clusters().enumerate() {
+  if c == "1" {
+    let largo = if i < 3 or (i >= 45 and i < 50) or i >= 92 { 0.78in } else { 0.7in }
+    place(top + left, dx: bx0 + i * mod, dy: by0, rect(width: mod + 0.05pt, height: largo, fill: K))
+  }
+}
+#let dig(x, t) = place(top + left, dx: bx0 + x * mod - 0.5in, dy: by0 + 0.71in, box(width: 1in, align(center, text(font: "Libertinus Serif", size: 9pt, tracking: 0.08em, fill: K, t))))
+#place(top + left, dx: bx0 - 0.13in, dy: by0 + 0.71in, text(font: "Libertinus Serif", size: 9pt, fill: K)[9])
+#dig(24, [798152])
+#dig(71, [362671])
 """
 
 def main():
@@ -115,10 +126,16 @@ def main():
     desp = ancho_pan - 2211                      # cambio del hueco del lomo respecto al panorama original
     k = W / ancho_pan                            # pulgadas por píxel del panorama reajustado (≈ 1 / PPI_PAN)
     valores = dict(W=W, H=H, XL=XL, LOMO=LOMO, V=V,
-                   TX=(1728 + desp) * k, TY=288 * k,               # centro de la cartela (bajada 85 px)
-                   BX=V + 0.5, BY=V + 7.85,                        # lema y sellos, abajo a la izquierda, sobre el agua
-                   CX2=V + 0.5 + 1.5, CY2=V + 10 - 0.45)            # código de barras, abajo a la izquierda (el gato ocupa la derecha)
-    src = TYP
+                   TX=(1667 + desp) * k, TY=288 * k,               # centro de la cartela (bajada 85 px y centrada en la cara)
+                   BX=V + 0.5, BY=V + 7.2,                        # lema y sellos, abajo a la izquierda, sobre el agua
+                   CX2=V + 0.5 + 2.0, CY2=V + 10 - 0.4)            # código de barras, abajo a la izquierda (el gato ocupa la derecha)
+    import subprocess
+    L=['0001101','0011001','0010011','0111101','0100011','0110001','0101111','0111011','0110111','0001011']
+    G=['0100111','0110011','0011011','0100001','0011101','0111001','0000101','0010001','0001001','0010111']
+    R=['1110010','1100110','1101100','1000010','1011100','1001110','1010000','1000100','1001000','1110100']
+    PAR=['LLLLLL','LLGLGG','LLGGLG','LLGGGL','LGLLGG','LGGLLG','LGGGLL','LGLGLG','LGLGGL','LGGLGL']
+    cod='9798152362671'; bar='101'+''.join((L if p=='L' else G)[int(c)] for c,p in zip(cod[1:7],PAR[int(cod[0])]))+'01010'+''.join(R[int(c)] for c in cod[7:])+'101'
+    src = TYP.replace('{BARRAS}', bar)
     for c, v in valores.items(): src = src.replace("{" + c + "}", f"{v:.5f}")
     p = AQUI / "cubierta_d.typ"; p.write_text(src, encoding="utf-8")
     F = [str(RAIZ / "fuentes")]

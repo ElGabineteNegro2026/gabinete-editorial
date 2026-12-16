@@ -8,7 +8,7 @@
 #place(top + left, image("_d/panorama.jpg", width: 16.44500in, height: 11.41700in))
 
 // ── PORTADA: título en la cartela (interior en blanco ≈ x 1555-2020, y 140-280 px del panorama) ──
-#place(top + left, dx: 12.85254in - 1.55in, dy: 2.14209in - 0.36in, box(width: 3.1in, height: 0.72in, align(center + horizon, {
+#place(top + left, dx: 12.39883in - 1.55in, dy: 2.14209in - 0.36in, box(width: 3.1in, height: 0.72in, align(center + horizon, {
   text(font: "Cinzel", size: 7pt, tracking: 0.3em, fill: sepia)[J. SHERIDAN LE FANU]
   v(-1.2mm)
   box({
@@ -45,7 +45,7 @@
 
 // ── CONTRACUBIERTA: limpia; solo editorial, colección, lema y código de barras, abajo sobre el agua ──
 #let bx = 1.20850in
-#let by = 8.55850in
+#let by = 7.90850in
 #place(top + left, dx: bx - 0.12in, dy: by + 0.12in, rect(width: 3.15in, height: 0.78in, fill: rgb(30, 26, 28, 90), radius: 1.5mm))
 #place(top + left, dx: bx, dy: by + 0.22in, box(width: 3.2in, {
   set par(first-line-indent: 0pt, leading: 0.55em)
@@ -55,15 +55,26 @@
   linebreak()
   text(font: "Cinzel", size: 7.2pt, tracking: 0.16em, fill: papel)[EL GABINETE NEGRO]
 }))
-#let lw2 = 1.5in
-#let lh2 = 0.8in
-#let ex = 2.70850in - lw2
-#let ey = 10.25850in - lh2
-#place(top + left, dx: ex, dy: ey, rect(width: lw2, height: lh2, fill: rgb("#FBF8F1"), radius: 0.6mm))
-#place(top + left, dx: ex, dy: ey + 0.05in, box(width: lw2, align(center, text(font: "Libertinus Serif", size: 7pt, fill: black)[ISBN 9798152362671])))
-#let bcw = 1.28in
-#place(top + left, dx: ex + (lw2 - bcw) / 2, dy: ey + 0.17in, image("isbn_ean13.svg", width: bcw))
-#let dig(x, t) = place(top + left, dx: ex + (lw2 - bcw) / 2 + x * bcw / 117 - 0.5in, dy: ey + 0.17in + 41 * bcw / 117, box(width: 1in, align(center, text(font: "Libertinus Serif", size: 7pt, tracking: 0.06em, fill: black, t))))
-#dig(6, [9])
-#dig(35, [798152])
-#dig(72, [362671])
+// Código de barras según KDP: 100 % negro (K), fondo blanco sólido, 2 × 1,2 in (tamaño sugerido), horizontal,
+// ≥ 0,25 in de bordes y lomo. Barras dibujadas como rectángulos vectoriales en negro K puro.
+#let K = cmyk(0%, 0%, 0%, 100%)
+#let lw2 = 2in
+#let lh2 = 1.2in
+#let ex = 3.20850in - lw2
+#let ey = 10.30850in - lh2
+#place(top + left, dx: ex, dy: ey, rect(width: lw2, height: lh2, fill: cmyk(0%, 0%, 0%, 0%)))
+#place(top + left, dx: ex, dy: ey + 0.06in, box(width: lw2, align(center, text(font: "Libertinus Serif", size: 8pt, fill: K)[ISBN 979-8-15236-267-1])))
+#let mod = 1.6in / 95
+#let bx0 = ex + (lw2 - 95 * mod) / 2
+#let by0 = ey + 0.24in
+#let barras = "10101110110010111000100100110010111001001001101010100001010100001101100101000010001001100110101"
+#for (i, c) in barras.clusters().enumerate() {
+  if c == "1" {
+    let largo = if i < 3 or (i >= 45 and i < 50) or i >= 92 { 0.78in } else { 0.7in }
+    place(top + left, dx: bx0 + i * mod, dy: by0, rect(width: mod + 0.05pt, height: largo, fill: K))
+  }
+}
+#let dig(x, t) = place(top + left, dx: bx0 + x * mod - 0.5in, dy: by0 + 0.71in, box(width: 1in, align(center, text(font: "Libertinus Serif", size: 9pt, tracking: 0.08em, fill: K, t))))
+#place(top + left, dx: bx0 - 0.13in, dy: by0 + 0.71in, text(font: "Libertinus Serif", size: 9pt, fill: K)[9])
+#dig(24, [798152])
+#dig(71, [362671])
