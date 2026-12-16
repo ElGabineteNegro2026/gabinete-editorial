@@ -20,7 +20,7 @@ sys.path.insert(0, str(RAIZ / "scripts"))
 from cubierta_archivo_arcano import bucaran
 
 ARGS = [a for a in sys.argv[1:] if not a.startswith("--")]
-PAG = int(ARGS[0]) if ARGS else 292
+PAG = int(ARGS[0]) if ARGS else 290
 NEGRO = "--negro" in sys.argv          # variante en tela negra
 PPI = 400                             # 400 ppp: dorados y textos pequeños del lomo más limpios
 LOMO = 0.823 if PAG == 270 else round(0.189 + 0.00235 * PAG, 3)   # 270 págs.: plantilla de KDP (0,823); resto: fórmula que la reproduce exacta
@@ -64,6 +64,17 @@ BASE = GEO + r"""
 #tejuelo(4.37in, 1.5in, rgb(46, 12, 17))
 // camafeo impreso: fondo oscuro y retrato (el marco es dorado)
 #place(top + left, dx: CX - 23mm, dy: CY - 29mm, ellipse(width: 46mm, height: 58mm, fill: rgb(32, 9, 12)))
+// código de barras propio (ISBN 9798152362671) en una etiqueta de papel dentro del marco de la contracubierta.
+// En KDP hay que marcar que la cubierta ya incluye el código de barras, para que no añada el suyo abajo a la derecha.
+#let BX = V + (CW - 2.05in) / 2
+#let BY = V + 7.55in
+#place(top + left, dx: BX, dy: BY, rect(width: 2.05in, height: 1.0in, fill: rgb("#FBF8F1"), radius: 0.6mm))
+#place(top + left, dx: BX, dy: BY + 0.09in, box(width: 2.05in, align(center, text(font: "Libertinus Serif", size: 7.5pt, tracking: 0.08em, fill: black)[ISBN 9798152362671])))
+#place(top + left, dx: BX + (2.05in - 1.72in) / 2, dy: BY + 0.27in, image("isbn_ean13.svg", width: 1.72in))
+#let dig(x, t) = place(top + left, dx: BX + (2.05in - 1.72in) / 2 + x * 1.72in / 117 - 0.5in, dy: BY + 0.27in + 41 * 1.72in / 117, box(width: 1in, align(center, text(font: "Libertinus Serif", size: 8.5pt, tracking: 0.1em, fill: black, t))))
+#dig(6, [9])
+#dig(11 + 3 + 21, [798152])
+#dig(11 + 50 + 21, [362671])
 #place(top + left, dx: CX - 15.5mm, dy: CY - 20.5mm, image("../coleccionista/camafeo_mircalla_30x40.png", width: 31mm, height: 41mm))
 """
 
@@ -136,6 +147,7 @@ ORO = GEO + r"""
 
 // ── CONTRACUBIERTA: solo ornamento (la sinopsis va en la ficha del producto) ──
 #let cxb = V + CW / 2
+#place(top + left, dx: V + (CW - 2.05in) / 2 - 1.2mm, dy: V + 7.55in - 1.2mm, rect(width: 2.05in + 2.4mm, height: 1.0in + 2.4mm, stroke: 0.8pt + b, radius: 1mm))
 #place(top + left, dx: V, dy: V + 7.15in, box(width: CW, align(center, text(font: "Cormorant Garamond", style: "italic", size: 13pt)[Hay libros que merecen ser custodiados])))
 #place(top + left, dx: cxb - 0.85in, dy: V + 5in - 0.85in, image("../../../colecciones/recursos/sello-casa/sello_casa_vector.svg", width: 1.7in))
 #place(top + left, dx: V, dy: V + 3.25in, box(width: CW, align(center, box(grid(columns: 5, column-gutter: 4pt, align: horizon,

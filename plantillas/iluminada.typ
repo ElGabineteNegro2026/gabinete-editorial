@@ -109,6 +109,7 @@
 
 // ── aperturas ──
 #let ficha-expediente(r) = page(fill: papel)[
+  #relato-actual.update(r)   // dentro de la página: un update suelto entre páginas crea una página vacía
   #sin-cabeza()#sin-folio()
   #set par(first-line-indent: 0pt, justify: false)
   #v(14mm)
@@ -167,15 +168,8 @@
 }
 
 // saltos a página par/impar: la página en blanco que se intercala no lleva folio ni titulillo
-#let salto-a(paridad) = {
-  pagebreak(weak: true)
-  context {
-    let p = here().page()
-    if (paridad == "par" and calc.odd(p)) or (paridad == "impar" and calc.even(p)) {
-      sin-folio(); sin-cabeza(); pagebreak()
-    }
-  }
-}
+// La paridad la ajusta scripts/maquetar_iluminada.py sobre el PDF (paridades()): aquí solo se cambia de página.
+#let salto-a(paridad) = pagebreak(weak: true)
 // índice
 #let indice() = {
   show outline.entry.where(level: 2): it => block(above: 7mm, below: 3mm, width: 100%, { text(font: "Cormorant Garamond", size: 15pt, weight: "semibold", it.body()); h(1fr); text(size: 10pt, it.page()) })

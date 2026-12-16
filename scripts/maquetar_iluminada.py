@@ -143,22 +143,24 @@ REGLAS = [
 BLANCA = "#page(header: none, footer: none)[#sin-folio()#sin-cabeza()]\n"
 
 def paridades(proy, compila, pdf):
+    """Corrige siempre la PRIMERA infracción del libro (en orden de páginas) y recompila: así un ajuste nunca deja
+    obsoleto otro anterior (antes podían acumularse dos páginas en blanco seguidas)."""
     import fitz
     f = proy / "build/libro.typ"
-    for _ in range(12):
-        doc = fitz.open(stream=pdf, filetype="pdf"); src = f.read_text(encoding="utf-8"); cambio = False
+    for _ in range(30):
+        doc = fitz.open(stream=pdf, filetype="pdf"); src = f.read_text(encoding="utf-8"); peor = None
         for ancla, detecta, paridad in REGLAS:
             paginas = [i + 1 for i, p in enumerate(doc) if detecta(p)]
-            # anclajes en el fuente, en orden
             pos = []; k = src.find(ancla)
             while k >= 0: pos.append(k); k = src.find(ancla, k + 1)
-            for n, (pg, k) in enumerate(zip(paginas, pos)):
+            for pg, k in zip(paginas, pos):
                 if (pg % 2 == 0) != (paridad == "par"):
-                    ini = src.rfind("\n#", 0, k) + 1 if ancla.startswith("[") else src.rfind("\n", 0, k) + 1
-                    if ancla.startswith("["): ini = src.rfind("#page", 0, k)
-                    src = src[:ini] + BLANCA + src[ini:]; cambio = True; break
-            if cambio: break
-        if not cambio: return pdf
+                    if peor is None or pg < peor[0]:
+                        ini = src.rfind("#page", 0, k) if ancla.startswith("[") else src.rfind("\n", 0, k) + 1
+                        peor = (pg, ini)
+                    break
+        if peor is None: return pdf
+        src = src[:peor[1]] + BLANCA + src[peor[1]:]
         f.write_text(src, encoding="utf-8"); pdf = compila()
     print("AVISO: no se han podido ajustar todas las paridades"); return pdf
 
@@ -248,7 +250,6 @@ def main():
         titulo = re.search(r'^## (.+)$', md, re.M).group(1).strip()
         B.append(f'#let c = rgb({tstr(r["color"])})')
         B.append('#salto-a("par")')
-        B.append(f'#relato-actual.update({relato_dict(r, titulo)})')
         B.append(f'#ficha-expediente({relato_dict(r, titulo)})')
         B.append(f'#portadilla-relato({relato_dict(r, titulo)})')
         if r.get("lamina"):
