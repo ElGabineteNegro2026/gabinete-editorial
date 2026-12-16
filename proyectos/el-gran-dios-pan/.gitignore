@@ -1,0 +1,7 @@
+# Traducción con licencia: texto, interior, ebook y PDF publicado solo en gabinete-coordinacion/privado/el-gran-dios-pan/
+texto/
+interior/
+ebook/
+build/
+fuente/publicado_*.pdf
+notas_revision/*
