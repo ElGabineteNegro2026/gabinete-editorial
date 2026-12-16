@@ -44,3 +44,5 @@
 ### Pendiente
 - Precio de la tapa dura (pedido al Director Comercial); ISBN de la tapa dura; plantilla de KDP de 126 págs.; `kdp.md`.
 - Origen de la imagen de portada (¿IA?) para la declaración de KDP.
+- 16-12-2026: **precio de la tapa dura: 19,95 €** (responsable). **La imagen de Pan de la cubierta se generó con IA** (se
+  declara en KDP). Ficha `kdp.md` de las dos ediciones preparada.
