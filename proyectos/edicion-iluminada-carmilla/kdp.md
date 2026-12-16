@@ -53,7 +53,7 @@ Tapa dura en color prémium, 7 × 10 in. Preparada el 14-12-2026. Los campos mar
 | Interior | `interior/edicion-iluminada-carmilla_iluminada_7x10.pdf` (290 págs., 7,125 × 10,25 in con sangrado; sin enlaces) |
 | Cubierta | `cubierta/carmilla_iluminada_cubierta_tapa_dura_KDP.pdf` (290 págs.: 16,445 × 11,417 in, lomo 0,871 in; **confirmar con la plantilla de KDP de 290 págs.**) |
 | Código de barras | **Propio, ya impreso en la cubierta** (abajo a la izquierda de la contracubierta; 2 × 1,2 in, fondo blanco, barras vectoriales 100 % K; EAN-13 del ISBN verificado). Al subir la cubierta, marcar en KDP que **la cubierta ya incluye un código de barras**, para que KDP no añada el suyo |
-| Precio | **CONSULTA**. Propuesta: 49,95 € (.es) · 49,99 $ (.com) · 44,99 £ (.co.uk). La regalía es 60 % del precio sin IVA menos la impresión: comprobar el coste de impresión exacto en la calculadora de KDP al subir los archivos (estimación: 21-24 € → 5-8 € por ejemplar) |
+| Precio | **CONSULTA**. Coste de impresión real (KDP, 18-12-2026, 290 págs.): **25,53 €** (zona euro), 28,85 $ (.com y .ca), 21,55 £, 119,51 zł, 285,07 kr. Propuesta: **59,95 €** (.es, .de, .fr, .it, .nl, .be, .ie) · **64,99 $** (.com) · **49,99 £** (.co.uk) |
 | Distribución ampliada | No |
 
 ## 3. Ebook
