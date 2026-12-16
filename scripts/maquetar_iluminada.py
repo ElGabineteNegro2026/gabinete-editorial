@@ -97,7 +97,7 @@ def cuerpo_relato(md, c, progresion=None, cabecera=None, capitulares=None):
             if progresion:
                 col = mezcla(progresion[0], progresion[1], icap / max(ncap - 1, 1))
                 out.append(f'#let c = rgb("{col}")'); out.append(f'#relato-actual.update(r => (..r, color: "{col}"))')
-            cab = (f', cab: "../{cabecera}"' if cabecera else "") if icap == 0 else ", nueva: false"
+            cab = (f', cab: "../{cabecera}"' if cabecera else "") if icap == 0 else ""   # cada capítulo en página nueva (16-12-2026)
             out.append(f'#capitulo({tstr(num.strip())}, [{inline(tit.strip())}], c{cab})'); tras_titulo = True
             ncapnum = sum(1 for x in out if x.startswith("#capitulo(") and not x.startswith('#capitulo(""'))
             fondo_actual = capitulares[ncapnum - 1] if (capitulares and num.strip() and ncapnum - 1 < len(capitulares)) else None
@@ -278,6 +278,13 @@ def main():
     if len(pypdf.PdfReader(io.BytesIO(pdf)).pages) % 2:   # el total de páginas debe ser par
         with open(proy / "build/libro.typ", "a", encoding="utf-8") as f: f.write("\n#page[#sin-folio()]\n")
         pdf = compila()
+    # sin enlaces ni anotaciones: KDP elimina las «marcas no imprimibles» y avisa en el previewer (norma de la casa)
+    import io, pypdf
+    r = pypdf.PdfReader(io.BytesIO(pdf)); w = pypdf.PdfWriter()
+    for pg in r.pages:
+        if "/Annots" in pg: del pg[pypdf.generic.NameObject("/Annots")]
+        w.add_page(pg)
+    buf = io.BytesIO(); w.write(buf); pdf = buf.getvalue()
     out = proy / "interior" / f"{proy.name}_iluminada_7x10.pdf"
     out.write_bytes(pdf); print(out.relative_to(RAIZ))
 

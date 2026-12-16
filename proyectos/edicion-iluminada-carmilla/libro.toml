@@ -9,8 +9,8 @@ isbn = "9798152362671"        # tapa dura, ISBN gratuito de KDP (14-12-2026)
 anio = 2027
 sangrado = true                        # PDF de imprenta con 0,125 in de sangrado (hay láminas a sangre)
 portada_orla = "cubierta/orla_2048.jpg"   # la cubierta A, como portada ilustrada del interior (12-12-2026)
-guardas = "#8E1B24"
-guardas_imagen = "ilustraciones/imprenta/G1_guardas.jpg"
+# guardas = "#8E1B24"   # KDP no imprime guardas: retiradas (15-12-2026)
+# guardas_imagen = "ilustraciones/imprenta/G1_guardas.jpg"
 frontispicio = "ilustraciones/maqueta/01_retrato_mircalla.jpg"
 pie_frontispicio = "El retrato de Mircalla, condesa Karnstein, fechado en 1698."
 
@@ -77,11 +77,12 @@ caso = "Laura, hija de un antiguo oficial austríaco"
 lugar = "Un schloss en el bosque de Estiria"
 sintomas = "Languidez, sueños de una visitante nocturna, dos punzadas en el pecho"
 
-# Canto impreso: banda a sangre en el borde exterior de todas las páginas (el canto delantero sale teñido);
-# las pestañas de cada relato quedan como bloques de su color dentro de la banda.
-[canto]
-color = "#5E141C"     # granza oscura
-ancho = 6             # mm dentro de la página (absorbe la tolerancia de corte de KDP, hasta ±3 mm)
+# Canto impreso retirado (15-12-2026): el responsable pinta los cantos a mano con spray granza.
+# # Canto impreso: banda a sangre en el borde exterior de todas las páginas (el canto delantero sale teñido);
+# # las pestañas de cada relato quedan como bloques de su color dentro de la banda.
+# [canto]
+# color = "#5E141C"     # granza oscura
+# ancho = 6             # mm dentro de la página (absorbe la tolerancia de corte de KDP, hasta ±3 mm)
 
 [apendice_1872]
 titulo = "El Carmilla de 1872"
