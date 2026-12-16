@@ -8,7 +8,7 @@
 #place(top + left, image("_d/panorama.jpg", width: 16.44500in, height: 11.41700in))
 
 // ── PORTADA: título en la cartela (interior en blanco ≈ x 1555-2020, y 140-280 px del panorama) ──
-#place(top + left, dx: 13.29137in - 1.55in, dy: 1.57682in - 0.36in, box(width: 3.1in, height: 0.72in, align(center + horizon, {
+#place(top + left, dx: 12.85254in - 1.55in, dy: 2.14209in - 0.36in, box(width: 3.1in, height: 0.72in, align(center + horizon, {
   text(font: "Cinzel", size: 7pt, tracking: 0.3em, fill: sepia)[J. SHERIDAN LE FANU]
   v(-1.2mm)
   box({
@@ -21,62 +21,45 @@
   text(font: "Cormorant Garamond", style: "italic", size: 11pt, fill: tinta)[y los casos del doctor Hesselius]
 })))
 
-// ── PORTADA: camafeo en el lugar de la luna ──
-#let mx = 12.89716in
-#let my = 3.65940in
-#place(top + left, dx: mx - 27.5mm, dy: my - 33mm, ellipse(width: 55mm, height: 66mm, fill: rgb(214, 206, 186), stroke: 0.8pt + rgb("#A8823A")))
-#place(top + left, dx: mx - 24mm, dy: my - 30mm, ellipse(width: 48mm, height: 60mm, fill: rgb(40, 14, 18), stroke: 1.2pt + rgb("#A8823A")))
-#place(top + left, dx: mx - 21.5mm, dy: my - 27mm, ellipse(width: 43mm, height: 54mm, stroke: 0.8pt + rgb("#A8823A")))
-#place(top + left, dx: mx - 15.5mm, dy: my - 20.5mm, image("_d/camafeo.png", width: 31mm, height: 41mm))
+// ── PORTADA: el cielo bajo la cartela queda libre; en la edición de coleccionista allí se pega el camafeo ──
 
-// ── LOMO: tejuelos de papel con filete granza (el gato queda a la vista entre ellos) ──
+// ── LOMO: rótulos discretos, sin cajas opacas (la ilustración se ve entera) ──
 #let xl = 7.78700in
 #let lw = 0.87100in
 #let V = 0.70850in
-#let tejuelo(y, h, cuerpo) = {
-  place(top + left, dx: xl + 0.08in, dy: V + y, rect(width: lw - 0.16in, height: h, fill: papel, stroke: 0.9pt + granza, radius: 0.5mm))
-  place(top + left, dx: xl + 0.115in, dy: V + y + 0.035in, rect(width: lw - 0.23in, height: h - 0.07in, stroke: 0.4pt + granza))
-  place(top + left, dx: xl, dy: V + y, box(width: lw, height: h, align(center + horizon, cuerpo)))
-}
-#tejuelo(0.55in, 4.1in, rotate(90deg, reflow: true, {
-  text(font: "Cinzel", weight: "bold", size: 16pt, tracking: 0.12em, fill: granza)[CARMILLA]
-  h(9pt); text(size: 9pt, fill: sepia)[·]; h(9pt)
-  text(font: "Cinzel", size: 8.5pt, tracking: 0.1em, fill: tinta)[J. S. LE FANU]
-}))
-#tejuelo(8.55in, 0.95in, {
-  set par(leading: 0.35em)
-  text(font: "Cinzel", size: 6.6pt, tracking: 0.04em, fill: granza)[BIBLIOTHECA\ ARCANA]
+#let velo(y, h) = place(top + left, dx: xl + 0.1in, dy: V + y, rect(width: lw - 0.2in, height: h, fill: rgb(30, 26, 28, 95), radius: 1.5mm))
+#velo(0.5in, 3.6in)
+#place(top + left, dx: xl, dy: V + 0.5in, box(width: lw, height: 3.6in, align(center + horizon,
+  rotate(90deg, reflow: true, {
+    text(font: "Cinzel", weight: "bold", size: 15pt, tracking: 0.14em, fill: papel)[CARMILLA]
+    h(9pt); text(size: 8pt, fill: rgb("#D9B26A"))[◆]; h(9pt)
+    text(font: "Cinzel", size: 8pt, tracking: 0.12em, fill: papel)[J. S. LE FANU]
+  }))))
+#velo(8.75in, 0.85in)
+#place(top + left, dx: xl, dy: V + 8.75in, box(width: lw, height: 0.85in, align(center + horizon, {
+  set par(leading: 0.3em)
+  text(font: "Cinzel", size: 6.3pt, tracking: 0.04em, fill: rgb("#D9B26A"))[BIBLIOTHECA\ ARCANA]
   linebreak()
-  text(font: "Cinzel", weight: "bold", size: 12pt, fill: granza)[I]
-})
+  text(font: "Cinzel", weight: "bold", size: 11pt, fill: papel)[I]
+})))
 
-// ── CONTRACUBIERTA: etiqueta de papel sobre la pradera, con sinopsis y código de barras ──
-#let bx = 1.60075in
-#let by = 8.05850in
-#let bw = 4.9in
-#let bh = 2.15in
-#place(top + left, dx: bx, dy: by, rect(width: bw, height: bh, fill: rgb(243, 231, 207, 235), stroke: 1.1pt + granza, radius: 0.8mm))
-#place(top + left, dx: bx + 0.06in, dy: by + 0.06in, rect(width: bw - 0.12in, height: bh - 0.12in, stroke: 0.45pt + granza))
-#place(top + left, dx: bx + 0.22in, dy: by + 0.2in, box(width: bw - 0.44in, {
-  set par(justify: true, leading: 0.5em, spacing: 0.6em, first-line-indent: 0pt)
-  set text(font: "Libertinus Serif", size: 9pt, fill: tinta, hyphenate: true)
-  align(center, text(font: "Cinzel", size: 7.4pt, tracking: 0.14em, fill: granza)[UNA INVITADA LLEGA AL SCHLOSS UNA NOCHE DE LUNA])
-  [En un castillo de Estiria, una muchacha recibe a una invitada que llega tras un accidente de carruaje: bella, lánguida,
-  imprevisible… y demasiado parecida a un retrato pintado en 1698. _Carmilla_ (1872), veinticinco años antes que _Drácula_,
-  junto a los casos del doctor Hesselius, en traducción de la casa y con ilustraciones de Kazimir Vóronov.]
-}))
-#place(top + left, dx: bx + 0.22in, dy: by + bh - 0.6in, box(width: bw - 2.0in, {
-  set par(first-line-indent: 0pt, leading: 0.5em)
-  text(font: "Cormorant Garamond", style: "italic", size: 11pt, fill: granza)[Hay libros que merecen ser custodiados.]
+// ── CONTRACUBIERTA: limpia; solo editorial, colección, lema y código de barras, abajo sobre el agua ──
+#let bx = 1.20850in
+#let by = 8.55850in
+#place(top + left, dx: bx - 0.12in, dy: by + 0.12in, rect(width: 3.15in, height: 0.78in, fill: rgb(30, 26, 28, 90), radius: 1.5mm))
+#place(top + left, dx: bx, dy: by + 0.22in, box(width: 3.2in, {
+  set par(first-line-indent: 0pt, leading: 0.55em)
+  text(font: "Cormorant Garamond", style: "italic", size: 13pt, fill: papel)[Hay libros que merecen ser custodiados.]
   linebreak()
-  text(font: "Cinzel", size: 6.8pt, tracking: 0.12em, fill: sepia)[BIBLIOTHECA ARCANA · I · EL GABINETE NEGRO]
+  text(font: "Cinzel", size: 7.2pt, tracking: 0.16em, fill: rgb("#D9B26A"))[BIBLIOTHECA ARCANA · I]
+  linebreak()
+  text(font: "Cinzel", size: 7.2pt, tracking: 0.16em, fill: papel)[EL GABINETE NEGRO]
 }))
-// código de barras propio (EAN-13 del ISBN)
 #let lw2 = 1.5in
 #let lh2 = 0.8in
-#let ex = bx + bw - lw2 - 0.18in
-#let ey = by + bh - lh2 - 0.16in
-#place(top + left, dx: ex, dy: ey, rect(width: lw2, height: lh2, fill: rgb("#FBF8F1"), stroke: 0.5pt + sepia, radius: 0.5mm))
+#let ex = 2.70850in - lw2
+#let ey = 10.25850in - lh2
+#place(top + left, dx: ex, dy: ey, rect(width: lw2, height: lh2, fill: rgb("#FBF8F1"), radius: 0.6mm))
 #place(top + left, dx: ex, dy: ey + 0.05in, box(width: lw2, align(center, text(font: "Libertinus Serif", size: 7pt, fill: black)[ISBN 9798152362671])))
 #let bcw = 1.28in
 #place(top + left, dx: ex + (lw2 - bcw) / 2, dy: ey + 0.17in, image("isbn_ean13.svg", width: bcw))

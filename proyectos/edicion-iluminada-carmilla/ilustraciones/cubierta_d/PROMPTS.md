@@ -18,3 +18,15 @@ This is the middle strip of one continuous panoramic wrap-around book-cover engr
 ## D_portada_sincresta.png · edición con máscara · 2026-12-16
 
 Fill the transparent area at the top with the same cloudy night sky only, matching the engraving style and colours exactly. Remove the ornamental crest above the cartouche: the cartouche's top edge rail stays exactly where it is, with nothing rising above it. No moon, no text.
+
+## D_portada_cielo.png · edición con máscara · 2026-12-16
+
+Fill the transparent areas with the same cloudy night sky only, continuing the existing clouds and light, matching the engraving hatching, palette and paper tone exactly. NO moon, NO cartouche, NO frame, NO text: just sky and clouds.
+
+## lomo_sincastillo.png · edición con máscara · 2026-12-16
+
+Fill the transparent area with the same distant forested hills, fir trees and cloudy night sky as around it, matching the engraving style and colours exactly. There must be NO castle, NO tower, NO building in this area.
+
+## union2_pintada.png · edición con máscara · 2026-12-16
+
+This is the middle part of one continuous panoramic wrap-around book-cover engraving: on the left the moat and fir forest by the castle (back cover), on the right the fir forest and the path where a young woman walks (front cover). Fill ONLY the transparent areas so everything joins seamlessly: continue the same cloudy night sky (no moon, no castle, no tower), the same distant hills at the same height and the same fir trees. In the lower transparent area, a large sleek BLACK CAT walks from left to right along a low mossy stone wall, body stretched horizontally, head towards the right but well before the right edge of the transparent area, long tail curling up on the left, yellow eyes, drawn with fine engraved hatching (not a flat silhouette). Same style, palette and paper tone; no text, no frame.

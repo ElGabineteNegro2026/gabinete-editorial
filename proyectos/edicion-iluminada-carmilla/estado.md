@@ -74,6 +74,12 @@
   Camafeo: 72 mm del canto, 75 mm de la cabeza (plantilla de colocación actualizada). Textos a ≥ 0,5 in de cortes y
   pliegues. 16,445 × 11,417 in, lomo 0,871 in (290 págs.; confirmar con la plantilla de KDP).
 
+- 18-12-2026: cubierta D corregida: cartela completa con su cresta (bajada 85 px para que no entre en la vuelta), luna en
+  la contracubierta, cielo libre en la portada (edición de KDP sin camafeo; el de la edición de coleccionista va en ese
+  cielo: 74 mm del canto, 93 mm de la cabeza; plantilla de colocación actualizada), unión del lomo rehecha (sin el doble
+  de Carmilla ni el castillo fantasma, el gato cruza el lomo), contracubierta limpia (lema, colección, editorial y código
+  de barras), rótulos del lomo discretos sobre un velo translúcido. 4 ediciones con máscara de OpenAI.
+
 ## Hecho (11-12-2026)
 - Traducciones de «El familiar» (≈ 15.000 palabras) y «El juez Harbottle» (≈ 13.000) con tres pasadas y revisión
   independiente (skill revision-traduccion): ambas «aptas con correcciones», correcciones aplicadas; informes en
