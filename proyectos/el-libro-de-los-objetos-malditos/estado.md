@@ -1,6 +1,6 @@
 # El libro de los objetos malditos · Archivo Arcano III (tapa dura, publicado)
 
-**Fase:** reedición maquetada (15-12-2026; 306 págs.), a falta de la plantilla de KDP. Publicado: ISBN 9798166010254, 25,49 €.
+**Fase:** reedición maquetada (16-12-2026; 308 págs.), a falta de la plantilla de KDP. Publicado: ISBN 9798166010254, 25,49 €.
 
 ## Decisiones del responsable
 - 15-12-2026: entrega el interior y la cubierta publicados (`fuente/`, no se suben) y pide una revisión del libro y la
@@ -55,3 +55,13 @@
 - Origen de las 14 viñetas interiores (¿generadas con IA para la 1.ª edición?) para la declaración de IA de KDP.
 - «La pata de mono» es una versión abreviada (falta ≈ un tercio del original): ¿traducción íntegra? (CONSULTA).
 - En las imágenes del apéndice, la ficha de Jacobs sigue diciendo «La pata del mono».
+
+## 16-12-2026 · «La pata de mono» íntegra y fichas del apéndice (decisión del responsable)
+- **«La pata de mono»: traducción íntegra nueva de la casa** (3.934 palabras en inglés → 4.041 en español, del texto de 1902,
+  Gutenberg n.º 12122), en tres partes. Sustituye a la versión abreviada (3.121 palabras). Al ser de la casa, no depende de
+  la licencia.
+- **Fichas del apéndice corregidas** con los títulos de la reedición (AA-001, AA-007, AA-009, AA-012), en EB Garamond, la
+  tipografía original: `fuente/fichas_corregidas/`.
+- Interior: **308 págs.**; apéndice en las págs. 291-305; fuentes incrustadas. Cubierta ajustada: 14,534 × 10,417 in, lomo
+  0,959 in (**provisional** hasta la plantilla de KDP de 308 págs.).
+- Pendiente: plantilla de KDP de 308 págs. y resubida (mismo ISBN); origen de las 14 viñetas (declaración de IA).
