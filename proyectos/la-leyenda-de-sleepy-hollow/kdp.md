@@ -6,7 +6,7 @@ Reedición del título publicado (ASIN B0HFXQFB3V, ISBN 9798193882381). Se actua
 - Título: *La leyenda de Sleepy Hollow* · Subtítulo: *y otros relatos sobrenaturales*
 - Serie: Cámara Sellada (El Gabinete Negro), n.º 10 · Autor: Washington Irving
 - Derechos: traducción propia → «Soy el propietario de los derechos» · IA: imagen de cubierta generada con IA (sí); texto y traducción: responder según el proceso real
-- Archivos: `interior/la-leyenda-de-sleepy-hollow_interior_6x9.pdf` (128 págs.) y `cubierta/la-leyenda-de-sleepy-hollow_cubierta_kdp.pdf` (**12,570 × 9,250 in**)
+- Archivos: `interior/la-leyenda-de-sleepy-hollow_interior_6x9.pdf` (126 págs.) y `cubierta/la-leyenda-de-sleepy-hollow_cubierta_kdp.pdf` (**12,565 × 9,250 in**)
 - Ebook: `ebook/la-leyenda-de-sleepy-hollow.epub` o DOCX para Kindle Create; portada `cubierta/la-leyenda-de-sleepy-hollow_portada_ebook.jpg`
 - Precio: sin cambios (el vigente)
 - Palabras clave propuestas: jinete sin cabeza · cuentos de fantasmas clásicos · Rip Van Winkle · Halloween libro para adultos · literatura gótica norteamericana · relatos de la Alhambra · terror clásico en español

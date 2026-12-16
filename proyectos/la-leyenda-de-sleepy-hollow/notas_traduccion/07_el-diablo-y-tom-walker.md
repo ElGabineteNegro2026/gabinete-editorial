@@ -38,3 +38,5 @@ Cotejo con Project Gutenberg, ebook n.º 13514 (https://www.gutenberg.org/ebooks
   fidelidad a la edición de la casa; si se incluye «Kidd the Pirate» (ver notas de «La puerta del infierno»), el marco se
   entiende. Alternativa: suprimir los tres párrafos finales tras el `***`.
 - «Banco de Tierras» para el *Land Bank* de Massachusetts (1740).
+
+**Decisión del responsable (16-12-2026):** se suprimen los tres párrafos finales del marco (tras el `***`); el relato termina con «el diablo y Tom Walker».

@@ -34,3 +34,5 @@ Versión libre con errores de sentido, añadidos y omisiones; se ha revisado a f
   además da el marco del ballenero de Cape Cod con que termina «El diablo y Tom Walker»); b) dejarlo así; c) cerrar en
   «aire de autenticidad» cambiando la frase (desaconsejado). Recomiendo a).
 - Epígrafe de Marlowe: traducción propia en verso libre; puede suprimirse si se prefiere.
+
+**Decisiones (16-12-2026):** «Kidd the Pirate» no se incluye; epígrafe de Marlowe se mantiene (criterio del Editor Jefe).

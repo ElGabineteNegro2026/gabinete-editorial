@@ -106,3 +106,5 @@ la escuela «trampa para anguilas», «se demoraba»…).
 3. **Términos de época** («negro», «los negros»): se mantienen por fidelidad al original de 1820; el apéndice o el
    prólogo pueden contextualizarlo si se desea.
 4. Se ha puesto un separador `***` antes de la posdata; puede quitarse si se prefiere solo el título centrado.
+
+**Decisiones (16-12-2026):** Pólvora y Temerario se mantienen (nombres parlantes); separador antes de la posdata, se mantiene; nota sobre «negro» añadida al apéndice (VII).

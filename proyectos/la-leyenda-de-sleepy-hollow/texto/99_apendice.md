@@ -26,3 +26,5 @@ La nueva selección no está unida por una sola criatura ni por una única tradi
 
 «La leyenda de Sleepy Hollow» («The Legend of Sleepy Hollow») y «Rip Van Winkle» proceden de *The Sketch Book of Geoffrey Crayon, Gent.* (1819-1820), como «El novio espectral» («The Spectre Bridegroom»). «La puerta del infierno» («Hell-Gate») y «El diablo y Tom Walker» («The Devil and Tom Walker») forman parte de *Tales of a Traveller* (1824). «La leyenda del soldado encantado» («Legend of the Enchanted Soldier») y «La leyenda del astrólogo árabe» («Legend of the Arabian Astrologer») pertenecen a *The Alhambra* (1832). Las traducciones son de la casa y se han revisado para esta edición sobre los textos originales.
 
+
+Los relatos conservan los términos de época con que Irving se refiere a la población negra del valle del Hudson y de Nueva Inglaterra, como «negro» o «los negros». Se mantienen por fidelidad a unos textos escritos entre 1819 y 1832, que reflejan el lenguaje y la sociedad de su tiempo, no el criterio de esta edición.

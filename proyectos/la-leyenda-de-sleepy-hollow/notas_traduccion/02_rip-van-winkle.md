@@ -41,3 +41,5 @@ revisión a fondo, que en la práctica es una versión nueva y completa sobre la
 - **Wolf** frente a «Lobo»: se aplica la norma de nombres originales; si la casa prefiere «Lobo» para el perro, basta un
   reemplazo global.
 - *Antony's Nose* se deja en inglés («al pie del Antony's Nose»), como topónimo sin forma española.
+
+**Decisiones (16-12-2026):** Wolf aprobado por el responsable; epígrafe de Cartwright se mantiene (criterio del Editor Jefe).
