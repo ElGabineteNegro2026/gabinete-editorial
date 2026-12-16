@@ -52,3 +52,9 @@
 ## 4-12-2026: subida a KDP
 - **Fase: publicado (reedición revisada).** El responsable ha actualizado el título en Amazon con este interior
   (396 páginas) y la cubierta ajustada; mismo ISBN.
+
+## 16-12-2026 · Cubierta con la nueva imagen de Archivo Arcano (EJ-31)
+- Encargo del responsable: aprovechar la ilustración de la cubierta actual (la mansión victoriana), sin imágenes nuevas.
+- `cubierta/el-libro-de-las-casas-encantadas_cubierta_tapa_dura_nueva.pdf`: 14,754 × 10,417 in, lomo 1,179 in (396 págs.).
+  La cubierta publicada mide 14,753 in: comprobar con la plantilla de KDP de 396 págs. antes de subirla. Pendiente de
+  aprobación; la resubida de cubierta no consume cupo.

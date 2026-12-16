@@ -17,3 +17,17 @@ capitulos_en_impar = false
 # Tapa dura. La cubierta es el diseño del responsable (Canva), ajustado por el Editor Jefe (3-12-2026):
 # cubierta/ajustar_cubierta.py → cubierta/el-libro-de-las-casas-encantadas_cubierta_tapa_dura.pdf. No regenerar con cubierta.py.
 papel = "crema"
+
+[cubierta_maestra]
+# Nueva imagen de Archivo Arcano (EJ-31; encargo del responsable, 16-12-2026): se aprovecha la ilustración de la cubierta
+# anterior (la mansión victoriana), recortada de la cubierta publicada a 300 ppp. Sin imágenes nuevas.
+paginas = 396            # reedición publicada el 4-12-2026 (cubierta actual: 14,754 in)
+volumen = "I"
+autores = "Poe · Le Fanu · M. R. James · Lovecraft|Blackwood · Maupassant · Stoker · Wharton"
+titulo = "~El libro de las|Casas encantadas"
+lomo = "El libro de las|casas encantadas"
+ilustracion = "cubierta/ilustracion_cubierta_anterior.png"
+gancho = "Hay casas que nunca olvidan"
+sinopsis = "Puertas que se cierran solas. Pasillos que susurran cuando cae la noche. Habitaciones donde el pasado sigue respirando. Este volumen reúne los mejores relatos clásicos de casas encantadas, donde lo cotidiano se quiebra y lo sobrenatural habita tras los muros.\n\nDe criptas olvidadas a mansiones victorianas, de alcobas vigiladas a abadías entre la niebla, estas historias exploran el misterio, el miedo y la presencia invisible que acecha en la oscuridad."
+relatos_de = ["Edgar Allan Poe", "J. S. Le Fanu", "M. R. James", "H. P. Lovecraft", "E. F. Benson", "Algernon Blackwood", "Guy de Maupassant", "Bram Stoker", "Edith Wharton", "Virginia Woolf", "F. Marion Crawford", "Henry James", "W. W. Jacobs"]
+pie_contra = "Edición ilustrada"

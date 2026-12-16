@@ -119,3 +119,7 @@ ISBN 9798163698226 (el mismo de la edición publicada).
 
 ## 16-12-2026
 - La reedición (450 págs.) sigue **lista pero NO subida** a KDP (confirmado por el responsable). Falta la cubierta con la nueva imagen de Archivo Arcano (EJ-31), que ya se puede generar.
+- 16-12-2026: **cubierta con la nueva imagen de Archivo Arcano** (encargo del responsable), aprovechando la ilustración de la
+  cubierta anterior (obelisco y altar), sin imágenes nuevas: `cubierta/el-libro-de-los-cultos-prohibidos_cubierta_tapa_dura_nueva.pdf`,
+  14,889 × 10,417 in, lomo 1,314 in (450 págs.; la fórmula coincidió con la plantilla de 448). Pendiente de aprobación;
+  después, subir interior y cubierta juntos (no consume cupo). La cubierta anterior se conserva sin el sufijo `_nueva`.

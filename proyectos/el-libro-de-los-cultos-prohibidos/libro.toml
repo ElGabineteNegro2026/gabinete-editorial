@@ -38,3 +38,17 @@ apendice_imagenes = [
 [cubierta]
 # Tapa dura. Cubierta de la edición publicada, ajustada por el Editor Jefe (cubierta/ajustar_zonas_seguras.py). No regenerar con cubierta.py.
 papel = "crema"
+
+[cubierta_maestra]
+# Nueva imagen de Archivo Arcano (EJ-31; encargo del responsable, 16-12-2026): se aprovecha la ilustración de la cubierta
+# anterior (obelisco y altar en el bosque), recortada de la cubierta publicada a 300 ppp. Sin imágenes nuevas.
+paginas = 450            # reedición; plantilla de KDP de 448 págs. confirmó la fórmula (14,884 in): 450 → 14,889 in
+volumen = "II"
+autores = "Chambers · Machen · M. R. James · Blackwood|Benson · Lovecraft · Howard · Hodgson · Merritt"
+titulo = "~El libro de los|Cultos prohibidos"
+lomo = "El libro de los|cultos prohibidos"
+ilustracion = "cubierta/ilustracion_cubierta_anterior.png"
+gancho = "Hay secretos que no deben despertar"
+sinopsis = "Un libro que no debía leerse. Un nombre que nadie se atreve a pronunciar. Una ceremonia cuyo origen se pierde en el tiempo. Tras esas señales se ocultan sociedades secretas, cultos olvidados y fuerzas que no reconocen las leyes de nuestro mundo.\n\nDe los manuscritos malditos a las colinas de Dunwich, de un sarcófago sellado a las profundidades de un abismo, estos quince relatos clásicos convierten la curiosidad en amenaza. Sus protagonistas buscan respuestas sin sospechar que algunas verdades no pueden olvidarse y que no toda puerta abierta permite regresar."
+relatos_de = ["Robert W. Chambers", "Arthur Machen", "M. R. James", "Algernon Blackwood", "E. F. Benson", "H. P. Lovecraft", "Robert E. Howard", "William Hope Hodgson", "A. Merritt"]
+pie_contra = "Edición ilustrada · Documentos reservados"
