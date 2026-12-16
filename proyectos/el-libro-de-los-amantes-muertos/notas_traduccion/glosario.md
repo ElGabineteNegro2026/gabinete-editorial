@@ -49,3 +49,33 @@ otros textos la añade aquí (sección del relato) en la misma tanda.
   - «Serene Highness» → «Alteza Serenísima»; *amori* en cursiva; *Cuento de invierno* (Shakespeare).
   - Encabezados de entrada sin fecha: *Dos horas después.*—, *Las once.*—, *Nochebuena, medianoche.*— (en cursiva,
     como las fechas).
+- **Añadidos del traductor de la primera parte (16-12-2026):**
+  - Ortografía: **viceprefecto** y **viceprefectura** (sin tilde, como ya corrigió el traductor de la 2.ª parte). En la
+    p. del 15 de noviembre Lee escribe «Prefect’s son»: es el mismo personaje → «el hijo del viceprefecto».
+  - Las hermanas del notario: *Sora* Serafina, *Sora* Lodovica y *Sora* Adalgisa («Sora», cursiva solo la primera vez,
+    como *Sor*); «the three Fates» → «las tres Parcas»; «the three Parcae or *Norns*» → «las tres Parcas o *Nornas*».
+  - Cursiva solo la primera vez para *Sor*/*Sora*; luego en redonda.
+  - Tratamientos italianos en cursiva: *Signorino*, *Signor Professore*, *Nino*, *Viscere mie*; *madonna* Medea (en
+    minúscula y cursiva); «the Cavaliere» del 10 dic. es el mismo hijo del viceprefecto (cf. «Cavalier Muzio», arriba) → «el *cavaliere*».
+  - Fórmulas italianas que se dejan en cursiva: *Medea, mia dea*; *Vieni, Medea, mia dea*; *la pessima Medea*;
+    *Evviva*; *amori*; *italianissimi*; *idolino* (pl. *idolini*).
+  - Latín del manuscrito: «*familiaris ejus angelus seu genius, quod a vulgo dicitur idolino*», «*ab astrologis quibusdam
+    ritibus sacrato*», «*ab astrologis sacrato*», *quod vulgo dicitur idolino* (cursiva, sin traducir; para el apéndice).
+  - La divisa en el texto: «Amour Dure—Dure Amour» (como en el original, con raya sin espacios; en el collar del retrato
+    de la Corte, «AMOUR DURE—DURE AMOUR»). Glosa del propio Trepka: «amor que dura, amor cruel».
+  - Duque Robert: «Duke Robert» → «el duque Robert»; «the ex-Cardinal Robert» → «el excardenal Robert»; «the great Duke
+    Robert II» → «el gran Robert II» (para evitar «gran duque», que es título). «the good Duke Alfonso» (forma
+    abreviada que usa Trepka en su canción) → «el buen duque Alfonso».
+  - Otros personajes y lugares: Giovanfrancesco Pico; Pierluigi Orsini, duque de Stimigliano; Galeazzo IV Malatesta;
+    Maddalena Varano de Camerino; Bartolommeo Orsini; Raffaello Gualterio («micer Raffaello Gualterio»); el padre De
+    Sanctis; don Arcangelo Zappi; Antonio Tassi, discípulo de Giambologna (Lee: «Gianbologna»); el cardenal Sanseverino;
+    fray Gaudenzio, capuchino; Ottobuono IV; el tío Ladislas; san Pascual Bailón (forma española, santo español);
+    Eneas Silvio; el convento de las clarisas; las descalzas de Pesaro; Porta San Romano; Rocca Sant’Elmo / Sant’Elmo;
+    monte Sant’Agata y la Leonessa; Trattoria La Stella d’Italia; Caffè Greco; Via Palombella; Posen (no Poznań).
+  - «Medea of Colchis» → «su tocaya de la Cólquide»; «the ice of Caina» → «el hielo de la Caína»; «the Knight of the
+    Doleful Countenance» → «el Caballero de la Triste Figura».
+  - Fechas: se integran en el párrafo también las de 23, 24 y 30 de noviembre, que el fuente pone en línea aparte y sin
+    cursiva: `*23 de noviembre.*—Texto…`.
+  - Tratamientos en el diálogo: las *Sore* y Sor Asdrubale hablan de usted a Trepka («Trabaja usted demasiado»;
+    «hijo mío»); cuando Trepka se dirige al lector, «usted» («¡Vaya usted a predicarle…, querido señor!»); al duque
+    Robert y a sí mismo, de tú.

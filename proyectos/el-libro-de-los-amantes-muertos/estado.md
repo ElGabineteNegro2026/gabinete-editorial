@@ -24,7 +24,7 @@
   de Le Fanu que trata de verdad de un pacto, «The Fortunes of Sir Robert Ardagh» (1838). Si el responsable prefiere otra
   cosa, aquí entra «Arria Marcella».
 - Glosario común: `notas_traduccion/glosario.md`.
-- Traducción de **«Amour dure»** (Vernon Lee) en curso (dos agentes, partes I y II), a partir del texto limpio de *Pale
+- **«Amour dure» (Vernon Lee) traducido** (`texto/09_amour-dure.md`, ≈ 14.500 palabras; notas en `notas_traduccion/lee_parte1.md` y `lee_parte2.md`, con dudas y temas para el apéndice), a partir del texto limpio de *Pale
   Visitors* (Gutenberg n.º 9956), único original disponible sin red.
 - **Bloqueo**: la red del entorno de la rutina nocturna no permite descargar los demás originales (Gutenberg, fr/de/es
   wikisource, Internet Archive) ni las láminas (Wikimedia Commons), ni la API de OpenAI (cubierta).
