@@ -32,6 +32,20 @@ otros textos la añade aquí (sección del relato) en la misma tanda.
   Oliverotto da Narni; Messer Raffaello → «micer Raffaello»; Bianca Cappello, Lucrecia Borgia (forma española).
 - Lugares: Urbania; Stimigliano; la Corte (el palacio ducal: «la Corte», con mayúscula); San Giovanni Decollato →
   «San Giovanni Decollato» (iglesia); Rocca Sant’Elmo; Montemurlo.
-- Cargos: Vice-Prefect → «el vicepréfecto»; Syndic → «el síndico»; Director of the Archives → «el director del Archivo»;
+- Cargos: Vice-Prefect → «el viceprefecto»; Syndic → «el síndico»; Director of the Archives → «el director del Archivo»;
   Dryasdusts → «nuestros eruditos polvorientos» (o «ratones de archivo»).
 - «the Past» → «el Pasado» (con mayúscula, como en el original, cuando la lleve).
+- (Añadido por el traductor de la 2.ª parte, 16-12-2026)
+  - Ortografía: **viceprefecto** (sin tilde; «viceprefecto» es errata). En la 2.ª parte se ha escrito «viceprefecto».
+  - «the Cavaliere», «Cavalier Muzio» (el hijo del viceprefecto) → «el *cavaliere*», «el *cavaliere* Muzio» (cursiva,
+    minúscula). «the Countess», «the Contessa» → «la condesa»; «Countess Fiammetta» → «la condesa Fiammetta».
+  - «Her», «She» con mayúscula (Medea) → «Ella» con mayúscula: «he visto a Ella», «obedecerla a Ella».
+  - «groom» (el asesino de Stimigliano) → «el palafrenero» («el Palafrenero» en la enumeración de los muertos, con
+    mayúscula como en el original).
+  - Posen → «Posen» (nombre alemán de la época; Poznań); Breslau → «Breslavia».
+  - «the Christ-Child» → «el Niño Jesús»; «midnight mass» → «la misa del gallo»; «Christmas Eve» → «Nochebuena».
+  - Tratamientos en la 2.ª parte: primera carta («you») → «usted»; segunda carta («thou») → «tú»; los fantasmas
+    (Pico, Frangipani, Prinzivalle) tutean a Spiridion; Spiridion se tutea a sí mismo y tutea a Medea y al duque Robert.
+  - «Serene Highness» → «Alteza Serenísima»; *amori* en cursiva; *Cuento de invierno* (Shakespeare).
+  - Encabezados de entrada sin fecha: *Dos horas después.*—, *Las once.*—, *Nochebuena, medianoche.*— (en cursiva,
+    como las fechas).
