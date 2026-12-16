@@ -373,6 +373,8 @@ def main():
     if ed_tapa_dura:
         td = meta.get("tapa_dura", {})
         cub = {**cub, **{k: td[k] for k in ("ancho_total_in", "alto_total_in", "lomo_in", "paginas") if k in td}}
+        # [tapa_dura.cubierta]: textos propios de la edición especial (subtítulo, volumen, sinopsis, cita…), 16-12-2026
+        cub = {**cub, **td.get("cubierta", {})}; L = {**L, **td.get("cubierta", {})}
     paginas = cub.get("paginas", 0)
     if not paginas:
         pdf = dir_proy / "interior" / f"{slug}_interior{'_tapa_dura' if ed_tapa_dura else ''}_6x9.pdf"

@@ -1,6 +1,6 @@
 # El gran dios Pan · Límite Abisal I (tapa blanda, publicado)
 
-**Fase:** reedición en curso (16-12-2026). Publicado: ISBN 9798252838618, ASIN B0GT8FCXKD, 7,99 €. Primer título de la casa.
+**Fase:** reedición maquetada (82 págs.) y tapa dura especial maquetada (126 págs.), 16-12-2026. Publicado: ISBN 9798252838618, ASIN B0GT8FCXKD, 7,99 €. Primer título de la casa.
 
 ## Decisiones del responsable
 - 16-12-2026: revisión de la edición publicada (`revision_2026-12-16.md`); **reedición** con la traducción actual revisada y
@@ -27,3 +27,20 @@
   ISBN de la tapa dura y plantilla de KDP.
 - El responsable autoriza empezar el trabajo de día (16-12-2026): revisión de la traducción, traducción de «La luz
   interior» y láminas, en curso.
+
+## 16-12-2026 · Reedición y tapa dura especial maquetadas
+- **Traducción revisada** (439 intervenciones: 105 contrasentidos, 221 calcos y americanismos, 69 erratas y ortotipografía,
+  20 omisiones restituidas, nota final de Helen Vaughan restituida). Títulos: «III. LA CIUDAD DE LAS RESURRECCIONES»,
+  «VII. EL ENCUENTRO EN EL SOHO». Detalle en `notas_revision/` (privado).
+- **«La luz interior»**: traducción íntegra de la casa (≈ 11.700 palabras), del texto de 1894 (Internet Archive,
+  `greatgodpanandin00machuoft`), en `texto_tapa_dura/` (privado).
+- Láminas (`laminas/CREDITOS.md`): frontispicio de Beardsley (panel de Pan en la tapa blanda; portada completa de 1894 en la
+  tapa dura) y, en la tapa dura, Whistler, Klinger y dos Redon (275 y 291 ppp a 10 cm). Descartado el *Sátiro* (atribución dudosa).
+- **Tapa blanda (reedición): 82 págs.**, mismo ISBN; cubierta 12,455 × 9,250 in (lomo con texto).
+- **Tapa dura especial: 126 págs.** («El gran dios Pan y La luz interior», «Edición especial»); cubierta 14,079 × 10,417 in,
+  lomo 0,504 in (**provisional** hasta la plantilla de KDP). Fuentes incrustadas en los dos PDF.
+- `maquetar.py` y `cubierta.py` admiten ahora textos y textos de cubierta propios de la edición en tapa dura.
+
+### Pendiente
+- Precio de la tapa dura (pedido al Director Comercial); ISBN de la tapa dura; plantilla de KDP de 126 págs.; `kdp.md`.
+- Origen de la imagen de portada (¿IA?) para la declaración de KDP.

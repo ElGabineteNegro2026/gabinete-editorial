@@ -23,7 +23,7 @@ grabado = false
 encuadre = [0.5, 0.45]
 titulo_portada = "EL GRAN|DIOS PAN"
 papel = "crema"
-paginas = 80            # PROVISIONAL: 78 + frontispicio de Beardsley (pendiente)
+paginas = 82            # reedición maquetada (16-12-2026), con frontispicio
 sinopsis = "Hay puertas que no deberían abrirse. En una casa de campo de Gales, un médico obsesionado con la medicina trascendental practica una pequeña incisión en el cerebro de una joven para que pueda ver, por fin, el mundo tal como es: lo que los antiguos llamaban ver al dios Pan. El experimento sale bien. Y eso es lo terrible.\n\nAños después, en el Londres de fin de siglo, varios caballeros aparecen ahorcados en sus casas, y en todas las historias asoma el mismo rostro de mujer.\n\n*El gran dios Pan* (1894) escandalizó a la Inglaterra victoriana y abrió el camino al horror cósmico de Lovecraft, que lo tuvo por una de las cumbres del género."
 cita = "«Lo que dije que Mary vería, lo vio»."
 cita_autor = "Arthur Machen"
@@ -43,4 +43,19 @@ creditos_obra = [
 ]
 traduccion = "Traducción de «El gran dios Pan»: Cristina Lázaro. Traducción de «La luz interior»: El Gabinete Negro"
 isbn = "En trámite"
-laminas = []          # se completa con laminas/COLOCACION.md
+paginas = 126
+ancho_total_in = 14.079   # PROVISIONAL: lomo 0,189 + 0,0025 × 126 = 0,504 in + 13,575 (fórmula que cuadró con las plantillas de KDP de 232, 326 y 448 págs.)
+alto_total_in = 10.417
+lomo_in = 0.504
+laminas = [
+  ["I. EL EXPERIMENTO", "laminas/00_beardsley_frontispicio.jpg", "Aubrey Beardsley, portada de la primera edición de *The Great God Pan and The Inmost Light* (Londres, John Lane; Boston, Roberts Bros., 1894), colección «Keynotes»."],
+  ["III. LA CIUDAD DE LAS RESURRECCIONES", "laminas/02_whistler_tamesis.jpg", "James McNeill Whistler, *El Támesis*, litotinta, 1896."],
+  ["VII. EL ENCUENTRO EN EL SOHO", "laminas/03_klinger_en-la-calle.jpg", "Max Klinger, *En la calle*, de la serie *Una vida*, aguafuerte, 1884."],
+  ["VIII. LOS FRAGMENTOS", "laminas/04_redon_polipo.jpg", "Odilon Redon, *El pólipo deforme flotaba en las orillas…*, de la serie *Los orígenes*, litografía, 1883."],
+  ["IV", "laminas/05_redon_vision.jpg", "Odilon Redon, *Visión*, de la serie *En el sueño*, litografía, 1879."],
+]
+
+[tapa_dura.cubierta]
+subtitulo_portada = "y La luz interior"
+volumen = "Edición especial"
+sinopsis = "Hay puertas que no deberían abrirse. En una casa de campo de Gales, un médico obsesionado con la medicina trascendental practica una pequeña incisión en el cerebro de una joven para que pueda ver, por fin, lo que los antiguos llamaban ver al dios Pan. Años después, en el Londres de fin de siglo, varios caballeros aparecen ahorcados en sus casas, y en todas las historias asoma el mismo rostro de mujer.\n\nEn «La luz interior», un médico de Harlesden guarda en un cajón un ópalo que brilla con un fuego que no es de este mundo, y Dyson, el aficionado a los misterios de Londres, descubre a qué precio se encendió.\n\nEl volumen de 1894, tal como lo publicó John Lane: las dos novelas cortas que escandalizaron a la Inglaterra victoriana, con la portada original de Aubrey Beardsley y láminas de Whistler, Klinger y Redon."
