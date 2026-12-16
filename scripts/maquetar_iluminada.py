@@ -129,6 +129,39 @@ def cuerpo_relato(md, c, progresion=None, cabecera=None, capitulares=None):
     vuelca()
     return "\n".join(out)
 
+# ── comprobación de paridad sobre el PDF (más fiable que `salto-a`, que a veces mide la página anterior) ──
+# (anclaje en build/libro.typ, detector de la página en el PDF, paridad exigida). Si una página cae en la paridad
+# equivocada se inserta una página en blanco sin folio justo antes de su anclaje y se recompila.
+REGLAS = [
+    ("#ficha-expediente(", lambda p: "SÍNTOMAS" in p.get_text().replace(" ", ""), "par"),
+    ("#lamina-doble(", lambda p: any(r.width > 900 and r.x0 > -200 for im in p.get_images(full=True) for r in p.get_image_rects(im[0])), "par"),
+    ("[ILUSTRACIONES])", lambda p: p.get_text().replace(" ", "").strip().startswith("ILUSTRACIONES"), "impar"),
+    ("[PRÓLOGO])", lambda p: p.get_text().replace(" ", "").strip().startswith("PRÓLOGO"), "impar"),
+    ("[APÉNDICE])", lambda p: p.get_text().replace(" ", "").strip().startswith("APÉNDICE"), "impar"),
+    ("[SOBRE LAS ILUSTRACIONES])", lambda p: "SOBRELASILUSTRACIONES" in p.get_text().replace(" ", ""), "impar"),
+]
+BLANCA = "#page(header: none, footer: none)[#sin-folio()#sin-cabeza()]\n"
+
+def paridades(proy, compila, pdf):
+    import fitz
+    f = proy / "build/libro.typ"
+    for _ in range(12):
+        doc = fitz.open(stream=pdf, filetype="pdf"); src = f.read_text(encoding="utf-8"); cambio = False
+        for ancla, detecta, paridad in REGLAS:
+            paginas = [i + 1 for i, p in enumerate(doc) if detecta(p)]
+            # anclajes en el fuente, en orden
+            pos = []; k = src.find(ancla)
+            while k >= 0: pos.append(k); k = src.find(ancla, k + 1)
+            for n, (pg, k) in enumerate(zip(paginas, pos)):
+                if (pg % 2 == 0) != (paridad == "par"):
+                    ini = src.rfind("\n#", 0, k) + 1 if ancla.startswith("[") else src.rfind("\n", 0, k) + 1
+                    if ancla.startswith("["): ini = src.rfind("#page", 0, k)
+                    src = src[:ini] + BLANCA + src[ini:]; cambio = True; break
+            if cambio: break
+        if not cambio: return pdf
+        f.write_text(src, encoding="utf-8"); pdf = compila()
+    print("AVISO: no se han podido ajustar todas las paridades"); return pdf
+
 def main():
     global PROY
     proy = PROY = (Path.cwd() / sys.argv[1]).resolve()
@@ -277,6 +310,7 @@ def main():
     import typst
     compila = lambda: typst.compile(str(proy / "build/libro.typ"), root=str(proy), font_paths=[str(RAIZ / "fuentes")])
     pdf = compila()
+    pdf = paridades(proy, compila, pdf)
     import io, pypdf
     if len(pypdf.PdfReader(io.BytesIO(pdf)).pages) % 2:   # el total de páginas debe ser par
         with open(proy / "build/libro.typ", "a", encoding="utf-8") as f: f.write("\n#page[#sin-folio()]\n")

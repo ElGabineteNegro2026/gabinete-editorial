@@ -48,6 +48,12 @@
   prólogo («edición ilustrada»), serie en KDP. «De coleccionista» solo para la versión numerada y hecha a mano (web);
   la de Amazon es «Bibliotheca Arcana». Pendiente: comprobar la marca en OEPM/EUIPO. No se tocan las imágenes de promoción.
 
+- 16-12-2026 (tarde): la doble página había caído en impar (se veía partida) y las fichas de expediente y láminas de
+  apertura estaban desemparejadas: `salto-a` medía la página anterior. Corregido con una comprobación de paridad sobre el
+  PDF (`paridades()` en maquetar_iluminada.py). Las 17 láminas, la doble, los 4 emblemas, las 4 cabeceras y las 16
+  capitulares están todas. Interior **292 págs.**; cubierta: lomo 0,875 in, 16,449 × 11,417 in (**confirmar con la
+  plantilla de KDP de 292 págs.**).
+
 ## Hecho (11-12-2026)
 - Traducciones de «El familiar» (≈ 15.000 palabras) y «El juez Harbottle» (≈ 13.000) con tres pasadas y revisión
   independiente (skill revision-traduccion): ambas «aptas con correcciones», correcciones aplicadas; informes en
