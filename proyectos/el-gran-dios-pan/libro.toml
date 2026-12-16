@@ -11,7 +11,7 @@ creditos_obra = [
   "Arthur Machen (1863-1947). Edición publicada con la licencia correspondiente.",
   "Edición revisada, 2026.",
 ]
-traduccion = "Traducción: Cristina Lázaro"   # como en la edición publicada (con tilde); CONSULTA: confirmar cómo debe constar
+traduccion = "Traducción: Cristina Lázaro"   # confirmado por el responsable (16-12-2026)
 nota_dp = "Texto publicado con la licencia correspondiente."
 capitulos_en_impar = true    # 74 → más de 79 págs.: permite texto en el lomo (KDP)
 
@@ -27,3 +27,20 @@ paginas = 80            # PROVISIONAL: 78 + frontispicio de Beardsley (pendiente
 sinopsis = "Hay puertas que no deberían abrirse. En una casa de campo de Gales, un médico obsesionado con la medicina trascendental practica una pequeña incisión en el cerebro de una joven para que pueda ver, por fin, el mundo tal como es: lo que los antiguos llamaban ver al dios Pan. El experimento sale bien. Y eso es lo terrible.\n\nAños después, en el Londres de fin de siglo, varios caballeros aparecen ahorcados en sus casas, y en todas las historias asoma el mismo rostro de mujer.\n\n*El gran dios Pan* (1894) escandalizó a la Inglaterra victoriana y abrió el camino al horror cósmico de Lovecraft, que lo tuvo por una de las cumbres del género."
 cita = "«Lo que dije que Mary vería, lo vio»."
 cita_autor = "Arthur Machen"
+
+[tapa_dura]
+# Edición especial en tapa dura (aprobada por el responsable el 16-12-2026): el volumen de 1894 completo, con «La luz
+# interior» en traducción de la casa, frontispicio de Beardsley y láminas. Mismo diseño de Límite Abisal.
+# KDP vincula los formatos por título y autor: se mantiene el título «El gran dios Pan».
+subtitulo = "y La luz interior"
+volumen = "Edición especial"
+texto_extra = "texto_tapa_dura"
+creditos_obra = [
+  "Títulos originales: The Great God Pan y The Inmost Light (John Lane, The Bodley Head, Londres, 1894; colección «Keynotes»)",
+  "Arthur Machen (1863-1947). Edición publicada con la licencia correspondiente.",
+  "Frontispicio y láminas: ver la lista de ilustraciones",
+  "Edición revisada, 2026.",
+]
+traduccion = "Traducción de «El gran dios Pan»: Cristina Lázaro. Traducción de «La luz interior»: El Gabinete Negro"
+isbn = "En trámite"
+laminas = []          # se completa con laminas/COLOCACION.md

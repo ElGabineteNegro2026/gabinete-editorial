@@ -17,3 +17,13 @@
 ## Pendiente
 - Revisión y corrección de la traducción frente al original de 1894 (producción nocturna).
 - Frontispicio de Beardsley; páginas definitivas; cubierta con la medida final; créditos (cómo consta la traductora: CONSULTA).
+
+## 16-12-2026 · Decisiones del responsable (2.ª)
+- **Cubierta de la reedición y frontispicio de Beardsley aprobados.**
+- Créditos: **«Traducción: Cristina Lázaro»**.
+- **Edición especial en tapa dura** aprobada: el volumen de 1894 completo, con **«La luz interior» traducida por la casa**,
+  frontispicio de Beardsley y láminas; mismo diseño de Límite Abisal. Sección `[tapa_dura]` en `libro.toml`
+  (`maquetar.py --tapa-dura`, con textos propios en `texto_tapa_dura/`). Pendiente: precio (CONSULTA al Director Comercial),
+  ISBN de la tapa dura y plantilla de KDP.
+- El responsable autoriza empezar el trabajo de día (16-12-2026): revisión de la traducción, traducción de «La luz
+  interior» y láminas, en curso.
