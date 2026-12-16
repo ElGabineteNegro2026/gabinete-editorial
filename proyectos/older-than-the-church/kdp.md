@@ -92,7 +92,7 @@ Alternativa: «Fiction › Ghost» o «Literary Collections › Anthologies (mul
 
 | Campo | Valor |
 |---|---|
-| ISBN | ISBN gratuito de KDP → `isbn` en `libro.toml` y regenerar el interior |
+| ISBN | **9798153236605** (ISBN gratuito de KDP, dado por el responsable el 16-12-2026). Interior regenerado con él |
 | Tinta y papel | Blanco y negro, **papel crema** |
 | Tamaño | 6 × 9 in, sin sangrado |
 | Acabado | **Mate** |

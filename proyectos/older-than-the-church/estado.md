@@ -127,3 +127,7 @@ cabecera y notas; cotejo con Wikisource de los pasajes dudosos). **≈ 90 cambio
 
 ## 14-12-2026
 - **DC-12** (aprobada el 11-12-2026): palabras clave n.º 5 y n.º 7 de `kdp.md` cambiadas (`folk horror books pagan ritual standing stones`; `christmas gift for horror fans paperback`).
+
+## 16-12-2026 · ISBN
+- **ISBN de la tapa blanda: 9798153236605** (KDP, dado por el responsable). Interior regenerado con él en los créditos;
+  fuentes incrustadas. **Fase: listo para KDP.**
