@@ -1,0 +1,29 @@
+# El gran dios Pan · Límite Abisal I (tapa blanda, publicado: ISBN 9798252838618, ASIN B0GT8FCXKD, 7,99 €).
+# Reedición (decisión del responsable, 16-12-2026): traducción con licencia revisada, plantilla de la casa, cubierta de
+# Límite Abisal con la misma imagen de portada. Texto extraído del PDF publicado (fuente/, solo en privado).
+coleccion = "limite-abisal"
+titulo = "El gran dios Pan"
+autor = "Arthur Machen"
+volumen = "I"
+isbn = "9798252838618"        # mismo ISBN que la edición publicada (reedición)
+creditos_obra = [
+  "Título original: The Great God Pan (John Lane, The Bodley Head, Londres, 1894; colección «Keynotes»)",
+  "Arthur Machen (1863-1947). Edición publicada con la licencia correspondiente.",
+  "Edición revisada, 2026.",
+]
+traduccion = "Traducción: Cristina Lázaro"   # como en la edición publicada (con tilde); CONSULTA: confirmar cómo debe constar
+nota_dp = "Texto publicado con la licencia correspondiente."
+capitulos_en_impar = true    # 74 → más de 79 págs.: permite texto en el lomo (KDP)
+
+[cubierta]
+# Misma imagen de portada que la edición publicada (decisión del responsable, 16-12-2026), recortada de la cubierta de KDP
+# (300 ppp) sin el título, y ampliada ×1,5.
+ilustracion = "cubierta/ilustracion_cubierta_anterior_x1-5.png"
+grabado = false
+encuadre = [0.5, 0.45]
+titulo_portada = "EL GRAN|DIOS PAN"
+papel = "crema"
+paginas = 80            # PROVISIONAL: 78 + frontispicio de Beardsley (pendiente)
+sinopsis = "Hay puertas que no deberían abrirse. En una casa de campo de Gales, un médico obsesionado con la medicina trascendental practica una pequeña incisión en el cerebro de una joven para que pueda ver, por fin, el mundo tal como es: lo que los antiguos llamaban ver al dios Pan. El experimento sale bien. Y eso es lo terrible.\n\nAños después, en el Londres de fin de siglo, varios caballeros aparecen ahorcados en sus casas, y en todas las historias asoma el mismo rostro de mujer.\n\n*El gran dios Pan* (1894) escandalizó a la Inglaterra victoriana y abrió el camino al horror cósmico de Lovecraft, que lo tuvo por una de las cumbres del género."
+cita = "«Lo que dije que Mary vería, lo vio»."
+cita_autor = "Arthur Machen"
