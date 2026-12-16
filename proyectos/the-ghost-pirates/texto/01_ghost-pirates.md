@@ -2459,9 +2459,9 @@ Then he turned to the First Mate.
 
 “i, i, Sir,” the Mate answered and sung out to one of his ’prentices to take the blue-light box back into the cabin.
 
-The Old Man turned and led the way forrard. As we went, the light from the two lanterns shone upon the decks, showing the litter of the t’gallant gear. The ropes were foul of one another in a regular “bunch o’ buffers[1].” This had been caused, I suppose, by the crowd trampling over them in their excitement, when they reached the deck. And then, suddenly, as though the sight had waked me up to a more vivid comprehension, you know, it came to me new and fresh, how damned strange was the whole business... I got a little touch of despair, and asked myself what was going to be the end of all these beastly happenings. You can understand?
+The Old Man turned and led the way forrard. As we went, the light from the two lanterns shone upon the decks, showing the litter of the t’gallant gear. The ropes were foul of one another in a regular “bunch o’ buffers.”† This had been caused, I suppose, by the crowd trampling over them in their excitement, when they reached the deck. And then, suddenly, as though the sight had waked me up to a more vivid comprehension, you know, it came to me new and fresh, how damned strange was the whole business... I got a little touch of despair, and asked myself what was going to be the end of all these beastly happenings. You can understand?
 
-[Footnote 1: Modified from the original.]
+> † *Modified from the original.*
 
 Abruptly, I heard the Skipper shouting, away forward. He was singing out to Tammy to get up on to the house with his blue-light. We reached the fore rigging, and, the same instant, the strange, ghastly flare of Tammy’s blue-light burst out into the night causing every rope, sail, and spar to jump out weirdly.
 

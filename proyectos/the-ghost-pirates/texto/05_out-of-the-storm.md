@@ -2,7 +2,7 @@
 
 -->*Putnam’s Magazine, February 1909*
 
-> *The shortest piece in this book and perhaps the bleakest thing Hodgson ever wrote: the last message of a wireless operator on a sinking liner, received in a laboratory on shore. Here the monster is the sea itself.*
+> *The shortest piece in this book and perhaps the bleakest thing Hodgson ever wrote: the last wireless message from a man on a sinking ship, received in a laboratory on shore. Here the monster is the sea itself.*
 
 “Hush!” said my friend the scientist, as I walked into his laboratory. I had opened my lips to speak; but stood silent for a few minutes at his request.
 

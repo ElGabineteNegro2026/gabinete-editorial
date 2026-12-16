@@ -44,7 +44,9 @@ To starboard of them, they could see the red light of the little barque, which h
 
 About a quarter to twelve, just after the relieving watch had been roused, lights were observed to be moving to and fro upon the small barque, and by midnight it was palpable that, through some cause or other, she was dropping astern.
 
-When the Mate arrived on deck to relieve the Second, the latter officer informed him of the possibility that something unusual had occurred aboard the barque, telling of the lights about her decks, and how that, in the last quarter of an hour, she had begun to drop astern.
+When the Mate arrived on deck to relieve the Second, the latter officer informed him of the possibility that something unusual had occurred aboard the barque, telling of the lights about her decks,† and how that, in the last quarter of an hour, she had begun to drop astern.
+
+> † *Unshaded lights are never allowed about the decks at night, as they are likely to blind the vision of the officer of the watch.—W. H. H.*
 
 On hearing the Second Mate’s account, the First sent one of the ’prentices for his night-glasses, and, when they were brought, studied the other vessel intently, that is, so well as he was able through the darkness; for, even through the night-glasses, she showed only as a vague shape, surmounted by the three dim towers of her masts and sails. Suddenly, the Mate gave out a sharp exclamation; for, beyond the barque, there was something else shown dimly in the field of vision. He studied it with great intentness, ignoring for the instant, the Second’s queries as to what it was that had caused him to exclaim.
 
@@ -52,13 +54,13 @@ All at once, he said, with a little note of excitement in his voice:—
 
 “The derelict! The barque’s run into the weed around that old hooker!”
 
-The Second ]Mate gave a mutter of surprised assent, and slapped the rail.
+The Second Mate gave a mutter of surprised assent, and slapped the rail.
 
 “That’s it!” he said. “That’s why we’re passing her. And that explains the lights. If they’re not fast in the weed, they’ve probably run slap into the blessed derelict!”
 
 “One thing,” said the Mate, lowering his glasses, and beginning to fumble for his pipe, “she won’t have had enough way on her to do much damage.”
 
-The Second Mate, who was still peering through his binoculars, murmured an absent agreement, and continued to peer. The Mate, for his part, filled and lit his pipe, remarking meanwhile to the nu-hearing Second, that the light breeze was dropping.
+The Second Mate, who was still peering through his binoculars, murmured an absent agreement, and continued to peer. The Mate, for his part, filled and lit his pipe, remarking meanwhile to the unhearing Second, that the light breeze was dropping.
 
 Abruptly, the Second Mate called his superior’s attention, and in the same instant, so it seemed, the failing wind died entirely away, the sails settling down into runkles, with little rustles and flutters of sagging canvas.
 
@@ -74,7 +76,7 @@ The last portion of his remark came out swiftly, with a sharp accentuation of th
 
 “They’re shooting,” replied the Second. “Look! There again!”
 
-“Rubbish!” said the Mate, a mixture of nu-belief and doubt in his voice.
+“Rubbish!” said the Mate, a mixture of unbelief and doubt in his voice.
 
 With the falling of the wind, there had come a great silence upon the sea. And, abruptly, from far across the water, sounded the distant, dullish thud of a gun, followed almost instantly by several minute, but sharply defined, reports, like the cracking of a whip out in the darkness.
 
@@ -176,6 +178,4 @@ Slowly and painfully, the boat’s crew scrambled up the side-ladder, and the bo
 
 It came half an hour later, sweeping down in a cloud of white fury from the Eastward, and blotting out all vestiges of the mysterious derelict and the little barque which had proved her victim. And after that, for a weary day and night, they battled with the storm. When it passed, nothing was to be seen, either of the two vessels or of the weed which had studded the sea before the storm; for they had been blown many a score of leagues to the Westward of the spot, and so had no further chance—nor, I ween, inclination—to investigate further the mystery of that strange old derelict of a past time, and her habitants of rats.
 
-Yet, many a time, and in many fo’cas’les has this story been told; and many a conjecture has been passed as to how came that ancient craft abroad there in the ocean. Some have suggested—as indeed I have made bold to put forth as fact—that she must have drifted out of the lonesome Sargasso Sea. And, in truth, I cannot but think this the most reasonable supposition. Yet, of the rats that evidently dwelt in her, I have no reasonable explanation to offer.
-
-8* Whether they were true ship’s rats, or a species that is to be found in the weed-haunted plains and islets of the Sargasso Sea, I cannot say. It may be that they are the descendants of rats that lived in ships long centuries lost in the Weed Sea, and which have learned to live among the weed, forming new characteristics, and developing fresh powers and instincts. Yet, I cannot say; for I speak entirely without authority, and do but tell this story as it is told in the fo’cas’le of many an old-time sailing ship—that dark, brine-tainted place where the young men learn somewhat of the mysteries of the all mysterious sea.
+Yet, many a time, and in many fo’cas’les has this story been told; and many a conjecture has been passed as to how came that ancient craft abroad there in the ocean. Some have suggested—as indeed I have made bold to put forth as fact—that she must have drifted out of the lonesome Sargasso Sea. And, in truth, I cannot but think this the most reasonable supposition. Yet, of the rats that evidently dwelt in her, I have no reasonable explanation to offer. Whether they were true ship’s rats, or a species that is to be found in the weed-haunted plains and islets of the Sargasso Sea, I cannot say. It may be that they are the descendants of rats that lived in ships long centuries lost in the Weed Sea, and which have learned to live among the weed, forming new characteristics, and developing fresh powers and instincts. Yet, I cannot say; for I speak entirely without authority, and do but tell this story as it is told in the fo’cas’le of many an old-time sailing ship—that dark, brine-tainted place where the young men learn somewhat of the mysteries of the all mysterious sea.

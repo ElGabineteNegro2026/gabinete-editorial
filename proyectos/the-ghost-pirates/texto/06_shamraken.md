@@ -154,7 +154,7 @@ Five minutes later, he sung out that all was ready for hoisting, and the string 
 
 And the shrill piping of the ancient throats took up the refrain:—
 
-“Wi’ me ay, ay. blow thar lan’ down.”
+“Wi’ me ay, ay, blow thar lan’ down.”
 
 Nehemiah caught up the story:—
 

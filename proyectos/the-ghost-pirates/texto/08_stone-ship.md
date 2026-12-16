@@ -12,13 +12,13 @@ Now, I want you to take good note of what I am going to say:—
 
 When it was dark in the second dog watch, there was not a sail in sight; not even the far off smoke of a steamer, and no land nearer than Africa, about a thousand miles to the eastward of us.
 
-It was our watch on deck from eight to twelve, midnight, and my look-out from eight to ten. For the first hour, I walked to and fro across the break of the fo’cas’le head, smoking my pipe and just listening to the quiet.... Ever hear the kind of silence you can get away out at sea? You need to be in one of the old-time windjammers, with all the lights dowsed, and the sea as calm and quiet as some queer plain of death. And then you want a pipe and the lonesomeness of the fo’cas’le head, with the caps’n to lean against while you listen and think. And all about you, stretching out into the miles, only and always the enormous silence of the sea, spreading out a thousand miles every way into the everlasting, brooding night. And not a light anywhere, out on all the waste of waters; nor ever a sound, as I have told, except the faint moaning of the masts and gear, as they chafe and whine a little to the occasional invisible roll of the ship.
+It was our watch on deck from eight to twelve, midnight, and my look-out from eight to ten. For the first hour, I walked to and fore across the break of the fo’cas’le head, smoking my pipe and just listening to the quiet.... Ever heard the kind of silence you can get away out at sea? You need to be in one of the old-time windjammers, with all the lights dowsed, and the sea as calm and quiet as some queer plain of death. And then you want a pipe and the lonesomeness of the fo’cas’le head, with the caps’n to lean against while you listen and think. And all about you, stretching out into the miles, only and always the enormous silence of the sea, spreading out a thousand miles every way into the everlasting, brooding night. And not a light anywhere, out on all the waste of waters; nor ever a sound, as I have told, except the faint moaning of the masts and gear, as they chafe and whine a little to the occasional invisible roll of the ship.
 
 And suddenly, across all this silence, I heard Jensen’s voice from the head of the starboard steps, say:—
 
 “Did you hear that, Duprey?”
 
-“What?” I asked, cocking my head up. But as I questioned, I heard what he heard—the constant sound of running water, for all the world like the noise of a brook running down a hill-side. And the queer sound was surely not a hundred fathoms off our port bow!
+“What?” I asked, cocking my head up. But as I questioned, I heard what he heard—the constant sound of running water, for all the world like the noise of a brook running down a hill-side. And the queer sound was surely not a hundred fathoms on our port bow!
 
 “By gum!” said Jensen’s voice, out of the darkness. “That’s damned sort of funny!”
 
@@ -90,7 +90,7 @@ The Captain and the three Mates stood some time along the port rail of the fo’
 
 There was some talk, among the officers; and I gathered that the Captain was thinking of investigating.
 
-“Clear one of the life-boats, Mr. Gelt,” he said, at last. “The glass is steady; there’ll be no wind for hours yet. Pick out a half a dozen men. Take ’em out of either watch, if they want to come. I’ll be back when I’ve got my coat.”
+“Clear one of the life-boats, Mr. Gelt,” he said, at last. “The glass is steady; there’ll be no wind for hours yet. Pick out half a dozen men. Take ’em out of either watch, if they want to come. I’ll be back when I’ve got my coat.”
 
 “Away aft with you, Duprey, and some of you others,” said the Mate. “Get the cover off the port life-boat, and bail her out.”
 
@@ -158,7 +158,7 @@ We all stepped forward, and he burst out laughing, slapping his thigh.
 
 The old cutlass was brought, and the man who was short of an axe, collared it. By this time, two of the ’prentices had filled (at least we supposed they had filled them!) two of the ship’s anchor-lights; also they had brought out the bull’s-eye lamp we used when clearing up the ropes on a dark night. With the lights and the axes and the cutlass, we felt ready to face anything, and down we went again into the boat, with the Captain and the Third Mate after us.
 
-“Lash one of the lamps to one of the boat-hooks, and rig it over the bows,” ordered the Captain.
+“Lash one of the lamps to one of the boat-hooks, and rig it out over the bows,” ordered the Captain.
 
 This was done, and in this way the light lit up the water for a couple of fathoms ahead of the boat; and made us feel less that something could come at us without our knowing. Then the painter was cast off, and we gave way again toward the sound of the running water, out there in the darkness.
 
@@ -190,7 +190,7 @@ The noise of the water running, appeared now quite near sounding. About this tim
 
 “That’s it!” the Captain cut in, sharply. “I thought I heard something rummy!”
 
-... “I thought I heard something rummy,” said a thin ghostly echo, out of the night... “thought I heard something rummy”... “heard something rummy.” The words went muttering and whispering to and fro in the night about us, in a rather a horrible fashion.
+... “I thought I heard something rummy,” said a thin ghostly echo, out of the night... “thought I heard something rummy”... “heard something rummy.” The words went muttering and whispering to and fro in the night about us, in rather a horrible fashion.
 
 “Good Lord!” said the Old Man, in a whisper.
 
@@ -292,7 +292,7 @@ Then, I leant forward over the side of the boat, and pressed the flat of my hand
 
 “’I, ’i, Sir,” I said; though I felt a bit funny at the thought of having to be the first aboard that dam rummy craft.
 
-I put my oar upright against her side, and took a spring up from the thwart, and in a moment I was grabbing over my head for her rail, with every rag of me soaked through with the water that was streaming down her, and spraying out over the oar and me.
+I put my oar upright against her side, and took a spring up it from the thwart, and in a moment I was grabbing over my head for her rail, with every rag on me soaked through with the water that was streaming down her, and spraying out over the oar and me.
 
 I got a firm grip of the rail, and hoisted my head high enough to look over; but I could see nothing.... what with the darkness, and the water in my eyes.
 
@@ -330,7 +330,7 @@ I took my axe short, and tapped the mast, and it rang dull, and solid, like a st
 
 “By George,” he said, “she’s absolutely a stone ship—solid stone, afloat here out of Eternity, in the middle of the wide Atlantic.... Why! She must weigh a thousand tons more than she’s buoyancy to carry. It’s just impossible.... It’s—“
 
-He turned his head quickly, at a sound in the darkness along the decks. He flashed his light that way, across the after decks; but we could see nothing
+He turned his head quickly, at a sound in the darkness along the decks. He flashed his light that way, across and across the after decks; but we could see nothing
 
 “Get a move on you in the boat!” he said sharply, stepping to the rail and looking down. “For once I’d really prefer a little more of your company....” He came round like a flash. “Duprey, what was that?” he asked in a low voice.
 
@@ -364,7 +364,7 @@ And then I saw something suddenly... a great shaggy head of red hair was rising 
 
 “At the port window, Sir,” I said. “A great red-haired head. It came right up to the window-place; and then it went in a moment.
 
-The Skipper stepped right up to the little dark window, and pushed his lantern through into the blackness. He flashed a light round; then withdrew the lantern.
+The Skipper stepped right up to the little dark window, and pushed his lantern through into the blackness. He flashed the light round; then withdrew the lantern.
 
 “Bosh, man!” he said. “That’s twice you’ve got fancying things. Ease up your nerves a bit!”
 
@@ -378,7 +378,7 @@ The Skipper felt at the queer, odd-shapen handle, and pushed at the door; but it
 
 “Here, one of you!” he said, stepping back. “Have a whack at this with your axe. Better use the back.”
 
-One of the men stepped forward, and stood away to give him room. As his axe struck, the door went to pieces with exactly the same sound that a thin slab of stone would make, when broken.
+One of the men stepped forward, and we stood away to give him room. As his axe struck, the door went to pieces with exactly the same sound that a thin slab of stone would make, when broken.
 
 “Stone!” I heard the Captain mutter, under his breath. “By Gum! What is she?”
 
@@ -388,13 +388,13 @@ I did not wait for the Skipper. He had put me a bit on edge, and I stepped bang 
 
 I said nothing. I was suddenly aware that he was all on the jump with some inexplicable fear. I saw his glance going everywhere about him. And then his eye caught mine, and he saw that I realised. He was a man almost callous to fear, that is the fear of danger in what I might call any normal sea-faring shape. And this palpable nerviness affected me tremendously. He was obviously doing his best to throttle it; and trying all he knew to hide it. I had a sudden warmth of understanding for him, and dreaded lest the men should realise his state. Funny that I should be able at that moment to be aware of anything but my own bewildered fear and expectancy of intruding upon something monstrous at any instant. Yet I describe exactly my feelings, as I stood there in the house.
 
-“Shall we try below, Sir?” I said, and turned to where a flight of stone steps led down into an utter blackness, out which rose a strange, dank scent of the sea... an imponderable mixture of brine and darkness.
+“Shall we try below, Sir?” I said, and turned to where a flight of stone steps led down into an utter blackness, out of which rose a strange, dank scent of the sea... an imponderable mixture of brine and darkness.
 
 “The worthy Duprey leads the van!” said the Skipper; but I felt no irritation now. I knew that he must cover his fright, until he had got control again; and I think he felt, somehow, that I was backing him up. I remember now that I went down those stairs into that unknowable and ancient cabin, as much aware in that moment of the Captain’s state, as of that extraordinary thing I had just seen at the little window, or of my own half-funk of what we might see any moment.
 
 The Captain was at my shoulder, as I went, and behind him came the Third Mate, and then the men, all in single file; for the stairs were narrow.
 
-I counted seven steps down, and then my foot splashed into water on the eighth. I held the lamp low and stared. I had caught no glimpse of a reflection, and I saw now that this was owing to a curious, dull, greyish scum that lay thinly on the water, seeming to match the colour of the stone which composed the steps and bulkheads.
+I counted seven steps down, and then my foot splashed into water on the eighth. I held the lamp low and stared. I had caught no glimpse of a reflection, and I saw now that this was owing to a curious, dull, greyish scum that lay thinly on the water, seeming to match the colour of the stone which composed the steps and bulksheads.
 
 “Stop!” I said. “I’m in water!”
 
@@ -412,13 +412,13 @@ I backed from the door, staring; but nothing came. And abruptly, I had control o
 
 “It’s all right, sir,” I said. “It’s not opening.”
 
-I stepped forward again a pace towards the doors, as the Skipper and the Third Mate came down with a jump, splashing water all over me.
+I stepped forward again a pace towards the doors, as the Skipper and the Third Mate came down with a jump, splashing the water all over me.
 
 The Captain still had the “nerves,” on him, as I think I could feel, even then; but he hid it well.
 
 “Try the door, Mister. I’ve jumped my dam lamp out!” he growled to the Third Mate; who pushed at the door on my right; but it would not open beyond the nine or ten inches it was fixed ajar.
 
-“There’s this one here, Sir,” I whispered, and held my lantern up to the closed door that lay on my left.
+“There’s this one here, Sir,” I whispered, and held my lantern up to the closed door that lay to my left.
 
 “Try it,” said the Skipper, in an undertone. We did so, but it also was fixed. I whirled my axe suddenly, and struck the door heavily in the centre of the main panel, and the whole thing crashed into flinders of stone, that went with hollow sounding splashes into the darkness beyond.
 
@@ -428,7 +428,7 @@ The Captain still had the “nerves,” on him, as I think I could feel, even th
 
 The place I had broken into, was a cabin, of a kind; but seemed strange and dank, and too narrow to breathe in; and wherever I turned, I saw stone. The Third Mate and the Skipper gave simultaneous expressions of disgust at the wet dismalness of the place.
 
-“It’s all of stone,” I said, and brought my axe hard against the front of a sort of squat cabinet, which was built into the after bulkheads. It caved in, with a crash of splintered stone.
+“It’s all stone,” I said, and brought my axe hard against the front of a sort of squat cabinet, which was built into the after bulkshead. It caved in, with a crash of splintered stone.
 
 “Empty!” I said, and turned instantly away.
 
@@ -436,7 +436,7 @@ The Skipper and the Third Mate, with the men who were now peering in at the door
 
 I wonder whether anyone can realise what I felt in that moment. I knew that, if my guess were right, I had snatched the power in that one miraculous moment, that would lift me from the weary life of a common shellback, to the life of ease that had been mine during my early years. I tell you, in that instant, as I staggered almost blindly out of that dark little apartment, I had no thought of any horror that might be held in that incredible vessel, out there afloat on the wide Atlantic.
 
-I was full of one blinding thought, that possibly I was rich! And I wanted to get somewhere by myself as soon as possible, to see whether I was right. Also, if I could, I meant to get back to that strange cabinet of stone, if the chance came; for I knew that the two handfuls I had grabbed, had left a lot behind.
+I was full of the one blinding thought, that possibly I was rich! And I wanted to get somewhere by myself as soon as possible, to see whether I was right. Also, if I could, I meant to get back to that strange cabinet of stone, if the chance came; for I knew that the two handfuls I had grabbed, had left a lot behind.
 
 Only, whatever I did, I must let no one guess; for then I should probably lose everything, or have but an infinitesimal share doled out to me, of the wealth that I believed to be in those glittering things there in the side-pocket of my coat.
 
@@ -448,17 +448,17 @@ I pulled myself together, and shoved the lamp above my head. One of the men was 
 
 “The lamp,” muttered the Captain. But I had hold of myself once more, and I was stepping forward slowly through the thigh-deep water, even before he spoke.
 
-I went a couple of paces in through the black gape of the doorway, and then stopped and held the lamp so as to get a view of the place. As I did so, I remember how the intense silence struck home on me. Every man of us must surely have been holding his breath; and there must have been some heavy quality, either in the water, or in the scum that floated on it, that kept it from rippling against the sides of the bulkheads, with the movements we had made.
+I went a couple of paces in through the black gape of the doorway, and then stopped and held the lamp so as to get a view of the place. As I did so, I remember how the intense silence struck home on me. Every man of us must surely have been holding his breath; and there must have been some heavy quality, either in the water, or in the scum that floated on it, that kept it from rippling against the sides of the bulksheads, with the movements we had made.
 
 At first, as I held the lamp (which was burning badly), I could not get its position right to show me anything, except that I was in a very large cabin for so small a vessel. Then I saw that a table ran along the centre, and the top of it was no more than a few inches above the water. On each side of it, there rose the backs of what were evidently two rows of massive, olden looking chairs. At the far end of the table, there was a huge, immobile, humped something.
 
 I stared at this for several moments; then I took three slow steps forward, and stopped again; for the thing resolved itself, under the light from the lamp, into the figure of an enormous man, seated at the end of the table, his face bowed forward upon his arms. I was amazed, and thrilling abruptly with new fears and vague impossible thoughts. Without moving a step, I held the light nearer at arm’s length.... The man was of stone, like everything in that extraordinary ship.
 
-“That foot!” said the Captain’s voice, suddenly cracking. “Look at that foot!” His voice sounded amazingly startling and hollow in that silence, and the words seemed to come back sharply at me from the vaguely seen bulkheads.
+“That foot!” said the Captain’s voice, suddenly cracking. “Look at that foot!” His voice sounded amazingly startling and hollow in that silence, and the words seemed to come back sharply at me from the vaguely seen bulksheads.
 
-I whipped my light to starboard, and saw what he meant—a huge human foot was sticking up out of the water, on the right hand of the table. It was enormous. I have never seen so vast a foot. And it also was of stone.
+I whipped my light to starboard, and saw what he meant—a huge human foot was sticking up out of the water, on the right hand side of the table. It was enormous. I have never seen so vast a foot. And it also was of stone.
 
-And then, as I stared, I saw that there was a great head above the water, over by the bulkhead.
+And then, as I stared, I saw that there was a great head above the water, over by the bulkshead.
 
 “I’ve gone mad!” I said, out loud, as I saw something else, more incredible.
 
@@ -472,7 +472,7 @@ I was looking. On the great head, there was becoming visible a huge mass of red 
 
 “Let’s get out of here!” muttered one of the men. Two or three of them called out the same thing; and then, in a moment, they began a mad rush up the stairway.
 
-I stood dumb, where I was. The hair rose up in a horrible living fashion on the great head, waving and moving. It rippled down over the forehead, and spread abruptly over the whole gargantuan stone face, hiding the features completely. Suddenly, I swore at the thing madly, and I hove my axe at it. Then I was backing crazily for the door, slumping the scum as high as the deck beams, in my fierce haste. I reached the stairs, and caught at the stone rail, that was modelled like a rope; and so hove myself up out of the water. I reached the little deck-house, where I had seen the great head of hair. I jumped through the doorway, out on to the decks, and felt the night air sweet on my face.... Goodness! I ran forward along the decks. There was a Babel of shouting in the waist of the ship, and a thudding of feet running. Some of the men were singing out, to get into the boat; but the Third Mate was shouting that they must wait for me.
+I stood dumb, where I was. The hair rose up in a horrible living fashion on the great head, waving and moving. It rippled down over the forehead, and spread abruptly over the whole gargantuan stone face, hiding the features completely. Suddenly, I swore at the thing madly, and I hove my axe at it. Then I was backing crazily for the door, slumping the scum as high as the deck beams, in my fierce haste. I reached the stairs, and caught at the stone rail, that was modelled like a rope; and so hove myself up out of the water. I reached the little deck-house, where I had seen the great head of hair. I jumped through the doorway, out on to the decks, and I felt the night air sweet on my face.... Goodness! I ran forward along the decks. There was a Babel of shouting in the waist of the ship, and a thudding of feet running. Some of the men were singing out, to get into the boat; but the Third Mate was shouting that they must wait for me.
 
 “He’s coming,” called someone. And then I was among them.
 
@@ -514,9 +514,9 @@ For half an hour we circled the spot slowly. But the strange vessel had indeed f
 
 Finally we put about, and returned to the *Alfred Jessop*.
 
-Now, I want you to realise that what I am telling you is a plain and simple tale of fact. This is no fairy tale, and I’ve not done yet; and I think this yarn should prove to you that some mighty strange things do happen at sea, and always will while the world lasts. It’s the home of all mysteries; for it’s the one place that is really difficult for humans to investigate. Now just listen:—
+Now, I want you to realise that what I am telling you is a plain and simple tale of fact. This is no fairy tale, and I’ve not done yet; and I think this yarn should prove to you that some mighty strange things do happen at sea, and always will while the world lasts. It’s the home of all the mysteries; for it’s the one place that is really difficult for humans to investigate. Now just listen:—
 
-The Mate had kept the bell going, from time to time, and so we came back pretty quickly, having as we came, a strange repetition of the echoey reduplication of our oar-sounds; but we never spoke a word; for not one of us wanted to hear those beastly echoes again, after what we had just gone through. I think we all had a feeling that there was something a bit hellish aboard that night.
+The Mate had kept the bell going, from time to time, and so we came back pretty quickly, having as we came, a strange repetition of the echoey reduplication of our oar-sounds; but we never spoke a word; for not one of us wanted to hear those beastly echoes again, after what we had just gone through. I think we all had a feeling that there was something a bit hellish abroad that night.
 
 We got aboard, and the Third explained to the Mate what had happened; but he would hardly believe the yarn. However, there was nothing to do, but wait for daylight; so we were told to keep about the deck, and keep our eyes and ears open.
 
@@ -524,7 +524,7 @@ One thing the Mate did show he was more impressed by our yarn than he would admi
 
 It was while we were keeping about the decks, that I took the chance to have a look at what I had grabbed. I tell you, what I found, made me nearly forget the Skipper, and all the rummy things that had happened. I had twenty-six stones in my pocket and four of them were diamonds, respectively 9, 11, 13½ and 17 carats in weight, uncut, that is. I know quite something about diamonds. I’m not going to tell you how I learnt what I know; but I would not have taken a thousand pounds for the four, as they lay there, in my hand. There was also a big, dull stone, that looked red inside. I’d have dumped it over the side, I thought so little of it; only, I argued that it must be something, or it would never have been among that lot. Lord! but I little knew what I’d got; not then. Why, the thing was as big as a fair-sized walnut. You may think it funny that I thought of the four diamonds first; but you see, I know diamonds when I see them. They’re things I understand; but I never saw a ruby, in the rough, before or since. Good Lord! And to think I’d have thought nothing of heaving it over the side!
 
-You see, a lot of the stones were not anything much; that is, not in the modern market. There were two big topazes, and several onyx and cornelians—nothing much. There were five hammered slugs of gold about two ounces each they would be. And then a prize—one winking green devil of an emerald. You’ve got to know an emerald to look for the “eye” of it, in the rough; but it is there—the eye of some hidden devil staring up at you. Yes, I’d seen an emerald before, and I knew I held a lot of money in that one stone alone.
+You see, a lot of the stones were not anything much; that is, not in the modern market. There were two big topaz, and several onyx and cornelians—nothing much. There were five hammered slugs of gold about two ounces each they would be. And then a prize—one winking green devil of an emerald. You’ve got to know an emerald to look for the “eye” of it, in the rough; but it is there—the eye of some hidden devil staring up at you. Yes, I’d seen an emerald before, and I knew I held a lot of money in that one stone alone.
 
 And then I remembered what I’d missed, and cursed myself for not grabbing a third time. But that feeling lasted only a moment. I thought of the beastly part that had been the Skipper’s share; while there I stood safe under one of the lamps, with a fortune in my hands. And then, abruptly, as you can understand, my mind was filled with the crazy wonder and bewilderment of what had happened. I felt how absurdly ineffectual my imagination was to comprehend anything understandable out of it all, except that the Captain had certainly gone, and I had just as certainly had a piece of impossible luck.
 
@@ -542,7 +542,7 @@ The watch below turned out, and had theirs with the watch on deck, all sitting a
 
 As the daylight grew, we kept a constant watch over the side; but even now we could see nothing; for the thin mist still hung low on the sea.
 
-“Hear that?” said one of the men, suddenly. And, indeed, the sound must have been plain for a half a mile round.
+“Hear that?” said one of the men, suddenly. And, indeed, the sound must have been plain for half a mile round.
 
 “Ooaaze, ooaaze, arr, arrrr, oooaze—“
 
@@ -626,7 +626,7 @@ As I leant over the bows, staring down all that long while at the submerged rock
 
 The cannon made it unmistakably clear that the ship which had been hove up from the sea-bottom, with the rising of the reef, had been originally a normal enough wooden vessel of a time far removed from our own. At the sea-bottom, she had evidently undergone some natural mineralising process, and this explained her stony appearance. The stone men had been evidently humans who had been drowned in her cabin, and their swollen tissues had been subjected to the same natural process, which, however, had also deposited heavy encrustations upon them, so that their size, when compared with the normal, was prodigious.
 
-The mystery of the hair, I had already discovered; but there remained, among other things, the tremendous bangs we had heard. These were, possibly, explained later, while we were making a final examination of the rocks to the westward, prior to returning to our ship. Here we discovered the burst and swollen bodies of several extraordinary deep-sea creatures, of the eel variety. They must have had a girth, in life, of many feet, and one that we measured roughly with an oar, must have been quite forty feet long. They had, apparently, burst on being lifted from the tremendous pressure of the deep sea, into the light air pressure above water, and hence might account for the loud reports we had heard; though, personally, I incline to think these loud bangs were more probably caused by the splitting of the rocks under new stresses.
+The mystery of the hair, I had already discovered; but there remained, among other things, the tremendous bangs we had heard. These were, possibly, explained later, while we were making a final examination of the rocks to the westward, prior to returning to our ship. Here we discovered the burst and swollen bodies of several extraordinary deep-sea creatures, of the eel variety. They must have had a girth, in life, of many feet, and the one that we measured roughly with an oar, must have been quite forty feet long. They had, apparently, burst on being lifted from the tremendous pressure of the deep sea, into the light air pressure above water, and hence might account for the loud reports we had heard; though, personally, I incline to think these loud bangs were more probably caused by the splitting of the rocks under new stresses.
 
 As for the roaring sounds, I can only conclude that they were caused by a peculiar species of grampus-like fish, of enormous size, which we found dead and hugely distended on one of the rocky masses. This fish must have weighed at least four or five tons, and when prodded with a heavy oar, there came from its peculiar snout-shaped mouth, a low, hoarse sound, like a weak imitation of the tremendous sounds we had heard during the past night.
 
