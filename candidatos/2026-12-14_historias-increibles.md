@@ -1,5 +1,7 @@
 # Historias increíbles. Seis relatos a la manera de Poe — Jules Lermina (Cámara Sellada)
 
+> **APROBADO por el responsable el 16-12-2026** (proyecto `proyectos/historias-increibles/`; semana de envío en `gabinete-coordinacion/calendario.md`).
+
 > **CONSULTA: propuesta el 14-12-2026** (encargo del 20-11-2026, punto 3: inéditos y traducción propia). Candidato para
 > las novedades de febrero de 2027. Pendiente de decisión del responsable.
 

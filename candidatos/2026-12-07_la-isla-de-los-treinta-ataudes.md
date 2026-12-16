@@ -1,5 +1,7 @@
 # La isla de los treinta ataúdes — Maurice Leblanc (Archivo Lupin)
 
+> **APROBADO por el responsable el 16-12-2026** (proyecto `proyectos/la-isla-de-los-treinta-ataudes/`; semana de envío en `gabinete-coordinacion/calendario.md`).
+
 > **CONSULTA: propuesta el 7-12-2026** (encargo del 20-11-2026, punto 3, y continuidad de Archivo Lupin). Candidato a
 > **Dossier VII**, tras *El tapón de cristal* (V) y *Las confidencias de Arsène Lupin* (VI). Pendiente de decisión del
 > responsable.

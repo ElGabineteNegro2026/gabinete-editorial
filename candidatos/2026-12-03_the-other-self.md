@@ -1,5 +1,7 @@
 # The Other Self: Classic Tales of Doppelgängers, Doubles and Dark Reflections — antología (Black Cabinet Classics)
 
+> **APROBADO por el responsable el 16-12-2026** (proyecto `proyectos/the-other-self/`; semana de envío en `gabinete-coordinacion/calendario.md`).
+
 > **CONSULTA: propuesta el 3-12-2026** (encargo del 20-11-2026, punto 2: línea en inglés). Novedad de febrero de 2027
 > en adelante (Constance Garnett y H. G. Wells entran en dominio público en España el 1-1-2027). No repite ningún texto
 > de *Terror from the Deep*, *Older Than the Church*, *The Witch's Mark*, *Pale Visitors* ni *The Ghost Pirates*.

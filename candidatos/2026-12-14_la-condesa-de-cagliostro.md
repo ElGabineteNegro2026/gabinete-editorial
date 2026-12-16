@@ -1,5 +1,7 @@
 # La condesa de Cagliostro — Maurice Leblanc (Archivo Lupin)
 
+> **APROBADO por el responsable el 16-12-2026** (proyecto `proyectos/la-condesa-de-cagliostro/`; semana de envío en `gabinete-coordinacion/calendario.md`).
+
 > **CONSULTA: propuesta el 14-12-2026** (continuidad de Archivo Lupin; encargo del 20-11-2026, punto 3: traducción
 > propia). Candidato a **Dossier VIII**, tras *La isla de los treinta ataúdes* (VII, propuesta el 7-12-2026 y pendiente),
 > o a **Dossier VII** si el responsable prefiere adelantarla. Estaba en reserva desde la ficha del 7-12-2026. Pendiente

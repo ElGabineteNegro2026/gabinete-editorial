@@ -1,5 +1,7 @@
 # The Living Effigy: Classic Tales of Haunted Dolls, Murderous Automata and Living Statues — antología (Black Cabinet Classics)
 
+> **APROBADO por el responsable el 16-12-2026** (proyecto `proyectos/the-living-effigy/`; semana de envío en `gabinete-coordinacion/calendario.md`).
+
 > **CONSULTA: propuesta el 14-12-2026** (encargo del 20-11-2026, punto 2: línea en inglés). Derechos mundiales desde
 > ya: puede entrar en la primera semana libre de febrero de 2027. No repite ningún texto de *Terror from the Deep*,
 > *Older Than the Church*, *The Witch's Mark*, *Pale Visitors*, *The Ghost Pirates*, *The Other Self* ni *The

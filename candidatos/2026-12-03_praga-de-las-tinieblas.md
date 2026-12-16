@@ -1,5 +1,7 @@
 # La Praga de las tinieblas. El paseo de Severin y otros relatos fantasmales — Paul Leppin y otros
 
+> **APROBADO por el responsable el 16-12-2026** (proyecto `proyectos/la-praga-de-las-tinieblas/`; semana de envío en `gabinete-coordinacion/calendario.md`).
+
 > **CONSULTA: propuesta el 3-12-2026** (encargo del 20-11-2026, punto 3: inéditos y traducción propia). Novedad de
 > febrero-marzo de 2027 en adelante. Pendiente de decisión del responsable.
 

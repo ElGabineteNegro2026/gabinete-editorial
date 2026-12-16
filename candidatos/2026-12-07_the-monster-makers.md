@@ -1,5 +1,7 @@
 # The Monster-Makers: Classic Tales of Mad Science and Forbidden Experiments — antología (Black Cabinet Classics)
 
+> **APROBADO por el responsable el 16-12-2026** (proyecto `proyectos/the-monster-makers/`; semana de envío en `gabinete-coordinacion/calendario.md`).
+
 > **CONSULTA: propuesta el 7-12-2026** (encargo del 20-11-2026, punto 2: línea en inglés). Derechos mundiales **desde
 > ya** (no depende del 1-1-2027): puede entrar en la primera semana libre. No repite ningún texto de *Terror from the
 > Deep*, *Older Than the Church*, *The Witch's Mark*, *Pale Visitors*, *The Ghost Pirates* ni *The Other Self*, ni

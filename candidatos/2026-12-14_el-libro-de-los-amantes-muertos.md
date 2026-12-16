@@ -1,5 +1,7 @@
 # El libro de los amantes muertos. Novias espectrales y amores más fuertes que la tumba — antología (Archivo Arcano, tapa dura)
 
+> **APROBADO por el responsable el 16-12-2026** (proyecto `proyectos/el-libro-de-los-amantes-muertos/`; semana de envío en `gabinete-coordinacion/calendario.md`).
+
 > **CONSULTA: propuesta el 14-12-2026** (encargo del 20-11-2026, punto 5: Archivo Arcano en tapa dura). Pensado para
 > **San Valentín de 2027** (envío a KDP en la semana del 31-1 al 6-2-2027 como muy tarde), aunque se vende todo el
 > año. Pendiente de decisión del responsable. No repite ningún relato publicado por la casa ni de los proyectos o

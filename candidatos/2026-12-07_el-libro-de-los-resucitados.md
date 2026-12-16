@@ -1,5 +1,7 @@
 # El libro de los resucitados. Muertos que vuelven, de Lázaro a los zombis de Haití — antología (Archivo Arcano, tapa dura)
 
+> **APROBADO por el responsable el 16-12-2026** (proyecto `proyectos/el-libro-de-los-resucitados/`; semana de envío en `gabinete-coordinacion/calendario.md`).
+
 > **CONSULTA: propuesta el 7-12-2026** (encargo del 20-11-2026, punto 5: Archivo Arcano en tapa dura). Pendiente de
 > decisión del responsable. No repite ningún relato publicado por la casa ni de los proyectos en curso (comprobado en
 > la tienda, `catalogo/catalogo.md`, `proyectos/*/texto` y las fichas de *El libro de los pactos*, *El libro de las

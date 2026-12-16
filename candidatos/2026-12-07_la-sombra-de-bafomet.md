@@ -1,5 +1,7 @@
 # La sombra de Bafomet. Novela fantástica, seguida de El libro del fuego — Stefan Grabiński
 
+> **APROBADO por el responsable el 16-12-2026** (proyecto `proyectos/la-sombra-de-bafomet/`; semana de envío en `gabinete-coordinacion/calendario.md`).
+
 > **CONSULTA: propuesta el 7-12-2026** (encargo del 20-11-2026, punto 3: inéditos y traducción propia). Novedad de
 > febrero-marzo de 2027 en adelante. Pendiente de decisión del responsable.
 
