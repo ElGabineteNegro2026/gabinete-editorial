@@ -40,7 +40,7 @@ Tapa dura en color prémium, 7 × 10 in. Preparada el 14-12-2026. Los campos mar
 |---|---|
 | Categorías (3) | 1) Ficción › Terror › Vampiros · 2) Ficción › Clásicos · 3) Ficción › Terror › Fantasmas (o Relatos cortos) |
 | Palabras clave (7) | `novela gótica de vampiros` · `terror clásico ilustrado para adultos` · `libro ilustrado a color de regalo` · `In a Glass Darkly Le Fanu` · `condesa Karnstein Estiria Laura` · `relatos victorianos de fantasmas` · `precursora de Drácula Bram Stoker` |
-| Contenido generado por IA | **Texto**: traducción generada con IA y revisada/editada por la editorial → «Sí», con edición extensa. **Imágenes**: «Sí», generadas con IA (ilustraciones, ornamentos y grabados de la cubierta). **Traducción**: «Sí». Responder con verdad. |
+| Contenido generado por IA | **Texto**: traducción generada con IA y revisada/editada por la editorial → «Sí», con edición extensa. **Imágenes**: «Sí», generadas con IA (ilustraciones interiores y de la cubierta). **Traducción**: «Sí». Responder con verdad. |
 
 ## 2. Tapa dura
 
@@ -49,7 +49,7 @@ Tapa dura en color prémium, 7 × 10 in. Preparada el 14-12-2026. Los campos mar
 | ISBN | **9798152362671** (gratuito de KDP, 14-12-2026); ya en los créditos del interior |
 | Tinta y papel | Color prémium · papel blanco |
 | Tamaño | 7 × 10 in, **con sangrado** |
-| Acabado | **Mate** (imprescindible: la cubierta imita tela y dorado) |
+| Acabado | **Mate** (cubierta ilustrada sobre fondo marfil: el mate le da aspecto de papel antiguo) |
 | Interior | `interior/edicion-iluminada-carmilla_iluminada_7x10.pdf` (290 págs., 7,125 × 10,25 in con sangrado; sin enlaces) |
 | Cubierta | `cubierta/carmilla_iluminada_cubierta_tapa_dura_KDP.pdf` (290 págs.: 16,445 × 11,417 in, lomo 0,871 in; **confirmar con la plantilla de KDP de 290 págs.**) |
 | Código de barras | **Propio, ya impreso en la cubierta** (etiqueta dentro del marco de la contracubierta, EAN-13 del ISBN verificado). Al subir la cubierta, marcar en KDP que **la cubierta ya incluye un código de barras**, para que KDP no añada el suyo |

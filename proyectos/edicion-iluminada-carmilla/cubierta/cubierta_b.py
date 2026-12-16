@@ -194,7 +194,7 @@ def main():
     SUF = "_negro" if NEGRO else "_granza"
     out.save(AQUI / f"cubierta_B{SUF}_300ppp.png", dpi=(PPI, PPI))
     pdf = typst.compile(str(_envoltorio(f"cubierta_B{SUF}_300ppp.png")), root=str(AQUI))
-    (AQUI / ("carmilla_iluminada_cubierta_tapa_dura_KDP.pdf" if NEGRO else f"carmilla_iluminada_cubierta_B{SUF}_PROVISIONAL.pdf")).write_bytes(pdf)
+    (AQUI / f"carmilla_iluminada_cubierta_B{SUF}_descartada.pdf").write_bytes(pdf)
     print(f"{W:.3f} × {H:.3f} in · lomo {LOMO:.3f} in ({PAG} págs.)")
 
 def _envoltorio(png):

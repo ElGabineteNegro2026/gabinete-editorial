@@ -60,6 +60,13 @@
   contracubierta; en KDP hay que marcar que la cubierta ya lo incluye. Cubierta: lomo 0,871 in, 16,445 × 11,417 in
   (**confirmar con la plantilla de KDP de 290 págs.**).
 
+- 17-12-2026: **nueva cubierta C, ilustrada a todo color de lado a lado** (decisión del responsable; levanta la pausa de
+  imágenes). Tapas color marfil con un panel ilustrado en cada cara (2 imágenes de OpenAI, `ilustraciones/cubierta_c/`),
+  título tipográfico en la cartela, camafeo de Mircalla en el lugar de la luna, sinopsis, lema y código de barras propio en
+  el panel de la contracubierta, lomo con los hierros de la casa en granza. Script `cubierta/cubierta_c.py`. La B queda
+  descartada (`cubierta_b.py` ya no escribe el PDF de KDP). Camafeo: 85 mm del canto, 97 mm de la cabeza (plantilla de
+  colocación actualizada). Medidas: 16,445 × 11,417 in, lomo 0,871 in (290 págs.; confirmar con la plantilla de KDP).
+
 ## Hecho (11-12-2026)
 - Traducciones de «El familiar» (≈ 15.000 palabras) y «El juez Harbottle» (≈ 13.000) con tres pasadas y revisión
   independiente (skill revision-traduccion): ambas «aptas con correcciones», correcciones aplicadas; informes en
