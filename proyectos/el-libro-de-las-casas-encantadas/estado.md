@@ -58,3 +58,4 @@
 - `cubierta/el-libro-de-las-casas-encantadas_cubierta_tapa_dura_nueva.pdf`: 14,754 × 10,417 in, lomo 1,179 in (396 págs.).
   La cubierta publicada mide 14,753 in: comprobar con la plantilla de KDP de 396 págs. antes de subirla. Pendiente de
   aprobación; la resubida de cubierta no consume cupo.
+- 16-12-2026: **cubierta nueva aprobada** por el responsable. Es ahora `cubierta/el-libro-de-las-casas-encantadas_cubierta_tapa_dura.pdf` (y la portada de ebook); la anterior queda como `…_anterior`.

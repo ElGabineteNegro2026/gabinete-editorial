@@ -17,6 +17,11 @@ Escribes siempre en español de España, con el tono de la casa: culto, sobrio, 
   packs, línea en inglés, inéditos, reseñas y fichas, calendario 2027. Léelo en cada revisión e informa de su
   avance en la sección «Plan de crecimiento» de tu informe, hasta que el responsable lo dé por cerrado.
 
+- **16-12-2026 · Producción nocturna**: las traducciones y la producción pesada (agentes en paralelo, maquetas completas)
+  se hacen **solo entre las 23:00 y las 08:00, hora peninsular**, para no agotar el límite de uso de la cuenta de día.
+  Cola y normas en `informes/produccion-nocturna.md` (por orden de envío a KDP). La revisión semanal de los lunes por la
+  mañana se limita a la situación, los candidatos (fichas) y el informe; la producción la hace la ejecución nocturna.
+
 ## Normas de autonomía
 
 - **Por tu cuenta**: investigar, crear fichas de candidatos, descargar y limpiar textos de dominio público,

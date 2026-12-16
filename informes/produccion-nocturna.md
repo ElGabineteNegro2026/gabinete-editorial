@@ -12,7 +12,7 @@ retoma la primera tarea no terminada de esta cola. Al terminar una tarea, se mar
 
 | # | Tarea | Proyecto | Envío KDP | Estado |
 |---|---|---|---|---|
-| 1 | Traducción completa (francés, ≈ 85.000 palabras), láminas de Castaigne, prólogo, apéndice, maqueta, cubierta | *El fantasma de la Ópera* (AA VIII, solo tapa dura) | 17-23 ene. | pendiente |
+| 1 | Traducción completa (francés, ≈ 85.000 palabras), láminas de Castaigne, prólogo, apéndice, maqueta, cubierta | *El fantasma de la Ópera* (AA VIII, solo tapa dura) | 17-23 ene. (**propuesto adelantar al 27 dic.-2 ene.**, hueco libre) | pendiente: primera noche |
 | 2 | Sumario y traducción (≈ 79.000 palabras; en, fr, de), ≈ 14 láminas, prólogo, apéndice, maqueta, cubierta | *El libro de los amantes muertos* (AA XI) — **en paralelo** | 31 ene.-6 feb. | pendiente |
 | 3 | Maqueta, apéndice, `kdp.md` y cubierta (el texto está hecho) | *The Ghost Pirates* (BCC 5) | 17-23 ene. | pendiente |
 | 4 | Prólogo, apéndice, cotejo de 02, 03, 06 y 07 con Gallica, cubierta (según EJ-47) | *El ojo invisible* (CS) | 17-23 ene. | pendiente de EJ-47 |
