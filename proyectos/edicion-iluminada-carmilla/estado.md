@@ -84,6 +84,8 @@
   la ayuda de KDP: caja blanca de 2 × 1,2 in (tamaño sugerido), barras vectoriales en 100 % negro K, ≥ 0,25 in de bordes;
   lectura verificada. Cartela centrada en la cara de la portada (≈ 0,6 in a cada lado; antes 0,13 in al canto).
 
+- 18-12-2026: **precio aprobado**: 59,95 € · 64,99 $ · 49,99 £ (impresión 25,53 €; regalía ≈ 9 € en .es).
+
 ## Hecho (11-12-2026)
 - Traducciones de «El familiar» (≈ 15.000 palabras) y «El juez Harbottle» (≈ 13.000) con tres pasadas y revisión
   independiente (skill revision-traduccion): ambas «aptas con correcciones», correcciones aplicadas; informes en
