@@ -1,6 +1,6 @@
 # Carmilla · Cámara Sellada I (tapa blanda, publicado)
 
-**Fase:** reedición en curso (17-12-2026). Publicado: ISBN 9798250610063, 8,99 €.
+**Fase:** reedición maquetada (17-12-2026; 108 págs.) + cubierta, pendiente de aprobación. Publicado: ISBN 9798250610063, 8,99 €.
 
 ## Decisiones del responsable
 - 17-12-2026: revisión de la edición publicada (`revision_2026-12-17.md`) y **reedición** con el texto revisado de la
@@ -14,3 +14,12 @@
 
 ## Pendiente
 - Láminas de Friston y Fitzgerald (en curso); páginas finales y cubierta definitiva; precio (CONSULTA al Director Comercial).
+
+## 17-12-2026 · Láminas y maqueta final
+- **3 ilustraciones originales de *The Dark Blue*** (son todas las que tuvo; `laminas/CREDITOS.md`): Fitzgerald, el entierro
+  (cap. IV); Friston, la figura al pie de la cama (cap. VI); Friston, el general sorprende a Millarca (cap. XIV, viñeta
+  apaisada). La de Fitzgerald sale de un escaneo muy entintado: sustituirla por la copia de Commons cuando Wikimedia deje
+  descargar. Fitzgerald no tiene fecha de muerte documentada (activo 1871-1891): riesgo mínimo.
+- **Interior: 108 págs.**, fuentes incrustadas; revisados portadilla, créditos, prólogos, aperturas con lámina, apéndice e índice.
+- **Cubierta**: 12,520 × 9,250 in (108 págs., crema), con lomo con texto. Pendiente de aprobación.
+- Pendiente: precio (CONSULTA al Director Comercial; propuesta 10,95-12,95 €), `kdp.md`.

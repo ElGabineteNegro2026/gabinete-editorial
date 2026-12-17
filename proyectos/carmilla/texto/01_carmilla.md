@@ -280,6 +280,8 @@ Ella me confesó que había sufrido una impresión similar al verme, y precisame
 
 ## IV. SUS HÁBITOS. UN PASEO
 
+@lamina laminas/01_fitzgerald_el-entierro.jpg | M. Fitzgerald, Carmilla y Laura ven pasar el entierro, grabado de C. M. Jenkin, *The Dark Blue*, 1872.
+
 Te he dicho que estaba encantada con ella en la mayoría de las cosas. Había algunas que no me gustaban tanto.
 
 Su estatura era un poco superior a la media entre las mujeres. Empezaré por describirla. Era delgada, y maravillosamente grácil. Sólo que sus movimientos eran lánguidos… muy lánguidos… Aunque no había nada en su apariencia que delatara a una inválida. Su tez era dulce y radiante; sus facciones, pequeñas y hermosamente formadas; sus ojos grandes, oscuros y lustrosos; su pelo era absolutamente maravilloso: jamás he visto cabellera tan magníficamente densa y larga, cuando se la dejaba caer sobre la espalda; a menudo le pasé la mano por debajo, y me reí, asombrada, de lo que pesaba. Era el suyo un cabello fino y suave, de un rico color castaño muy oscuro, levemente dorado. Me gustaba soltárselo, cediendo a su propio peso, y, cuando estaba en su habitación, tumbada sobre su silla, hablando con su dulce voz baja, solía yo recogérselo y trenzárselo, y extenderlo, y jugar con él. ¡Cielos! ¡Si lo hubiera sabido todo!
@@ -537,6 +539,8 @@ Estaba empezando a alarmarme, pensando si no la habría atacado la extraña epid
 Pero aquella noche se produjo un acontecimiento que orientó mis pensamientos de un modo totalmente nuevo, y que pareció forzar incluso a la lánguida naturaleza de Carmilla a una momentánea energía.
 
 ## VI. UNA AGONÍA EXTRAÑA
+
+@lamina laminas/02_friston_laura-en-la-cama.jpg | D. H. Friston, una figura al pie de la cama, grabado de C. M. Jenkin, *The Dark Blue*, 1872.
 
 Cuando entramos en el saloncito y nos sentamos a tomar nuestro café y chocolate, aunque Carmilla no tomó nada, parecía estar totalmente recobrada, y Madame, y Mademoiselle De Lafontaine, se unieron a nosotras y jugamos una partidita de naipes, en el curso de la cual papá vino a por lo que él llamaba su «plato de té».
 
@@ -1115,6 +1119,8 @@ Aquel noble moravo tenía la autorización del entonces cabeza de familia para t
 Tras hablar de este modo, como el tiempo apremiaba, dejó su hacha en el suelo y partió, y nosotros nos quedamos a oír el resto de la extraña historia del general.
 
 ## XIV. EL ENCUENTRO
+
+![D. H. Friston, el general sorprende a Millarca junto al lecho de Bertha, grabado de C. M. Jenkin, *The Dark Blue*, 1872.](laminas/03_friston_el-general-y-millarca.jpg)
 
 Mi querida niña —reanudó— estaba ahora empeorando rápidamente. El médico que la cuidaba no había logrado torcer en nada el curso de su enfermedad, ya que eso suponía yo entonces que era. Se dio cuenta de mi preocupación, y sugirió una consulta. Llamé a un hábil médico de Gratz. Transcurrieron varios días hasta su llegada. Era un hombre bueno y piadoso; al mismo tiempo que sabio. Después de visitar a mi pupila, los dos médicos se retiraron a mi biblioteca para conferenciar y discutir. Yo, desde la habitación contigua, donde esperaba que me llamaran, oía las voces de aquellos caballeros alzándose a un tono un poco más agudo que el de una estricta discusión filosófica. Llamé a la puerta y entré. Encontré al viejo médico de Gratz defendiendo su teoría. Su rival le combatía, ridiculizándole sin disimulo, entre grandes risotadas. Aquella indecorosa exhibición se desvaneció, y el altercado terminó cuando yo entré.
 
