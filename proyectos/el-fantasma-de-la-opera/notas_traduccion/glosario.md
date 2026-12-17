@@ -153,3 +153,27 @@ el fantasma de la Ópera existió realmente»), I-XXVII y epílogo. Ficheros: `t
   empiezan con **comillas de seguir** `»`; los diálogos que ella refiere dentro del relato van como `»—…`.
 - «la salle à manger du lac» → «el comedor del lago»; «la demeure du lac» → «la morada del lago»; «le Lac Averne» → «el lago Averno».
 - «Don Juan triomphant» → *Don Juan triunfante* (cursiva cuando es la obra; en «¡Soy Don Juan triunfante!», redonda).
+
+## Añadidos (tramo 4: caps. X, XIV, XV, XVI, XVII)
+- Títulos fijados: `## X. EN EL BAILE DE MÁSCARAS`, `## XIV. UN GOLPE MAESTRO DEL AFICIONADO A LAS TRAMPILLAS`,
+  `## XV. SINGULAR ACTITUD DE UN IMPERDIBLE`, `## XVI. «¡CHRISTINE! ¡CHRISTINE!»`,
+  `## XVII. ASOMBROSAS REVELACIONES DE LA SEÑORA GIRY RELATIVAS A SUS RELACIONES PERSONALES CON EL FANTASMA DE LA ÓPERA`.
+  Se omiten la rúbrica «deuxième partie / LE MYSTÈRE DES TRAPPES» y la numeración reiniciada de 1926.
+- Según la unificación del Editor Jefe (17-12-2026): «le lustre» → **«la araña»**; «Mame Giry» → **«la señora Giry»**
+  (también en vocativo); «M^me Giry» → «la señora Giry»; «la mère Giry» → **«la tía Giry»** (como en el tramo 2).
+- «l’épingle de nourrice» → **«el imperdible»**.
+- «le jeu d’orgue» (consola de luces del escenario) → **«el órgano de luces»**; «le chef d’éclairage» (Mauclair) →
+  «el jefe de iluminación»; «l’éclairage» → «la iluminación».
+- «le domino» → «el dominó»; «le loup» → «el antifaz»; «la Mort rouge» → «la Muerte Roja»; «le grand foyer (du public)» →
+  «el gran *foyer* (del público)», como en la carta de Christine del cap. IX; «la Rotonde» → «la Rotonda».
+- «les frises» → «el telar»; «le pupitre du chef d’orchestre» → «el atril del director de orquesta»; «l’amphithéâtre» →
+  «el anfiteatro»; «une loge de face» → «un palco de frente»; «le divertissement» (ballet dentro de la ópera) → *divertissement*.
+- «le faubourg» (la aristocracia) → «el barrio de Saint-Germain».
+- Diálogo «teatral» de Philippe y Raoul (cap. XIV, «Le comte : —») → `*El conde.*—` / `*El vizconde.*—`, acotaciones
+  entre paréntesis, como en el interrogatorio del cap. VI.
+- Billetes falsos «de la Sainte Farce» → «de la “Santa Farsa”» (entre comillas latinas).
+- «compère / commère» (del prestidigitador) → «compadre / comadre».
+- Versos cantados: «Anges purs ! Anges radieux ! / Portez mon âme au sein des cieux !» → «¡Ángeles puros! ¡Ángeles
+  radiantes! / ¡Llevad mi alma al seno de los cielos!»; «La destinée t’enchaîne à moi sans retour !» → «¡El destino te
+  encadena a mí sin retorno!» (bloque `| `).
+- Mercier tutea a Gabriel en el cap. XVI («Va donc donner de l’air à la mère Giry») como en el original; en el XV se tratan de usted.
