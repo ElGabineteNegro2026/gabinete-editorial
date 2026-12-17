@@ -206,3 +206,36 @@ el fantasma de la Ópera existió realmente»), I-XXVII y epílogo. Ficheros: `t
   cap. XXVI pasa al tú («¿me juras, monstruo…?»), como el original. Raoul y Christine: usted en XXIII; tú en XXV
   (delirio de Raoul) y en XXVI («¡Ve, Christine, mi mujer adorada!», «¡Raoul! ¿Sufres?»), como el original.
 - *daroga* en cursiva en todas sus apariciones de este tramo (es extranjerismo); revisar unificación con otros tramos.
+
+## Añadidos (tramo 5: caps. XVIII-XXII)
+- Títulos fijados: `## XVIII. CONTINUACIÓN DE LA CURIOSA ACTITUD DE UN IMPERDIBLE` (1926: «suite de la curieuse attitude…»,
+  no «singulière» como el XV), `## XIX. EL COMISARIO DE POLICÍA, EL VIZCONDE Y EL PERSA`, `## XX. EL VIZCONDE Y EL PERSA`,
+  `## XXI. EN LOS SÓTANOS DE LA ÓPERA`, `## XXII. INTERESANTES E INSTRUCTIVAS TRIBULACIONES DE UN PERSA EN LOS SÓTANOS DE LA ÓPERA`.
+- **Relato del Persa** (desde el XXII): sin comillas envolventes (el original abre « y no las cierra ni pone comillas de
+  seguir); la rúbrica `->*Relato del Persa*<-` lo marca y el inciso «—escribe el Persa—» va en la primera frase. Dentro, los
+  diálogos con raya. Así lo hacen también los caps. XXIII-XXVI ya traducidos.
+- **Erik y el Persa se tutean**; Raoul y el Persa se tratan de usted («caballero» en vocativo; el Persa le dice «señor de
+  Chagny»). Mifroid a Raoul: «caballero» / «señor de Chagny» / «señor vizconde»; Raoul a Mifroid: «señor comisario».
+- *daroga* siempre en cursiva y minúscula, también en vocativo (como en el XXVI); nota del autor en el XXII.
+- «le lacet / le fil du Pendjab» → **«el lazo del Punyab»** (como en los caps. XXIII-XXV).
+- «l’amateur de trappes» → **«el aficionado a las trampillas»**; «les heures roses de Mazenderan» → «las horas rosas de
+  Mazandarán»; «la petite sultane» → «la pequeña sultana»; «une pensée redoutable» → «un/mi pensamiento temible»;
+  «beaucoup de ceux de la race humaine» → «muchos de los de la raza humana».
+- «les communards» → **«los comuneros»** («le chemin des communards» → «el camino de los comuneros»; «le cachot des
+  communards» → «el calabozo de los comuneros»); «les fédérés» → «los federados».
+- «les fermeurs de portes» → **«los cerradores de puertas»** (entre comillas cuando el original las pone); «les chasseurs de
+  courants d’air» → «los cazadores de corrientes de aire»; «le tueur de rats» → **«el matarratas»**; «la tête-flamme / la
+  figure-flamme / la tête-feu» → «la cabeza-llama / la cara-llama / la cabeza-fuego».
+- «le jeu d’orgue» → «el órgano de luces» (como el tramo 4); «le chef d’éclairage» → «el jefe de iluminación»; «le trou du
+  souffleur» → «la concha del apuntador»; «les trappes et trappillons» → «trampillas y escotillones»; «les gloires» → «las
+  “glorias”»; «les changements à vue» → «las mutaciones a la vista»; «la féerie» (género teatral) → **«la comedia de magia»**.
+- «le deuxième (troisième…) dessous» → «el segundo (tercer…) sótano»; «la cuve» (cimentación de la Ópera) → «la cubeta»;
+  «la double enveloppe» → «la doble envoltura».
+- «lanterne sourde» → «linterna sorda»; «lumignon» → «lamparilla (mortecina)»; «la chambre / le cabinet de débarras» →
+  «el trastero»; «le cabinet de toilette» → «el tocador»; «la houppelande» → «la hopalanda»; «le bonnet d’astrakan» →
+  «el gorro de astracán».
+- «la main haute / à hauteur de l’œil» → «la mano en alto / a la altura del ojo»; «le commandement de feu» → «la voz de
+  “¡fuego!”».
+- «immense niais (textuel)» (Erik al Persa) → «inmenso papanatas (textual)»; «savoir ce que parler veut dire» → «saber lo que
+  quieren decir las palabras»; «le père Trompe-la-Mort» → «el tío Burlamuerte»; «la Sirène» → «la Sirena».
+- «couac» de la Carlotta (recordado por el regidor, XXI) → «su famoso “cuac”».
