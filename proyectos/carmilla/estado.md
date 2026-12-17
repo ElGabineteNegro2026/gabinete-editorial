@@ -1,6 +1,6 @@
 # Carmilla · Cámara Sellada I (tapa blanda, publicado)
 
-**Fase:** reedición maquetada (17-12-2026; 108 págs.) + cubierta, pendiente de aprobación. Publicado: ISBN 9798250610063, 8,99 €.
+**Fase:** **lista para resubir a KDP** (17-12-2026; 108 págs., 10,95 €). Publicado: ISBN 9798250610063, 8,99 €.
 
 ## Decisiones del responsable
 - 17-12-2026: revisión de la edición publicada (`revision_2026-12-17.md`) y **reedición** con el texto revisado de la
@@ -22,4 +22,4 @@
   descargar. Fitzgerald no tiene fecha de muerte documentada (activo 1871-1891): riesgo mínimo.
 - **Interior: 108 págs.**, fuentes incrustadas; revisados portadilla, créditos, prólogos, aperturas con lámina, apéndice e índice.
 - **Cubierta**: 12,520 × 9,250 in (108 págs., crema), con lomo con texto. Pendiente de aprobación.
-- Pendiente: precio (CONSULTA al Director Comercial; propuesta 10,95-12,95 €), `kdp.md`.
+- 17-12-2026: **cubierta aprobada** y **precio de 10,95 €** (responsable). Ficha `kdp.md` hecha. **Fase: lista para resubir a KDP.**
