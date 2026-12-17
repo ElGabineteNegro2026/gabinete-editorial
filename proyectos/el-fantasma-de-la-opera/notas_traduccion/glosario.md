@@ -45,7 +45,30 @@ la traducción. Cada traductor añade aquí lo que fije y afecte a otros tramos.
   (el disfraz del baile, eco de Poe).
 - Monedas: francos, luises; «billets de mille» → «billetes de mil».
 
+## Original y estructura (fijado el 17-12-2026, segunda noche)
+- **Original**: fr.wikisource, `Le Fantôme de l’Opéra`, texto de la edición de la Société d’éditions et de publication
+  (París, 1926), que reproduce el de 1910. Descargado en `fuente/html/` y convertido en `fuente/txt/NN_capXX.txt`
+  (cada fichero empieza con unas líneas de navegación de Wikisource que se ignoran; las notas del autor están al final
+  del fichero, marcadas con «↑»).
+- La edición de 1926 parte el libro en dos y reinicia la numeración en la segunda parte; **nosotros seguimos la
+  numeración corrida de la primera edición (Lafitte, 1910): capítulos I-XXVII, sin partes**. El fichero `NN_capXX` da
+  el número correcto (p. ej. `16_cap15.txt` es el capítulo XV aunque Wikisource ponga «II»).
+- Encabezado de cada capítulo: `## I. ¿ES EL FANTASMA?` (número romano, punto, título en mayúsculas). El «Avant-propos»:
+  `## PRÓLOGO DEL AUTOR` y debajo, en párrafo aparte y en cursiva, su larga rúbrica («*En el que el autor de esta singular
+  obra…*»). Los títulos largos (III, VIII, XVII) van enteros. El epílogo: `## EPÍLOGO`.
+- Subrúbricas como «Récit du Persan.» / «Suite du récit du Persan.» → párrafo en cursiva centrado:
+  `->*Relato del Persa*<-` / `->*Continuación del relato del Persa*<-`.
+- **Notas del autor** (hay unas doce, «↑» en el fuente): en el texto, una llamada `(*)` pegada a la palabra (o `(**)`
+  si hay dos en el mismo párrafo) y la nota traducida en `notas_traduccion/notas_del_autor.md`, con capítulo y frase de
+  anclaje; irán al apéndice (o a pie, si el responsable lo prefiere). No se inventan notas del traductor en el texto.
+- Cartas del fantasma, notas y documentos citados: en bloque `> …`. Las cartas firmadas «F. de l’O.» → **«F. de la Ó.»**
+  («Fantasma de la Ópera»). La «Voix» / «Voix d’homme» → «la Voz» / «la “voz de hombre”».
+- Títulos de óperas y obras: *Fausto*, *El rey de Lahore*, *Polyeucte* → *Polieucto*, *Romeo y Julieta*, *Otelo*,
+  *La reina de Saba* (de Gounod), *El profeta*, *La judía*, *Los hugonotes*; *Don Juan triunfante* (obra de Erik).
+- Citas cantadas en francés (versos de *Fausto*): se traducen en el texto; si conviene, el verso francés en cursiva
+  entre paréntesis solo la primera vez. Anótalo para el apéndice.
+
 ## Capítulos (títulos por cotejar con el original)
 Prólogo del autor («Avant-propos»: «En el que el autor de esta singular obra cuenta al lector cómo llegó a la certeza de que
 el fantasma de la Ópera existió realmente»), I-XXVII y epílogo. Ficheros: `texto/01_avant-propos.md`, `texto/02_cap01.md`…
-`texto/28_cap27.md`, `texto/29_epilogo.md` (los textos de la casa: `00_prologo.md`, `99_apendice.md`).
+`texto/28_cap27.md`, `texto/29_epilogo.md` (mismo número que el fichero fuente) (los textos de la casa: `00_prologo.md`, `99_apendice.md`).
