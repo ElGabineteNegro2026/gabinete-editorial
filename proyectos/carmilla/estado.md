@@ -1,6 +1,6 @@
 # Carmilla · Cámara Sellada I (tapa blanda, publicado)
 
-**Fase:** **lista para resubir a KDP** (17-12-2026; 108 págs., 10,95 €). Publicado: ISBN 9798250610063, 8,99 €.
+**Fase:** **reedición subida** (17-12-2026; 108 págs., 10,95 €; ASIN B0GR4XKXZ1). Publicado: ISBN 9798250610063, 8,99 €.
 
 ## Decisiones del responsable
 - 17-12-2026: revisión de la edición publicada (`revision_2026-12-17.md`) y **reedición** con el texto revisado de la
@@ -23,3 +23,6 @@
 - **Interior: 108 págs.**, fuentes incrustadas; revisados portadilla, créditos, prólogos, aperturas con lámina, apéndice e índice.
 - **Cubierta**: 12,520 × 9,250 in (108 págs., crema), con lomo con texto. Pendiente de aprobación.
 - 17-12-2026: **cubierta aprobada** y **precio de 10,95 €** (responsable). Ficha `kdp.md` hecha. **Fase: lista para resubir a KDP.**
+
+## 17-12-2026 · Subida
+- **Reedición SUBIDA a KDP** por el responsable. Tapa blanda **ASIN B0GR4XKXZ1** (ISBN 9798250610063), 10,95 €.
