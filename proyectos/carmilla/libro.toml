@@ -1,0 +1,26 @@
+# Carmilla · Cámara Sellada I (tapa blanda, publicado: ISBN 9798250610063, 8,99 €).
+# Reedición (decisión del responsable, 17-12-2026): texto revisado de la edición iluminada (con el prólogo del original),
+# plantilla de la casa, ilustraciones de D. H. Friston (1872) y cubierta de Cámara Sellada con imagen nueva (OpenAI, 1).
+coleccion = "camara-sellada"
+titulo = "Carmilla"
+autor = "Joseph Sheridan Le Fanu"
+volumen = "I"
+isbn = "9798250610063"        # mismo ISBN (reedición)
+creditos_obra = [
+  "Título original: Carmilla (The Dark Blue, Londres, diciembre de 1871-marzo de 1872; recogida en In a Glass Darkly, 1872)",
+  "Ilustraciones: David Henry Friston y Michael Fitzgerald, para The Dark Blue (1872)",
+  "Edición revisada, 2026.",
+]
+traduccion = "Traducción: Almudena Berlanga"
+capitulos_en_impar = false
+
+[cubierta]
+ilustracion = "cubierta/ilustracion_20261217_1203_1_x2.png"   # API de OpenAI (gpt-image-2), 17-12-2026, 1 imagen; ampliada ×2
+grabado = false
+encuadre = [0.5, 0.4]
+titulo_portada = "CARMILLA"
+papel = "crema"
+paginas = 0
+sinopsis = "En un castillo aislado de Estiria, lejos del mundo, Laura crece sin más compañía que la de su padre y dos institutrices. Una noche de verano, un carruaje vuelca ante la puerta y deja a su cuidado a una muchacha bellísima, lánguida y misteriosa, que despierta en ella una fascinación que no sabe nombrar. Se llama Carmilla. Y Laura cree haberla visto antes, en un sueño, cuando tenía seis años.\n\nPublicada en 1872, veinticinco años antes que *Drácula*, *Carmilla* es la gran novela del vampirismo íntimo: un horror que no irrumpe con violencia, sino que se instala con suavidad. Esta edición revisada incluye el prólogo original sobre el doctor Hesselius y las ilustraciones con que apareció en *The Dark Blue*."
+cita = "«Eres mía, serás mía, y tú y yo seremos una para siempre»."
+cita_autor = "Carmilla"
