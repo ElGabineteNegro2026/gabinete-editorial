@@ -102,3 +102,54 @@ el fantasma de la Ópera existió realmente»), I-XXVII y epílogo. Ficheros: `t
 - Philippe trata de **tú** a Raoul; Raoul trata de **usted** a su hermano mayor (así en el original: «Vous ne voyez donc point…»).
 - Publicaciones: *Revue des théâtres*, *Revue théâtrale*, *Memorias de un director* (de Moncharmin, en cursiva).
 - Cifras: 20.000 francos, 240.000 francos (punto de millares); «fr. 70» → «francos con 70».
+
+## Añadidos (tramo 2)
+- Títulos fijados: `## V. CONTINUACIÓN DE «EL PALCO NÚMERO 5»`, `## VI. EL VIOLÍN ENCANTADO`, `## VII. UNA VISITA AL PALCO N.º 5`,
+  `## VIII. EN EL QUE LOS SEÑORES FIRMIN RICHARD Y ARMAND MONCHARMIN TIENEN LA AUDACIA DE HACER REPRESENTAR «FAUSTO» EN UNA
+  SALA «MALDITA», Y DEL ESPANTOSO SUCESO QUE DE ELLO RESULTÓ` (el fuente trae la errata «Monchardin»).
+- **«Mame Giry» / «mam’Giry»** (forma popular de *madame* que usa ella misma y el narrador con sorna) → **«la señá Giry»**
+  (vocativo «señá Giry»; «Mame Jules» → «señá Jules»); cuando el original dice «M^(me) Giry» → «la señora Giry».
+  **«la mère Giry» / «la mère Jules»** → **«la tía Giry» / «la tía Jules»**. Su habla: «m’sieu le directeur» → «seor director»;
+  «mossieu» → «musiú».
+- «le lustre» → **«la araña»** (de la sala); «chanter à décrocher le lustre» → «cantar como para descolgar la araña» (cap. VIII).
+- «la première loge» (sin número) → «un palco del primer piso»; «les premières, deuxièmes et troisièmes loges» → «los palcos del
+  primer, segundo y tercer piso»; «les fauteuils d’orchestre» → «las butacas de platea»; «l’orchestre» (zona de la sala) →
+  «la platea»; «l’appui-main» del palco → «el antepecho»; «la tablette» → «la repisa».
+- «l’écuyer en chef / le premier écuyer» (Lachenal) → **«el caballerizo mayor» / «el primer caballerizo»**; «l’écurie» →
+  «las cuadras» (y «la cuadra» por el personal); «palefreniers» → «mozos de cuadra»; César, «le cheval blanc du *Prophète*».
+- «l’écharpe» de Christine (Perros) → **«el echarpe»** (como en el cap. II).
+- «le père Daaé» → «papá Daaé»; «la maman Valérius» → **«mamá Valérius»**; «la maman Tricard» (posadera de Perros) →
+  «mamá Tricard»; «le bonhomme Daaé» → «el buen Daaé»; «ménétrier» → «violinista (de aldea)».
+- «l’auberge du Soleil-Couchant» → **«la posada del Sol Poniente»**.
+- «une cabale» (contra la Carlotta / Christine) → «una camarilla».
+- «crapaud» / «couac» (el fallo de la Carlotta, cap. VIII) → **«sapo» / «¡cuac!»** (se mantiene la imagen del batracio).
+- «la Résurrection de Lazare» → *La resurrección de Lázaro*; «le pardon» bretón → *pardon* (cursiva).
+- Interrogatorio de Mifroid (cap. VI): «Demande. — / Réponse. —» → `*Pregunta.*—` / `*Respuesta.*—`, luego `*P.*—` / `*R.*—`;
+  si una respuesta sigue en párrafo aparte, el párrafo empieza con «»».
+- Versos cantados (Gounod, Halévy): en bloque de verso `| línea` (lo admite `scripts/maquetar.py`), traducidos.
+- La Voz a Christine en Perros cita: «Tiene usted que amarme» (como en el cap. II).
+
+## Añadidos (tramo 3: caps. IX, XI, XII, XIII)
+- Títulos fijados: `## IX. EL MISTERIOSO CUPÉ`, `## XI. HAY QUE OLVIDAR EL NOMBRE DE LA «VOZ DE HOMBRE»`,
+  `## XII. SOBRE LAS TRAMPILLAS`, `## XIII. LA LIRA DE APOLO`.
+- «la maman Valérius» → **«mamá Valérius»** (sin artículo, como «mamá Giry»); «M^me Valérius» → «la señora Valérius»;
+  «Mame Giry» → «la señora Giry». Christine la llama «Mamá» / «mamá querida» («bonne maman») y la trata de usted; la
+  señora Valérius tutea a Christine.
+- «le père Daaé» → «papá Daaé».
+- «le lustre» → **«la lámpara»** (la gran lámpara de la sala; así lo usan también los caps. ya traducidos).
+- «le bon génie» → «el genio bueno» (entre comillas latinas, como en el original); «le Génie de la musique» → «el Genio de la
+  Música» cuando el original pone mayúscula, «el genio de la música» cuando no.
+- «la Voix» → «la Voz» (mayúscula); «la voix d’homme» → «la voz de hombre» (minúscula en el texto corrido).
+- «les trappes» → «las trampillas»; «les fermeurs de trappes» → «los “cerradores de trampillas”» (entre comillas);
+  «les dessous» → «los sótanos»; «les dessus» (juego de palabras con «dessous», cap. XII) → «las alturas».
+- «le gril» → «el peine»; «les ponts du cintre» → «las pasarelas del telar»; «les combles» → «los desvanes» / «las armaduras
+  del tejado» (según contexto).
+- Jerarquía del ballet (cap. XII): «élèves des quadrilles, coryphées, petits sujets, premières danseuses» → «alumnas de las
+  cuadrillas, corifeas, *petits sujets*, primeras bailarinas» (*petits sujets*, en cursiva; para el apéndice).
+- Raoul y Christine se tratan de **usted**; en el clímax del cap. XIII (desde «Assez ! Assez !», tras el relato de la máscara)
+  pasan al **tú**, como en el original, y vuelven al usted al final del capítulo.
+- Erik a Christine: de **usted**, salvo en el arrebato de la máscara arrancada (cap. XIII), donde la tutea («¡Mira! ¡Querías ver!»).
+- Diálogo de varios párrafos de un mismo personaje (largo relato de Christine, cap. XIII): los párrafos de continuación
+  empiezan con **comillas de seguir** `»`; los diálogos que ella refiere dentro del relato van como `»—…`.
+- «la salle à manger du lac» → «el comedor del lago»; «la demeure du lac» → «la morada del lago»; «le Lac Averne» → «el lago Averno».
+- «Don Juan triomphant» → *Don Juan triunfante* (cursiva cuando es la obra; en «¡Soy Don Juan triunfante!», redonda).
