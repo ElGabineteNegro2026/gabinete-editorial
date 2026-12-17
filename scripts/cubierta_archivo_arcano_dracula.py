@@ -123,7 +123,10 @@ def main():
             tit.append(f'block(below: 0.06in, text(font: "Cinzel", weight: "bold", size: 24pt, fill: rgb("{MARFIL}"), tracking: 0.03em)[{esc(linea[1:].upper())}])')
         else:
             t = linea.upper(); tam = tam_tit
-            tit.append(f'block(above: 0pt, below: 0.04in, text(font: "Cinzel", weight: "bold", size: {tam:.1f}pt, fill: rgb("{MARFIL}"))[{esc(t)}])')
+            # Con el interlineado justo, la línea anterior tapaba la tilde de las mayúsculas (ÓPERA, 17-12-2026):
+            # en las líneas con mayúscula acentuada, el borde superior se mide por el contorno real del glifo.
+            borde = ', top-edge: "bounds"' if any(c in t for c in "ÁÉÍÓÚÜÑ") and linea != cfg["titulo"].split("|")[0] else ""
+            tit.append(f'block(above: 0pt, below: 0.04in, text(font: "Cinzel", weight: "bold", size: {tam:.1f}pt, fill: rgb("{MARFIL}"){borde})[{esc(t)}])')
     sub = " \\ ".join(esc(x.upper()) for x in cfg.get("subtitulo", "").split("|")) if cfg.get("subtitulo") else ""
     lineas_sub = cfg.get("subtitulo", "x").split("|")
     tam_sub = min(14.0, bw * 72 / (0.74 * max(len(x) for x in lineas_sub)))   # cada línea del subtítulo cabe entera
