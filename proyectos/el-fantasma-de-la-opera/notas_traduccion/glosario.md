@@ -72,3 +72,33 @@ la traducción. Cada traductor añade aquí lo que fije y afecte a otros tramos.
 Prólogo del autor («Avant-propos»: «En el que el autor de esta singular obra cuenta al lector cómo llegó a la certeza de que
 el fantasma de la Ópera existió realmente»), I-XXVII y epílogo. Ficheros: `texto/01_avant-propos.md`, `texto/02_cap01.md`…
 `texto/28_cap27.md`, `texto/29_epilogo.md` (mismo número que el fichero fuente) (los textos de la casa: `00_prologo.md`, `99_apendice.md`).
+
+## Añadidos (tramo 1)
+- Títulos fijados: `## PRÓLOGO DEL AUTOR` (rúbrica: «*En el que el autor de esta singular obra cuenta al lector cómo llegó a
+  adquirir la certeza de que el fantasma de la Ópera existió realmente.*»), `## I. ¿ES EL FANTASMA?`,
+  `## II. LA NUEVA MARGARITA`, `## III. EN EL QUE, POR PRIMERA VEZ, LOS SEÑORES DEBIENNE Y POLIGNY REVELAN EN SECRETO A LOS
+  NUEVOS DIRECTORES DE LA ÓPERA, LOS SEÑORES ARMAND MONCHARMIN Y FIRMIN RICHARD, LA VERDADERA Y MISTERIOSA RAZÓN DE SU MARCHA DE
+  LA ACADEMIA NACIONAL DE MÚSICA`, `## IV. EL PALCO NÚMERO 5`. Se omite la rúbrica «première partie / ERIK» de la ed. 1926.
+- «la loge (de la Sorelli, de Christine…)» de artista → **«el camerino»**; «la loge» del público → «el palco».
+- «la première loge n° 5» → **«el palco n.º 5 del primer piso»** (en el diálogo, a veces solo «el palco número 5» o «el palco
+  del fantasma»); «la deuxième loge» → «el palco del segundo piso»; «l’avant-scène» → «el proscenio» / «el palco de proscenio».
+- «le chef machiniste» → **«el jefe de maquinistas»**; «les machinistes» → «los maquinistas»; «le plateau» → «el escenario»;
+  «la rampe» → «las candilejas»; «un portant» → «un bastidor» (y «l’échelle du portant» → «la escala del montante»);
+  «une ferme» (decorado) → «un bastidor»; «les cintres / le cintre» → «el telar».
+- **Gabriel, «chef du chant» / «maître de chant»** → **«el maestro de canto»** (en el teatro de ópera es el maestro
+  repetidor de los cantantes, no el director del coro; el glosario decía «jefe de coro»: propongo unificar en «maestro de canto»).
+- «le foyer» a secas → «el salón de descanso»; «le foyer du chant» → «el salón de descanso del canto».
+- «les rats» → «las ratitas» (cursiva solo la primera vez: cap. I); «les coryphées» → «las corifeas»; «les marcheuses» →
+  «las comparsas del ballet».
+- «l’ouvreuse» → **«la acomodadora»**; «le bureau de location» → «la taquilla»; «l’inspecteur» → «el inspector»;
+  «l’huissier» → «el ujier»; «le régisseur» → «el regidor»; «le commissaire du gouvernement» → «el comisario del Gobierno».
+- «le cahier des charges» → **«el pliego de condiciones»**; «le privilège» (de los directores) → «el privilegio».
+- «passe-partout» → «las llaves maestras»; «le mauvais œil» → «el mal de ojo» (el Persa «tiene mal de ojo»).
+- «l’homme à la tête de mort» → «el hombre de la calavera»; «une tête de mort» (rostro) → «una calavera».
+- Firma de las cartas: «F. de l’Opéra» → «F. de la Ópera»; «F. de l’O.» → «F. de la Ó.».
+- Tratamiento entre directores: Richard y Moncharmin **se tutean** entre sí y tratan de usted a Debienne y Poligny.
+- La Voz a Christine (cap. II): empieza de **usted** («tiene usted que amarme») y pasa al **tú** («Tu alma es muy hermosa,
+  hija mía»), como en el original.
+- Philippe trata de **tú** a Raoul; Raoul trata de **usted** a su hermano mayor (así en el original: «Vous ne voyez donc point…»).
+- Publicaciones: *Revue des théâtres*, *Revue théâtrale*, *Memorias de un director* (de Moncharmin, en cursiva).
+- Cifras: 20.000 francos, 240.000 francos (punto de millares); «fr. 70» → «francos con 70».
