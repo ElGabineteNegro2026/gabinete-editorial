@@ -177,3 +177,32 @@ el fantasma de la Ópera existió realmente»), I-XXVII y epílogo. Ficheros: `t
   radiantes! / ¡Llevad mi alma al seno de los cielos!»; «La destinée t’enchaîne à moi sans retour !» → «¡El destino te
   encadena a mí sin retorno!» (bloque `| `).
 - Mercier tutea a Gabriel en el cap. XVI («Va donc donner de l’air à la mère Giry») como en el original; en el XV se tratan de usted.
+
+## Añadidos (tramo 6: caps. XXIII-XXVII y epílogo)
+- Títulos fijados: `## XXIII. EN LA CÁMARA DE LOS SUPLICIOS`, `## XXIV. EMPIEZAN LOS SUPLICIOS`,
+  `## XXV. «TONELES, TONELES, ¿¿¿TIENEN TONELES QUE VENDER???»`, `## XXVI. ¿HAY QUE GIRAR EL ESCORPIÓN? ¿HAY QUE GIRAR EL
+  SALTAMONTES?`, `## XXVII. EL FIN DE LOS AMORES DEL FANTASMA`, `## EPÍLOGO` (cierra con `->FIN<-`).
+- Subrúbricas: «(Suite du récit du Persan.)» → `->*Continuación del relato del Persa*<-`; «(Fin du récit du Persan.)» →
+  `->*Fin del relato del Persa*<-`. El cap. XXVII no lleva subrúbrica.
+- «la chambre des miroirs» → «la habitación de los espejos»; «la glace / les glaces» (de la cámara) → «el espejo / los espejos»;
+  «la chambre Louis-Philippe» → **«la habitación Luis Felipe»**; «la chambre des fiançailles» → «la habitación de los esponsales».
+- «le petit sac de la vie et de la mort» → **«el saquito de la vida y de la muerte»**; «les petits coffrets d’ébène» →
+  «los cofrecillos de ébano»; «tourner le scorpion / la sauterelle» → **«girar el escorpión / el saltamontes»** (juego
+  «la sauterelle, ça saute» → «el saltamontes salta»).
+- «la sirène» (el artilugio del lago) → «la sirena»; «la demeure / la maison du Lac» → «la morada / la casa del Lago»
+  (Lago con mayúscula cuando el original la pone).
+- «le lacet du Pendjab» → **«el lazo del Punyab»**; «Mazenderan» → «Mazandarán»; «les heures roses de Mazenderan» →
+  «las horas rosas de Mazandarán»; «le sha-en-shah» → «el *sha-en-shah*» (cursiva; distinto de «el sah»).
+- «la lanterne sourde» → «la linterna sorda»; «la cave» (bajo la cámara) → «la bodega»; «la poudre» → «la pólvora»;
+  «la bonde» → «el tapón»; «chantepleure» → «espita».
+- «ceux de la race humaine» (muletilla de Erik y del Persa) → «los de la raza humana».
+- «le caveau / le cachot des communards» → «la cripta / el calabozo de los comuneros»; «le couloir secret des communards» →
+  «el pasadizo secreto de los comuneros».
+- «la gare du Nord du Monde» → «la estación del Norte del Mundo».
+- «l’amateur de trappes» → «el aficionado a las trampillas».
+- El Persa y Erik se **tutean** (también en el relato del cap. XXVII); Erik trata a la vez de usted al *daroga* en algún
+  pasaje del original («si vous seriez encore vivant»): se respeta. Erik a Christine en XXIII-XXVI: tú, salvo cuando
+  finge cortesía («Vaya a mirar, querida»), donde el original pasa a «vous». Christine a Erik: usted; en el clímax del
+  cap. XXVI pasa al tú («¿me juras, monstruo…?»), como el original. Raoul y Christine: usted en XXIII; tú en XXV
+  (delirio de Raoul) y en XXVI («¡Ve, Christine, mi mujer adorada!», «¡Raoul! ¿Sufres?»), como el original.
+- *daroga* en cursiva en todas sus apariciones de este tramo (es extranjerismo); revisar unificación con otros tramos.
