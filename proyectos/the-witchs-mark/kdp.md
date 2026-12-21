@@ -94,7 +94,7 @@ Anthologies (multiple authors)».
 
 | Campo | Valor |
 |---|---|
-| ISBN | ISBN gratuito de KDP → `isbn` en `libro.toml` y regenerar el interior (ahora pone «Pending») |
+| ISBN | **9798155218463** (KDP, 21-12-2026), ya en los créditos; interior regenerado |
 | Tinta y papel | Blanco y negro, **papel crema** |
 | Tamaño | 6 × 9 in, sin sangrado |
 | Acabado | **Mate**, como los n.º 1 y 2 |

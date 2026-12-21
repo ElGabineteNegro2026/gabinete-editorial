@@ -1,6 +1,6 @@
 # The Witch's Mark: Classic Tales of Witches and Witchcraft — antología · Black Cabinet Classics, n.º 3 provisional
 
-**Fase:** maquetado (2.ª maqueta, 3-12-2026; 254 págs.). Antes: aprobado (30-11-2026)
+**Fase:** **listo para KDP** (ISBN 9798155218463, 21-12-2026; 254 págs.). Antes: maquetado (3-12-2026), aprobado (30-11-2026)
 
 ## Decisiones del responsable
 - 30-11-2026: aprueba el título (ficha `candidatos/2026-11-30_the-witchs-mark.md`).
@@ -90,3 +90,8 @@
 - Pendiente: ficha `kdp.md` e ISBN → listo para KDP. Envío: 20-26 dic.
 - Ficha `kdp.md` hecha (3-12-2026). **Fase: listo para KDP salvo ISBN.** Territorios: todos salvo México y Colombia (como el n.º 2), por confirmar.
 - 3-12-2026: territorios confirmados por el responsable: todos salvo México y Colombia.
+
+## 21-12-2026 · ISBN
+- El responsable da el ISBN de KDP de la tapa blanda: **9798155218463**. Interior, DOCX y EPUB regenerados: **254 págs.**
+  (sin cambios), fuentes incrustadas, créditos revisados. La cubierta vale tal cual. **Listo para KDP** (envío 20-26 dic.).
+
