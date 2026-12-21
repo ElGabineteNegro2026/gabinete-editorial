@@ -1,6 +1,8 @@
 # El Golem (edición ilustrada) — Gustav Meyrink · Archivo Arcano (tapa dura)
 
-> **CONSULTA: propuesta el 21-12-2026.** Solo candidatos de tapa dura en diciembre (decisión del responsable, 21-12-2026).
+> **APROBADO por el responsable el 21-12-2026** (proyecto `proyectos/el-golem-ilustrado/`; semana de envío propuesta en `gabinete-coordinacion/calendario.md`).
+
+> CONSULTA: propuesta el 21-12-2026. Solo candidatos de tapa dura en diciembre (decisión del responsable, 21-12-2026).
 
 - **Autor**: Gustav Meyrink (Viena, 19-1-1868 – Starnberg, 4-12-1932).
 - **Ilustrador**: Hugo Steiner-Prag (Praga, 1880 – Nueva York, **10-9-1945**; Leo Baeck Institute, SNAC). Sus ilustraciones

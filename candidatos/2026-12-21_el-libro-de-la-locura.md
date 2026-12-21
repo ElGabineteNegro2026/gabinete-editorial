@@ -1,6 +1,8 @@
 # El libro de la locura. Diarios de locos, manicomios y mentes que se quiebran — antología (Archivo Arcano, tapa dura)
 
-> **CONSULTA: propuesta el 21-12-2026.** Solo candidatos de tapa dura en diciembre (decisión del responsable, 21-12-2026).
+> **APROBADO por el responsable el 21-12-2026** (proyecto `proyectos/el-libro-de-la-locura/`; semana de envío propuesta en `gabinete-coordinacion/calendario.md`).
+
+> CONSULTA: propuesta el 21-12-2026. Solo candidatos de tapa dura en diciembre (decisión del responsable, 21-12-2026).
 
 - **Autores**: varios, todos fallecidos antes de 1946.
 - **Colección propuesta**: **Archivo Arcano** (tapa dura + ebook, papel crema, láminas).

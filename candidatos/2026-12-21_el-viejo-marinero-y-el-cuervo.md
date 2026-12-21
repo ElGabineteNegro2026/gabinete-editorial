@@ -1,12 +1,24 @@
 # La balada del viejo marinero · El cuervo. Con los grabados de Gustave Doré — edición bilingüe (Archivo Arcano, tapa dura)
 
-> **CONSULTA: propuesta el 21-12-2026.** Solo candidatos de tapa dura en diciembre (decisión del responsable, 21-12-2026).
+> **APROBADO por el responsable el 21-12-2026** (proyecto `proyectos/el-viejo-marinero-y-el-cuervo/`; semana de envío propuesta en `gabinete-coordinacion/calendario.md`).
+
+> CONSULTA: propuesta el 21-12-2026. Solo candidatos de tapa dura en diciembre (decisión del responsable, 21-12-2026).
 
 - **Autores**: Samuel Taylor Coleridge (1772-1834) y Edgar Allan Poe (1809-1849). **Ilustrador**: Gustave Doré (1832-1883).
 - **Obras**: *The Rime of the Ancient Mariner* (1798; versión con glosas de 1817), ilustrada por Doré en 1876 (≈ 40 grabados);
   *The Raven* (1845), ilustrada por Doré en 1884 (≈ 26 grabados, su última obra). Complementos: «Kubla Khan» (1816) y
   «Christabel» (1816) de Coleridge; «Filosofía de la composición» (1846), donde Poe explica cómo escribió *El cuervo*.
 - **Colección propuesta**: **Archivo Arcano**, tapa dura (con ebook de imagen fija, o sin ebook: CONSULTA).
+
+## Título (revisado el 21-12-2026, a petición del responsable)
+El título provisional («La balada del viejo marinero · El cuervo. Con los grabados de Gustave Doré») era una ficha
+bibliográfica, no un título: largo, con dos títulos unidos por un punto y sin la imagen que vende el libro. Propuestas:
+1. ***El albatros y el cuervo*** · subtítulo: *La balada del viejo marinero y El cuervo, con los grabados de Gustave Doré*
+   (**recomendado**: las dos aves de mal agüero que dan sentido al volumen; corto, memorable, buen lomo).
+2. *Aves de mal agüero. Coleridge y Poe ilustrados por Gustave Doré*.
+3. *Nunca más. El viejo marinero y El cuervo de Gustave Doré* (el estribillo del cuervo; menos claro en búsquedas).
+En el subtítulo y en las palabras clave de KDP deben ir «viejo marinero», «cuervo», «Poe», «Coleridge» y «Doré», que es lo que
+se busca. CONSULTA: elegir título.
 
 ## Sinopsis
 Un viejo marinero detiene a un invitado a una boda y le obliga a escuchar cómo mató a un albatros, y cómo el mar, la sed y los

@@ -1,6 +1,8 @@
 # El libro de las plagas. La peste, la fiebre y la Muerte Roja — antología (Archivo Arcano, tapa dura)
 
-> **CONSULTA: propuesta el 21-12-2026.** Solo candidatos de tapa dura en diciembre (decisión del responsable, 21-12-2026).
+> **APROBADO por el responsable el 21-12-2026** (proyecto `proyectos/el-libro-de-las-plagas/`; semana de envío propuesta en `gabinete-coordinacion/calendario.md`).
+
+> CONSULTA: propuesta el 21-12-2026. Solo candidatos de tapa dura en diciembre (decisión del responsable, 21-12-2026).
 
 - **Autores**: varios, todos fallecidos antes de 1946 (tabla).
 - **Colección propuesta**: **Archivo Arcano** (tapa dura + ebook, papel crema, láminas).

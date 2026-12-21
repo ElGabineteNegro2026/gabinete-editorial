@@ -12,7 +12,7 @@ retoma la primera tarea no terminada de esta cola. Al terminar una tarea, se mar
 
 | # | Tarea | Proyecto | Envío KDP | Estado |
 |---|---|---|---|---|
-| 1 | Traducción completa (francés, ≈ 85.000 palabras), láminas de Castaigne, prólogo, apéndice, maqueta, cubierta | *El fantasma de la Ópera* (AA VIII, solo tapa dura) | **27 dic.-2 ene.** (adelantado el 16-12) | **traducción hecha** (17-12, ≈ 101.000 palabras, 6 tramos), 5 láminas de Castaigne, borrador de prólogo, propuesta de cubierta (1 imagen). **Falta**: apéndice, maqueta, cubierta con la medida real, `kdp.md`, ISBN y plantilla de KDP. **Urgente: envío esta semana que viene (27 dic.-2 ene.)** |
+| 1 | Traducción completa (francés, ≈ 85.000 palabras), láminas de Castaigne, prólogo, apéndice, maqueta, cubierta | *El fantasma de la Ópera* (AA VIII, solo tapa dura) | **27 dic.-2 ene.** (adelantado el 16-12) | **traducción hecha** (17-12, ≈ 101.000 palabras, 6 tramos), 5 láminas de Castaigne, borrador de prólogo, propuesta de cubierta (1 imagen). **Falta**: apéndice, maqueta, cubierta con la medida real, `kdp.md`, ISBN y plantilla de KDP. **Urgente: envío esta semana que viene (27 dic.-2 ene.)**. 21-12: prólogo y cubierta aprobados (cubierta con detalles en rojo, hecha); notas del autor a pie de página (añadir notas al pie a `maquetar.py`) |
 | 1b | **Revisión y corrección de la traducción** (con licencia; ≈ 22.000 palabras) frente al original de 1894 (Gutenberg n.º 389), criterios de `proyectos/el-libro-de-los-objetos-malditos/notas_revision/criterios.md`; frontispicio de Beardsley (1894) para pasar de 79 págs.; maqueta y cubierta con la medida final. Texto solo en `gabinete-coordinacion/privado/el-gran-dios-pan/` (copiarlo a `texto/` antes de empezar) | *El gran dios Pan* (Límite Abisal I, reedición) — **en paralelo, es corta** | resubida (sin cupo) | **hecha** (16-12, de día, con autorización del responsable): revisión, maqueta 82 págs. y tapa dura 126 págs.; ver `estado.md` |
 | 2 | Sumario y traducción (≈ 79.000 palabras; en, fr, de), ≈ 14 láminas, prólogo, apéndice, maqueta, cubierta | *El libro de los amantes muertos* (AA XI) — **en paralelo** | 31 ene.-6 feb. | **en curso** (16/17-12): sumario de trabajo, glosario; «Amour dure» traducido (≈ 14.500 palabras); resto sin original (red) |
 | 3 | Maqueta, apéndice, `kdp.md` y cubierta (el texto está hecho) | *The Ghost Pirates* (BCC 5) | 17-23 ene. | **en curso**: limpieza del texto (16/17-12); sin maqueta, apéndice ni `kdp.md` a 21-12 |
@@ -20,6 +20,10 @@ retoma la primera tarea no terminada de esta cola. Al terminar una tarea, se mar
 | 5 | Traducción (francés, ≈ 60.000 palabras), prólogo, apéndice, maqueta, cubierta | *Las confidencias de Arsène Lupin* (Lupin VI) | 24-30 ene. | pendiente |
 | 6 | Sumario y traducción (≈ 85.000 palabras) + documentos españoles + láminas | *El libro de las brujas* (AA IX) | 24-30 ene. | pendiente |
 | 7 | Sumario y traducción (≈ 80.000 palabras) + láminas | *El libro de los pactos con el diablo* (AA X) | 31 ene.-6 feb. | pendiente |
+| 1c | Traducción poética, maqueta bilingüe, ≈ 66 grabados de Doré, prólogo, apéndice, cubierta | *El albatros y el cuervo* (Doré; AA XV propuesto; título en CONSULTA) | 10-16 ene. | pendiente (aprobado el 21-12) |
+| 3b | Traducción del alemán (≈ 85.000 palabras), láminas de Steiner-Prag, prólogo, apéndice, maqueta, cubierta | *El Golem* ilustrado (AA XIV propuesto) | 17-23 ene. | pendiente (aprobado el 21-12) |
+| 7b | Sumario y traducción (≈ 80.000 palabras) + láminas | *El libro de las plagas* (AA XVI propuesto) | 7-13 feb. | pendiente (aprobado el 21-12) |
+| 7c | Sumario y traducción (≈ 78.000 palabras, la mitad del ruso) + láminas | *El libro de la locura* (AA XVII propuesto) | 14-20 feb. | pendiente (aprobado el 21-12) |
 | 8 | Siguientes, por el orden de `gabinete-coordinacion/calendario.md` (febrero-marzo) | — | — | — |
 
 ## Normas para cada noche

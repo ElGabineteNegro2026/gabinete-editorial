@@ -39,3 +39,14 @@
   cubierta con la medida real, `kdp.md`, ISBN y plantilla de KDP (CONSULTA al responsable) y aprobación del prólogo y la cubierta.
 - Envío previsto: **27 dic.-2 ene.** Se hace en la producción nocturna (decisión del 16-12).
 
+## 21-12-2026 · Decisiones del responsable
+- **Prólogo firmado aprobado** (`texto/00_prologo.md`; quitar la marca de borrador al maquetar).
+- **Cubierta aprobada**, con una petición: algún detalle en rojo en la ilustración, a juego con el subtítulo. **Hecho**: edición
+  de la imagen aprobada con la API de OpenAI (1 imagen, `cubierta/ilustracion_20261221_1019_rojo.png`): forro de la capa,
+  cristal del farol y reflejos en el agua en carmesí; el eco de la contracubierta hereda los reflejos rojos. Cubierta
+  recompuesta (lomo aún provisional, 340 págs.). Vista: `informes/2026-12-21_vistas/el-fantasma-de-la-opera_cubierta_rojo.jpg`.
+- **Notas del autor: a criterio del Editor Jefe.** Criterio: **a pie de página**, con llamada numerada, como en la edición de
+  1910. Son una docena y forman parte del juego documental de Leroux (el narrador investiga un caso «verídico»): llevarlas al
+  apéndice lo rompería. Encabezadas «(N. del A.)» para distinguirlas. En el DOCX y el EPUB, notas al final del capítulo.
+  Hay que añadir notas al pie a `scripts/maquetar.py` (Typst `#footnote`), en la producción nocturna.
+
