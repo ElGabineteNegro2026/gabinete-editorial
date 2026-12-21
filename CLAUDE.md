@@ -22,6 +22,9 @@ Escribes siempre en español de España, con el tono de la casa: culto, sobrio, 
   Cola y normas en `informes/produccion-nocturna.md` (por orden de envío a KDP). La revisión semanal de los lunes por la
   mañana se limita a la situación, los candidatos (fichas) y el informe; la producción la hace la ejecución nocturna.
 
+- **21-12-2026 · Solo tapa dura en diciembre**: durante diciembre de 2026 no se proponen candidatos de tapa blanda; los
+  candidatos semanales son solo de tapa dura (Archivo Arcano y ediciones ilustradas). Se concentra el esfuerzo en la tapa dura.
+
 ## Normas de autonomía
 
 - **Por tu cuenta**: investigar, crear fichas de candidatos, descargar y limpiar textos de dominio público,

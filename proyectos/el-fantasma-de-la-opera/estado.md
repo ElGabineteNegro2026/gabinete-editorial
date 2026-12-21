@@ -1,6 +1,6 @@
 # El fantasma de la Ópera (edición ilustrada) · Archivo Arcano (tapa dura ilustrada), vol. VIII propuesto
 
-**Fase:** aprobado (2-12-2026)
+**Fase:** texto (traducción completa, 17-12-2026). Antes: aprobado (2-12-2026)
 
 ## Decisiones del responsable
 - 2-12-2026: aprueba el título en Archivo Arcano (orden: primero *La guerra de los mundos*, después *El fantasma de la Ópera*; *Pactos* en febrero).
@@ -27,3 +27,15 @@
 - **Riesgo de calendario**: envío previsto el 27 dic.-2 ene. Con ≈ 85.000 palabras hacen falta 2-3 noches de traducción
   más maqueta, láminas y cubierta; cada noche sin red retrasa el envío.
 - CONSULTA (al maquetar): notas del autor a pie de página → al apéndice con llamada (*), salvo otra indicación.
+
+## 17-12-2026 · Producción nocturna, segunda noche
+- **Traducción completa** del francés: prólogo del autor, capítulos I-XXVII y epílogo (`texto/01` a `texto/29`, ≈ 101.000
+  palabras), 5 láminas en color de André Castaigne (Bobbs-Merrill, 1911; `laminas/CREDITOS.md`), **borrador de prólogo**
+  de «El Editor» (`texto/00_prologo.md`, CONSULTA) y propuesta de cubierta con la API de OpenAI (1 imagen; lomo provisional,
+  340 págs.).
+
+## 21-12-2026 · Revisión semanal
+- Pendiente, por orden: apéndice (`texto/99_apendice.md`), maqueta (ojo: con ≈ 101.000 palabras saldrán ≈ 360-380 págs., no 340),
+  cubierta con la medida real, `kdp.md`, ISBN y plantilla de KDP (CONSULTA al responsable) y aprobación del prólogo y la cubierta.
+- Envío previsto: **27 dic.-2 ene.** Se hace en la producción nocturna (decisión del 16-12).
+
