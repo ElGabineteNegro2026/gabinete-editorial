@@ -112,3 +112,6 @@ Lectura completa del texto en español (prólogo, 6 relatos, apéndice). **≈ 3
 
 ## 16-12-2026 · Enviado
 - Tapa blanda creada en KDP: **ASIN B0HWFS35JP** (dato del responsable). Ebook: sin ASIN todavía.
+
+## 21-12-2026 · Ebook
+- ASIN del ebook dado por el responsable: **B0HX4C5LH5** (tapa blanda B0HWFS35JP, 16-12-2026).

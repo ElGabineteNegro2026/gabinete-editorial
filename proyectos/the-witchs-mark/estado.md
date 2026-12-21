@@ -95,3 +95,5 @@
 - El responsable da el ISBN de KDP de la tapa blanda: **9798155218463**. Interior, DOCX y EPUB regenerados: **254 págs.**
   (sin cambios), fuentes incrustadas, créditos revisados. La cubierta vale tal cual. **Listo para KDP** (envío 20-26 dic.).
 
+## 21-12-2026 · Línea en inglés en pausa
+- El responsable pausa la línea en inglés, pero lo que está listo se publica: *The Witch's Mark* sigue con su envío del 20-26 dic.

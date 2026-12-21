@@ -1,6 +1,6 @@
 # Pale Visitors: Classic Ghost Stories by Women Writers · Black Cabinet Classics, n.º 4
 
-**Fase:** maquetado + cubierta (7-12-2026; 304 págs.), pendiente de revisión. Antes: aprobado (2-12-2026)
+**Fase:** **EN PAUSA (21-12-2026, línea en inglés pausada).** maquetado + cubierta (7-12-2026; 304 págs.), pendiente de revisión. Antes: aprobado (2-12-2026)
 
 ## Decisiones del responsable
 - 2-12-2026: aprueba el título (ficha `candidatos/2026-12-02_pale-visitors.md`) como novedad de enero. Envío a KDP: semana del 3-9 de enero de 2027.
@@ -52,3 +52,9 @@
 - Lectura de corrección completa (sobre todo los textos de OCR: Gaskell, «The Phantom Coach», Glasgow); revisión nativa
   del aparato (riesgo 5 del plan de la línea).
 - ISBN → regenerar interior; `novedades/para-redes.md` cerca del lanzamiento. Envío a KDP: semana del 3-9 de enero de 2027.
+
+## 21-12-2026 · EN PAUSA (decisión del responsable)
+- **Se pausan todos los trabajos de la línea en inglés (Black Cabinet Classics).** Lo que esté listo para publicar se publica
+  (*The Witch's Mark*, n.º 3); el resto queda en pausa hasta nueva indicación. No se produce nada de este título, ni de día ni
+  en la producción nocturna, y sale del calendario de envíos.
+

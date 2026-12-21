@@ -1,6 +1,6 @@
 # The Ghost Pirates and Other Sea Horrors · Black Cabinet Classics, n.º 5
 
-**Fase:** texto (14-12-2026). Antes: aprobado (2-12-2026)
+**Fase:** **EN PAUSA (21-12-2026, línea en inglés pausada).** texto (14-12-2026). Antes: aprobado (2-12-2026)
 
 ## Decisiones del responsable
 - 2-12-2026: aprueba el título (ficha `candidatos/2026-12-02_the-ghost-pirates.md`) como novedad de enero. Envío a KDP: semana del 17-23 de enero de 2027.
@@ -16,3 +16,9 @@
   responsable antes de maquetar.
 - Pendiente: revisar el sumario y las fechas, apéndice, `libro.toml`, maqueta, `kdp.md`; cubierta cuando se reanude la
   generación de imágenes. Envío previsto: 17-23 ene.
+
+## 21-12-2026 · EN PAUSA (decisión del responsable)
+- **Se pausan todos los trabajos de la línea en inglés (Black Cabinet Classics).** Lo que esté listo para publicar se publica
+  (*The Witch's Mark*, n.º 3); el resto queda en pausa hasta nueva indicación. No se produce nada de este título, ni de día ni
+  en la producción nocturna, y sale del calendario de envíos.
+

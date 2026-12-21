@@ -25,6 +25,10 @@ Escribes siempre en español de España, con el tono de la casa: culto, sobrio, 
 - **21-12-2026 · Solo tapa dura en diciembre**: durante diciembre de 2026 no se proponen candidatos de tapa blanda; los
   candidatos semanales son solo de tapa dura (Archivo Arcano y ediciones ilustradas). Se concentra el esfuerzo en la tapa dura.
 
+- **21-12-2026 · Línea en inglés (Black Cabinet Classics) en pausa**: se publica lo que ya está listo (*The Witch's Mark*,
+  n.º 3); todo lo demás (*Pale Visitors*, *The Ghost Pirates*, *The Monster-Makers*, *The Living Effigy*, *The Other Self*)
+  queda en pausa: ni producción, ni candidatos, ni fechas de envío, hasta que el responsable la reactive.
+
 ## Normas de autonomía
 
 - **Por tu cuenta**: investigar, crear fichas de candidatos, descargar y limpiar textos de dominio público,
