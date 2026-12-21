@@ -42,7 +42,7 @@ creditos_obra = [
   "Edición revisada, 2026.",
 ]
 traduccion = "Traducción de «El gran dios Pan»: Cristina Lázaro. Traducción de «La luz interior»: El Gabinete Negro"
-isbn = "En trámite"
+isbn = "9798155239543"   # ISBN de KDP de la tapa dura (21-12-2026)
 paginas = 126
 ancho_total_in = 14.079   # PROVISIONAL: lomo 0,189 + 0,0025 × 126 = 0,504 in + 13,575 (fórmula que cuadró con las plantillas de KDP de 232, 326 y 448 págs.)
 alto_total_in = 10.417

@@ -46,3 +46,12 @@
 - Origen de la imagen de portada (¿IA?) para la declaración de KDP.
 - 16-12-2026: **precio de la tapa dura: 19,95 €** (responsable). **La imagen de Pan de la cubierta se generó con IA** (se
   declara en KDP). Ficha `kdp.md` de las dos ediciones preparada.
+
+## 21-12-2026 · Tapa dura: ISBN y envío esta semana
+- El responsable usa el hueco de tapa dura de la semana del 20 al 26 de diciembre para la **edición especial en tapa dura**.
+- ISBN de KDP de la tapa dura: **9798155239543**. Interior de tapa dura regenerado: **126 págs.** (sin cambios), fuentes
+  incrustadas, créditos revisados. PDF en `gabinete-coordinacion/privado/el-gran-dios-pan/interior/` (texto con licencia: no
+  se sube a este repositorio).
+- Cubierta: `cubierta/el-gran-dios-pan_cubierta_tapa_dura.pdf`, 14,079 × 10,417 in, lomo 0,504 in **provisional** hasta
+  comparar con la plantilla de KDP.
+
