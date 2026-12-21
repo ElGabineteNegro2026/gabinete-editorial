@@ -5,7 +5,7 @@ Cámara Sellada, **vol. XVIII**. Traducción propia del francés de los 26 cuent
 Level, 1910). Prólogo, volumen, selección, títulos y precios aprobados por el responsable (2 y 3-12-2026).
 **Envío: semana de KDP del 27 de diciembre de 2026 al 2 de enero de 2027.** No crear el borrador antes del domingo 27.
 
-**Pendiente antes de subir**: aprobación de la cubierta generada con la API de OpenAI (3-12-2026) e ISBN.
+**Estado (21-12-2026)**: cubierta aprobada (3-12-2026); ISBN de la tapa blanda **9798155205616**, ya en los créditos. Listo para subir.
 
 ---
 

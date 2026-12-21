@@ -1,9 +1,11 @@
-# El albatros y el cuervo (título propuesto; ver ficha) · Archivo Arcano (tapa dura), vol. XV propuesto
+# El albatros y el cuervo. La balada del viejo marinero y El cuervo, con los grabados de Gustave Doré · Archivo Arcano (tapa dura), vol. XV propuesto
 
 **Fase:** aprobado (21-12-2026)
 
 ## Decisiones del responsable
 - 21-12-2026: aprueba el título (ficha `candidatos/2026-12-21_el-viejo-marinero-y-el-cuervo.md`). S. T. Coleridge y E. A. Poe · grabados de Gustave Doré.
+
+- 21-12-2026: **título aprobado**: *El albatros y el cuervo*, subtítulo *La balada del viejo marinero y El cuervo, con los grabados de Gustave Doré*.
 
 ## Propuesta de calendario (Editor Jefe, 21-12-2026)
 - Envío a KDP: semana del **10-16 ene. 2027** (primer hueco libre de tapa dura; `gabinete-coordinacion/calendario.md`).

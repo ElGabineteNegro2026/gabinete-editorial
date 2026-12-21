@@ -11,6 +11,9 @@
 - **Colección propuesta**: **Archivo Arcano**, tapa dura (con ebook de imagen fija, o sin ebook: CONSULTA).
 
 ## Título (revisado el 21-12-2026, a petición del responsable)
+
+> **Aprobado el 21-12-2026: *El albatros y el cuervo*, con el subtítulo *La balada del viejo marinero y El cuervo, con los grabados de Gustave Doré*.**
+
 El título provisional («La balada del viejo marinero · El cuervo. Con los grabados de Gustave Doré») era una ficha
 bibliográfica, no un título: largo, con dos títulos unidos por un punto y sin la imagen que vende el libro. Propuestas:
 1. ***El albatros y el cuervo*** · subtítulo: *La balada del viejo marinero y El cuervo, con los grabados de Gustave Doré*
@@ -18,7 +21,7 @@ bibliográfica, no un título: largo, con dos títulos unidos por un punto y sin
 2. *Aves de mal agüero. Coleridge y Poe ilustrados por Gustave Doré*.
 3. *Nunca más. El viejo marinero y El cuervo de Gustave Doré* (el estribillo del cuervo; menos claro en búsquedas).
 En el subtítulo y en las palabras clave de KDP deben ir «viejo marinero», «cuervo», «Poe», «Coleridge» y «Doré», que es lo que
-se busca. CONSULTA: elegir título.
+se busca. Resuelto: opción 1.
 
 ## Sinopsis
 Un viejo marinero detiene a un invitado a una boda y le obliga a escuchar cómo mató a un albatros, y cómo el mar, la sed y los
