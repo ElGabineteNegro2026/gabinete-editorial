@@ -1,6 +1,6 @@
 # The Witch's Mark: Classic Tales of Witches and Witchcraft — antología · Black Cabinet Classics, n.º 3 provisional
 
-**Fase:** **listo para KDP** (ISBN 9798155218463, 21-12-2026; 254 págs.). Antes: maquetado (3-12-2026), aprobado (30-11-2026)
+**Fase:** **enviado a KDP** (21-12-2026): tapa blanda ASIN **B0HX4CN5KW** (ISBN 9798155218463; 254 págs.). Antes: maquetado (3-12-2026), aprobado (30-11-2026)
 
 ## Decisiones del responsable
 - 30-11-2026: aprueba el título (ficha `candidatos/2026-11-30_the-witchs-mark.md`).
@@ -97,3 +97,6 @@
 
 ## 21-12-2026 · Línea en inglés en pausa
 - El responsable pausa la línea en inglés, pero lo que está listo se publica: *The Witch's Mark* sigue con su envío del 20-26 dic.
+
+## 21-12-2026 · Enviado a KDP
+- ASIN de la tapa blanda dado por el responsable: **B0HX4CN5KW**.
