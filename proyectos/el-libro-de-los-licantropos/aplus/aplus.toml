@@ -1,0 +1,92 @@
+# Contenido A+ de El libro de los licántropos (Archivo Arcano V, tapa dura, ASIN B0HTFB3YCF).
+# Genera las imágenes:  python3 scripts/aplus.py proyectos/el-libro-de-los-licantropos
+# Los campos «texto_titulo», «titulo», «texto», «alt» y la tabla se copian tal cual en KDP. Guía: plantillas/aplus.md
+
+[umbral]
+ilustracion = "cubierta/ilustracion_20261209_1157_1.png"
+ancho = 1220
+desde = 60
+rotulo = "Archivo Arcano · V"
+gancho = "Hay algo en|el bosque que|no termina de|ser un animal"
+cuerpo = 112
+firma = "Petronio, Marie de France,|Marryat, Bierce, Saki y otros"
+texto_titulo = "El monstruo que sale de casa"
+texto = "Un soldado se desnuda en un cementerio a la luz de la luna. Un caballero bretón pierde la ropa que lo devolvía a su forma. Una madrastra hermosa sale de noche en camisón y vuelve con las manos sucias. Trece textos, de la Roma de Nerón a la Inglaterra eduardiana, sobre alguien que guardaba un secreto."
+alt = "Grabado en sepia: un hombre lobo entre las tumbas de una iglesia, bajo la luna, junto a la frase «Hay algo en el bosque que no termina de ser un animal»"
+
+[voz]
+ilustracion = "laminas/06_loba-harz_generada.jpg"
+foco = [0.5, 0.45]
+cita = "«…en cuanto se convirtió|en lobo empezó a aullar|y huyó al bosque.»"
+cuerpo = 84
+autor = "Petronio"
+alt = "Un gran lobo blanco en la nieve, de noche, con una cita de «El soldado lobo», de Petronio"
+
+[[laminas]]
+archivo = "laminas/02_goltzius.jpg"
+caja = [0.47, 0.13, 0.48]
+titulo = "Licaón, 1589"
+texto = "El rey al que Júpiter convirtió en lobo, el mito que contó Ovidio. Grabado del taller de Hendrick Goltzius."
+alt = "Grabado de 1589: Licaón huye con la cabeza ya convertida en la de un lobo"
+
+[[laminas]]
+archivo = "laminas/10_neuses.jpg"
+caja = [0.55, 0.14, 0.43]
+titulo = "Neuses, hacia 1685"
+texto = "Un difunto vuelve a su casa con forma de lobo. Así lo contó una hoja volante alemana, la prensa de sucesos de su tiempo."
+alt = "Grabado alemán de hacia 1685: un lobo erguido, envuelto en una sábana, dentro de una casa"
+
+[[laminas]]
+archivo = "laminas/12_sandham-delivrance.jpg"
+caja = [0.0, 0.26, 1.0]
+titulo = "Quebec, 1900"
+texto = "Un hombre se enfrenta a la bestia en la nieve. Ilustración de Henry Sandham para «Correr el lobo», de Honoré Beaugrand."
+alt = "Ilustración de Henry Sandham de 1900: un hombre se enfrenta a una bestia oscura en la nieve"
+
+[pieza]
+portada = "cubierta/el-libro-de-los-licantropos_portada_ebook.jpg"
+interior = "interior/el-libro-de-los-licantropos_interior_6x9.pdf"
+doble_pagina = 108
+titulo = "Trece textos y trece láminas"
+texto_titulo = "Una pieza para leer y para conservar"
+texto = "Cada texto se abre con una lámina a página completa, desde un grabado de Lucas Cranach hasta dos ilustraciones creadas para esta edición. Traducción de El Gabinete Negro desde el latín, el anglonormando, el francés y el inglés. Prólogo, y apéndice con cronología, guía de los textos y los procesos por licantropía. Tapa dura, papel crema, 15,24 x 22,86 cm y 288 páginas, con el ex libris de la colección."
+alt = "La edición en tapa dura de El libro de los licántropos junto al libro abierto por «Hugo el Lobo», con el grabado de Émile Bayard"
+
+[coleccion]
+titulo = "Otras puertas de Archivo Arcano"
+filas = ["Qué acecha", "Quién lo cuenta", "Qué guarda además"]
+
+[[coleccion.libros]]
+slug = "licantropos"
+asin = "B0HTFB3YCF"
+titulo = "El libro de los licántropos"
+portada = "../el-libro-de-los-licantropos/cubierta/el-libro-de-los-licantropos_portada_ebook.jpg"
+valores = ["El hombre lobo", "De Petronio a Saki", "Actas de los procesos de licantropía"]
+
+[[coleccion.libros]]
+slug = "momias"
+asin = "B0HV9BKNDH"
+titulo = "El libro de las momias"
+portada = "../el-libro-de-las-momias/cubierta/el-libro-de-las-momias_portada_ebook.jpg"
+valores = ["Los muertos de Egipto", "De Heródoto a Lovecraft", "Doce láminas, con grabados de la Description de l’Égypte"]
+
+[[coleccion.libros]]
+slug = "casas-encantadas"
+asin = "B0H45DPVZ4"
+titulo = "El libro de las casas encantadas"
+portada = "../el-libro-de-las-casas-encantadas/cubierta/el-libro-de-las-casas-encantadas_portada_ebook.jpg"
+valores = ["Lo que habita la casa", "Poe, M. R. James, Lovecraft, Maupassant y otros", "Dieciocho relatos y diecisiete láminas"]
+
+[[coleccion.libros]]
+slug = "dracula"
+asin = "B0HQJNHR8H"
+titulo = "Drácula: Los manuscritos perdidos"
+portada = "../la-guerra-de-los-mundos/aplus/fuente/portada_dracula.jpg"
+valores = ["El vampiro", "Bram Stoker", "El desenlace suprimido y «El huésped de Drácula»"]
+
+[[coleccion.libros]]
+slug = "la-guerra-de-los-mundos"
+asin = "B0HW7ZKGH9"
+titulo = "La guerra de los mundos"
+portada = "../la-guerra-de-los-mundos/aplus/fuente/portada_tapa_dura.jpg"
+valores = ["Los marcianos", "H. G. Wells", "Dieciséis láminas de Warwick Goble"]

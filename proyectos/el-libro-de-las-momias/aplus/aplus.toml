@@ -1,0 +1,92 @@
+# Contenido A+ de El libro de las momias (Archivo Arcano VI, tapa dura, ASIN B0HV9BKNDH).
+# Genera las imágenes:  python3 scripts/aplus.py proyectos/el-libro-de-las-momias
+# Los campos «texto_titulo», «titulo», «texto», «alt» y la tabla se copian tal cual en KDP. Guía: plantillas/aplus.md
+
+[umbral]
+ilustracion = "cubierta/ilustracion_20261209_1543_1.png"
+ancho = 1220
+desde = 60
+rotulo = "Archivo Arcano · VI"
+gancho = "Alguien|tenía que|despertarlos"
+cuerpo = 120
+firma = "Poe, Gautier, Alcott,|Conan Doyle, Lovecraft y otros"
+texto_titulo = "Los muertos de Egipto fueron preparados para la eternidad"
+texto = "Un joven devuelve la vida a Keops con una pila galvánica. Un conde egipcio despierta y se burla de la vanidad de los modernos. Un estudiante de Oxford guarda en su cuarto algo que sale de noche por los caminos. Doce textos, de Heródoto a Lovecraft, sobre lo que ocurre cuando se abre la tumba."
+alt = "Grabado en sepia: un explorador alza una antorcha ante una momia que se incorpora en su sarcófago, junto a la frase «Alguien tenía que despertarlos»"
+
+[voz]
+ilustracion = "laminas/08_louvre_generada.jpg"
+foco = [0.5, 0.33]
+cita = "«…¿quién pondrá límite|a las cosas oscuras|que pueden encontrar|quienes las buscan?»"
+cuerpo = 84
+autor = "Arthur Conan Doyle"
+alt = "Un anciano con una lámpara en la sala egipcia del Louvre, de noche, con una cita de «Lote n.º 249», de Arthur Conan Doyle"
+
+[[laminas]]
+archivo = "laminas/04_wogel-poe.jpg"
+caja = [0.0, 0.16, 1.0]
+titulo = "Una conversación"
+texto = "Unos caballeros aplican la pila voltaica a una momia. Aguafuerte de 1884 para el relato de Edgar Allan Poe."
+alt = "Aguafuerte de 1884: varios caballeros rodean a una momia que se ha sentado en la mesa"
+
+[[laminas]]
+archivo = "laminas/06_description-galeria-gran-piramide.jpg"
+caja = [0.095, 0.66, 0.295]
+titulo = "Bajo la pirámide"
+texto = "Exploradores con antorchas en la Gran Galería. Grabado de la Description de l’Égypte, la obra de los sabios de Napoleón."
+alt = "Grabado de 1809: exploradores con antorchas en la Gran Galería de la Gran Pirámide"
+
+[[laminas]]
+archivo = "laminas/10_minns-baelbrow.jpg"
+caja = [0.05, 0.13, 0.92]
+titulo = "La casa de Baelbrow"
+texto = "Algo ronda los pasillos de una mansión inglesa. Ilustración de B. E. Minns para el caso de Flaxman Low, detective de lo oculto."
+alt = "Ilustración de B. E. Minns de 1898: una figura se abalanza sobre un hombre en un pasillo oscuro"
+
+[pieza]
+portada = "cubierta/el-libro-de-las-momias_portada_ebook.jpg"
+interior = "interior/el-libro-de-las-momias_interior_6x9.pdf"
+doble_pagina = 146
+titulo = "Doce textos y doce láminas"
+texto_titulo = "Una pieza para leer y para conservar"
+texto = "Cada texto se abre con una lámina a página completa: ilustraciones originales de los relatos, grabados de la época en que Europa descubrió Egipto y tres láminas creadas para esta edición. Relatos en traducción de El Gabinete Negro, prólogo sobre la momia en la imaginación europea y apéndice con cronología y notas. Tapa dura, papel crema, 15,24 x 22,86 cm y 290 páginas, con el ex libris de la colección."
+alt = "La edición en tapa dura de El libro de las momias junto al libro abierto por «Lote n.º 249», con la ilustración de W. T. Smedley"
+
+[coleccion]
+titulo = "Otras puertas de Archivo Arcano"
+filas = ["Qué acecha", "Quién lo cuenta", "Qué guarda además"]
+
+[[coleccion.libros]]
+slug = "momias"
+asin = "B0HV9BKNDH"
+titulo = "El libro de las momias"
+portada = "../el-libro-de-las-momias/cubierta/el-libro-de-las-momias_portada_ebook.jpg"
+valores = ["Los muertos de Egipto", "De Heródoto a Lovecraft", "Doce láminas, con grabados de la Description de l’Égypte"]
+
+[[coleccion.libros]]
+slug = "licantropos"
+asin = "B0HTFB3YCF"
+titulo = "El libro de los licántropos"
+portada = "../el-libro-de-los-licantropos/cubierta/el-libro-de-los-licantropos_portada_ebook.jpg"
+valores = ["El hombre lobo", "De Petronio a Saki", "Actas de los procesos de licantropía"]
+
+[[coleccion.libros]]
+slug = "la-guerra-de-los-mundos"
+asin = "B0HW7ZKGH9"
+titulo = "La guerra de los mundos"
+portada = "../la-guerra-de-los-mundos/aplus/fuente/portada_tapa_dura.jpg"
+valores = ["Los marcianos", "H. G. Wells", "Dieciséis láminas de Warwick Goble"]
+
+[[coleccion.libros]]
+slug = "dracula"
+asin = "B0HQJNHR8H"
+titulo = "Drácula: Los manuscritos perdidos"
+portada = "../la-guerra-de-los-mundos/aplus/fuente/portada_dracula.jpg"
+valores = ["El vampiro", "Bram Stoker", "El desenlace suprimido y «El huésped de Drácula»"]
+
+[[coleccion.libros]]
+slug = "casas-encantadas"
+asin = "B0H45DPVZ4"
+titulo = "El libro de las casas encantadas"
+portada = "../el-libro-de-las-casas-encantadas/cubierta/el-libro-de-las-casas-encantadas_portada_ebook.jpg"
+valores = ["Lo que habita la casa", "Poe, M. R. James, Lovecraft, Maupassant y otros", "Dieciocho relatos y diecisiete láminas"]
