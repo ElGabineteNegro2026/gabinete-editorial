@@ -212,6 +212,12 @@ python3 scripts/cubierta.py proyectos/<slug>     # cubierta KDP (tapa blanda o d
       va por encima de ella (el script ya lo hace).
     Referencias: `informes/2026-12-07_vistas/archivo-arcano_propuesta_dracula.jpg` y `archivo-arcano_lomos_bronce.jpg`.
 
+### Contenido A+ de Amazon (plantilla aprobada por el responsable, 22-12-2026)
+
+Todos los libros usan el estilo **«Las cinco estancias»**: gancho, cita, tres láminas, doble página real y tabla de la colección.
+Guía y normas de KDP en `plantillas/aplus.md`. Se crea `proyectos/<slug>/aplus/aplus.toml` (ejemplo: *La guerra de los mundos*)
+y se genera con `python3 scripts/aplus.py proyectos/<slug>`. Lo sube a KDP el responsable.
+
 ### Ilustraciones
 
 Claude no genera imágenes salvo con Higgsfield (vía 3, aprobada el 17-11-2026). Hay tres vías, por este orden:

@@ -1,6 +1,7 @@
 # Contenido A+: «Las cinco estancias»
 
-Estilo de la casa para el contenido A+ de Amazon (22-12-2026). Propuesta pendiente del visto bueno del responsable.
+Estilo de la casa para el contenido A+ de Amazon (aprobado por el responsable el 22-12-2026).
+Es la plantilla de todos los libros: no se cambia sin consultarlo.
 Se genera con `python3 scripts/aplus.py proyectos/<slug>` a partir de `proyectos/<slug>/aplus/aplus.toml`
 (ejemplo: `proyectos/la-guerra-de-los-mundos/aplus/`).
 
