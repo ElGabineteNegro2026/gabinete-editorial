@@ -28,7 +28,7 @@ Temblando de emociones violentas y encontradas, Wolfgang volvió a dirigirse a e
 
 —Sí… ¡En la tumba!
 
-Al oír estas palabras, el corazón del estudiante se deshizo.
+Al oír estas palabras, el corazón del estudiante se enterneció.
 
 —Si un extraño puede atreverse a hacerle un ofrecimiento sin peligro de ser mal interpretado —dijo—, yo le ofrecería mi humilde morada como refugio, y a mí mismo como amigo devoto. Tampoco yo tengo amigos en París, y soy extranjero en esta tierra; pero, si mi vida puede servirle de algo, está a su disposición, y la sacrificaría antes que consentir que sufriera usted daño o afrenta.
 
@@ -40,7 +40,7 @@ Al entrar en su aposento, el estudiante se avergonzó por primera vez de la pobr
 
 Cuando trajeron luces y Wolfgang pudo contemplar mejor a la desconocida, su belleza lo embriagó más que nunca. Tenía el rostro pálido, pero de una blancura deslumbrante, realzada por una profusión de cabellos negros como ala de cuervo que se le agolpaban alrededor. Los ojos eran grandes y brillantes, con una expresión singular que rayaba casi en el extravío. Hasta donde el vestido negro permitía apreciarla, su figura era de una armonía perfecta. Todo su aspecto causaba honda impresión, aunque iba vestida con la mayor sencillez. Lo único parecido a un adorno que llevaba era una ancha cinta negra en torno al cuello, cerrada con un broche de diamantes.
 
-Empezó entonces para el estudiante la perplejidad de qué hacer con aquella criatura desvalida, confiada de tal modo a su protección. Pensó en cederle el cuarto y buscar para sí cobijo en otra parte. Pero estaba tan fascinado por sus encantos, parecía pesar tal hechizo sobre sus pensamientos y sus sentidos, que no podía arrancarse de su presencia. También la conducta de ella era singular e inexplicable. Ya no hablaba de la guillotina. Su dolor se había calmado. Las atenciones del estudiante le habían ganado primero la confianza y luego, al parecer, el corazón. Era, sin duda, un alma exaltada como él, y las almas exaltadas se entienden pronto.
+Empezó entonces para el estudiante la perplejidad de qué hacer con aquella criatura desvalida, confiada de tal modo a su protección. Pensó en cederle el cuarto y buscar para sí cobijo en otra parte. Pero estaba tan fascinado por sus encantos, parecía pesar tal hechizo sobre sus pensamientos y sus sentidos, que no podía apartarse de su presencia. También la conducta de ella era singular e inexplicable. Ya no hablaba de la guillotina. Su dolor se había calmado. Las atenciones del estudiante le habían ganado primero la confianza y luego, al parecer, el corazón. Era, sin duda, un alma exaltada como él, y las almas exaltadas se entienden pronto.
 
 En el arrebato del momento, Wolfgang le confesó su pasión. Le contó la historia de su misterioso sueño, y cómo ella se había adueñado de su corazón antes incluso de que la viera. El relato la conmovió de manera extraña, y reconoció haber sentido hacia él un impulso igual de inexplicable. Era la época de las teorías desatinadas y de los actos desatinados. Se abolían viejos prejuicios y supersticiones; todo estaba bajo el imperio de la «diosa Razón». Entre otros trastos de los tiempos antiguos, las formas y ceremonias del matrimonio empezaban a considerarse ataduras superfluas para los espíritus honorables. Los pactos sociales estaban de moda. Wolfgang tenía demasiado de teórico para no haberse contagiado de las doctrinas liberales del día.
 

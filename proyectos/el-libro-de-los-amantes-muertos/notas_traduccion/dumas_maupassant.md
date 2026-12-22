@@ -18,8 +18,8 @@ colección): cierran el libro de Dumas, no el relato. La nota de cabecera presen
 - El guion suelto (—) que la edición de 1849 pone entre frases se suprime; el de «Je renversai ma tête» es errata.
 
 **Dudas**
-- «rouges affrines»: flor que no he identificado; se deja «afrinas».
-- «les arbres se reliaient»: parece errata (¿*se repliaient*, *se reculaient*?); se traduce «se retiraban».
+- «rouges affrines»: flor que no he identificado; resuelto en la revisión del 22-12-2026: «arándanos rojos» (conjetura: rumano *afine*).
+- «les arbres se reliaient»: parece errata (¿*se repliaient*, *se reculaient*?); se lee *se repliaient*: «se replegaban» (revisión).
 - «Ovigan», «Stavila»: topónimos de la canción, sin identificar.
 - «la Lenore de la balada de Bürger»: si el texto 01 usa otra forma del nombre, igualar aquí.
 

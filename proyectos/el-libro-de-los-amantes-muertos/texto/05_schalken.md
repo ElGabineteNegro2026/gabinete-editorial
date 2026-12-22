@@ -204,7 +204,7 @@ En el espacioso hogar ardía un alegre fuego de leña; un poco a un lado estaba 
 
 El pequeño grupo, que formaban Rose, su tío y el artista, aguardaba con no poca impaciencia la llegada del visitante.
 
-Dieron por fin las nueve, y con ellas sonó una llamada en la puerta de la calle; se acudió a abrir enseguida, y se oyó en la escalera una pisada lenta y enfática; los pasos cruzaron pesadamente el rellano, se abrió despacio la puerta de la sala en que estaba reunido el grupo que hemos descrito, y entró una figura que sobresaltó, casi espantó, a los flemáticos holandeses, y que a punto estuvo de hacer gritar de miedo a Rose. Eran el cuerpo y el atuendo de *mynheer* Vanderhausen; el aire, el andar y la estatura eran los mismos, pero ninguno de los presentes le había visto hasta entonces las facciones.
+Dieron por fin las nueve, y con ellas sonó una llamada en la puerta de la calle; alguien acudió a abrir enseguida, y se oyó en la escalera una pisada lenta y enfática; los pasos cruzaron pesadamente el rellano, se abrió despacio la puerta de la sala en que estaba reunido el grupo que hemos descrito, y entró una figura que sobresaltó, casi espantó, a los flemáticos holandeses, y que a punto estuvo de hacer gritar de miedo a Rose. Eran el cuerpo y el atuendo de *mynheer* Vanderhausen; el aire, el andar y la estatura eran los mismos, pero ninguno de los presentes le había visto hasta entonces las facciones.
 
 El forastero se detuvo en la puerta de la sala y mostró por entero la figura y el rostro. Llevaba una capa de paño oscuro, corta y amplia, que no le llegaba del todo a las rodillas; le cubrían las piernas unas medias de seda de un morado oscuro, y adornaban sus zapatos rosetas del mismo color. La abertura de la capa dejaba ver por delante que el traje era de una tela muy oscura, acaso negra, y llevaba las manos enfundadas en un par de recios guantes de cuero que le subían muy por encima de la muñeca, a modo de manoplas. En una mano traía el bastón y el sombrero, que se había quitado; la otra le colgaba pesadamente al costado. Le caía de la cabeza, en largos mechones, abundante cabello entrecano, que descansaba sobre los pliegues de una gorguera almidonada, la cual le ocultaba por completo el cuello.
 
@@ -212,7 +212,7 @@ Hasta ahí, todo iba bien; pero ¡el rostro! Toda la carne del rostro tenía ese
 
 Era de notar que el ilustre forastero dejaba a la vista la menor porción posible de su carne, y que durante la visita no se quitó los guantes ni una sola vez.
 
-Tras permanecer él unos instantes en la puerta, Gerard Douw encontró al fin aliento y serenidad para darle la bienvenida y, con una muda inclinación de cabeza, el forastero entró en la sala.
+Llevaba el forastero unos instantes en la puerta cuando Gerard Douw encontró al fin aliento y serenidad para darle la bienvenida; y aquel, con una muda inclinación de cabeza, entró en la sala.
 
 Había algo indeciblemente extraño, y hasta horrible, en todos sus movimientos; algo indefinible, que no era natural, que no era humano: como si guiara y dirigiera los miembros un espíritu poco hecho a gobernar la máquina del cuerpo.
 
@@ -256,7 +256,7 @@ Calmó un tanto sus temores, sin embargo, ver que aquellos hombres extraños lle
 
 En el interior del vehículo encontró este una bolsa cuyo contenido pagaba más de tres veces el alquiler del carruaje y del hombre. No vio nada más ni pudo decir más de *mynheer* Vanderhausen y de su hermosa dama. Aquel misterio fue para Gerard Douw motivo de honda inquietud y casi de aflicción.
 
-Había a todas luces engaño en el proceder de Vanderhausen, aunque no alcanzaba a imaginar con qué fin se había cometido. Dudaba mucho de que un hombre que llevaba en el semblante señales tan claras de los sentimientos más demoníacos pudiera ser en realidad otra cosa que un malvado; y cada día que pasaba sin carta ni noticia de su sobrina, lejos de hacerle olvidar sus temores, contribuía a exasperarlos más y más.
+Había a todas luces engaño en el proceder de Vanderhausen, aunque no alcanzaba a imaginar con qué fin se había cometido. Dudaba mucho de que un hombre que llevaba en el semblante señales tan claras de los sentimientos más demoníacos pudiera ser en realidad otra cosa que un malvado; y cada día que pasaba sin carta ni noticia de su sobrina, lejos de hacerle olvidar sus temores, contribuía a exacerbarlos más y más.
 
 La falta de la alegre compañía de Rose ayudaba también a abatirle el ánimo; y, para ahuyentar aquel desaliento que a menudo se adueñaba de él al concluir la tarea del día, solía instar a Schalken a que lo acompañase a casa y a que disipara con su presencia, en cierta medida, la tristeza de una cena que de otro modo habría sido solitaria.
 

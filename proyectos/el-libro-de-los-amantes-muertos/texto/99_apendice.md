@@ -1,4 +1,4 @@
-**I. LOS DOCUMENTOS DEL ARCHIVO**
+**I. LOS POEMAS**
 
 *«Lenore»*. Bürger partió, según él mismo contó, de unos versos populares que había oído cantar. La batalla de Praga del primer párrafo es la de 1757, en la guerra de los Siete Años, que terminó en 1763 con la paz entre Federico II de Prusia y la emperatriz María Teresa. La balada recorrió Europa en pocos años: Walter Scott la tradujo en 1796 con el título de «William and Helen», y su estribillo reaparece en boca de un viajero al comienzo de *Drácula* (1897). Dumas la cita en «La dama pálida». La Lenore de Poe, en *El cuervo*, lleva su nombre.
 
@@ -8,13 +8,13 @@
 
 **II. NOTICIAS DE LOS RELATOS**
 
-*«La aventura del estudiante alemán»*. La plaza de Grève, delante del Ayuntamiento, fue el lugar de las ejecuciones de París durante siglos. En 1793 la Revolución instauró el culto a la diosa Razón, al que alude el estudiante. El motivo de la mujer de la cinta negra corría ya de boca en boca antes de Irving, y Dumas lo aprovechó en «La mujer del collar de terciopelo» (1850).
+*«La aventura del estudiante alemán»*. La plaza de Grève, delante del Ayuntamiento, fue el lugar de las ejecuciones de París durante siglos. En 1793 la Revolución instauró el culto a la diosa Razón, al que alude el relato. El motivo de la mujer de la cinta negra corría ya de boca en boca antes de Irving, y Dumas lo aprovechó en «La mujer del collar de terciopelo» (1850).
 
-*«La muerta enamorada»*. El *Ridotto* era la casa de juego pública de Venecia, cerrada en 1774. Las familias que presumían de descender de los doce apóstoles o de los cuatro evangelistas eran las más antiguas de su nobleza. «He hecho un pacto con mis ojos» procede del libro de Job (31, 1). El primero que tradujo el relato al inglés, en 1882, con el título de «Clarimonde», fue un periodista de Nueva Orleans llamado Lafcadio Hearn: el mismo de quien se leen dos relatos en este libro.
+*«La muerta enamorada»*. El *Ridotto* era la casa de juego pública de Venecia, cerrada en 1774. Las familias que presumían de descender de los doce apóstoles o de los cuatro evangelistas eran las más antiguas de su nobleza. El pacto con los ojos que recuerda el narrador procede del libro de Job (31, 1). El primero que tradujo el relato al inglés, en 1882, con el título de «Clarimonde», fue un periodista de Nueva Orleans llamado Lafcadio Hearn: el mismo de quien se leen dos relatos en este libro.
 
 *«Extraño suceso en la vida del pintor Schalken»*. Godfried Schalcken (1643-1706) fue discípulo de Gerard Dou en Leiden y pintó como nadie la luz de una vela sobre un rostro. El cuadro que describe el narrador no existe, o no se ha encontrado. Le Fanu publicó años después una segunda versión del relato; la que damos es la primera, de 1839.
 
-*«La dama pálida»*. Dumas sitúa la acción en 1825, pero el gran levantamiento polaco contra Rusia fue el de 1830-1831. Los Brankovan (Brâncoveanu) y los Cantimir (Cantemir) son familias principescas reales; el parentesco que les atribuye la novela es cosa suya. La tierra de la tumba, la espada bendita y el muerto que vuelve a su sepultura son ya, en 1849, el ajuar completo del vampiro de los Cárpatos.
+*«La dama pálida»*. Dumas sitúa la acción en 1825, pero el gran levantamiento polaco contra Rusia fue el de 1830-1831. Los Brankovan (Brâncoveanu) y los Cantimir (Cantemir) son familias principescas reales; el parentesco que les atribuye el relato es cosa suya. La tierra de la tumba, la espada bendita y el muerto que vuelve a su sepultura son ya, en 1849, el ajuar completo del vampiro de los Cárpatos.
 
 *«La mujer del sueño»*. El relato no aclara nunca si la mujer del sueño y Rebecca Murdoch son la misma, ni qué es, en ese caso, Rebecca. Collins volvió sobre la historia en los años setenta para leerla en público en los Estados Unidos, en una versión más larga.
 

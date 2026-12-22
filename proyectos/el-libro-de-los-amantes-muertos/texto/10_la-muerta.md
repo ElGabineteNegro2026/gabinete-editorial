@@ -78,4 +78,4 @@ vi:
 
 «Salió un día para engañar a su amante, cogió frío bajo la lluvia y murió».
 
-Parece ser que me recogieron, inanimado, al amanecer, junto a una tumba.
+Parece ser que me recogieron, sin sentido, al amanecer, junto a una tumba.

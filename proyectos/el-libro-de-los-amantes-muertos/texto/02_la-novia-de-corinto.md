@@ -46,13 +46,13 @@ Inmóvil permanece ante la puerta, porque antes quiere convencerse, y oye, con e
 
 No contiene más la madre su cólera y abre aprisa la cerradura que bien conoce: «¿Hay en esta casa mozas tales, que al punto se pliegan al deseo del forastero?». Y así cruza la puerta. A la luz de la lámpara ve… ¡Dios!, ve a su propia hija.
 
-Y el joven, en el primer espanto, quiere cubrir a la amada con su propio velo, cubrirla con el tapiz; mas ella al punto se desprende y sale. Como con la fuerza de un espíritu, la figura se alza, larga y lenta, en el lecho.
+Y el joven, en el primer espanto, quiere cubrir a la amada con el velo de ella, cubrirla con el tapiz; mas ella al punto se desprende y sale. Como con la fuerza de un espíritu, la figura se alza, larga y lenta, en el lecho.
 
 «¡Madre, madre! —dice con palabras huecas—. ¡Así me envidiáis esta hermosa noche! Me expulsáis del lugar caliente. ¿Solo para la desesperación he despertado? ¿No os basta con haberme puesto tan pronto el sudario, con haberme llevado tan pronto a la tumba?
 
 »Pero de la angostura, bajo su pesada losa, me saca una sentencia que es solo mía. Los cánticos bisbiseados de vuestros sacerdotes y su bendición no tienen poder alguno; la sal y el agua no enfrían donde siente la juventud. ¡Ay, la tierra no enfría el amor!
 
-»Este joven me fue prometido cuando aún se alzaba el alegre templo de Venus. ¡Madre, y habéis quebrantado la palabra, porque os ató un voto extraño y falso! Pero ningún dios escucha cuando una madre jura negar la mano de su hija.
+»Este joven me fue prometido cuando aún se alzaba el alegre templo de Venus. ¡Madre, habéis quebrantado la palabra, porque os ató un voto extraño y falso! Pero ningún dios escucha cuando una madre jura negar la mano de su hija.
 
 »De la tumba me veo arrojada para buscar aún el bien que me faltó, para amar aún al hombre ya perdido y para beber la sangre de su corazón. Cuando haya acabado con él, tendré que ir en pos de otros, y la gente joven sucumbirá a mi furia.
 

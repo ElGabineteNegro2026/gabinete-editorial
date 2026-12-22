@@ -1,6 +1,6 @@
 ## LA DAMA PÁLIDA
 
--->*Alexandre Dumas, «La dame pâle», de* Les Mille et Un Fantômes *(1849)*
+-->*Alexandre Dumas, «La Dame pâle» (1849)*
 
 > *Alexandre Dumas (1802-1870), el autor de* Los tres mosqueteros *y* El conde de Montecristo, *reunió en* Les Mille et Un Fantômes *(1849) las historias de aparecidos que se cuentan los invitados a una cena en Fontenay-aux-Roses. La última corre a cargo de una mujer de palidez extraordinaria. Polaca, huida de su país en guerra, Hedwige atraviesa los Cárpatos en busca de un convento y va a parar al castillo de los Brankovan, donde la aman dos hermanos que se odian. Uno es la ley; el otro, el bosque. Y allí, según una vieja tradición, la muerte no siempre pone fin al amor.*
 
@@ -38,7 +38,7 @@ Pero, agotada esa cadena, si se tuerce hacia el mediodía, el paisaje recobra su
 
 Entretanto, nos íbamos acercando. Habían transcurrido sin percance diez jornadas de marcha. Podíamos distinguir ya la cima del monte Pion, que le saca la cabeza a toda aquella familia de gigantes, y en cuya vertiente meridional se halla el convento de Sahastru, adonde me dirigía. Tres días más y habríamos llegado.
 
-Estábamos a finales de julio; el día había sido abrasador, y con una voluptuosidad sin igual habíamos empezado a aspirar, hacia las cuatro, los primeros frescores de la tarde. Habíamos dejado atrás las torres en ruinas de Niantzo. Bajábamos hacia una llanura que comenzábamos a divisar por la abertura de las montañas. Desde donde estábamos podíamos seguir ya con la vista el curso del Bistriza, de riberas esmaltadas de rojas afrinas y de grandes campánulas blancas. Bordeábamos un precipicio en cuyo fondo corría el río, que allí no era todavía más que un torrente. Nuestras monturas apenas tenían espacio para avanzar de dos en dos.
+Estábamos a finales de julio; el día había sido abrasador, y con una voluptuosidad sin igual habíamos empezado a aspirar, hacia las cuatro, los primeros frescores de la tarde. Habíamos dejado atrás las torres en ruinas de Niantzo. Bajábamos hacia una llanura que comenzábamos a divisar por la abertura de las montañas. Desde donde estábamos podíamos seguir ya con la vista el curso del Bistriza, de riberas esmaltadas de arándanos rojos y de grandes campánulas blancas. Bordeábamos un precipicio en cuyo fondo corría el río, que allí no era todavía más que un torrente. Nuestras monturas apenas tenían espacio para avanzar de dos en dos.
 
 Nos precedía nuestro guía, recostado de lado sobre el caballo, cantando una canción morlaca de monótonas modulaciones, cuya letra seguía yo con singular interés.
 
@@ -108,7 +108,7 @@ Cuando volví en mí, estaba tendida en la hierba, con la cabeza apoyada en las 
 
 —Hermano, hermano —respondió aquel a quien iban dirigidas estas palabras, y que parecía contenerse a duras penas—; hermano, guárdese de agotar mi paciencia. Yo le dejo el castillo; déjeme usted el bosque. En el castillo es usted el amo, pero aquí soy yo todopoderoso. Aquí me bastaría una palabra para obligarlo a obedecerme.
 
-—Kostaki, soy el mayor; es decir, que soy el amo en todas partes, en el bosque como en el castillo, allá como aquí. ¡Oh!, llevo la sangre de los Brankovan, lo mismo que usted, sangre real que tiene costumbre de mandar, y mando.
+—Kostaki, soy el mayor; con eso le digo que soy el amo en todas partes, en el bosque como en el castillo, allá como aquí. ¡Oh!, llevo la sangre de los Brankovan, lo mismo que usted, sangre real que tiene costumbre de mandar, y mando.
 
 —Usted, Grégoriska, manda en sus criados, sí; en mis soldados, no.
 
@@ -150,7 +150,7 @@ Kostaki montó casi con la misma ligereza que su hermano, aunque aún me tenía 
 
 El caballo de Grégoriska pareció haber recibido el mismo impulso, y fue a pegar la cabeza y el flanco a la cabeza y al flanco del caballo de Kostaki.
 
-Era cosa curiosa de ver aquellos dos jinetes que volaban juntos, sombríos, silenciosos, sin perderse de vista un solo instante, aunque sin aparentar que se miraban, abandonados a sus caballos, cuya desesperada carrera los arrastraba a través de los bosques, las rocas y los precipicios. Con la cabeza vencida hacia atrás, yo podía ver los hermosos ojos de Grégoriska fijos en los míos. Kostaki lo advirtió, me levantó la cabeza y ya no vi más que su mirada sombría, que me devoraba. Bajé los párpados, pero fue inútil: a través de su velo seguía viendo aquella mirada lancinante que me penetraba hasta el fondo del pecho y me traspasaba el corazón. Entonces se apoderó de mí una extraña alucinación: me pareció ser la Lenore de la balada de Bürger, arrebatada por el caballo y el jinete fantasmas, y, cuando sentí que nos deteníamos, abrí los ojos con terror, tan convencida estaba de que no iba a ver en torno a mí más que cruces rotas y tumbas abiertas.
+Era cosa curiosa de ver aquellos dos jinetes que volaban juntos, sombríos, silenciosos, sin perderse de vista un solo instante, aunque sin aparentar que se miraban, abandonados a sus caballos, cuya desesperada carrera los arrastraba a través de los bosques, las rocas y los precipicios. Con la cabeza vencida hacia atrás, yo podía ver los hermosos ojos de Grégoriska fijos en los míos. Kostaki lo advirtió, me levantó la cabeza y ya no vi más que su mirada sombría, que me devoraba. Bajé los párpados, pero fue inútil: a través de su velo seguía viendo aquella mirada punzante que me penetraba hasta el fondo del pecho y me traspasaba el corazón. Entonces se apoderó de mí una extraña alucinación: me pareció ser la Lenore de la balada de Bürger, arrebatada por el caballo y el jinete fantasmas, y, cuando sentí que nos deteníamos, abrí los ojos con terror, tan convencida estaba de que no iba a ver en torno a mí más que cruces rotas y tumbas abiertas.
 
 Lo que vi no era mucho más alegre: era el patio interior de un castillo moldavo, construido en el siglo XIV.
 
@@ -668,7 +668,7 @@ Quise levantarme para recibirlo, pero volví a caer en el sillón.
 
 —Sí; solo que no rezaré mucho tiempo —añadí con una sonrisa.
 
-—¿Qué le ocurre, en efecto, y por qué está tan pálida?
+—¿Qué le ocurre, pues, y por qué está tan pálida?
 
 —Me ocurre… ¡que Dios se apiada de mí, sin duda, y me llama a su lado!
 
@@ -816,7 +816,7 @@ El espectro intentó avanzar; pero un poder más fuerte que el suyo lo mantuvo e
 
 Hablaba en moldavo y, sin embargo, yo lo entendía como si aquellas palabras hubieran sido pronunciadas en una lengua que comprendiese.
 
-Estábamos así, frente a frente, el fantasma y yo, sin que mis ojos pudieran apartarse de los suyos, cuando vi, sin necesidad de volver la cabeza hacia él, que Grégoriska salía de detrás del sitial de madera, semejante al ángel exterminador, con la espada en la mano. Hizo la señal de la cruz con la mano izquierda y avanzó despacio, con la espada tendida hacia el fantasma; este, al ver a su hermano, había desenvainado a su vez el sable con una carcajada terrible; pero, apenas hubo tocado el sable el hierro bendito, el brazo del fantasma cayó inerte junto al cuerpo.
+Estábamos así, frente a frente, el fantasma y yo, sin que mis ojos pudieran apartarse de los suyos, cuando vi, sin necesidad de volver la cabeza hacia él, que Grégoriska salía de detrás del sitial de madera, semejante al ángel exterminador, con la espada en la mano. Hizo la señal de la cruz con la mano izquierda y avanzó despacio, con la espada tendida hacia el fantasma; este, al ver a su hermano, había desenvainado a su vez el sable con una carcajada terrible; pero, apenas el sable hubo tocado el hierro bendito, el brazo del fantasma cayó inerte junto al cuerpo.
 
 Kostaki exhaló un suspiro lleno de lucha y de desesperación.
 
@@ -854,7 +854,7 @@ Al mismo tiempo, y con un movimiento que parecía encajar en el suyo, Grégorisk
 
 Y, sin embargo, movida yo misma por una fuerza superior, invisible, desconocida, sin darme cuenta de lo que hacía, me levanté y los seguí. Bajamos la escalera, alumbrados tan solo por las pupilas ardientes de Kostaki. Atravesamos así la galería, así el patio. Cruzamos así la puerta, con el mismo paso acompasado: el espectro, de espaldas; Grégoriska, con el brazo tendido; yo, tras ellos.
 
-Aquella marcha fantástica duró una hora: había que devolver al muerto a su tumba; solo que, en lugar de seguir el camino habitual, Kostaki y Grégoriska habían atajado en línea recta, sin inquietarse apenas por los obstáculos, que habían dejado de existir: bajo sus pies el suelo se allanaba, los torrentes se secaban, los árboles se retiraban, las rocas se apartaban; el mismo milagro que se obraba para ellos se obraba para mí; pero todo el cielo me parecía cubierto de un crespón negro, la luna y las estrellas habían desaparecido, y no veía brillar en la noche más que los ojos de fuego del vampiro.
+Aquella marcha fantástica duró una hora: había que devolver al muerto a su tumba; solo que, en lugar de seguir el camino habitual, Kostaki y Grégoriska habían atajado en línea recta, sin inquietarse apenas por los obstáculos, que habían dejado de existir: bajo sus pies el suelo se allanaba, los torrentes se secaban, los árboles se replegaban, las rocas se apartaban; el mismo milagro que se obraba para ellos se obraba para mí; pero todo el cielo me parecía cubierto de un crespón negro, la luna y las estrellas habían desaparecido, y no veía brillar en la noche más que los ojos de fuego del vampiro.
 
 Llegamos así a Hango, y así pasamos a través del seto de madroños que servía de cerca al cementerio. Apenas entré, distinguí en la sombra la tumba de Kostaki, situada junto a la de su padre; ignoraba que estuviese allí y, sin embargo, la reconocí.
 

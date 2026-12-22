@@ -85,6 +85,8 @@
       if b.pie.len() > 0 { v(0.4em); text(size: 9pt, par(justify: false, runs(b.pie))) }
     }))
   }
+  // Un párrafo corto solo en negrita es un epígrafe: no se queda solo al pie de la página (22-12-2026)
+  else if b.p.len() == 1 and b.p.at(0).at(1) == "b" and b.p.at(0).at(0).len() < 90 { block(sticky: true, par(runs(b.p))) }
   else { par(runs(b.p)) }
 }
 

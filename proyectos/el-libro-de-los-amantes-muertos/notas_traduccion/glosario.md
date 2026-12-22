@@ -104,7 +104,7 @@ otros textos la añade aquí (sección del relato) en la misma tanda.
 - Notas y temas para el apéndice (también de «La muerta», 10): `notas_traduccion/dumas_maupassant.md`.
 
 ## «La muerta enamorada» (Gautier), «La aventura del estudiante alemán» (Irving) y Hearn · textos 04, 03 y 11
-- *goule / goul / ghoul* → «*gul*» (cursiva, masculino). «el abate Sérapion»; «la Clarimonde», con artículo, solo en Venecia.
+- *goule / goul / ghoul* → «*gul*» (cursiva; género según el referente: «un *gul* literario», «una *gul*»). «el abate Sérapion»; «la Clarimonde», con artículo, solo en Venecia.
 - Citas para prólogo, apéndice y sinopsis: «el amor es más fuerte que la muerte y acabará por vencerla»; «¡Desdichado!
   ¡Desdichado! ¿Qué has hecho?»; epitafio «Aquí yace Clarimonde, / que fue, mientras vivió, / la más hermosa del mundo».
 - Hearn: samurái, Kioto; *zokumyō*, *butsudan* en cursiva; Nagao Chōsei; O-Tei; «Tierra Pura»; «siete existencias».

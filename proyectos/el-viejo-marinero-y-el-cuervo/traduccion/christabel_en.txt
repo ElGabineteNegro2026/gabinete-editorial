@@ -36,7 +36,7 @@ For the weal of her lover that’s far away.
 She stole along, she nothing spoke,
 The sighs she heaved were soft and low,
 And naught was green upon the oak
-But moss and rarest misletoe:
+But moss and rarest mistletoe:
 She kneels beneath the huge oak tree,
 And in silence prayeth she.
 
@@ -72,7 +72,7 @@ Her stately neck, and arms were bare;
 Her blue-veined feet unsandal’d were,
 And wildly glittered here and there
 The gems entangled in her hair.
-I guess, “twas frightful there to see
+I guess, ’twas frightful there to see
 A lady so richly clad as she—
 Beautiful exceedingly!
 
@@ -98,6 +98,7 @@ The palfrey was as fleet as wind,
 And they rode furiously behind.
 They spurred amain, their steeds were white:
 And once we crossed the shade of night.
+~~
 As sure as Heaven shall rescue me,
 I have no thought what men they be;
 Nor do I know how long it is
@@ -295,6 +296,7 @@ And in her arms the maid she took,
 Ah wel-a-day!
 And with low voice and doleful look
 These words did say:
+~~
 “In the touch of this bosom there worketh a spell,
 Which is lord of thy utterance, Christabel!
 Thou knowest to-night, and wilt know to-morrow,
@@ -393,7 +395,7 @@ As well fill up the space between.
 In Langdale Pike and Witch’s Lair,
 And Dungeon-ghyll so foully rent,
 With ropes of rock and bells of air
-Three sinful sextons” ghosts are pent,
+Three sinful sextons’ ghosts are pent,
 Who all give back, one after t’other,
 The death-note to their living brother;
 And oft too, by the knell offended,
@@ -460,6 +462,7 @@ And constancy lives in realms above;
 And life is thorny; and youth is vain;
 And to be wroth with one we love
 Doth work like madness in the brain.
+~~
 And thus it chanced, as I divine,
 With Roland and Sir Leoline.
 Each spake words of high disdain
@@ -534,7 +537,7 @@ As if she feared she had offended
 Sweet Christabel, that gentle maid!
 And with such lowly tones she prayed
 She might be sent without delay
-Home to her father’s mansion. 'Nay!
+Home to her father’s mansion. “Nay!
 Nay, by my soul!” said Leoline.
 “Ho! Bracy the bard, the charge be thine!
 Go thou, with music sweet and loud,
@@ -554,17 +557,18 @@ Which stands and threatens Scotland’s wastes.
 
 “Bard Bracy! bard Bracy! your horses are fleet,
 Ye must ride up the hall, your music so sweet,
-More loud than your horses” echoing feet!
+More loud than your horses’ echoing feet!
 And loud and loud to Lord Roland call,
 Thy daughter is safe in Langdale hall!
 Thy beautiful daughter is safe and free—
 Sir Leoline greets thee thus through me!
+~~
 He bids thee come without delay
 With all thy numerous array
 And take thy lovely daughter home:
 And he will meet thee on the way
 With all his numerous array
-White with their panting palfreys” foam:
+White with their panting palfreys’ foam:
 And, by mine honour! I will say,
 That I repent me of the day
 When I spake words of fierce disdain
@@ -586,6 +590,7 @@ So strange a dream hath come to me,
 That I had vowed with music loud
 To clear yon wood from thing unblest,
 Warned by a vision in my rest!
+~~
 For in my sleep I saw that dove,
 That gentle bird, whom thou dost love,
 And call’st by thy own daughter’s name—
@@ -611,6 +616,7 @@ Green as the herbs on which it couched,
 Close by the dove’s its head it crouched;
 And with the dove it heaves and stirs,
 Swelling its neck as she swelled hers!
+~~
 I woke; it was the midnight hour,
 The clock was echoing in the tower;
 But though my slumber was gone by,
@@ -731,6 +737,7 @@ And pleasures flow in so thick and fast
 Upon his heart, that he at last
 Must needs express his love’s excess
 With words of unmeant bitterness.
+~~
 Perhaps ’tis pretty to force together
 Thoughts so all unlike each other;
 To mutter and mock a broken charm,

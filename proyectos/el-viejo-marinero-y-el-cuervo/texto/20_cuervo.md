@@ -8,6 +8,6 @@
 
 ![](laminas/cuervo_02_ananke.jpg){8.5cm}
 
-->*ἈΝΆΓΚΗ: la Fatalidad*<-
+->*Ananké: la Fatalidad*<-
 
 @bilingue traduccion/cuervo_en.txt traduccion/cuervo_es.txt max=2
