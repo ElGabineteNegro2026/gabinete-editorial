@@ -20,7 +20,7 @@ retoma la primera tarea no terminada de esta cola. Al terminar una tarea, se mar
 | 5 | Traducción (francés, ≈ 60.000 palabras), prólogo, apéndice, maqueta, cubierta | *Las confidencias de Arsène Lupin* (Lupin VI) | 24-30 ene. | pendiente |
 | 6 | Sumario y traducción (≈ 85.000 palabras) + documentos españoles + láminas | *El libro de las brujas* (AA IX) | 24-30 ene. | pendiente |
 | 7 | Sumario y traducción (≈ 80.000 palabras) + láminas | *El libro de los pactos con el diablo* (AA X) | 31 ene.-6 feb. | pendiente |
-| 1c | Traducción poética, maqueta bilingüe, ≈ 66 grabados de Doré, prólogo, apéndice, cubierta | *El albatros y el cuervo* (Doré; AA XV propuesto; título aprobado el 21-12) | 10-16 ene. | pendiente (aprobado el 21-12) |
+| 1c | Traducción poética, maqueta bilingüe, ≈ 66 grabados de Doré, prólogo, apéndice, cubierta | *El albatros y el cuervo* (Doré; AA XV propuesto; título aprobado el 21-12) | 10-16 ene. | **hecha** (22-12): traducción en verso, 67 grabados, maqueta bilingüe de 210 págs., prólogo (borrador), apéndice, cubierta (propuesta), `kdp.md`. **Falta** (responsable, EJ-54): aprobar prólogo y cubierta, volumen, precio, ISBN y plantilla |
 | 3b | Traducción del alemán (≈ 85.000 palabras), láminas de Steiner-Prag, prólogo, apéndice, maqueta, cubierta | *El Golem* ilustrado (AA XIV propuesto) | 17-23 ene. | pendiente (aprobado el 21-12) |
 | 7b | Sumario y traducción (≈ 80.000 palabras) + láminas | *El libro de las plagas* (AA XVI propuesto) | 7-13 feb. | pendiente (aprobado el 21-12) |
 | 7c | Sumario y traducción (≈ 78.000 palabras, la mitad del ruso) + láminas | *El libro de la locura* (AA XVII propuesto) | 14-20 feb. | pendiente (aprobado el 21-12) |

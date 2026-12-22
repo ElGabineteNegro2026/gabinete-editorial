@@ -18,7 +18,7 @@ capitulos_en_impar = true
 papel = "crema"
 
 [cubierta_maestra]
-paginas = 230            # ESTIMADO; actualizar con la maqueta y con la plantilla de KDP
+paginas = 210            # maqueta del 22-12-2026; lomo PROVISIONAL hasta tener la plantilla de KDP
 volumen = "XV"
 autores = "Coleridge · Poe"
 titulo = "El albatros|y el cuervo"

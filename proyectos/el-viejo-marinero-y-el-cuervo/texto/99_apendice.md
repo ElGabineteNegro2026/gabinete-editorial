@@ -6,7 +6,7 @@
 
 **1809.** El 19 de enero nace en Boston Edgar Poe, hijo de actores. Huérfano a los dos años, lo acoge en Richmond la familia Allan, de la que tomará el segundo nombre.
 
-**1816.** Por recomendación de Byron, John Murray publica «Christabel», «Kubla Khan» y «Los dolores del sueño» en un mismo cuaderno.
+**1816.** Por recomendación de Byron, John Murray publica «Christabel», «Kubla Khan» y «Las penas del sueño» en un mismo cuaderno.
 
 **1817.** El *Marinero* se imprime en *Hojas sibilinas* con las glosas marginales, el epígrafe de Burnet y, por primera vez, el nombre de su autor.
 
@@ -38,7 +38,7 @@
 
 *Hilos de la Virgen*. Así se llaman en español las hebras de telaraña que flotan en el aire los días templados de otoño. Es la palabra exacta para *gossameres*.
 
-*Vida-en-Muerte*. La figura no tenía nombre en la edición de 1798. Coleridge la bautizó en 1817. Doré la dibujó casi en la sombra, inclinada sobre los dados, junto a la Muerte.
+*Vida-en-Muerte*. La figura no tenía nombre en la edición de 1798. Coleridge la bautizó en 1817. Doré la dibujó inclinada sobre los dados, con el cabello al viento, junto a la Muerte, que es apenas una sombra.
 
 *Doscientos hombres*. «Cuatro veces cincuenta» sería una tripulación enorme para un barco que tan pocos brazos parece necesitar. Nadie ha pedido cuentas a la balada.
 
@@ -72,7 +72,7 @@
 
 **V. LOS GRABADOS**
 
-Doré dibujaba directamente sobre el taco de madera, a menudo con aguada, y un equipo de grabadores tallaba el dibujo. Las láminas de *El cuervo* las grabaron artesanos estadounidenses, entre ellos Frederick Juengling, Victor Bernstrom y Robert Hoskin. Reproducimos los cuarenta y un grabados del *Marinero* (treinta y ocho láminas, el frontispicio y dos viñetas) a partir de la reimpresión de Henry Altemus (Filadelfia, 1889), y los veintiséis de *El cuervo* a partir de la edición de Harper & Brothers (Nueva York, 1884); ambos ejemplares se conservan en la Library of Congress (el segundo, en la Rare Book and Special Collections Division). No se ha retocado el dibujo: solo se han limpiado las manchas del papel. Las láminas siguen el orden de los versos, que figuran al pie de cada una.
+Doré dibujaba directamente sobre el taco de madera, a menudo con aguada, y un equipo de grabadores tallaba el dibujo. Las láminas de *El cuervo* las grabaron artesanos que trabajaban en Estados Unidos, entre ellos Frederick Juengling, Victor Bernstrom y Robert Hoskin. Reproducimos los cuarenta y un grabados del *Marinero* (treinta y ocho láminas, el frontispicio y dos viñetas) a partir de la reimpresión de Henry Altemus (Filadelfia, 1889), y los veintiséis de *El cuervo* a partir de la edición de Harper & Brothers (Nueva York, 1884); ambos ejemplares se conservan en la Library of Congress (el segundo, en la Rare Book and Special Collections Division). No se ha retocado el dibujo: solo se han limpiado las manchas del papel. Las láminas siguen el orden de los versos, que figuran al pie de cada una.
 
 **VI. SOBRE ESTA EDICIÓN**
 

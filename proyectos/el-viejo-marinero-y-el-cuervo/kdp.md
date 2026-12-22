@@ -63,8 +63,8 @@ lo está por la traducción nueva y el aparato; no hace falta añadir nada al t�
 | ISBN | En trámite |
 | Tinta y papel | Blanco y negro, **papel crema** |
 | Tamaño | 6 × 9 in, **sin sangrado** · acabado **mate** |
-| Manuscrito | `interior/el-viejo-marinero-y-el-cuervo_interior_6x9.pdf` (**@PAGS@ páginas**) |
-| Cubierta | `cubierta/el-viejo-marinero-y-el-cuervo_cubierta_tapa_dura.pdf`, **lomo provisional** (fórmula de la casa); comprobar con la plantilla de KDP de @PAGS@ págs. |
+| Manuscrito | `interior/el-viejo-marinero-y-el-cuervo_interior_6x9.pdf` (**210 páginas**) |
+| Cubierta | `cubierta/el-viejo-marinero-y-el-cuervo_cubierta_tapa_dura.pdf`, **lomo provisional** (fórmula de la casa); comprobar con la plantilla de KDP de 210 págs. |
 | Territorios | Todos |
 | Precio | Pendiente (EJ-54) |
 

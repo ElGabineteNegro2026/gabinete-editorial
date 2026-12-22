@@ -330,3 +330,18 @@ atribuirla a un artista.
   de tapa dura, aprobada el 21-12-2026); cubierta completa en `…_cubierta_tapa_dura.jpg`. Láminas de Castaigne (dominio
   público) en `proyectos/el-fantasma-de-la-opera/laminas/`.
 
+
+## El albatros y el cuervo · Archivo Arcano XV propuesto (envío a KDP: semana del 10 al 16 de enero de 2027)
+
+- **Formato**: solo tapa dura (propuesta), 210 págs. Edición bilingüe con 67 grabados de Gustave Doré. Precio, volumen y cubierta:
+  **pendientes de aprobación del responsable; no publicar todavía**.
+- **Sinopsis breve**: Un viejo marinero mata a un albatros, y el mar, la sed y los muertos se lo hacen pagar. Medio siglo después, un
+  hombre oye llamar a su puerta a medianoche y un cuervo se posa sobre el busto de Palas. Los dos grandes poemas de lo
+  sobrenatural en lengua inglesa, de Coleridge y Poe, en verso y con los grabados que Doré dedicó a los dos.
+- **Ganchos para redes:**
+  1. «Hay dos pájaros en este libro, y los dos traen desgracia.»
+  2. El último libro que ilustró Doré fue *El cuervo*: murió sin verlo impreso.
+  3. Byron recitó «Christabel» una noche de 1816 y Shelley salió de la habitación gritando. En esa casa empezó *Frankenstein*.
+- **Fechas**: 6 de enero (nace Doré, 1832), 19 de enero (nace Poe, 1809), 29 de enero (se publica *El cuervo*, 1845).
+- **Portada** (propuesta): `proyectos/el-viejo-marinero-y-el-cuervo/cubierta/el-viejo-marinero-y-el-cuervo_portada_ebook.jpg`.
+  Grabados (dominio público) en `proyectos/el-viejo-marinero-y-el-cuervo/laminas/`.
