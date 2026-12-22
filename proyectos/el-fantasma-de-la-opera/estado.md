@@ -50,3 +50,10 @@
   apéndice lo rompería. Encabezadas «(N. del A.)» para distinguirlas. En el DOCX y el EPUB, notas al final del capítulo.
   Hay que añadir notas al pie a `scripts/maquetar.py` (Typst `#footnote`), en la producción nocturna.
 
+## 21-12-2026 · Envío adelantado a esta semana
+- **Decisión del responsable**: El fantasma de la Ópera ocupa el **segundo hueco de tapa dura de la semana del 20 al 26 de
+  diciembre** (el primero, *El gran dios Pan* en tapa dura). Queda libre el hueco de tapa dura del 27 dic.-2 ene.
+- Pendiente: ISBN y plantilla de KDP (las da el responsable al crear el título), apéndice, notas al pie, maqueta, cubierta a
+  medida, `kdp.md`.
+- 22-12-2026, 9:40: la producción nocturna del 21/22-12 **no se ejecutó** (no hay commits).
+
