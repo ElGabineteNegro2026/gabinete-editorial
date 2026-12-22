@@ -113,7 +113,6 @@ No hay ebook (decisión del 2-12-2026: no ocupa cupo de ebook). El EPUB y el DOC
 
 1. Comprobar a las 48-72 h que la serie Archivo Arcano muestra el volumen 7 y que el libro aparece en la página de autor
    de H. G. Wells.
-2. Contenido A+: la cubierta, la frase «La Tierra estaba siendo observada», tres láminas de Goble y una banda con los otros
-   volúmenes de Archivo Arcano.
+2. Contenido A+: hecho el 22-12-2026 (`aplus/`, estilo «Las cinco estancias», aprobado); falta subirlo a KDP.
 3. Efemérides para redes: 30 de octubre (emisión de Welles, 1938) y 21 de septiembre (nacimiento de Wells, 1866).
 4. Revisión de categorías y palabras clave a los 30 y a los 90 días.

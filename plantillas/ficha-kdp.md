@@ -46,7 +46,7 @@ Ejemplo completo: `proyectos/lo-que-yace-eternamente/kdp.md`.
 - **Comprobaciones**: ediciones enlazadas y serie.
 - **Promoción en Amazon**:
   - Author Central;
-  - Contenido A+: la cubierta, «incluye» y los otros títulos de la colección;
+  - Contenido A+: «Las cinco estancias» (`plantillas/aplus.md`, `scripts/aplus.py`);
   - enlaces desde las fichas de los libros relacionados.
 - **Seguimiento**:
   - reseñas, sin incentivos;
