@@ -110,3 +110,17 @@
 - Extensión: 296 págs. (más de lo previsto): coste de impresión ≈ 22-26 €; valorar capítulos seguidos o cuerpo 11,5 pt.
 - Prólogo firmado (CONSULTA), láminas interiores (≈ 25-30 imágenes, número a aprobar), recalcular lomo y pedir la
   plantilla de KDP con el número final de páginas, prueba impresa en color.
+
+## 22-12-2026 · Caja propuesta por el responsable: «Caja Bacus» (Publiregalo)
+- Ficha (publiregalo.net, ref. 54531): «Caja plegable de cartón de 900 gr forrado. Con cierre magnético»; **8 × 30,7 × 27,2 cm**
+  (medidas exteriores, sin las interiores); en blanco y **negro**; 3,69 € con IVA (oferta, antes 7,69 €); pedido mínimo 1;
+  admite marcaje (presupuesto aparte); envío gratis desde 199 € + IVA.
+- Libro cerrado (7 × 10 in en tapa dura de KDP): ≈ 18,4 × 26,0 cm y ≈ 2,2 cm de grueso (lomo 0,871 in), ≈ 3 cm con el camafeo y
+  los esquineros.
+- **Encaje**: el largo es justo (≈ 26,8 cm útiles para 26,0: unos 4 mm por lado, bien); sobran ≈ 11-12 cm de ancho y ≈ 4,5 cm de
+  alto. La carta (20 × 14,5) y el amuleto (20 × 14) caben planos sobre el libro o en el hueco lateral si se doblan.
+- **Conclusión del Editor Jefe**: vale, con un **inserto** (cama de cartón negro o espuma con el hueco del libro y un
+  compartimento lateral para la carta, el amuleto y la bolsita) para que el libro no se mueva; la pegatina dorada de 70 mm
+  cabe de sobra en la tapa. Antes de comprar en cantidad: pedir **una unidad de muestra** y confirmar las medidas interiores
+  y cuál de las tres es la altura (8 cm, por la forma de la caja).
+
