@@ -153,9 +153,14 @@
 #if L.prologo != none and L.prologo.len() > 0 {
   a-impar()
   heading(level: 2, C.prologo_titulo)
-  for b in L.prologo.slice(0, -1) { bloque(b) }
-  // El último bloque va unido a la firma: «— El Editor» nunca queda sola en una página.
+  // El último bloque va unido a la firma: «— El Editor» nunca queda sola en una página. Si ese bloque es una frase corta
+  // (p. ej. «Y quizás nunca lo hizo.»), arrastra también el anterior, para que no quede una línea huérfana con la firma
+  // en la última página (22-12-2026).
+  let texto-de(b) = if "p" in b { b.p.map(r => r.at(0)).join() } else { "" }
+  let n = if L.prologo.len() > 1 and texto-de(L.prologo.last()).len() < 120 { 2 } else { 1 }
+  for b in L.prologo.slice(0, -n) { bloque(b) }
   block(breakable: false, width: 100%, {
+    for b in L.prologo.slice(L.prologo.len() - n, -1) { bloque(b) }
     bloque(L.prologo.last())
     v(1.2cm)
     align(right, par(justify: false)[#T.firma \ El Gabinete Negro])

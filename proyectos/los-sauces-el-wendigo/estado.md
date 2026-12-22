@@ -29,3 +29,7 @@ Publicado: ISBN 9798254553366, 10,50 € en la tienda. Revisión de la edición 
 - **Crédito de traducción**: los créditos ponen, provisionalmente, «Traducción: Merel Funkee, revisada para esta edición por
   El Gabinete Negro». La edición publicada usaba dos traducciones distintas: confirmar la licencia de ambas y cómo deben constar.
 - Precio: sin cambios (10,50 €); con 132 págs. baja el coste de impresión.
+
+## 22-12-2026 · Línea huérfana del prólogo (vista previa de KDP)
+- El responsable detecta en el Print Previewer que «Y quizás nunca lo hizo.» quedaba sola con la firma en la p. 6. Arreglado en `plantillas/libro.typ` sin tocar el texto: si el último párrafo del prólogo es una frase corta, la firma arrastra también el anterior. Sigue en 132 págs.; la cubierta no cambia. PDF actualizado en `privado/…/interior/`.
+
