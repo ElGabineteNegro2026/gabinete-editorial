@@ -55,3 +55,5 @@
 - Cubierta: `cubierta/el-gran-dios-pan_cubierta_tapa_dura.pdf`, 14,079 × 10,417 in, lomo 0,504 in **provisional** hasta
   comparar con la plantilla de KDP.
 
+## 22-12-2026 · Tapa dura enviada
+- ASIN de la tapa dura (edición especial con «La luz interior») dado por el responsable: **B0HX4MWVJP**.

@@ -22,6 +22,10 @@
 #set text(font: serif, size: cuerpo, lang: T.lang, region: T.region,
           hyphenate: true, top-edge: "ascender", bottom-edge: "descender")
 #set par(justify: true, leading: 0.18em, spacing: 6pt + 0.18em, first-line-indent: 0pt)
+// Notas al pie (22-12-2026; p. ej. las notas del autor de *El fantasma de la Ópera*): 9 pt, filete corto
+#set footnote.entry(separator: line(length: 25%, stroke: 0.4pt), gap: 0.5em, clearance: 0.9em)
+#show footnote.entry: set text(size: 9pt)
+#show footnote.entry: set par(leading: 0.15em, spacing: 0.4em)
 
 #set page(
   width: 6in, height: 9in,
@@ -64,7 +68,8 @@
 #let runs(rs) = {
   for r in rs {
     let (t, s) = (r.at(0), r.at(1))
-    if s == "i" { emph(t) } else if s == "b" { strong(t) } else if s == "bi" { strong(emph(t)) } else { t }
+    if s == "fn" { footnote(runs(r.at(2))) }
+    else if s == "i" { emph(t) } else if s == "b" { strong(t) } else if s == "bi" { strong(emph(t)) } else { t }
   }
 }
 

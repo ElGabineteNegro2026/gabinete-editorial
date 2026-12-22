@@ -13,5 +13,10 @@ Indianápolis, The Bobbs-Merrill Company, 1911. Escaneo de Internet Archive,
 | `04_castaigne_cabeza-de-fuego.jpg` | «A head of fire came toward them» (p. 253) | XXI (en los sótanos) | idem |
 | `05_castaigne_hablando-de-muerte.jpg` | «Talking of death, I must sing» (p. 290) | XXIII-XXIV | idem |
 
-Resolución: ≈ 2300 × 3100 px (≥ 300 ppp en 10 × 16 cm). Pendiente: comprobar a qué escena corresponde cada pie al maquetar,
-y retocar la costura del pliegue de las láminas 2-5.
+Resolución: ≈ 2300 × 3100 px (≥ 300 ppp en 10 × 16 cm).
+
+**22-12-2026 · maqueta.** Ubicación: 1 → cap. X (baile de máscaras); 2 → cap. II (el desmayo de Christine en la gala);
+3 → cap. XIII (la lira de Apolo); 4 → cap. XXI (la cabeza de fuego en los sótanos); 5 → cap. XXIII (Erik al piano).
+**Retoque**: en las láminas 2-5 se eliminaron los desgarros y la línea del pliegue central (franja de ≈ 60-180 px a media
+altura) rellenando por interpolación vertical con la textura del papel de una franja intacta vecina; el resto del dibujo no
+se ha tocado. Los escaneos originales sin retocar se pueden volver a descargar de Internet Archive.

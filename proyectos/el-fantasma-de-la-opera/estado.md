@@ -1,6 +1,6 @@
 # El fantasma de la Ópera (edición ilustrada) · Archivo Arcano (tapa dura ilustrada), vol. VIII propuesto
 
-**Fase:** texto (traducción completa, 17-12-2026). Antes: aprobado (2-12-2026)
+**Fase:** **maquetado + cubierta** (22-12-2026; 348 págs.), pendiente de ISBN y plantilla de KDP. Antes: texto (17-12-2026), aprobado (2-12-2026)
 
 ## Decisiones del responsable
 - 2-12-2026: aprueba el título en Archivo Arcano (orden: primero *La guerra de los mundos*, después *El fantasma de la Ópera*; *Pactos* en febrero).
@@ -56,4 +56,21 @@
 - Pendiente: ISBN y plantilla de KDP (las da el responsable al crear el título), apéndice, notas al pie, maqueta, cubierta a
   medida, `kdp.md`.
 - 22-12-2026, 9:40: la producción nocturna del 21/22-12 **no se ejecutó** (no hay commits).
+
+## 22-12-2026 · Maqueta (de día, por excepción autorizada por el responsable)
+- El responsable autoriza maquetar de día, como excepción a la producción nocturna (la rutina nocturna no se ejecutaba porque
+  estaba superado el límite semanal de uso).
+- **Notas del autor a pie de página**: `maquetar.py` admite notas en línea `palabra^[texto]` (Typst `#footnote` en el PDF;
+  en DOCX y EPUB, al final de cada capítulo) y `libro.typ` les da estilo (9 pt, filete corto). Las 13 notas de Leroux,
+  incrustadas en su lugar y marcadas «(N. del A.)», salvo la del prólogo del autor, firmada «— G. L.».
+- **Prólogo**: una frase corregida para que coincida con la decisión sobre las notas («se mantienen, como en el original, a pie
+  de página», antes «van al final del volumen»). El resto, tal como se aprobó.
+- **Apéndice** (`texto/99_apendice.md`): cronología de Leroux, el palacio Garnier y sus sótanos, las óperas de la novela,
+  personajes, lugares y palabras, y sobre esta edición.
+- **Láminas**: ubicadas y retocadas (costura del pliegue de 2-5; ver `laminas/CREDITOS.md`).
+- **Interior**: `interior/el-fantasma-de-la-opera_interior_6x9.pdf`, **348 págs.**, fuentes incrustadas, sin avisos; revisados
+  portadilla, créditos, ex libris, manifiesto, prólogo, aperturas con lámina, páginas con notas, apéndice, reseña e índice.
+- **Cubierta** recompuesta a 348 págs.: 14,634 × 10,417 in, lomo 1,059 in **provisional** (falta la plantilla de KDP).
+- **Ficha KDP**: `kdp.md` (precios en $ y £ propuestos como los de *La guerra de los mundos*: CONSULTA).
+- Pendiente: ISBN (créditos dicen «En trámite») y plantilla de KDP.
 

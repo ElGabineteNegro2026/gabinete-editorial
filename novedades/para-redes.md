@@ -315,3 +315,18 @@ atribuirla a un artista.
   Todas llevan «Prototipo digital: el producto final puede variar ligeramente»; sustituir por fotos reales del
   prototipo en cuanto existan. Las ilustraciones son de Kazimir Vóronov, seudónimo del taller gráfico (creadas con IA):
   no presentarlo como una persona real.
+
+## El fantasma de la Ópera · Archivo Arcano VIII (envío a KDP: semana del 20 al 26 de diciembre de 2026)
+
+- **Formato**: solo tapa dura, 348 págs., 27,95 €. Edición ilustrada con las cinco láminas de André Castaigne (1911).
+- **Sinopsis breve**: Bajo el palacio Garnier hay cinco sótanos, un lago subterráneo y alguien que cobra veinte mil francos
+  al mes por no hacer daño. La gran araña cae sobre el público y una joven soprano, Christine Daaé, recibe lecciones de una
+  voz que le habla a través de las paredes. La novela original de Gaston Leroux, íntegra y en traducción nueva.
+- **Ganchos para redes:**
+  1. «El fantasma de la Ópera existió.» Así empieza Leroux, y lo presenta como una investigación periodística, con notas a pie de página.
+  2. Antes del musical y de Lon Chaney, hubo una novela por entregas en un diario de París (1909-1910).
+  3. Bajo el escenario del palacio Garnier hay de verdad un lago: los bomberos de París bajan a hacer prácticas en él.
+- **Portada**: `proyectos/el-fantasma-de-la-opera/cubierta/el-fantasma-de-la-opera_portada_redes.jpg` (portada de la cubierta
+  de tapa dura, aprobada el 21-12-2026); cubierta completa en `…_cubierta_tapa_dura.jpg`. Láminas de Castaigne (dominio
+  público) en `proyectos/el-fantasma-de-la-opera/laminas/`.
+

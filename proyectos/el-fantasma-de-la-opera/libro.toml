@@ -1,10 +1,10 @@
-# Archivo Arcano VIII · tapa dura (solo tapa dura, sin ebook; 27,95 €), aprobado el 2-12-2026. Envío a KDP: 27 dic.-2 ene. (adelantado el 16-12-2026).
+# Archivo Arcano VIII · tapa dura (solo tapa dura, sin ebook; 27,95 €), aprobado el 2-12-2026. Envío a KDP: semana del 20-26 dic. (adelantado otra vez el 21-12-2026).
 # Gaston Leroux murió el 15-4-1927: dominio público. Texto: fr.wikisource, ed. Société d’éditions et de publication / Tallandier, 1926.
 coleccion = "archivo-arcano"
 titulo = "El fantasma de la Ópera"
 autor = "Gaston Leroux"
 volumen = "VIII"                   # aprobado por el responsable el 2-12-2026
-isbn = ""                          # En trámite (lo da el responsable)
+isbn = "En trámite"                # lo da el responsable al crear el título en KDP
 isbn_ebook = ""                    # sin ebook (decisión del 2-12-2026)
 creditos_obra = [
   "Título original: Le Fantôme de l’Opéra",
@@ -19,7 +19,7 @@ capitulos_en_impar = false
 papel = "crema"
 
 [cubierta_maestra]
-paginas = 340            # PROVISIONAL (≈ 92.000 palabras + 5 láminas); recalcular con la maqueta
+paginas = 348            # maqueta del 22-12-2026; lomo PROVISIONAL hasta tener la plantilla de KDP
 volumen = "VIII"
 autores = "Gaston Leroux"
 titulo = "El fantasma|de la Ópera"

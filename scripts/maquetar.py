@@ -20,8 +20,20 @@ RAIZ = Path(__file__).resolve().parent.parent
 
 INLINE = re.compile(r"(\*\*\*[^*]+\*\*\*|\*\*[^*]+\*\*|\*[^*]+\*)")
 
+# Nota al pie en línea (22-12-2026): «palabra^[texto de la nota]». En el PDF, nota a pie de página (Typst #footnote);
+# en el DOCX y el EPUB, llamada numerada y notas al final del capítulo. Run: ['', 'fn', runs_de_la_nota]
+NOTA = re.compile(r"(\^\[[^\]]+\])")
+
 def runs(texto):
     """'Hola *mundo*' -> [['Hola ', ''], ['mundo', 'i']]"""
+    if "^[" in texto:
+        out = []
+        for trozo in NOTA.split(texto):
+            if trozo.startswith("^[") and trozo.endswith("]"):
+                out.append(["", "fn", runs(trozo[2:-1])])
+            elif trozo:
+                out += runs(trozo)
+        return out
     out = []
     for trozo in INLINE.split(texto):
         if not trozo:
@@ -239,11 +251,23 @@ def hace_docx(dir_proy, slug, meta, col, datos):
         h.paragraph_format.page_break_before = True
         h.font.italic = False
 
+    notas = []   # notas del capítulo en curso (se vuelcan con vuelca_notas)
     def p_runs(rs, align=WD_ALIGN_PARAGRAPH.JUSTIFY, estilo=None):
         p = d.add_paragraph(style=estilo); p.alignment = align
-        for t, s in rs:
+        for r_ in rs:
+            t, s = r_[0], r_[1]
+            if s == "fn":
+                notas.append(r_[2]); r = p.add_run(str(len(notas))); r.font.superscript = True; continue
             r = p.add_run(t); r.italic = "i" in s; r.bold = "b" in s
         return p
+    def vuelca_notas():
+        if not notas: return
+        p = d.add_paragraph(); p.paragraph_format.space_before = Pt(18)
+        r = p.add_run("Notas"); r.bold = True; r.font.size = Pt(9.5)
+        for k, rs in enumerate(notas, 1):
+            p = p_runs([[f"{k}. ", ""]] + rs)
+            for r in p.runs: r.font.size = Pt(9.5)
+        notas.clear()
     def bloques(bs):
         for b in bs:
             if "sep" in b: p_runs([["* * *", ""]], WD_ALIGN_PARAGRAPH.CENTER)
@@ -311,12 +335,13 @@ def hace_docx(dir_proy, slug, meta, col, datos):
         d.add_heading(col["prologo_titulo"], level=2)
         bloques(datos["prologo"])
         p_runs([[datos["textos"]["firma"] + "\nEl Gabinete Negro", ""]], WD_ALIGN_PARAGRAPH.RIGHT)
+        vuelca_notas()
     # Cuerpo
     for s in datos["cuerpo"]:
         if s["tipo"] == "titulo-obra":
             salto(); centrado(s["titulo"], 12, True, 70)
             if s.get("subtitulo"): centrado(s["subtitulo"], 11)
-            if s.get("bloques"): bloques(s["bloques"])
+            if s.get("bloques"): bloques(s["bloques"]); vuelca_notas()
         elif s["tipo"] == "parte":
             d.add_heading(s["titulo"], level=1)
             if s["subtitulo"]: centrado(s["subtitulo"], 14, True)
@@ -325,9 +350,11 @@ def hace_docx(dir_proy, slug, meta, col, datos):
             if s.get("lamina"):
                 bloques([{"imagen": s["lamina"]["imagen"], "pie": s["lamina"]["pie"]}])
             bloques(s["bloques"])
+            vuelca_notas()
     # Apéndice
     d.add_heading(datos["textos"]["apendice"], level=2)
     bloques(datos["apendice"])
+    vuelca_notas()
     salto()
     r = d.add_paragraph().add_run("El Gabinete Negro"); r.bold = True; r.italic = True
     d.add_paragraph("\n".join(col["apendice"]))
@@ -387,7 +414,7 @@ def main():
     jp.write_text(json.dumps(datos, ensure_ascii=False, indent=1), encoding="utf-8")
     capitulos = sum(1 for s in datos["cuerpo"] if s["tipo"] == "capitulo")
     palabras = sum(len(r[0].split()) for s in datos["cuerpo"] if s["tipo"] == "capitulo"
-                   for b in s["bloques"] for k in ("p", "cita", "centrado", "derecha") if k in b for r in b[k])
+                   for b in s["bloques"] for k in ("p", "cita", "centrado", "derecha") if k in b for r in b[k] if r[1] != "fn")
     print(f"{datos['titulo']} — {col['nombre']} — {capitulos} capítulos, {palabras} palabras")
     if solo in (None, "pdf"):
         hace_pdf(dir_proy, slug, jp, "_tapa_dura" if tapa_dura else "")
