@@ -3,3 +3,4 @@ Tipografías libres incluidas:
 - Oswald (sans-serif condensada, cubiertas de Black Cabinet Classics): SIL Open Font License 1.1 (LICENCIA_OFL_Oswald.txt), de github.com/google/fonts.
 - Caladea: Apache License 2.0.
 Caladea y Carlito son métricamente compatibles con Cambria y Calibri (las de las plantillas Word).
+- Playfair Display SemiBold (titulares del contenido A+): SIL Open Font License 1.1, copiada de gabinete-imagenes/fuentes.

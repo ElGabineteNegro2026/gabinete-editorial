@@ -1,0 +1,4 @@
+- `1_umbral.jpg`: ilustración de la cubierta (API de OpenAI, 9-12-2026; `cubierta/PROMPTS.md`). Ninguna imagen nueva generada.
+- `2_voz.jpg` y `3_lamina_*.jpg`: Warwick Goble (1862-1943), dominio público (`laminas/CREDITOS.md`), teñidas.
+- `4_pieza.jpg`: portada y páginas 154-155 del interior de imprenta.
+- `fuente/`: portadas copiadas de `gabinete-imagenes/recursos/`.

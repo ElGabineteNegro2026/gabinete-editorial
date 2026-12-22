@@ -1,0 +1,90 @@
+# Contenido A+ de La guerra de los mundos (Archivo Arcano VII, tapa dura, ASIN B0HW7ZKGH9).
+# Genera las imágenes:  python3 scripts/aplus.py proyectos/la-guerra-de-los-mundos
+# Los campos «texto_titulo», «titulo», «texto», «alt» y la tabla se copian tal cual en KDP. Guía: plantillas/aplus.md
+
+[umbral]
+ilustracion = "cubierta/ilustracion_20261209_1157_1.png"
+ancho = 1220
+desde = 60
+rotulo = "Archivo Arcano · VII"
+gancho = "La Tierra|estaba siendo|observada"
+firma = "H. G. Wells, con las ilustraciones|originales de Warwick Goble"
+texto_titulo = "Cae un cilindro en un arenal de Surrey"
+texto = "Al principio es solo una curiosidad de verano. Después la tapa se desenrosca. Lo que sale de dentro avanza hacia Londres sobre trípodes de metal, y un hombre sin nombre lo cuenta con la exactitud de un informe: la huida, la ciudad que se vacía, el silencio que viene detrás."
+alt = "Grabado en sepia: tres trípodes marcianos cruzan el Támesis ante el castillo de Windsor en llamas, junto a la frase «La Tierra estaba siendo observada»"
+
+[voz]
+ilustracion = "laminas/05_goble_formas-negras_horizontal.jpg"
+foco = [0.5, 0.35]
+cita = "«…intelectos vastos, fríos|y despiadados, contemplaban|esta Tierra con ojos codiciosos…»"
+autor = "H. G. Wells"
+alt = "Ilustración de Warwick Goble de 1897: las máquinas marcianas entre el humo, con una cita de la novela de H. G. Wells"
+
+[[laminas]]
+archivo = "laminas/03_goble_el-rayo-calorico.jpg"
+caja = [0.0, 0.08, 1.0]
+titulo = "El rayo calórico"
+texto = "Un haz invisible que prende todo lo que toca. Goble dibujó el primer disparo sobre el ejido de Horsell."
+alt = "Lámina de Warwick Goble: una máquina marciana dispara el rayo calórico"
+
+[[laminas]]
+archivo = "laminas/09_goble_hacia-windsor.jpg"
+caja = [0.0, 0.08, 1.0]
+titulo = "Los trípodes"
+texto = "Más altos que los campanarios, avanzan por el valle del Támesis. Al fondo, el castillo de Windsor."
+alt = "Lámina de Warwick Goble: los trípodes marcianos junto al castillo de Windsor"
+
+[[laminas]]
+archivo = "laminas/13_goble_el-marciano.jpg"
+caja = [0.0, 0.29, 1.0]
+titulo = "El marciano"
+texto = "Dos ojos, una boca y un haz de tentáculos. La criatura que el narrador espía desde una casa en ruinas."
+alt = "Lámina de Warwick Goble: un marciano con sus tentáculos"
+
+[pieza]
+portada = "aplus/fuente/portada_tapa_dura.jpg"
+interior = "interior/la-guerra-de-los-mundos_interior_6x9.pdf"
+doble_pagina = 154
+titulo = "Dieciséis láminas de 1897"
+texto_titulo = "Una pieza para leer y para conservar"
+texto = "Texto íntegro de la edición de 1898, en traducción de El Gabinete Negro. Las dieciséis ilustraciones que Warwick Goble dibujó para Pearson’s Magazine, a página completa. Prólogo sobre Wells y su época, y apéndice con cronología y notas. Tapa dura, papel crema, 15,24 x 22,86 cm y 232 páginas, con el ex libris de la colección."
+alt = "La edición en tapa dura de La guerra de los mundos junto al libro abierto por una lámina de Warwick Goble"
+
+[coleccion]
+titulo = "Otras puertas de Archivo Arcano"
+filas = ["Qué acecha", "Quién lo cuenta", "Qué guarda además"]
+
+[[coleccion.libros]]
+slug = "la-guerra-de-los-mundos"
+asin = "B0HW7ZKGH9"
+titulo = "La guerra de los mundos"
+portada = "aplus/fuente/portada_tapa_dura.jpg"
+valores = ["Los marcianos", "H. G. Wells", "Dieciséis láminas de Warwick Goble"]
+
+[[coleccion.libros]]
+slug = "dracula"
+asin = "B0HQJNHR8H"
+titulo = "Drácula: Los manuscritos perdidos"
+portada = "aplus/fuente/portada_dracula.jpg"
+valores = ["El vampiro", "Bram Stoker", "El desenlace suprimido y «El huésped de Drácula»"]
+
+[[coleccion.libros]]
+slug = "casas-encantadas"
+asin = "B0H45DPVZ4"
+titulo = "El libro de las casas encantadas"
+portada = "../el-libro-de-las-casas-encantadas/cubierta/el-libro-de-las-casas-encantadas_portada_ebook.jpg"
+valores = ["Lo que habita la casa", "Poe, M. R. James, Lovecraft, Maupassant y otros", "Dieciocho relatos y diecisiete láminas"]
+
+[[coleccion.libros]]
+slug = "licantropos"
+asin = "B0HTFB3YCF"
+titulo = "El libro de los licántropos"
+portada = "../el-libro-de-los-licantropos/cubierta/el-libro-de-los-licantropos_portada_ebook.jpg"
+valores = ["El hombre lobo", "De Petronio a Saki", "Actas de los procesos de licantropía"]
+
+[[coleccion.libros]]
+slug = "momias"
+asin = "B0HV9BKNDH"
+titulo = "El libro de las momias"
+portada = "../el-libro-de-las-momias/cubierta/el-libro-de-las-momias_portada_ebook.jpg"
+valores = ["Los muertos de Egipto", "De Heródoto a Lovecraft", "Doce láminas, con grabados de la Description de l’Égypte"]
