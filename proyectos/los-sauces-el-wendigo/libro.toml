@@ -1,0 +1,30 @@
+# Los sauces · El Wendigo · Límite Abisal II (tapa blanda, publicado: ISBN 9798254553366, 10,50 €).
+# Reedición (decisión del responsable, 22-12-2026): traducciones con licencia revisadas frente a los originales (Gutenberg
+# n.º 11438 y 10897), plantilla de la casa, apéndice nuevo, cubierta de Límite Abisal con imagen nueva de la API de OpenAI.
+# El texto (traducción con licencia) está solo en gabinete-coordinacion/privado/los-sauces-el-wendigo/texto/: se copia a
+# texto/ para maquetar y se borra después (no se sube a este repositorio).
+coleccion = "limite-abisal"
+titulo = "Los sauces · El Wendigo"   # en KDP figura «Los Sauces – El Wendigo»
+autor = "Algernon Blackwood"
+volumen = "II"
+isbn = "9798254553366"        # mismo ISBN que la edición publicada (reedición)
+creditos_obra = [
+  "Títulos originales: «The Willows» (en The Listener and Other Stories, Eveleigh Nash, Londres, 1907) y «The Wendigo» (en The Lost Valley and Other Stories, Eveleigh Nash, Londres, 1910)",
+  "Algernon Blackwood (1869-1951). Edición publicada con la licencia correspondiente.",
+  "Edición revisada, 2026.",
+]
+traduccion = "Traducción: Merel Funkee, revisada para esta edición por El Gabinete Negro"   # PENDIENTE: confirmar con el responsable (licencia de las dos traducciones)
+nota_dp = "Textos publicados con la licencia correspondiente."
+capitulos_en_impar = false
+
+[cubierta]
+ilustracion = "cubierta/ilustracion_20261222_1357_1_x1-5.png"   # API de OpenAI (gpt-image-2), 22-12-2026, 1 imagen, ampliada x1,5
+grabado = false
+encuadre = [0.5, 0.5]
+titulo_portada = "LOS SAUCES|EL WENDIGO"
+subtitulo_portada = "Dos relatos de lo desconocido"
+papel = "crema"
+paginas = 132            # maqueta de la reedición (22-12-2026)
+sinopsis = "Dos amigos bajan el Danubio en canoa y acampan en una isla de arena, en medio de un mar de sauces que el viento no deja de agitar. Al caer la noche, algo empieza a buscarlos.\n\nEn los bosques del norte de Canadá, un guía de caza oye pronunciar su nombre en la oscuridad y sale corriendo hacia ella. Por la mañana solo quedan sus huellas en la nieve, cada vez más largas.\n\nLos dos relatos más célebres de Algernon Blackwood, a los que Lovecraft situó en la cima del horror sobrenatural."
+cita = "«…hemos acampado en un punto donde su región toca la nuestra»."
+cita_autor = "Algernon Blackwood"
