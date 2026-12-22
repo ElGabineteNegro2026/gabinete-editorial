@@ -3,19 +3,21 @@
 22-12-2026. Traducciones propias e íntegras del inglés, sin consultar versiones españolas.
 
 ## Collins, «The Dream-Woman»
-- **El texto de la fuente está recortado.** Cotejado con *The Queen of Hearts* (Project Gutenberg n.º 1917): la antología
-  de Gutenberg n.º 74549 suprime el marco (cap. I: el médico rural y el posadero que ven a Isaac dormir de día en la
-  cuadra) y el epílogo del posadero (unas 350 palabras: Isaac trabaja ahora en su posada, conserva la navaja y no duerme a
-  las dos de la madrugada; «She’s looking for me»; «Who can tell?»). El resto coincide, salvo variantes menudas y las
-  divisiones de capítulo, también suprimidas. Se traduce la fuente encargada; la nota de cabecera avisa de que falta el marco.
+- **Texto completo.** La primera base (Gutenberg n.º 74549) suprimía el marco inicial (cap. I: el médico rural y el
+  posadero que ven a Isaac dormir de día en la cuadra), el epílogo del posadero y las divisiones de capítulo. Todo ello se ha
+  traducido de *The Queen of Hearts* (Gutenberg n.º 1917, `fuente/08_collins_completo.txt`) e integrado el 22-12-2026, con
+  los cuatro capítulos del original. No se incluye el marco del libro (el «hermano Morgan» que lee el relato). Cotejadas las
+  dos fuentes palabra por palabra, el resto solo difiere en variantes menudas que no afectan a la traducción.
+- Las palabras de Isaac dormido (cap. I) repiten casi a la letra las del papel y las de la madre (cap. III); si se toca un
+  pasaje, hay que tocar los demás.
 - La antología fecha *The Queen of Hearts* en 1860; la primera edición es de 1859 (así en la nota de cabecera).
-- **Dream-Woman**: en el texto, «la Mujer del Sueño», porque «mujer soñada» se lee en español como «mujer ideal» y no
-  sirve en boca de la madre aterrada. El título «La mujer soñada» se mantiene, según el glosario (véase «Dudas»).
+- **Dream-Woman**: «la Mujer del Sueño», porque «mujer soñada» se lee en español como «mujer ideal» y no sirve en boca de
+  la madre aterrada. El título es ahora «La mujer del sueño» (decisión editorial, 22-12-2026).
 - **Knife / clasp-knife**: «cuchillo» hasta que Isaac ve qué es; desde ahí, siempre «navaja» («cachas de asta de ciervo»).
 - Tratamiento: Isaac, de usted a su madre; ella lo tutea. Posadero, mancebo e Isaac, de usted. Isaac y Rebecca, de usted en
   el primer encuentro y de tú una vez prometidos.
 - «Unlucky Isaac» → «Isaac Malasuerte». Se conservan millas, pulgada, pinta y peniques.
-- Párrafos: 148 → 150 (dos intervenciones separadas de su narración).
+- Párrafos (texto de la primera base): 148 → 150 (dos intervenciones separadas de su narración).
 
 ## Crawford, «For the Blood Is the Life»
 - **Cursivas de la fuente**: no son énfasis. Marcan enteros los párrafos del marco (la torre, Holger) en el intermedio y en
@@ -27,10 +29,6 @@
 - «It was the eyes that grew dim» es ambiguo (¿los ojos de ella o los de él?); se deja igual de abierto: «Eran los ojos lo
   que se iba enturbiando».
 - Párrafos: 71 → 72 (una intervención separada de su narración).
-
-## Dudas
-1. ¿Añadir el marco y el epílogo de Collins, o al menos el epílogo? El final cambia mucho.
-2. ¿Título «La mujer del sueño» en lugar de «La mujer soñada»? Concordaría con el texto y evitaría el equívoco.
 
 ## Para el apéndice
 - Collins: de «The Ostler» (1855) a «The Dream-Woman» (1859); la hora y el día del nacimiento como cita fatal; la

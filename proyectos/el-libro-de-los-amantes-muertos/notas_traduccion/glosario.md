@@ -6,7 +6,7 @@ otros textos la añade aquí (sección del relato) en la misma tanda.
 ## Normas generales de la casa
 - Español de España, culto y sobrio, sin arcaísmos de pega ni anglicismos/galicismos de calco.
 - **Nombres de pila de los personajes en su lengua original** (decisión del 3-12-2026): Spiridion, Medea, Clarimonde,
-  Romuald, Leonore… Nunca se hispanizan. Personajes históricos con forma española asentada (papas, reyes): forma española.
+  Romuald, Lenore… Nunca se hispanizan. Personajes históricos con forma española asentada (papas, reyes): forma española.
 - Topónimos: forma española si es usual (Florencia, Roma, Venecia, Calabria, Corinto); si no, el original (Urbania,
   Stimigliano).
 - Comillas latinas « » (y “ ” dentro); raya — en diálogos e incisos; puntos suspensivos …; cursiva para títulos,
@@ -82,7 +82,7 @@ otros textos la añade aquí (sección del relato) en la misma tanda.
 
 ## Normas comunes de la noche del 22-12-2026 (relatos 03-08 y 10-12)
 - Títulos: 03 «LA AVENTURA DEL ESTUDIANTE ALEMÁN» · 04 «LA MUERTA ENAMORADA» · 05 «EXTRAÑO SUCESO EN LA VIDA DEL PINTOR
-  SCHALKEN» · 07 «LA DAMA PÁLIDA» · 08 «LA MUJER SOÑADA» · 10 «LA MUERTA» · 11 «LA RECONCILIACIÓN» y «LA HISTORIA DE
+  SCHALKEN» · 07 «LA DAMA PÁLIDA» · 08 «LA MUJER DEL SUEÑO» · 10 «LA MUERTA» · 11 «LA RECONCILIACIÓN» y «LA HISTORIA DE
   O-TEI» (un `##` cada una, mismo fichero) · 12 «PORQUE LA SANGRE ES LA VIDA».
 - Nombres de pila en el original: Romuald, Clarimonde, Sérapion (04); Gottfried Wolfgang (03); Hedwige, Grégoriska, Kostaki,
   Smérande (07; se respeta la grafía francesa de Dumas); Isaac, Rebecca (08); Cristina, Angelo, Antonio, Alario (12);
@@ -92,13 +92,13 @@ otros textos la añade aquí (sección del relato) en la misma tanda.
 - Capítulos internos de Dumas y de otros relatos: encabezado centrado en negrita `->**LOS MONTES CÁRPATOS**<-`, nunca `##`.
 - Cada traductor añade abajo, en la sección de su relato, solo lo que afecte a otros textos o al apéndice.
 
-## «La mujer soñada» (Collins) y «Porque la sangre es la vida» (Crawford) · textos 08 y 12
-- «the Dream-Woman» → en el texto, «la Mujer del Sueño» (el título sigue siendo «LA MUJER SOÑADA»); el arma, «navaja» de
+## «La mujer del sueño» (Collins) y «Porque la sangre es la vida» (Crawford) · textos 08 y 12
+- «the Dream-Woman» → en el texto, «la Mujer del Sueño» (título del relato: «LA MUJER DEL SUEÑO», decisión editorial del 22-12-2026); el arma, «navaja» de
   «cachas de asta de ciervo»: así debe citarse en prólogo, apéndice y sinopsis.
 - «the Thing» → «la Cosa» (mayúscula). «The blood is the life» → «la sangre es la vida» (Deuteronomio 12, 23).
 
 ## «La dama pálida» (Dumas, 1849) · `texto/07_la-dama-palida.md`
-- Cita la balada de Bürger: «la Lenore de la balada de Bürger». Igualar con la forma del nombre que se fije en el texto 01.
+- Cita la balada de Bürger: «la Lenore de la balada de Bürger». Coincide con el texto 01 («LENORE»).
 - Brankovan (grafía única), Koproli, Waivady, el padre Bazile; Hedwige (no Hedwig). Montes Krapachs → «montes Cárpatos».
 - *meurtrier* → «asesino»; *buis bénit* → «ramo bendito». *Vatar* y *Nisham*, en cursiva.
 - Notas y temas para el apéndice (también de «La muerta», 10): `notas_traduccion/dumas_maupassant.md`.
@@ -110,3 +110,15 @@ otros textos la añade aquí (sección del relato) en la misma tanda.
 - Hearn: samurái, Kioto; *zokumyō*, *butsudan* en cursiva; Nagao Chōsei; O-Tei; «Tierra Pura»; «siete existencias».
 - Los textos de Hearn llevan notas al pie `^[…]` marcadas (*N. del A.*) o (*N. del T.*).
 - Notas y temas para el apéndice: `notas_traduccion/gautier_irving_hearn.md`.
+
+## «Lenore» (Bürger), «La novia de Corinto» (Goethe) y *El estudiante de Salamanca* (Espronceda) · textos 01, 02 y 06
+- Título y nombre: **«LENORE»** / Lenore (grafía de Bürger; nunca «Leonore» ni «Leonor»); Wilhelm.
+- «Die Todten reiten schnell» → **«los muertos van deprisa»**: así debe citarse en prólogo, apéndice, sinopsis y redes.
+- Espronceda: «don Félix de Montemar», «doña Elvira», «don Diego de Pastrana»; se cita por el texto 06.
+- Notas y temas para el apéndice: `notas_traduccion/baladas.md`.
+
+## «Extraño suceso en la vida del pintor Schalken» (Le Fanu) · texto 05
+- En el relato, «Schalken» y «Douw» (grafías de Le Fanu); al hablar del pintor histórico (nota, prólogo, apéndice),
+  «Schalcken» y «Dou». «Godfrey» → «Godfried». *mynheer* siempre en cursiva y minúscula. «Leiden», «Rotterdam».
+- Cita para prólogo, apéndice y sinopsis: «Los muertos y los vivos nunca pueden ser uno: Dios lo ha prohibido».
+- Notas y temas para el apéndice: `notas_traduccion/lefanu.md`.

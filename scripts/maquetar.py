@@ -48,9 +48,47 @@ def runs(texto):
             out.append([trozo, ""])
     return out
 
-IMAGEN = re.compile(r"^!\[(.*)\]\((.+)\)$")
+IMAGEN = re.compile(r"^!\[(.*)\]\(([^)]+)\)(?:\{([\d.]+)cm\})?$")   # «{7cm}» opcional: ancho en el PDF
 # Lámina a página completa (Archivo Arcano): «@lamina ruta | pie» en cualquier línea del relato → página par frente a su apertura
 LAMINA = re.compile(r"^@lamina\s+([^|]+?)\s*(?:\|\s*(.*))?$")
+
+# Edición bilingüe enfrentada (22-12-2026, *El albatros y el cuervo*): «@bilingue original.txt traduccion.txt [max=N]» (N, estrofas por página)
+# en una línea del capítulo. Los dos ficheros van por estrofas (línea en blanco entre ellas), con el mismo número de estrofas y
+# de versos. Página par, original; impar, traducción. Dentro de una estrofa: «~glosa marginal», «@voz» (rótulo),
+# «~~» (punto donde se puede partir) y, solo en la traducción, «!ruta | pie» (lámina a página completa, colocada por pares).
+# Una estrofa de una línea en mayúsculas es un subtítulo. Solo sale en el PDF de imprenta.
+BILINGUE = re.compile(r"^@bilingue\s+(\S+)\s+(\S+)(?:\s+max=(\d+))?$")
+
+def lee_bilingue(f1, f2):
+    a, b = ([e.split("\n") for e in re.split(r"\n\s*\n", f.read_text(encoding="utf-8").strip())] for f in (f1, f2))
+    if len(a) != len(b): sys.exit(f"@bilingue: {f1.name} tiene {len(a)} estrofas y {f2.name}, {len(b)}")
+    items, base = [], f2.parent.parent
+    for ea, eb in zip(a, b):
+        lams = [l[1:].partition("|") for l in eb if l.startswith("!")]
+        def lado(e):
+            return {"glosas": [runs(l[1:].strip()) for l in e if re.match(r"~[^~]", l)],
+                    "trozos": [[([[l[1:], "voz"]] if l.startswith("@") else runs(l)) for l in t if not re.match(r"~[^~]|!", l)]
+                               for t in _parte(e)]}
+        def _parte(e):
+            t = [[]]
+            for l in e:
+                if l.strip() == "~~": t.append([])
+                else: t[-1].append(l)
+            return t
+        x, y = lado(ea), lado(eb)
+        if [len(t) for t in x["trozos"]] != [len(t) for t in y["trozos"]]:
+            sys.exit(f"@bilingue: versos distintos en la estrofa «{eb[0]}»")
+        if len(eb) == 1 and eb[0].isupper():
+            items.append({"titulo": [ea[0], eb[0]]}); continue
+        laminas = []
+        for ruta, _, pie in lams:
+            r = (base / ruta.strip()).resolve()
+            if not r.exists(): sys.exit(f"Falta la lámina {r}")
+            laminas.append({"imagen": str(r.relative_to(RAIZ)), "pie": runs(pie.strip())})
+        for i, (tx, ty) in enumerate(zip(x["trozos"], y["trozos"])):
+            items.append({"en": tx, "es": ty, "seguido": i > 0, "gen": x["glosas"] if i == 0 else [],
+                          "ges": y["glosas"] if i == 0 else [], "laminas": laminas if i == 0 else []})
+    return items
 
 def bloques_de(lineas, base=RAIZ):
     """Convierte líneas Markdown (sin títulos) en bloques.
@@ -78,12 +116,17 @@ def bloques_de(lineas, base=RAIZ):
             cierra(); bloques.append({"centrado": runs(s[2:-2].strip())}); continue
         if s.startswith("-->"):
             cierra(); bloques.append({"derecha": runs(s[3:].strip())}); continue
+        m = BILINGUE.match(s)
+        if m:
+            cierra(); bloques.append({"bilingue": lee_bilingue(base / m.group(1), base / m.group(2)),
+                                       "max": int(m.group(3) or 99)}); continue
         m = IMAGEN.match(s)
         if m:
             ruta = (base / m.group(2)).resolve()
             if not ruta.exists():
                 sys.exit(f"Falta la imagen {ruta}")
-            cierra(); bloques.append({"imagen": str(ruta.relative_to(RAIZ)), "pie": runs(m.group(1).strip())}); continue
+            cierra(); bloques.append({"imagen": str(ruta.relative_to(RAIZ)), "pie": runs(m.group(1).strip()),
+                                       **({"ancho_cm": float(m.group(3))} if m.group(3) else {})}); continue
         buf.append(s)
     cierra()
     return bloques

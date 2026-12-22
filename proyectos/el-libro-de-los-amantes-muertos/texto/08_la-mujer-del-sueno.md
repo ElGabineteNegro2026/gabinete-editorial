@@ -1,8 +1,64 @@
-## LA MUJER SOÑADA
+## LA MUJER DEL SUEÑO
 
 -->*Wilkie Collins, «The Dream-Woman» (1855)*
 
-> *Apareció como «The Ostler» en el número navideño de 1855 de* Household Words, *la revista de Dickens, y pasó, revisado, a* The Queen of Hearts *(1859). Aquí se ofrece la historia de Isaac sin el marco que la envolvía en aquel libro. Wilkie Collins (1824-1889), londinense, escribió después* La dama de blanco *y* La piedra lunar. *Un mozo de cuadra sin fortuna pasa una noche de otoño en una posada solitaria y ve junto a su cama a una mujer rubia con una navaja en la mano. ¿Sueño o fantasma? Años más tarde, a la puerta de una botica, un rostro lo obliga a volver la cabeza.*
+> *Apareció como «The Ostler» en el número navideño de 1855 de* Household Words, *la revista de Dickens, y pasó, revisado, a* The Queen of Hearts *(1859), cuyo texto se sigue aquí completo. Wilkie Collins (1824-1889), londinense, escribió después* La dama de blanco *y* La piedra lunar. *Un médico rural encuentra en la cuadra de una posada a un viejo mozo que duerme de día y habla en sueños de una mujer rubia y una navaja. El posadero, ante una botella de jerez, le cuenta por qué aquel hombre no se atreve a dormir de noche.*
+
+->**I**<-
+
+No llevaba yo mucho más de seis semanas ejerciendo de médico rural cuando me llamaron de una población vecina para celebrar consulta con el facultativo del lugar sobre un caso de enfermedad gravísima.
+
+La noche anterior, al cabo de una larga cabalgada, mi caballo había caído conmigo y se había hecho, por suerte, mucho más daño que su amo. Privado de los servicios del animal, salí hacia mi destino en la diligencia (no había entonces ferrocarriles), con la esperanza de regresar por la tarde del mismo modo.
+
+Terminada la consulta, fui a la posada principal del pueblo a esperar el coche. Llegó lleno por dentro y por fuera. No me quedaba más recurso que volver a casa lo más barato que pudiera, alquilando un cabriolé. El precio que me pidieron por el servicio me pareció tan abusivo que resolví buscar una posada de menos pretensiones y probar si cerraba mejor trato con un establecimiento menos próspero.
+
+Pronto encontré una casa que prometía, deslucida y tranquila, con una muestra anticuada que a todas luces nadie había repintado en muchos años. El dueño, en este caso, no desdeñaba una ganancia modesta y, en cuanto nos pusimos de acuerdo, tocó la campana del patio para pedir el cabriolé.
+
+—¿No ha vuelto Robert del recado? —preguntó el posadero al camarero que acudió a la llamada.
+
+—No, señor, no ha vuelto.
+
+—Pues entonces tendrás que despertar a Isaac.
+
+—¡Despertar a Isaac! —repetí—. Curioso me parece. ¿Es que aquí los mozos de cuadra se acuestan de día?
+
+—Este sí —dijo el posadero, sonriendo para sí de una manera algo extraña.
+
+—Y además sueña —añadió el camarero—. No se me olvidará el susto que me llevé la primera vez que lo oí.
+
+—Tú no te metas en eso —replicó el dueño—. Ve y despierta a Isaac, que el señor está esperando su cabriolé.
+
+El tono del posadero y el del camarero expresaban mucho más de lo que decía ninguno de los dos. Empecé a sospechar que quizá estuviera sobre la pista de algo que me interesara profesionalmente, como médico, y pensé que me gustaría ver al mozo de cuadra antes de que el camarero lo despertara.
+
+—Espere un momento —intervine—. Tengo cierto capricho de ver a ese hombre antes de que lo despierten. Soy médico; y, si ese extraño dormir y soñar suyo se debe a algún trastorno del cerebro, tal vez pueda decirles qué hacer con él.
+
+—Me parece a mí que su mal no hay médico que lo cure, señor —dijo el posadero—; pero, si quiere usted verlo, por mí no hay inconveniente.
+
+Me guio por un patio y un pasillo hasta las cuadras, abrió una de las puertas y, quedándose él fuera, me dijo que me asomara.
+
+Me encontré en una cuadra de dos plazas. En una de ellas un caballo mascaba su pienso; en la otra, un viejo dormía tendido sobre la paja.
+
+Me incliné y lo miré con atención. Era un rostro marchito, desolado. Tenía las cejas dolorosamente fruncidas y la boca muy apretada, con las comisuras caídas.
+
+Las mejillas hundidas y arrugadas y el cabello ralo y entrecano contaban por sí solos la historia de alguna pena o de algún sufrimiento pasado. Cuando lo miré por primera vez respiraba convulsivamente, y un momento después empezó a hablar en sueños.
+
+—¡Despierten! —le oí decir, en un susurro rápido, entre los dientes apretados—. ¡Despierten! ¡Al asesino!
+
+Movió despacio un brazo flaco hasta dejarlo apoyado sobre la garganta, se estremeció un poco y se dio la vuelta en la paja. Luego el brazo se apartó de la garganta, y la mano se tendió y se aferró al lado hacia el que se había vuelto, como si creyera agarrarse al borde de algo. Vi que movía los labios y me incliné más sobre él. Seguía hablando dormido.
+
+—Ojos de un gris claro —murmuraba—, y el párpado izquierdo algo caído; pelo rubio como el lino, con un mechón de amarillo dorado… Eso es, madre… Brazos blancos, con vello; mano pequeña, de señora, con un tono rojizo bajo las uñas. La navaja…, siempre la maldita navaja…, primero por un lado, luego por el otro. ¡Ah, demonio de mujer! ¿Dónde está la navaja?
+
+Con las últimas palabras alzó la voz, y de repente se puso inquieto. Lo vi estremecerse sobre la paja; se le crispó el rostro marchito y levantó de golpe las dos manos, con un jadeo breve y convulso. Dieron contra el fondo del pesebre bajo el que yacía, y el golpe lo despertó. Apenas tuve tiempo de escabullirme por la puerta y cerrarla antes de que abriera del todo los ojos y recobrara el sentido.
+
+—¿Sabe usted algo de la vida pasada de ese hombre? —le pregunté al posadero.
+
+—Sí, señor, la sé casi entera —fue la respuesta—, y es una historia de las más raras. Casi nadie se la cree. Pero es verdad, con todo y con eso. Fíjese usted en él, si no —prosiguió el posadero, volviendo a abrir la puerta de la cuadra—. ¡Pobre diablo! Lo tienen tan rendido esas noches sin sosiego que ya se ha vuelto a dormir.
+
+—No lo despierte —dije—; no me corre prisa el cabriolé. Esperemos a que vuelva el otro del recado. Y, entretanto, ¿qué le parece si me sirven algo de almorzar y una botella de jerez, y viene usted a ayudarme a dar cuenta de ella?
+
+El corazón de mi anfitrión, como había previsto, se me abrió al calor de su propio vino. Pronto se mostró comunicativo en lo tocante al hombre que dormía en la cuadra, y poco a poco le fui sacando la historia entera. Por extravagantes e increíbles que hayan de parecer a todo el mundo los hechos, aquí se refieren tal como los oí y tal como sucedieron.
+
+->**II**<-
 
 Hace algunos años vivía en las afueras de una gran ciudad portuaria de la costa occidental de Inglaterra un hombre de condición humilde llamado Isaac Scatchard. Se ganaba el sustento con lo que le saliera como mozo de cuadra en las posadas y, de vez en cuando, si las cosas le iban bien, con algún empleo temporal de ayudante en las caballerizas de una casa particular. Aunque era leal, formal y honrado, prosperaba poco en su oficio. Su mala suerte era proverbial entre los vecinos. Siempre perdía las buenas ocasiones sin tener culpa de ello, y siempre duraba más al servicio de gente muy amable que no pagaba puntualmente los salarios. En su barrio lo apodaban «Isaac Malasuerte», y nadie podía decir que no tuviera el mote bien merecido.
 
@@ -89,6 +145,8 @@ Isaac pagó la cuenta, y el posadero lo acompañó a la puerta principal; mientr
 Se separaron sin cruzar una palabra más. Había cesado la lluvia, pero la noche era oscura y el viento más crudo que nunca. Poco le importaban a Isaac la oscuridad, el frío y la incertidumbre del camino. Aunque lo hubieran echado al páramo en plena tormenta, habría sido un alivio después de lo que había sufrido en la alcoba de la posada.
 
 ¿Qué era la mujer rubia de la navaja? ¿Criatura de un sueño, o esa otra criatura del mundo desconocido que los hombres llaman fantasma? No lograba sacar nada en claro de aquel misterio; y nada había sacado cuando, el miércoles a mediodía, después de extraviarse muchas veces, se vio por fin de nuevo en el umbral de su casa.
+
+->**III**<-
 
 La madre salió impaciente a recibirlo. Solo con verle la cara supo que algo malo ocurría.
 
@@ -204,6 +262,8 @@ La madre inclinó aún más la cabeza.
 
 Él se agachó y le dio un beso. En ese momento la sombra volvió a la ventana, y el rostro fatal atisbó, curioso, una vez más.
 
+->**IV**<-
+
 Tres semanas después, Isaac y Rebecca eran marido y mujer. Cuanto había de irremediablemente terco y obstinado en la naturaleza de aquel hombre parecía haberse cerrado en torno a su pasión fatal, hasta fijársela en el corazón como en una fortaleza.
 
 Desde aquella primera entrevista en la salita, no hubo razón capaz de convencer a la señora Scatchard de que viera de nuevo a la mujer de su hijo, ni aun de que hablase de ella cuando Isaac, ya casado, se esforzaba en defender su causa.
@@ -303,3 +363,17 @@ Aguardó fuera, sin perder de vista la casa, hasta que se hizo de día. Entonces
 ¿Adónde había ido? No había lengua mortal que pudiera decírselo. La oscuridad había cubierto su huida, y cuando rompió el día nadie supo decir dónde la había encontrado la luz.
 
 Antes de abandonar para siempre la casa y la ciudad, Isaac encargó a un vecino y amigo que vendiera sus muebles por lo que quisieran dar y destinase el producto a pagar a la policía para que la buscase. El encargo se cumplió con honradez y se gastó todo el dinero, pero las pesquisas no condujeron a nada. La ganzúa caída en el suelo de la alcoba quedó como el último e inútil rastro de la Mujer del Sueño.
+
+Al llegar a este punto del relato el posadero hizo una pausa y, volviéndose hacia la ventana de la sala en que estábamos sentados, miró en dirección al patio de las cuadras.
+
+—Hasta aquí —dijo— le cuento a usted lo que me contaron a mí. Lo poco que queda por añadir lo he visto yo mismo. Entre dos y tres meses después de los sucesos que acabo de referirle se me presentó Isaac Scatchard, marchito y envejecido antes de tiempo, tal como lo ha visto usted hoy. Traía consigo sus buenos informes y venía a pedir trabajo. Como sabía que mi mujer y él eran parientes lejanos, lo tomé a prueba en atención a ese parentesco, y me gustó, a pesar de sus rarezas. No hay en Inglaterra hombre más sobrio, más honrado ni mejor dispuesto. En cuanto a que no sosiegue de noche y se pase durmiendo los ratos libres del día, ¿a quién puede extrañarle, después de oír su historia? Además, nunca protesta si lo despiertan cuando hace falta, así que, al fin y al cabo, no es mucha la molestia.
+
+—Supongo que tendrá miedo de que le vuelva aquel sueño espantoso y de despertarse a oscuras —dije yo.
+
+—No —contestó el posadero—. El sueño le vuelve tan a menudo que a estas alturas ya lo sobrelleva con bastante resignación. Es su mujer la que lo tiene en vela por las noches; me lo ha dicho muchas veces.
+
+—¡Cómo! ¿No se ha vuelto a saber de ella?
+
+—Nunca. Isaac tiene siempre una sola idea sobre ella: que está viva y que lo anda buscando. Creo que ni por el rescate de un rey se dejaría vencer del sueño hacia las dos de la madrugada. A las dos de la madrugada, dice, es cuando ella dará con él cualquier día de estos. A las dos de la madrugada, todas las noches del año, es cuando quiere estar más seguro de que lleva bien guardada encima la navaja. No le importa quedarse solo con tal de estar despierto, salvo la víspera de su cumpleaños, porque esa noche cree firmemente que corre peligro de muerte. Desde que está aquí solo ha cumplido años una vez, y se quedó en vela con el portero de noche. «Me está buscando»: eso es todo lo que dice cuando alguien le habla de la única angustia de su vida. «Me está buscando». Puede que tenga razón. Puede que lo esté buscando. ¿Quién sabe?
+
+—¿Quién sabe? —dije yo.

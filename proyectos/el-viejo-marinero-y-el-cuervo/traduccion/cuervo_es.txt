@@ -1,3 +1,4 @@
+!laminas/cuervo_03_medianoche-lugubre.jpg | «Cierta medianoche lúgubre, mientras, débil y cansado, / meditaba en raros libros de un saber de antigua edad»
 Cierta medianoche lúgubre, mientras, débil y cansado,
 meditaba en raros libros de un saber de antigua edad,
 cabeceando, ya dormido casi, oí de pronto un golpe,
@@ -5,6 +6,10 @@ como de alguien que llamara suavemente a mi portal.
 «Es —me dije— una visita que ha llamado a mi portal;
 eso es todo, y nada más».
 
+!laminas/cuervo_04_el-lugubre-diciembre.jpg | «Ah, lo tengo muy presente: fue en el gélido diciembre»
+!laminas/cuervo_05_dolor-por-leonora.jpg | «vanamente había buscado / en mis libros fin al duelo por Lenore, que no está»
+!laminas/cuervo_06_la-leonora-perdida.jpg | «… por Lenore, que no está»
+!laminas/cuervo_07_la-doncella-radiante.jpg | «la radiante y rara virgen que los ángeles allá / nombran, y aquí nunca más.»
 Ah, lo tengo muy presente: fue en el gélido diciembre,
 y en el suelo cada brasa, al morir, un espectral
 signo urdía. Ansiaba el alba; vanamente había buscado
@@ -12,6 +17,7 @@ en mis libros fin al duelo por Lenore, que no está;
 la radiante y rara virgen que los ángeles allá
 nombran, y aquí nunca más.
 
+!laminas/cuervo_08_un-visitante-a-la-puerta.jpg | «Es tan solo una visita que suplica en el umbral, / un tardío visitante que suplica en el umbral»
 El sedoso, triste, incierto roce de cortinas púrpuras
 me turbaba, me llenaba de terrores sin igual;
 y, por acallar los golpes de mi pecho, repetía:
@@ -19,6 +25,7 @@ y, por acallar los golpes de mi pecho, repetía:
 un tardío visitante que suplica en el umbral;
 eso es todo, y nada más».
 
+!laminas/cuervo_09_tinieblas-y-nada-mas.jpg | «Y abrí entonces el portal: / sombras solo, y nada más.»
 Cobró fuerzas pronto el alma, y, sin vacilar ya un punto:
 «Caballero —dije—, o dama, vuestra venia he de implorar;
 mas es cierto que dormía, y llamasteis con tal tiento,
@@ -26,6 +33,7 @@ y tan quedo fue ese toque, ese toque en mi portal,
 que dudé si os escuchaba». Y abrí entonces el portal:
 sombras solo, y nada más.
 
+!laminas/cuervo_10_suenos-que-nadie-oso-sonar.jpg | «entre miedos, dudas, sueños que no osó soñar mortal»
 Largo rato, en esa hondura escrutando, estuve absorto,
 entre miedos, dudas, sueños que no osó soñar mortal;
 mas ni un son rompió el silencio, ni dio seña la quietud,
@@ -33,6 +41,7 @@ y «¿Lenore?» fue la sola voz que allí se oyó sonar:
 yo la susurré, y un eco «¡Lenore!» dijo detrás;
 eso solo, y nada más.
 
+!laminas/cuervo_11_algo-en-la-ventana.jpg | «Algo —dije—, cierto es, algo hay detrás de mi ventana; / miremos, pues, qué la toca, para el misterio explorar»
 Volví al cuarto, y en mi pecho toda el alma se abrasaba;
 pronto oí de nuevo un golpe, algo más fuerte quizá.
 «Algo —dije—, cierto es, algo hay detrás de mi ventana;
@@ -40,6 +49,9 @@ miremos, pues, qué la toca, para el misterio explorar;
 calma, corazón, un punto, y el misterio explora ya:
 es el viento, y nada más».
 
+!laminas/cuervo_12_abri-el-postigo.jpg | «Abrí entonces los postigos, y, entre un revolar de plumas»
+!laminas/cuervo_13_un-majestuoso-cuervo.jpg | «entró un cuervo majestuoso de la santa antigüedad. / No hizo reverencia alguna, ni un instante se detuvo»
+!laminas/cuervo_14_sobre-el-busto-de-palas.jpg | «y en un busto allí de Palas se posó, sobre el portal: / se posó allí, y nada más.»
 Abrí entonces los postigos, y, entre un revolar de plumas,
 entró un cuervo majestuoso de la santa antigüedad.
 No hizo reverencia alguna, ni un instante se detuvo;
@@ -47,6 +59,7 @@ mas, con aire de gran dama o señor, fue a mi portal
 y en un busto allí de Palas se posó, sobre el portal:
 se posó allí, y nada más.
 
+!laminas/cuervo_15_la-ribera-nocturna.jpg | «viejo cuervo torvo, errante de la orilla nocturnal»
 Aquel pájaro de ébano movió a risa mi tristeza
 con el grave y serio porte de su adusta dignidad.
 «Aunque rapada la cresta —dije—, tú no eres cobarde,
@@ -61,6 +74,7 @@ se le concedió ver ave encima de su portal,
 ave o bestia sobre el busto esculpido en su portal,
 con tal nombre: «Nunca más».
 
+!laminas/cuervo_16_otros-amigos-volaron.jpg | «Amigos volaron ya; / él, al alba, cual volaron mis esperanzas, se irá.»
 Mas el cuervo, solitario sobre el busto sosegado,
 solo dijo aquello, el alma entera puesta en su hablar.
 No añadió ni una palabra, ni una pluma agitó luego,
@@ -75,6 +89,7 @@ acosó sin dar respiro, hasta hacer de su cantar
 un responso a la Esperanza, con el lúgubre compás
 de aquel “nunca… nunca más”».
 
+!laminas/cuervo_17_enlazando-fantasias.jpg | «me di a unir unas con otras / mil quimeras»
 Mas el cuervo aún movía mi tristeza a sonreír,
 y un sillón rodé ante el ave, ante el busto y el portal;
 y, en el terciopelo hundido, me di a unir unas con otras
@@ -82,6 +97,7 @@ mil quimeras, indagando qué aquel pájaro augural,
 qué aquel torvo, flaco, feo, negro pájaro augural
 graznaba en su «Nunca más».
 
+!laminas/cuervo_18_el-terciopelo-violeta.jpg | «rozará Ella, ¡ay!, nunca más.»
 Esto cavilaba, absorto, sin decir sílaba al ave
 cuyos ojos de ascua ardían en mi pecho más y más;
 esto y más adivinaba, reclinada la cabeza
@@ -89,6 +105,7 @@ en el blando terciopelo donde se goza el fanal,
 y que, malva terciopelo donde se goza el fanal,
 rozará Ella, ¡ay!, nunca más.
 
+!laminas/cuervo_19_los-angeles-del-olvido.jpg | «¡Infeliz! —grité—. Tu Dios te ha mandado por sus ángeles / una tregua, y el nepente que a Lenore hará olvidar»
 Se espesó, creí, el ambiente, perfumado de incensario
 invisible, y serafines por la alfombra oí pasar.
 «¡Infeliz! —grité—. Tu Dios te ha mandado por sus ángeles
@@ -96,6 +113,8 @@ una tregua, y el nepente que a Lenore hará olvidar:
 ¡bebe, oh, bebe ese nepente, y a Lenore olvida ya!»
 Dijo el cuervo: «Nunca más».
 
+!laminas/cuervo_20_la-casa-del-horror.jpg | «a esta casa del Espanto»
+!laminas/cuervo_21_hay-balsamo-en-galaad.jpg | «¿Hay bálsamo en Galaad? ¡Dilo, dilo por piedad!»
 «¡Profeta —dije— del daño! ¡Siempre profeta, ave o diablo!
 Ya el Tentador te mandara, ya te echara el temporal,
 solo, pero no vencido, a un país yermo y hechizado,
@@ -103,6 +122,7 @@ a esta casa del Espanto: di, te imploro, la verdad:
 ¿Hay bálsamo en Galaad? ¡Dilo, dilo por piedad!»
 Dijo el cuervo: «Nunca más».
 
+!laminas/cuervo_22_en-el-distante-eden.jpg | «di a esta alma dolorida si podrá, en Edén distante, / a la santa a quien los ángeles llaman Lenore, abrazar»
 «¡Profeta —dije— del daño! ¡Siempre profeta, ave o diablo!
 ¡Por el cielo que nos cubre, por el Dios de nuestro altar,
 di a esta alma dolorida si podrá, en Edén distante,
@@ -110,6 +130,8 @@ a la santa a quien los ángeles llaman Lenore, abrazar;
 a la rara, a la radiante virgen Lenore, abrazar!»
 Dijo el cuervo: «Nunca más».
 
+!laminas/cuervo_23_senal-de-despedida.jpg | «¡Sea tu adiós esa palabra, ave o diablo!»
+!laminas/cuervo_24_la-ribera-plutonica.jpg | «¡Vuelve, vuelve a la tormenta, junto al plutónico mar!»
 «¡Sea tu adiós esa palabra, ave o diablo! —clamé, en pie—.
 ¡Vuelve, vuelve a la tormenta, junto al plutónico mar!
 ¡No me dejes pluma negra, prenda vil de tu mentira!
@@ -117,6 +139,8 @@ Dijo el cuervo: «Nunca más».
 ¡Saca el pico de mi pecho, y tu forma del umbral!»
 Dijo el cuervo: «Nunca más».
 
+!laminas/cuervo_25_la-sombra-en-el-suelo.jpg | «y mi alma, de esa sombra que en el suelo flota, ya / no ha de alzarse… ¡nunca más!»
+!laminas/cuervo_26_el-secreto-de-la-esfinge.jpg | El secreto de la Esfinge
 Y el cuervo, sin mover ala, sigue quieto, sigue quieto
 sobre el busto blanco y pálido de Palas, en mi portal;
 y sus ojos se parecen a los de un demonio en sueños,

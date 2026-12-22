@@ -1,0 +1,27 @@
+# Archivo Arcano XI (propuesto) · tapa dura + ebook. Título aprobado el 16-12-2026. Envío: 31 ene.-6 feb. 2027 (San Valentín).
+# Todos los autores, fallecidos antes de 1946. Fuentes: fuente/FUENTES.md. Traducciones propias (Espronceda, original).
+coleccion = "archivo-arcano"
+titulo = "El libro de los amantes muertos"
+subtitulo = "Novias espectrales y amores más fuertes que la tumba, de Bürger a Lafcadio Hearn"
+autor = "Théophile Gautier · Alexandre Dumas · Vernon Lee y otros"
+volumen = "XI"                    # PROPUESTO: CONSULTA
+isbn = "En trámite"
+creditos_obra = [
+  "Gottfried August Bürger: «Lenore» (1773)",
+  "Johann Wolfgang von Goethe: «Die Braut von Corinth» (1797)",
+  "Washington Irving: «The Adventure of the German Student» (1824)",
+  "Théophile Gautier: «La Morte amoureuse» (1836)",
+  "J. Sheridan Le Fanu: «Strange Event in the Life of Schalken the Painter» (1839)",
+  "José de Espronceda: «El estudiante de Salamanca», parte cuarta (1840)",
+  "Alexandre Dumas: «La Dame pâle» (1849)",
+  "Wilkie Collins: «The Dream-Woman» (1855; texto de 1859)",
+  "Vernon Lee: «Amour Dure» (1887)",
+  "Guy de Maupassant: «La Morte» (1887)",
+  "Lafcadio Hearn: «The Reconciliation» (1900) y «The Story of O-Tei» (1904)",
+  "F. Marion Crawford: «For the Blood Is the Life» (1905)",
+]
+traduccion = "Traducción: El Gabinete Negro"
+capitulos_en_impar = false
+
+[cubierta]
+papel = "crema"

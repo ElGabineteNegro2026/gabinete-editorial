@@ -1,0 +1,18 @@
+# Archivo Arcano XV (propuesto) · solo tapa dura. Título aprobado el 21-12-2026. Edición bilingüe enfrentada.
+# Coleridge †1834, Poe †1849, Doré †1883: dominio público. Fuentes: fuente/ y traduccion/ (Gutenberg n.os 8208, 29090 y 55749).
+coleccion = "archivo-arcano"
+titulo = "El albatros y el cuervo"
+subtitulo = "La balada del viejo marinero y El cuervo, con los grabados de Gustave Doré"
+autor = "Samuel Taylor Coleridge · Edgar Allan Poe"
+volumen = "XV"                    # PROPUESTO: CONSULTA
+isbn = "En trámite"
+creditos_obra = [
+  "Samuel Taylor Coleridge: «The Rime of the Ancient Mariner» (1798; texto de 1834, con las glosas marginales de 1817), «Kubla Khan» (1816) y «Christabel» (1816)",
+  "Edgar Allan Poe: «The Raven» (1845) y «The Philosophy of Composition» (1846)",
+  "Ilustraciones: Gustave Doré (1832-1883), para «The Rime of the Ancient Mariner» (Londres, 1876) y «The Raven» (Nueva York, Harper & Brothers, 1884)",
+]
+traduccion = "Traducción: El Gabinete Negro"
+capitulos_en_impar = true
+
+[cubierta]
+papel = "crema"

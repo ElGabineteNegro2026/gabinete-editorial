@@ -81,7 +81,7 @@
   else if "derecha" in b { align(right, par(justify: false, runs(b.derecha))) }
   else if "imagen" in b {
     block(above: 1.2em, below: 1.2em, breakable: false, width: 100%, align(center, {
-      image("/" + b.imagen, width: 100%)
+      image("/" + b.imagen, width: if "ancho_cm" in b { b.ancho_cm * 1cm } else { 100% })
       if b.pie.len() > 0 { v(0.4em); text(size: 9pt, par(justify: false, runs(b.pie))) }
     }))
   }
@@ -183,6 +183,113 @@
   pagebreak()
 }
 
+// ---------- Poema bilingüe enfrentado (22-12-2026): par = original, impar = traducción, estrofas a la misma altura ----------
+#let bilingue(items, tope) = context {
+  let ancho = 6in - 4cm
+  let alto = 9in - 4.5cm - 2pt
+  let con-glosa = items.any(i => i.at("gen", default: ()).len() > 0)
+  let largo = calc.max(..items.map(i => calc.max(0, ..i.at("es", default: ()).map(l => l.map(r => r.at(0).len()).sum(default: 0)))))
+  let tam = if largo > 52 { 10pt } else { 10.5pt }
+  let ag = if con-glosa { 2.95cm } else { 0cm }
+  let av = ancho - if con-glosa { ag + 0.35cm } else { 0cm }
+  let sangria = if con-glosa { 0cm } else if largo > 52 { 0cm } else { 1.6cm }
+  let verso(ls, lengua) = box(width: av, pad(left: sangria, {
+    set text(size: tam, lang: lengua, hyphenate: false)
+    set par(justify: false, leading: 0.2em, spacing: 0.2em, hanging-indent: 1em)
+    for l in ls {
+      if l.len() > 0 and l.at(0).at(1) == "voz" { text(font: sans, size: 8pt, tracking: 0.08em, l.at(0).at(0)); parbreak() }
+      else { par(runs(l)) }
+    }
+  }))
+  let glosa(gs, lengua, lado) = box(width: ag, {
+    set text(size: 7.8pt, lang: lengua, hyphenate: false)
+    set par(justify: false, leading: 0.14em, spacing: 0.5em)
+    set align(lado)
+    for g in gs { par(emph(runs(g))) }
+  })
+  let titulo(t) = box(width: ancho, align(center, text(font: sans, size: 11.5pt, weight: "bold", tracking: 0.06em, t)))
+  let hm(x) = measure(x).height
+  // Reparto en dobles páginas
+  let dobles = ()
+  let act = ()
+  let y = 0pt
+  let (g1, g2) = (0pt, 0pt)     // hasta dónde llega la última glosa en cada página
+  let cola = ()                 // láminas pendientes
+  let cierre(act, cola) = (filas: act, laminas: cola)
+  for (k, it) in items.enumerate() {
+    if "titulo" in it {
+      let h = hm(titulo(it.titulo.at(1)))
+      let sig = if k + 1 < items.len() { hm(verso(items.at(k + 1).es, "es")) } else { 0pt }
+      let previo = if act.len() > 0 { 0.9cm } else { 0.3cm }
+      if act.len() > 0 and y + previo + h + 0.5cm + sig > alto {
+        dobles.push((filas: act, laminas: ())); act = (); y = 0pt; g1 = 0pt; g2 = 0pt; previo = 0.3cm
+      }
+      y = calc.max(y + previo, if act.len() > 0 { calc.max(g1, g2) + 0.4cm } else { 0pt })
+      act.push((tipo: "t", y: y, en: it.titulo.at(0), es: it.titulo.at(1)))
+      y += h + 0.45cm
+      continue
+    }
+    let sep = if act.len() == 0 or it.seguido or act.last().tipo == "t" { if it.seguido { 0.2em.to-absolute() } else { 0pt } } else if tope < 9 { 1.1cm } else { 0.34cm }
+    let h = calc.max(hm(verso(it.en, "en")), hm(verso(it.es, "es")))
+    let ha = if it.gen.len() > 0 { hm(glosa(it.gen, "en", right)) } else { 0pt }
+    let hb = if it.ges.len() > 0 { hm(glosa(it.ges, "es", left)) } else { 0pt }
+    let ya = calc.max(y + sep, if g1 > 0pt { g1 + 0.2cm } else { 0pt })
+    let yb = calc.max(y + sep, if g2 > 0pt { g2 + 0.2cm } else { 0pt })
+    let fin = calc.max(y + sep + h, if ha > 0pt { ya + ha } else { 0pt }, if hb > 0pt { yb + hb } else { 0pt })
+    if act.len() > 0 and (fin > alto or act.filter(f => f.tipo == "e").len() >= tope) {
+      dobles.push((filas: act, laminas: cola)); act = (); cola = (); y = 0pt; g1 = 0pt; g2 = 0pt; sep = 0pt; ya = 0pt; yb = 0pt
+    }
+    act.push((tipo: "e", y: y + sep, en: it.en, es: it.es, gen: it.gen, ges: it.ges, ya: ya, yb: yb))
+    if ha > 0pt { g1 = ya + ha }
+    if hb > 0pt { g2 = yb + hb }
+    y = y + sep + h
+    cola += it.laminas
+  }
+  dobles.push((filas: act, laminas: cola))
+  let pagina(filas, izq) = block(width: 100%, height: alto, inset: (top: if tope < 9 { 3.2cm } else { 0cm }), {
+    let lengua = if izq { "en" } else { "es" }
+    for f in filas {
+      let t = if izq { f.en } else { f.es }
+      if f.tipo == "t" { place(top + left, dy: f.y, titulo(t)) }
+      else {
+        place(top + left, dx: if izq and con-glosa { ag + 0.35cm } else { 0cm }, dy: f.y, verso(t, lengua))
+        let gs = if izq { f.gen } else { f.ges }
+        if gs.len() > 0 {
+          place(top + left, dx: if izq { 0cm } else { av + 0.35cm }, dy: if izq { f.ya } else { f.yb },
+            glosa(gs, lengua, if izq { right } else { left }))
+        }
+      }
+    }
+  })
+  let lam-sola(lam) = {
+    [#metadata("lam") <lam>]
+    block(height: 100%, width: 100%, align(center + horizon, layout(size => {
+      let tope = size.height - 1.6cm
+      let im = image("/" + lam.imagen, width: size.width)
+      if measure(im, width: size.width).height > tope { im = image("/" + lam.imagen, height: tope) }
+      im
+      if lam.pie.len() > 0 { v(0.35em); text(size: 8.5pt, style: "italic", par(justify: false, runs(lam.pie))) }
+    })))
+  }
+  // Las láminas van siempre por parejas (par + impar) para no romper el enfrentado
+  let espera = ()
+  [#metadata("fs") <fs>]
+  pagebreak(to: "even", weak: true)
+  [#metadata("ini") <ini>]
+  for (n, d) in dobles.enumerate() {
+    if n > 0 { pagebreak() }
+    pagina(d.filas, true)
+    pagebreak()
+    pagina(d.filas, false)
+    espera += d.laminas
+    while espera.len() >= 2 {
+      pagebreak(); lam-sola(espera.at(0)); pagebreak(); lam-sola(espera.at(1))
+      espera = espera.slice(2)
+    }
+  }
+  for l in espera { pagebreak(); lam-sola(l) }
+}
+
 // ======================= CUERPO =======================
 #let previo = none
 #for s in L.cuerpo {
@@ -228,7 +335,7 @@
     } else if s.at("impar", default: false) or previo == "parte" { a-impar() } else { pagebreak(weak: true) }
     v(1cm)
     heading(level: 2, s.titulo)
-    for b in s.bloques { bloque(b) }
+    for b in s.bloques { if "bilingue" in b { bilingue(b.bilingue, b.max) } else { bloque(b) } }
   }
   previo = s.tipo
 }
