@@ -64,7 +64,7 @@ alemán, el francés y el inglés, prólogo, apéndice y notas, de la casa. Lám
 |---|---|
 | ISBN | En trámite |
 | Tinta y papel | Blanco y negro, **papel crema** · 6 × 9 in, sin sangrado · acabado mate |
-| Manuscrito | `interior/el-libro-de-los-amantes-muertos_interior_6x9.pdf` (**@PAGS@ páginas**) |
+| Manuscrito | `interior/el-libro-de-los-amantes-muertos_interior_6x9.pdf` (**270 páginas**) |
 | Cubierta | `cubierta/el-libro-de-los-amantes-muertos_cubierta_tapa_dura.pdf`, **lomo provisional** |
 | Precio | Pendiente (EJ-55) |
 

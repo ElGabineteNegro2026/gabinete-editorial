@@ -27,7 +27,7 @@ capitulos_en_impar = false
 papel = "crema"
 
 [cubierta_maestra]
-paginas = 330            # ESTIMADO; actualizar con la maqueta y con la plantilla de KDP
+paginas = 270            # maqueta del 23-12-2026; lomo PROVISIONAL hasta tener la plantilla de KDP
 volumen = "XI"
 autores = "Gautier · Dumas · Le Fanu|Vernon Lee · Collins · Hearn"
 titulo = "El libro de los|amantes muertos"

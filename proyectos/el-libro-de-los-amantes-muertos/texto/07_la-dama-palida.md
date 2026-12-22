@@ -2,6 +2,8 @@
 
 -->*Alexandre Dumas, «La Dame pâle» (1849)*
 
+@lamina laminas/07b_dumas_los-dos-hermanos.jpg | *Aquella mano extendida parecía mandar hasta en su propio hermano* (grabado en madera para *Les Mille et Un Fantômes*, siglo XIX)
+
 > *Alexandre Dumas (1802-1870), el autor de* Los tres mosqueteros *y* El conde de Montecristo, *reunió en* Les Mille et Un Fantômes *(1849) las historias de aparecidos que se cuentan los invitados a una cena en Fontenay-aux-Roses. La última corre a cargo de una mujer de palidez extraordinaria. Polaca, huida de su país en guerra, Hedwige atraviesa los Cárpatos en busca de un convento y va a parar al castillo de los Brankovan, donde la aman dos hermanos que se odian. Uno es la ley; el otro, el bosque. Y allí, según una vieja tradición, la muerte no siempre pone fin al amor.*
 
 ->**LOS MONTES CÁRPATOS**<-
@@ -885,6 +887,8 @@ Un grito supremo, que no tenía nada de humano, atravesó el aire.
 Corrí hacia ellos.
 
 Grégoriska seguía en pie, pero se tambaleaba.
+
+![*Grégoriska seguía en pie, pero se tambaleaba* (grabado en madera de Henry Linton para *Les Mille et Un Fantômes*, siglo XIX)](laminas/07_dumas_ante-el-cadaver.jpg){9.5cm}
 
 Llegué a él y lo sostuve en mis brazos.
 

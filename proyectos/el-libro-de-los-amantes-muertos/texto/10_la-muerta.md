@@ -2,6 +2,8 @@
 
 -->*Guy de Maupassant, «La Morte» (1887)*
 
+@lamina laminas/10_dore_el-valle-de-los-huesos.jpg | Gustave Doré, *La visión del valle de los huesos secos* (grabado en madera para la *Biblia*, 1866)
+
 > *Apareció en el diario* Gil Blas *el 31 de mayo de 1887 y pasó dos años después al volumen* La Main gauche. *Guy de Maupassant (1850-1893), discípulo de Flaubert, dejó junto a sus relatos de campesinos, empleados y burgueses un puñado de historias de miedo en las que el espanto nace casi siempre de una conciencia a solas. Aquí, un hombre que acaba de enterrar a la mujer que adoraba no soporta la casa que compartieron y decide pasar una última noche junto a la tumba, escondido en el cementerio. Lo que ve allí, cuando la oscuridad es completa, no es lo que esperaba su dolor.*
 
 ¡La había amado con locura! ¿Por qué amamos? Qué extraño es no ver ya en el mundo más que a un ser, no tener en la mente más que un pensamiento, en el corazón más que un deseo y en la boca más que un nombre: un nombre que sube sin descanso, que sube, como el agua de un manantial, desde las profundidades del alma, que sube a los labios y que uno dice, y repite, y murmura sin cesar, en todas partes, como una oración.

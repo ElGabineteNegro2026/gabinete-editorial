@@ -2,6 +2,8 @@
 
 -->*Washington Irving, «The Adventure of the German Student» (1824)*
 
+@lamina laminas/03_sullivan_la-ventanilla.jpg | Edmund J. Sullivan, *El Amor mira por la ventanilla* (dibujo a pluma para *The French Revolution*, de Thomas Carlyle, 1910)
+
 > *Forma parte de los* Tales of a Traveller *(1824), que Washington Irving (1783-1859), primer escritor de los Estados Unidos con renombre en Europa, publicó con el seudónimo de Geoffrey Crayon. En la primera sección del libro, unos caballeros reunidos por el mal tiempo se entretienen contando historias extrañas; esta corre a cargo de un anciano al que el narrador describe con la cabeza «embrujada». En el París del Terror, un estudiante alemán, solitario y dado a las especulaciones místicas, sueña noche tras noche con el mismo rostro de mujer. Una noche de tormenta, al cruzar la plaza de Grève, lo encuentra al pie de la guillotina.*
 
 Una noche de tormenta, en los tiempos tempestuosos de la Revolución francesa, un joven alemán regresaba a su alojamiento, a hora avanzada, por la parte vieja de París. Fulguraban los relámpagos, y los fuertes estampidos del trueno retumbaban en las calles altas y angostas… Pero antes debería contarles algo de este joven alemán.

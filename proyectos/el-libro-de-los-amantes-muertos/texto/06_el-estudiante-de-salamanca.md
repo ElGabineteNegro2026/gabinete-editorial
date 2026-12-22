@@ -6,6 +6,8 @@
 
 -->*José de Espronceda, «El estudiante de Salamanca» (1840)*
 
+@lamina laminas/06_delacroix_despues-del-duelo.jpg | Eugène Delacroix, *Mefistófeles y Fausto huyen tras el duelo* (litografía para el *Fausto* de Goethe, 1828)
+
 > *José de Espronceda (1808-1842) reunió este poema en sus* Poesías *de 1840. Don Félix de Montemar, estudiante, jugador y pendenciero, sedujo a doña Elvira y la abandonó; ella enloqueció y murió de amor. Don Diego de Pastrana, hermano de la muerta, vino a pedirle cuentas y cayó bajo su espada en la calle del Ataúd. Allí mismo, ante la imagen de un Cristo que alumbra una lámpara, don Félix acaba de encontrar a una dama vestida de blanco, con el rostro cubierto, que gime y dice haber acabado con los amores. Resuelto a saber quién es, se dispone a seguirla adonde vaya. Se suprimen los versos anteriores y dos pasajes, señalados con* […]*.*
 
 ->[…]<-
@@ -143,6 +145,8 @@
 | al vino vuelve a culpar,
 | y jura, y siguen andando
 | ella delante, él detrás.
+
+![Eugène Delacroix, *La sombra de Margarita se aparece a Fausto* (litografía para el *Fausto* de Goethe, 1828)](laminas/06b_delacroix_la-sombra.jpg)
 
 ->[…]<-
 

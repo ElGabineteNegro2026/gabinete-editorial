@@ -2,6 +2,8 @@
 
 -->*Vernon Lee, «Amour Dure» (1887)*
 
+@lamina laminas/09_bronzino_lucrezia-panciatichi.jpg | Agnolo Bronzino, *Retrato de Lucrezia Panciatichi* (óleo sobre tabla, h. 1541)
+
 > *Se publicó en* Murray’s Magazine *en enero y febrero de 1887 y se recogió en* Hauntings *(1890). Vernon Lee era el seudónimo de Violet Paget (1856-1935), escritora inglesa que vivió casi siempre en Italia y escribió con erudición y pasión sobre su arte y su historia. Un joven historiador polaco llega a Urbania, ciudad olvidada en lo alto del Apenino, para escribir un libro docto, y se enamora de una mujer muerta hace tres siglos: Medea da Carpi, que llevó a la perdición a cuantos hombres la amaron. Su divisa, «Amour dure, dure amour», juega con dos sentidos del francés: el amor dura; duro amor.*
 
 ->*Pasajes del diario de Spiridion Trepka*<-

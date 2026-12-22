@@ -2,6 +2,8 @@
 
 -->*Wilkie Collins, «The Dream-Woman» (1855)*
 
+@lamina laminas/08_collins_la-mujer-del-sueno.jpg | Alfred Concanen, *La mujer del sueño* (grabado en madera para *The Queen of Hearts*, 1875)
+
 > *Apareció como «The Ostler» en el número navideño de 1855 de* Household Words, *la revista de Dickens, y pasó, revisado, a* The Queen of Hearts *(1859), cuyo texto se sigue aquí completo. Wilkie Collins (1824-1889), londinense, escribió después* La dama de blanco *y* La piedra lunar. *Un médico rural encuentra en la cuadra de una posada a un viejo mozo que duerme de día y habla en sueños de una mujer rubia y una navaja. El posadero, ante una botella de jerez, le cuenta por qué aquel hombre no se atreve a dormir de noche.*
 
 ->**I**<-

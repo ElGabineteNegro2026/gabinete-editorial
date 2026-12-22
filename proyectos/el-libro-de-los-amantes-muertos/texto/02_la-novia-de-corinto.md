@@ -2,6 +2,8 @@
 
 -->*Johann Wolfgang von Goethe, «Die Braut von Corinth» (1797)*
 
+@lamina laminas/02_gehrts_la-novia-de-corinto.jpg | Johannes Gehrts, *La novia de Corinto* (grabado en madera para las obras ilustradas de Goethe, 1881)
+
 > *Goethe (1749-1832) compuso esta balada en 1797, el año en que él y Schiller rivalizaban amistosamente en el género, y la publicó en el almanaque poético de su amigo para 1798. La historia procede de la Antigüedad: la contó Flegón de Trales, liberto del emperador Adriano, en su libro de prodigios. Goethe la lleva a los primeros tiempos del cristianismo, a una casa recién bautizada donde los viejos dioses ya no tienen sitio. Un joven ateniense llega a Corinto en busca de la novia que le prometieron de niño y, a medianoche, alguien entra en su cuarto. Se ofrece en prosa, traducida del alemán: a cada estrofa corresponde un párrafo.*
 
 De Atenas a Corinto llegó un joven a quien allí nadie conocía aún. Esperaba hallar favor en uno de sus ciudadanos: los dos padres estaban unidos por la hospitalidad y desde muy pronto habían llamado ya novia y novio a la hijita del uno y al hijo del otro.

@@ -4,6 +4,8 @@
 
 -->*Gottfried August Bürger, «Lenore» (1773)*
 
+@lamina laminas/01_vernet_la-balada-de-lenore.jpg | Horace Vernet, *La balada de Lenore* o *Los muertos van deprisa* (óleo sobre lienzo, 1839)
+
 > *Gottfried August Bürger (1747-1794) escribió esta balada en 1773 y la dio a conocer al año siguiente en el almanaque poético de Gotinga. La leyó media Europa, y Walter Scott la vertió al inglés cuando era un joven desconocido. Una muchacha aguarda a su prometido, que partió a la guerra con el rey de Prusia y no ha escrito; la paz llega, el ejército vuelve y él no viene en sus filas. Uno de sus versos, «los muertos van deprisa», lo susurra un viajero en las primeras páginas de* Drácula*. Se ofrece aquí en prosa, traducida del alemán: a cada estrofa corresponde un párrafo.*
 
 Al rayar el alba, Lenore se alzó sobresaltada de entre sueños de pesadumbre: «¿Me eres infiel, Wilhelm, o estás muerto? ¿Cuánto tiempo vas a tardar?». Él había partido con las huestes del rey Federico a la batalla de Praga, y no había escrito para decir si seguía sano y salvo.
@@ -67,5 +69,7 @@ Veloces, a rienda suelta, se lanzaron contra una verja de hierro. Un golpe de la
 ¡Ah, mira! ¡Ah, mira! En un instante, ¡uh, uh!, ¡un horrendo prodigio! El coleto del jinete, pedazo a pedazo, se deshizo como yesca podrida. En calavera sin trenza ni mechón, en monda calavera se tornó su cabeza; y su cuerpo, en esqueleto con reloj de arena y guadaña.
 
 Se encabritó el caballo negro, bufó salvaje y escupió centellas; y, ¡zas!, bajo ella se hundió y desapareció. ¡Aullidos, aullidos en lo alto del aire! De lo hondo de la fosa subieron gemidos. El corazón de Lenore, estremecido, luchaba entre la muerte y la vida.
+
+![Octave Penguilly L’Haridon, *El cementerio* (grabado en madera para *Lénore*, 1841)](laminas/01b_penguilly_el-cementerio.jpg){9cm}
 
 Entonces, a la luz de la luna, los espíritus bailaron en corro, todo alrededor, una danza en cadena, y aullaban esta tonada: «¡Paciencia, paciencia, aunque el corazón se rompa! ¡Con Dios, que está en el cielo, no disputes! Del cuerpo ya estás libre; ¡que Dios tenga piedad de tu alma!».

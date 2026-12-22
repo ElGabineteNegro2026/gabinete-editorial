@@ -2,6 +2,8 @@
 
 -->*Joseph Sheridan Le Fanu, «Strange Event in the Life of Schalken the Painter» (1839)*
 
+@lamina laminas/05_verkolje-schalcken_muchacha-con-vela.jpg | Nicolaas Verkolje, según Godfried Schalcken, *Muchacha con una vela en una alcoba* (mezzotinta, h. 1690-1715)
+
 > *Se publicó en 1839 en el* Dublin University Magazine *y se recogió, ya muerto el autor, en* The Purcell Papers *(1880), la serie de relatos atribuidos a los papeles de un cura irlandés. El dublinés Joseph Sheridan Le Fanu (1814-1873) escribió después* Carmilla *y* El tío Silas. *Godfried Schalcken (1643-1706), maestro de las escenas a la luz de una vela, y Gerard Dou, con quien estudió en Leiden, existieron de veras; lo demás es invención. Un forastero de Rotterdam, muy rico y muy callado, pide la mano de la sobrina del maestro. Nadie le ha visto todavía la cara.*
 
 ->*Que es el séptimo extracto del legado del difunto Francis Purcell, párroco de Drumcoolagh*<-
@@ -345,5 +347,7 @@ Había repartidos por la estancia abundantes muebles antiguos y costosos, y en u
 Hasta el día de su muerte estuvo convencido Schalken de la realidad de la visión que había presenciado; y dejó un curioso testimonio de la impresión que hizo en su fantasía: un cuadro pintado poco después del suceso que hemos narrado, y valioso no solo porque muestra las peculiaridades que han hecho codiciadas las obras de Schalken, sino más aún porque ofrece un retrato, tan ajustado y fiel como puede serlo uno hecho de memoria, de su primer amor, Rose Velderkaust, cuyo misterioso destino habrá de ser siempre materia de conjeturas.
 
 El cuadro representa una cámara de antigua mampostería, como las que pueden encontrarse en casi todas las catedrales viejas, débilmente iluminada por la lámpara que lleva en la mano una figura de mujer, tal como hemos tratado de describirla más arriba; y al fondo, a la izquierda de quien contempla la pintura, se alza la figura de un hombre que parece recién despertado y que, por su actitud, con la mano puesta en la espada, da muestras de considerable alarma. A esta última figura la alumbra tan solo el resplandor moribundo de un fuego de leña o de carbón.
+
+![Godfried Schalcken, *Mujer sentada a una mesa, con una vela* (piedra negra, finales del siglo XVII)](laminas/05b_schalcken_mujer-con-vela.jpg){9cm}
 
 La obra entera es una hermosa muestra de esa ingeniosa y singular distribución de la luz y de la sombra que ha hecho inmortal el nombre de Schalken entre los artistas de su país. Este relato pertenece a la tradición; y el lector advertirá fácilmente, por el cuidado con que hemos evitado realzar muchos puntos de la narración en los que un poco más de color habría añadido efecto, que no hemos querido ofrecerle una quimera del cerebro, sino una curiosa tradición, vinculada a la biografía de un pintor famoso y parte de ella.

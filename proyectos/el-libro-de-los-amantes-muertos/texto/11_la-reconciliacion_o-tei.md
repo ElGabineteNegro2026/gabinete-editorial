@@ -2,6 +2,8 @@
 
 -->*Lafcadio Hearn, «The Reconciliation» (1900)*
 
+@lamina laminas/11_yoshitoshi_el-espiritu-de-yugao.jpg | Tsukioka Yoshitoshi, *El espíritu de Yūgao entre las flores de luna* (tinta y color sobre seda, h. 1892)
+
 > *Abre los relatos de* Shadowings *(1900), uno de los libros que Lafcadio Hearn (1850-1904) dedicó a los fantasmas y las leyendas de su país de adopción. Nacido en la isla griega de Léucade, de padre irlandés y madre griega, periodista en los Estados Unidos, Hearn llegó al Japón en 1890, se casó allí y tomó la nacionalidad y el nombre de Koizumi Yakumo. La fuente es una antiquísima colección de relatos japoneses. Un samurái que abandonó por ambición a su esposa regresa a Kioto, arrepentido, al cabo de los años; es de noche, y en la casa en ruinas arde todavía una lámpara.*
 
 Había un joven samurái de Kioto que, empobrecido por la ruina de su señor, se vio obligado a dejar su casa y a entrar al servicio del gobernador de una provincia lejana.^[El relato original se halla en el curioso libro titulado *Konseki-Monogatari*. (*N. del A.*)] Antes de abandonar la capital, el samurái se divorció de su esposa, una mujer buena y hermosa, en la creencia de que otra alianza le facilitaría el ascenso. Se casó entonces con la hija de una familia de cierta distinción y se la llevó consigo a la comarca donde lo reclamaban.
@@ -51,6 +53,8 @@ Poco a poco, mientras permanecía al sol, estremecido y presa de náuseas, el ho
 ## LA HISTORIA DE O-TEI
 
 -->*Lafcadio Hearn, «The Story of O-Tei» (1904)*
+
+@lamina laminas/11b_yoshitoshi_la-linterna-de-las-peonias.jpg | Tsukioka Yoshitoshi, *La linterna de las peonías* (xilografía, década de 1880)
 
 > *Pertenece a* Kwaidan *(1904), el libro más célebre de Hearn, publicado el mismo año de su muerte; su título significa «relatos de lo extraño», y en él se leen también las historias de Hōichi, el músico sin orejas, y de Yuki-Onna, la mujer de la nieve. Tras el horror de «La reconciliación», esta es su reverso sereno. O-Tei, prometida desde niña a un estudiante de medicina, se muere de tisis a los quince años; antes de cerrar los ojos asegura a su novio que volverán a verse, y no en el paraíso de Buda, sino en este mundo, si él lo desea y sabe esperar.*
 
