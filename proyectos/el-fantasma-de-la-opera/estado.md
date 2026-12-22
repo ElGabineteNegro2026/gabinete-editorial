@@ -1,6 +1,6 @@
 # El fantasma de la Ópera (edición ilustrada) · Archivo Arcano (tapa dura ilustrada), vol. VIII propuesto
 
-**Fase:** **listo para KDP** (ISBN 9798155640530, 22-12-2026; 348 págs.), salvo comprobar la cubierta con la plantilla de KDP. Antes: texto (17-12-2026), aprobado (2-12-2026)
+**Fase:** **enviado a KDP** (tapa dura ASIN **B0HX8XWMMF**, ISBN 9798155640530; 348 págs.). Antes: texto (17-12-2026), aprobado (2-12-2026)
 
 ## Decisiones del responsable
 - 2-12-2026: aprueba el título en Archivo Arcano (orden: primero *La guerra de los mundos*, después *El fantasma de la Ópera*; *Pactos* en febrero).
@@ -83,3 +83,5 @@
 ## 22-12-2026 · ISBN
 - ISBN de KDP de la tapa dura: **9798155640530**. Interior regenerado: 348 págs. (sin cambios), fuentes incrustadas, créditos revisados. La cubierta vale salvo que la plantilla de KDP dé otra medida (14,634 × 10,417 in, lomo 1,059 in).
 
+## Enviado a KDP
+- ASIN de la tapa dura dado por el responsable: **B0HX8XWMMF**. Pendiente: contenido A+ («Las cinco estancias»).
