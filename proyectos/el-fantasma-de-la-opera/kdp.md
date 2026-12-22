@@ -4,7 +4,7 @@ Preparada por el Editor Jefe el 22-12-2026, en el orden de las pantallas de KDP.
 **Formato: solo tapa dura** (Archivo Arcano, vol. VIII; sin ebook, decisión del 2-12-2026). **Envío: semana de KDP del 20 al
 26 de diciembre de 2026** (adelantado por el responsable el 21-12-2026; segundo hueco de tapa dura de la semana).
 Volumen, formato y precio en euros aprobados (2-12-2026). Prólogo y cubierta aprobados el 21-12-2026 (EJ-50), con detalles en rojo
-en la ilustración.
+en la ilustración. Precios en dólares y libras aprobados el 22-12-2026.
 
 **Derechos.** Gaston Leroux murió el 15-4-1927 y André Castaigne en 1929: texto e ilustraciones son de dominio público en
 España y en todos los mercados. La traducción, el prólogo y el apéndice son de la casa.
@@ -89,7 +89,7 @@ Revisión: a los 30 y a los 90 días.
 | Manuscrito | `interior/el-fantasma-de-la-opera_interior_6x9.pdf` (**348 páginas**, con 5 láminas y 13 notas al pie) |
 | Cubierta | `cubierta/el-fantasma-de-la-opera_cubierta_tapa_dura.pdf`: **14,634 × 10,417 in, lomo 1,059 in, PROVISIONAL** (fórmula de tapa dura en crema que ha cuadrado con las plantillas de 232, 326 y 448 págs.). Comprobar con la plantilla de KDP de 348 págs. 300 ppp; zona del código de barras libre. |
 | Territorios | Todos |
-| Precio | **27,95 €** (aprobado) · propuesta, como *La guerra de los mundos*: Amazon.com **29,99 $** · Reino Unido **24,99 £** · resto de mercados en euros: **27,95 €** |
+| Precio | **27,95 €** · Amazon.com **29,99 $** · Reino Unido **24,99 £** · resto de mercados en euros: **27,95 €** (todos aprobados; $ y £ el 22-12-2026) |
 
 ---
 

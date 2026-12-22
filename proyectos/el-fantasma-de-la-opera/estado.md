@@ -74,3 +74,9 @@
 - **Ficha KDP**: `kdp.md` (precios en $ y £ propuestos como los de *La guerra de los mundos*: CONSULTA).
 - Pendiente: ISBN (créditos dicen «En trámite») y plantilla de KDP.
 
+## 22-12-2026 · Decisiones del responsable
+- Contracubierta: se quita «en color» («las cinco láminas que André Castaigne pintó para la edición de 1911»), porque el
+  interior se imprime en blanco y negro. Cubierta recompuesta y revisada.
+- **Precios aprobados**: 27,95 € · 29,99 $ · 24,99 £ · resto de mercados en euros, 27,95 €.
+- Pendiente: ISBN y plantilla de KDP.
+
