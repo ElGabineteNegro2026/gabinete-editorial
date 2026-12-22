@@ -79,3 +79,34 @@ otros textos la añade aquí (sección del relato) en la misma tanda.
   - Tratamientos en el diálogo: las *Sore* y Sor Asdrubale hablan de usted a Trepka («Trabaja usted demasiado»;
     «hijo mío»); cuando Trepka se dirige al lector, «usted» («¡Vaya usted a predicarle…, querido señor!»); al duque
     Robert y a sí mismo, de tú.
+
+## Normas comunes de la noche del 22-12-2026 (relatos 03-08 y 10-12)
+- Títulos: 03 «LA AVENTURA DEL ESTUDIANTE ALEMÁN» · 04 «LA MUERTA ENAMORADA» · 05 «EXTRAÑO SUCESO EN LA VIDA DEL PINTOR
+  SCHALKEN» · 07 «LA DAMA PÁLIDA» · 08 «LA MUJER SOÑADA» · 10 «LA MUERTA» · 11 «LA RECONCILIACIÓN» y «LA HISTORIA DE
+  O-TEI» (un `##` cada una, mismo fichero) · 12 «PORQUE LA SANGRE ES LA VIDA».
+- Nombres de pila en el original: Romuald, Clarimonde, Sérapion (04); Gottfried Wolfgang (03); Hedwige, Grégoriska, Kostaki,
+  Smérande (07; se respeta la grafía francesa de Dumas); Isaac, Rebecca (08); Cristina, Angelo, Antonio, Alario (12);
+  Godfried Schalken, Gerard Douw, Rose Velderkaust, Vanderhausen (05).
+- «le vampire / vampire» → «vampiro» (también en femenino: «una vampira» solo si el original marca el sexo).
+- Distancias y monedas del original se conservan traducidas (leguas, millas, francos, chelines, florines).
+- Capítulos internos de Dumas y de otros relatos: encabezado centrado en negrita `->**LOS MONTES CÁRPATOS**<-`, nunca `##`.
+- Cada traductor añade abajo, en la sección de su relato, solo lo que afecte a otros textos o al apéndice.
+
+## «La mujer soñada» (Collins) y «Porque la sangre es la vida» (Crawford) · textos 08 y 12
+- «the Dream-Woman» → en el texto, «la Mujer del Sueño» (el título sigue siendo «LA MUJER SOÑADA»); el arma, «navaja» de
+  «cachas de asta de ciervo»: así debe citarse en prólogo, apéndice y sinopsis.
+- «the Thing» → «la Cosa» (mayúscula). «The blood is the life» → «la sangre es la vida» (Deuteronomio 12, 23).
+
+## «La dama pálida» (Dumas, 1849) · `texto/07_la-dama-palida.md`
+- Cita la balada de Bürger: «la Lenore de la balada de Bürger». Igualar con la forma del nombre que se fije en el texto 01.
+- Brankovan (grafía única), Koproli, Waivady, el padre Bazile; Hedwige (no Hedwig). Montes Krapachs → «montes Cárpatos».
+- *meurtrier* → «asesino»; *buis bénit* → «ramo bendito». *Vatar* y *Nisham*, en cursiva.
+- Notas y temas para el apéndice (también de «La muerta», 10): `notas_traduccion/dumas_maupassant.md`.
+
+## «La muerta enamorada» (Gautier), «La aventura del estudiante alemán» (Irving) y Hearn · textos 04, 03 y 11
+- *goule / goul / ghoul* → «*gul*» (cursiva, masculino). «el abate Sérapion»; «la Clarimonde», con artículo, solo en Venecia.
+- Citas para prólogo, apéndice y sinopsis: «el amor es más fuerte que la muerte y acabará por vencerla»; «¡Desdichado!
+  ¡Desdichado! ¿Qué has hecho?»; epitafio «Aquí yace Clarimonde, / que fue, mientras vivió, / la más hermosa del mundo».
+- Hearn: samurái, Kioto; *zokumyō*, *butsudan* en cursiva; Nagao Chōsei; O-Tei; «Tierra Pura»; «siete existencias».
+- Los textos de Hearn llevan notas al pie `^[…]` marcadas (*N. del A.*) o (*N. del T.*).
+- Notas y temas para el apéndice: `notas_traduccion/gautier_irving_hearn.md`.
