@@ -25,3 +25,16 @@ capitulos_en_impar = false
 
 [cubierta]
 papel = "crema"
+
+[cubierta_maestra]
+paginas = 330            # ESTIMADO; actualizar con la maqueta y con la plantilla de KDP
+volumen = "XI"
+autores = "Gautier · Dumas · Le Fanu|Vernon Lee · Collins · Hearn"
+titulo = "El libro de los|amantes muertos"
+subtitulo = "Novias espectrales y amores|más fuertes que la tumba"
+lomo = "El libro de los amantes muertos"
+ilustracion = "cubierta/ilustracion_20261222_2230_1.png"   # API de OpenAI (gpt-image-2), 22-12-2026
+ventana = [318.0, 640.0]
+gancho = "Los muertos van deprisa"
+sinopsis = "Un jinete llama a medianoche a la puerta de Lenore y se la lleva a galope hacia un lecho nupcial que huele a tierra. Un joven sacerdote reparte sus noches entre la iglesia y una cortesana muerta. Un pintor holandés ve cómo la mujer que ama se casa con un forastero al que nadie ha visto respirar. Y en una torre de Calabria, a la luz de la luna, alguien espera todavía sobre su tumba.\n\nTrece historias de amor, de 1773 a 1905. Casi ninguna termina bien."
+pie_contra = "Edición ilustrada · Traducciones nuevas"

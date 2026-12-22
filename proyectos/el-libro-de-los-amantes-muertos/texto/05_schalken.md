@@ -50,7 +50,7 @@ Una risa breve y repentina, que sonó sobrecogedoramente cerca de su oído, resp
 
 El artista se volvió en redondo, y solo entonces se dio cuenta de que un desconocido había estado observando su trabajo.
 
-A una vara y media de él, y un poco a su espalda, se alzaba lo que era, o parecía ser, la figura de un hombre de edad: llevaba una capa corta y un sombrero de ala ancha y copa cónica, y en la mano, protegida por un guante recio en forma de manopla, un largo bastón de ébano, rematado por lo que parecía, según relucía débilmente en la penumbra, un macizo puño de oro. Sobre el pecho, entre los pliegues de la capa, brillaban lo que semejaban los eslabones de una rica cadena del mismo metal.
+A una vara y media de él, y un poco a su espalda, se alzaba lo que era, o parecía ser, la figura de un hombre de edad: llevaba una capa corta y un sombrero de ala ancha y copa cónica, y en la mano, protegida por un guante recio en forma de manopla, un largo bastón de ébano, rematado por lo que parecía, según relucía débilmente en la penumbra, un macizo puño de oro. Sobre el pecho, entre los pliegues de la capa, brillaban, al parecer, los eslabones de una rica cadena del mismo metal.
 
 Era tal la oscuridad de la estancia que no podía distinguirse nada más del aspecto de la figura; y el rostro quedaba tan ensombrecido por la pesada ala del sombrero de castor que caía sobre él que no se le veía ni una sola facción. Por debajo de aquel sombrero lúgubre se escapaba abundante cabello oscuro, circunstancia que, unida al porte firme y erguido del intruso, demostraba que sus años no podían pasar aún de los sesenta, poco más o menos.
 
@@ -134,7 +134,7 @@ En efecto, apenas había salido de la estancia para cumplir el encargo, Vanderha
 
 —Esta noche no puedo detenerme con vos más que unos minutos, de modo que os diré en pocas palabras el asunto que me trae. Hará unos cuatro meses visitasteis la ciudad de Rotterdam, y allí, en la iglesia de San Lorenzo, vi a vuestra sobrina, Rose Velderkaust. Deseo casarme con ella; y, si os demuestro que soy muy rico, más rico que cualquier marido que hayáis podido soñar para ella, cuento con que favorezcáis mis miras con toda vuestra autoridad. Si aprobáis mi propuesta, habéis de cerrar el trato ahora mismo, pues no dispongo de tiempo bastante para esperar a cálculos y dilaciones.
 
-Gerard Douw quedó tan asombrado como podría estarlo cualquiera ante tan inesperada comunicación; pero no dejó escapar ninguna muestra de sorpresa que resultara impropia, pues, además de los motivos que le dictaban la prudencia y la cortesía, experimentaba una especie de frialdad y de opresión, parecida a la que, según dicen, siente quien se encuentra, sin saberlo, en contacto inmediato con algo que le inspira una antipatía natural: un horror y un temor indefinidos ante aquel extravagante desconocido, que le quitaban toda gana de decir nada que pudiera resultarle ofensivo.
+Gerard Douw quedó tan asombrado como podría estarlo cualquiera ante tan inesperada comunicación de *mynheer* Vanderhausen; pero no dejó escapar ninguna muestra de sorpresa que resultara impropia, pues, además de los motivos que le dictaban la prudencia y la cortesía, experimentaba una especie de frialdad y de opresión, parecida a la que, según dicen, siente quien se encuentra, sin saberlo, en contacto inmediato con algo que le inspira una antipatía natural: un horror y un temor indefinidos ante aquel extravagante desconocido, que le quitaban toda gana de decir nada que pudiera resultarle ofensivo.
 
 —No dudo —dijo Gerard, después de dos o tres carraspeos preliminares— de que el enlace que proponéis sería tan ventajoso como honroso para mi sobrina; pero debéis saber que tiene voluntad propia, y puede que no se avenga a lo que *nosotros* dispongamos por su bien.
 
@@ -142,7 +142,7 @@ Gerard Douw quedó tan asombrado como podría estarlo cualquiera ante tan inespe
 
 El hombre de Rotterdam se adelantó un poco al hablar y Gerard Douw, sin saber apenas por qué, rogó en su fuero interno que Schalken volviera pronto.
 
-—Deseo —dijo el misterioso caballero— poner ahora mismo en vuestras manos una prueba de mi riqueza y una garantía de que seré liberal con vuestra sobrina. El muchacho volverá dentro de unos minutos con una suma cinco veces mayor que la fortuna que ella tiene derecho a esperar de un marido. Quedará en vuestro poder, junto con su dote, y podréis emplear el total como mejor convenga a sus intereses; será exclusivamente suyo mientras ella viva. ¿Os parece liberal?
+—Deseo —dijo el misterioso caballero— poner ahora mismo en vuestras manos una prueba de mi riqueza y una garantía de que seré liberal con vuestra sobrina. El muchacho volverá dentro de unos minutos con una suma cinco veces mayor que la fortuna que ella tiene derecho a esperar de un marido. Quedará en vuestro poder, junto con su dote, y podréis emplear el total como mejor convenga a los intereses de ella; será exclusivamente suyo mientras ella viva. ¿Os parece liberal?
 
 Douw asintió, y pensó para sí que la fortuna había sido extraordinariamente bondadosa con su sobrina. El desconocido, se dijo, debía de ser a la vez rico y generoso, y no era de despreciar semejante oferta, aunque la hiciera un hombre estrafalario y de presencia no muy atractiva.
 
@@ -188,7 +188,7 @@ Gerard Douw nada sabía del afecto que había nacido entre su discípulo y su so
 
 En aquel tiempo y en aquel país los matrimonios eran materia de tráfico y de cálculo; y tan absurdo habría parecido a ojos del tutor hacer del afecto mutuo un elemento esencial de un contrato de matrimonio como redactar sus obligaciones y recibos en el lenguaje de los libros de caballerías.
 
-El pintor, no obstante, no comunicó a su sobrina el importante paso que había dado en su nombre; y no lo hizo porque previera oposición alguna por parte de ella, sino solo porque tenía la risible conciencia de que, si su pupila, como era muy natural, le pedía que describiese el aspecto del novio que le destinaba, se vería obligado a confesar que no le había visto la cara, y que, llegado el caso, le sería imposible reconocerlo.
+El pintor, no obstante, no comunicó a su sobrina el importante paso que había dado en su nombre; y su silencio no obedecía a que previera oposición alguna por parte de ella, sino tan solo a la risible conciencia de que, si su pupila, como era muy natural, le pedía que describiese el aspecto del novio que le destinaba, se vería obligado a confesar que no le había visto la cara, y que, llegado el caso, le sería imposible reconocerlo.
 
 Al día siguiente, después de comer, Gerard Douw llamó a su sobrina, la examinó de arriba abajo con aire satisfecho, le tomó la mano y, mirando con una sonrisa bondadosa su rostro lindo e inocente, le dijo:
 
@@ -216,7 +216,7 @@ Tras permanecer él unos instantes en la puerta, Gerard Douw encontró al fin al
 
 Había algo indeciblemente extraño, y hasta horrible, en todos sus movimientos; algo indefinible, que no era natural, que no era humano: como si guiara y dirigiera los miembros un espíritu poco hecho a gobernar la máquina del cuerpo.
 
-El forastero apenas habló durante la visita, que no pasó de media hora; y hasta al propio anfitrión le costó reunir el valor necesario para pronunciar los pocos saludos y cumplidos indispensables; y, a decir verdad, era tal el terror nervioso que infundía la presencia de Vanderhausen que muy poco habría bastado para que todos sus huéspedes huyeran de la sala dando alaridos.
+El forastero apenas habló durante la visita, que no pasó de media hora; y hasta al propio anfitrión le costó reunir el valor necesario para pronunciar los pocos saludos y cumplidos indispensables; y, a decir verdad, era tal el terror nervioso que infundía la presencia de Vanderhausen que muy poco habría bastado para que cuantos lo recibían huyeran de la sala dando alaridos.
 
 No habían perdido, sin embargo, el dominio de sí hasta el punto de no advertir dos extrañas particularidades del visitante.
 
@@ -258,7 +258,7 @@ En el interior del vehículo encontró este una bolsa cuyo contenido pagaba más
 
 Había a todas luces engaño en el proceder de Vanderhausen, aunque no alcanzaba a imaginar con qué fin se había cometido. Dudaba mucho de que un hombre que llevaba en el semblante señales tan claras de los sentimientos más demoníacos pudiera ser en realidad otra cosa que un malvado; y cada día que pasaba sin carta ni noticia de su sobrina, lejos de hacerle olvidar sus temores, contribuía a exasperarlos más y más.
 
-La falta de la alegre compañía de Rose contribuía también a abatirle el ánimo; y, para ahuyentar aquel desaliento que a menudo se adueñaba de él al concluir la tarea del día, solía instar a Schalken a que lo acompañase a casa y a que disipara con su presencia, en cierta medida, la melancolía de una cena que de otro modo habría sido solitaria.
+La falta de la alegre compañía de Rose ayudaba también a abatirle el ánimo; y, para ahuyentar aquel desaliento que a menudo se adueñaba de él al concluir la tarea del día, solía instar a Schalken a que lo acompañase a casa y a que disipara con su presencia, en cierta medida, la tristeza de una cena que de otro modo habría sido solitaria.
 
 Una noche estaban el pintor y su discípulo sentados junto al fuego después de una buena cena, entregados a esa callada melancolía a que induce a veces la digestión, cuando vino a turbar sus reflexiones un fuerte ruido en la puerta de la calle, como si alguien se lanzara contra ella con violencia, una y otra vez. Un criado había corrido sin tardanza a averiguar la causa del alboroto, y lo oyeron preguntar dos o tres veces quién llamaba, sin que obtuviera respuesta ni cesaran los golpes.
 
@@ -330,9 +330,9 @@ Muchos años después de los sucesos que hemos relatado, Schalken, que vivía en
 
 Schalken se acercó paseando a la iglesia y la halló abierta: se había dado aviso de la llegada del entierro, y estaba ya abierta la cripta en que había de depositarse el cuerpo. El empleado que corresponde a nuestro sacristán, al ver que un caballero bien vestido, que venía a asistir al funeral, se paseaba por la nave de la iglesia, lo invitó hospitalariamente a compartir con él las delicias de un buen fuego de leña que, según tenía por costumbre en invierno en tales ocasiones, había encendido en el hogar de una cámara que comunicaba con la cripta por un tramo de escaleras.
 
-En aquella cámara se sentaron Schalken y su anfitrión; y el sacristán, después de algunos intentos infructuosos de trabar conversación con su huésped, tuvo que recurrir a la pipa y a la jarra para solazar su soledad.
+En aquella cámara se sentaron Schalken y su anfitrión; y el sacristán, después de algunos intentos infructuosos de trabar conversación con su huésped, tuvo que recurrir a la pipa y a la jarra para aliviar su soledad.
 
-A pesar de la pena y de las preocupaciones, la fatiga de un viaje apresurado de casi cuarenta horas fue venciendo poco a poco el cuerpo y el espíritu de Godfried Schalken, y se hundió en un sueño profundo, del que lo despertó alguien que lo sacudía suavemente por el hombro. Creyó al principio que lo había llamado el viejo sacristán, pero *este* ya no estaba en la cámara.
+A pesar de la pena y de las preocupaciones, la fatiga de un viaje apresurado de casi cuarenta horas fue venciendo poco a poco el cuerpo y el espíritu de Godfried Schalken, y se hundió en un sueño profundo, del que lo despertó alguien que lo sacudía suavemente por el hombro. Creyó al principio que lo había llamado el viejo sacristán, pero aquel ya no estaba en la cámara.
 
 Se incorporó y, en cuanto pudo ver con claridad lo que lo rodeaba, distinguió una figura de mujer, vestida con una especie de túnica ligera de muselina, parte de la cual iba dispuesta de manera que servía de velo, y con una lámpara en la mano. Se alejaba de él, hacia el tramo de escaleras que conducía a la cripta.
 

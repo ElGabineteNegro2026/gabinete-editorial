@@ -12,7 +12,7 @@
   «King William» → «el rey Guillermo».
 - **Lugares y monedas**: «Stadhouse» → «Ayuntamiento»; «Boom-quay» → «muelle del Boom»; «the Mall» → «la alameda»;
   «rix-dollars» → *rijksdaalders*; «yard» → «vara».
-- **Cursivas**: las mayúsculas de énfasis (WE, YOU, IS, LAST, HE) pasan a cursiva.
+- **Cursivas**: las mayúsculas de énfasis (WE, YOU, IS, LAST) pasan a cursiva.
 - El original describe el cuadro dos veces, al principio y al final; se han mantenido los mismos términos («sonrisa
   pícara», «a modo de velo», la mano en la espada).
 

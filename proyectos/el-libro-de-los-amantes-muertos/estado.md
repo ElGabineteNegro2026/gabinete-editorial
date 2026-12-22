@@ -14,10 +14,10 @@
 
 ## 16/17-12-2026 · Producción nocturna, primera noche
 - **Fase: texto (en curso).**
-- **Sumario de trabajo** (el de la ficha, sin «Arria Marcella»): 00 prólogo · 01 Bürger, «Leonor» (Documentos del archivo
+- **Sumario de trabajo** (el de la ficha, sin «Arria Marcella»): 00 prólogo · 01 Bürger, «Lenore» (Documentos del archivo
   I) · 02 Goethe, «La novia de Corinto» · 03 Irving, «La aventura del estudiante alemán» · 04 Gautier, «La muerta
   enamorada» · 05 Le Fanu, «Extraño suceso en la vida del pintor Schalken» · 06 Espronceda, *El estudiante de Salamanca*,
-  parte IV (Documentos del archivo II) · 07 Dumas, «La dama pálida» · 08 Collins, «La mujer soñada» · 09 Vernon Lee,
+  parte IV (Documentos del archivo II) · 07 Dumas, «La dama pálida» · 08 Collins, «La mujer del sueño» · 09 Vernon Lee,
   «Amour dure» · 10 Maupassant, «La muerta» · 11 Hearn, «La reconciliación» y «La historia de O-Tei» · 12 Crawford,
   «Porque la sangre es la vida» · 99 apéndice.
 - Duda de la ficha (Le Fanu en *Pactos*): se **queda «Schalken» aquí**; para *El libro de los pactos* se propone el relato

@@ -16,3 +16,16 @@ capitulos_en_impar = true
 
 [cubierta]
 papel = "crema"
+
+[cubierta_maestra]
+paginas = 230            # ESTIMADO; actualizar con la maqueta y con la plantilla de KDP
+volumen = "XV"
+autores = "Coleridge · Poe"
+titulo = "El albatros|y el cuervo"
+subtitulo = "La balada del viejo marinero y El cuervo,|con los grabados de Gustave Doré"
+lomo = "El albatros y el cuervo"
+ilustracion = "cubierta/ilustracion_20261222_2228_1.png"   # API de OpenAI (gpt-image-2), 22-12-2026
+ventana = [318.0, 640.0]
+gancho = "Dos pájaros de mal agüero"
+sinopsis = "Un viejo marinero detiene a un invitado a una boda y lo obliga a escuchar cómo mató a un albatros, y cómo el mar, la sed y los muertos se lo hicieron pagar. Medio siglo después, un hombre que vela la memoria de la perdida Lenore oye llamar a su puerta a medianoche.\n\nLos dos grandes poemas de lo sobrenatural en lengua inglesa, en edición bilingüe, con traducción nueva en verso y los sesenta y siete grabados que Gustave Doré dedicó a los dos. Los del *Cuervo* fueron los últimos que hizo."
+pie_contra = "Edición bilingüe ilustrada · Grabados de Gustave Doré"
