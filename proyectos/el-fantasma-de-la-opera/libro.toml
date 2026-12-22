@@ -4,7 +4,7 @@ coleccion = "archivo-arcano"
 titulo = "El fantasma de la Ópera"
 autor = "Gaston Leroux"
 volumen = "VIII"                   # aprobado por el responsable el 2-12-2026
-isbn = "En trámite"                # lo da el responsable al crear el título en KDP
+isbn = "9798155640530"             # ISBN de KDP de la tapa dura (22-12-2026)
 isbn_ebook = ""                    # sin ebook (decisión del 2-12-2026)
 creditos_obra = [
   "Título original: Le Fantôme de l’Opéra",

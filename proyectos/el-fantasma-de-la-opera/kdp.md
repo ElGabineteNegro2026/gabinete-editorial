@@ -82,7 +82,7 @@ Revisión: a los 30 y a los 90 días.
 
 | Campo | Valor |
 |---|---|
-| ISBN | **Pendiente**: ISBN gratuito de KDP. Pasárselo al Editor Jefe para ponerlo en los créditos y regenerar el interior antes de subirlo |
+| ISBN | **9798155640530** (ISBN gratuito de KDP; dado por el responsable el 22-12-2026). Interior regenerado con él |
 | Tinta y papel | Blanco y negro, **papel crema** |
 | Tamaño | 6 × 9 in, **sin sangrado** |
 | Acabado | **Mate** |
