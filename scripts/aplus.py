@@ -6,13 +6,15 @@ Uso:
 
 Lee proyectos/<slug>/aplus/aplus.toml y deja en proyectos/<slug>/aplus/ los ficheros listos para subir:
   1_umbral.jpg       1940 x 1200   «Encabezado estándar de imagen con texto»
-  2_voz.jpg          1940 x 600    «Superposición de texto e imagen estándar» (sin rellenar el recuadro de texto)
+  2_voz.jpg          1940 x 600    «Superposición estándar de imagen y texto»: imagen SIN texto; la cita va en el cuadro
   3_lamina_1..3.jpg   600 x 600    «Tres imágenes y texto estándar»
   4_pieza.jpg        1940 x 1200   «Encabezado estándar de imagen con texto»
   5_<slug>.jpg        300 x 600    «Tabla comparativa estándar» (una por libro)
   vista_escritorio.jpg y vista_movil.jpg   simulación para revisar (no se suben)
 
 Reglas que comprueba: texto de imagen >= 64 px sobre 1940 (legible en el móvil), ficheros < 2 MB, RGB.
+Deja además KDP_PASOS.md: el orden de los módulos en el Administrador de contenido A+, qué imagen va en cada uno y qué
+texto se escribe en cada campo (guía: plantillas/aplus.md).
 """
 import subprocess, sys, tempfile, tomllib
 from pathlib import Path
@@ -141,10 +143,9 @@ def voz(c, p, base):
     ancho = c.get("ancho", 1440)                                 # la ilustración entra por la derecha
     il = duotono(encajar(il, (ancho, H), c.get("foco", (.5, .5))), p, c.get("gamma", 1.0))
     im.paste(il, (W - ancho, 0), degradado((ancho, H), [(0, 0), (.3, .22), (.62, .95), (1, 1)]))
-    d = ImageDraw.Draw(im)
-    y = lineas(d, 130, 92, c["cita"], f_texto(c.get("cuerpo", 90), True), rgb(p["texto"]), 1.08)
-    filete(d, 130, 130 + 330, y + 78, p, centro=143)
-    d.text((500, y + 76), c["autor"], font=f_texto(66), fill=rgb(p["metal"]), anchor="lm")
+    # Sin texto en la imagen: KDP lo prohíbe en este módulo («No incluya texto a la imagen de fondo; añádalo solo al
+    # cuadro superpuesto», 22-12-2026). La cita y el autor se escriben en el cuadro superpuesto (fondo oscuro), que KDP
+    # coloca a la izquierda, sobre la zona oscura de la imagen.
     return im
 
 
@@ -265,7 +266,21 @@ def vista(cfg, ims, ancho, movil):
         w = W - 2 * pad; o = i.resize((w, round(i.height * w / i.width)), Image.LANCZOS)
         im.paste(o, (pad, y)); return y + o.height + 14 * s
 
+    def cuadro(y0, alto):
+        """Simula el cuadro superpuesto de KDP (fondo oscuro, 70 % de opacidad) con la cita en la letra de Amazon."""
+        w = W - 2 * pad; bw = int(w * (0.9 if movil else 0.4)); x0 = pad + int(w * .04)
+        lineas_ = envolver(d, cfg["voz"]["cita"].replace("|", " "), C(15 if movil else 17), bw - 40 * s)
+        bh = int(len(lineas_) * 17 * 1.4 * s + 52 * s)
+        yb = y0 + max(0, (alto - bh) // 2)
+        caja = Image.new("RGBA", (bw, bh), (15, 17, 17, 178)); im.paste(caja, (x0, yb), caja)
+        yy = yb + 16 * s
+        for l in lineas_:
+            d.text((x0 + 20 * s, yy), l, font=C(15 if movil else 17), fill="white"); yy += int(17 * 1.4 * s)
+        d.text((x0 + 20 * s, yy + 4 * s), cfg["voz"]["autor_cuadro"], font=C(14, True), fill="white")
+
     for clave in ("umbral", "voz", "laminas", "pieza"):
+        if clave == "voz":
+            y0 = y; y = banda(ims[clave], y); cuadro(y0, y - y0 - 14 * s); y += 24 * s; continue
         if clave != "laminas":
             y = banda(ims[clave], y)
             if cfg[clave].get("texto_titulo"):
@@ -300,6 +315,40 @@ def vista(cfg, ims, ancho, movil):
     return im.crop((0, 0, W, y + 20 * s))
 
 
+def pasos(cfg, out):
+    """Guía para montar el A+ en KDP, módulo a módulo, con los textos de cada campo."""
+    u, v, pz, col = cfg["umbral"], cfg["voz"], cfg["pieza"], cfg["coleccion"]
+    t = [f"# Contenido A+ · cómo montarlo en KDP", "",
+         "Generado por `scripts/aplus.py`. Administrador de contenido A+ de KDP → *Crear contenido A+* → *Contenido A+ básico*.", "",
+         "**Antes de empezar:** KDP abre el diseño con un módulo **«Logotipo estándar de la empresa» (600:180)**. No forma parte",
+         "de las cinco estancias: **bórralo con la ✕** (el máximo son cinco módulos y los cinco son nuestros).", "",
+         "Después, con *Añadir módulo*, crea estos cinco en este orden:", "",
+         "## 1. Encabezado de imagen con texto estándar · «El umbral»",
+         "- Imagen (970 × 600): `1_umbral.jpg` (1940 × 1200, la misma proporción, al doble).",
+         f"- Título: {u['texto_titulo']}", f"- Texto: {u['texto']}", f"- Texto alternativo: {u['alt']}", "",
+         "## 2. Superposición estándar de imagen y texto · «La voz»",
+         "- Imagen de fondo (1940 × 600): `2_voz.jpg`. **No lleva texto**: KDP lo prohíbe en este módulo.",
+         "- Estilo del cuadro: **oscuro**; posición: **izquierda**.",
+         f"- Título del cuadro: (vacío)", f"- Texto del cuadro (en cursiva): {v['cita'].replace('|', ' ')}",
+         f"- Segunda línea, sin cursiva: {v['autor_cuadro']}", f"- Texto alternativo: {v['alt']}", "",
+         "## 3. Tres imágenes y texto estándar · «Las láminas»",
+         "- Título del módulo: (vacío)"]
+    for i, l in enumerate(cfg["laminas"], 1):
+        t += [f"- Imagen {i} (600 × 600): `3_lamina_{i}.jpg` · título: {l['titulo']} · texto: {l['texto']} · alt: {l['alt']}"]
+    t += ["", "## 4. Encabezado de imagen con texto estándar · «La pieza»",
+          "- Imagen (970 × 600): `4_pieza.jpg` (1940 × 1200).",
+          f"- Título: {pz['texto_titulo']}", f"- Texto: {pz['texto']}", f"- Texto alternativo: {pz['alt']}", "",
+          "## 5. Tabla comparativa estándar · «La colección»",
+          f"- Título: {col['titulo']}", f"- Filas (métricas): {', '.join(col['filas'])}"]
+    for l in col["libros"]:
+        t += [f"- `5_{l['slug']}.jpg` · ASIN {l['asin']} · título: {l['titulo']} · " +
+              " · ".join(f"{f}: {x}" for f, x in zip(col["filas"], l["valores"]))]
+    t += ["", "Al terminar: *Vista previa* (escritorio y móvil) → *Aplicar ASIN* (tapa dura y, si lo hay, ebook) → *Enviar para su",
+          "aprobación*. KDP lo revisa en un máximo de ocho días hábiles. Se crea por separado en cada mercado.", ""]
+    (out / "KDP_PASOS.md").write_text("\n".join(t), encoding="utf-8")
+    print("KDP_PASOS.md")
+
+
 def main():
     base = Path(sys.argv[1]).resolve()
     out = base / "aplus"
@@ -312,6 +361,7 @@ def main():
            "laminas": [guardar(lamina(l, p, base), out / f"3_lamina_{i}.jpg") for i, l in enumerate(cfg["laminas"], 1)],
            "pieza": guardar(pieza(cfg["pieza"], p, base), out / "4_pieza.jpg"),
            "fichas": [guardar(ficha(l, p, base), out / f"5_{l['slug']}.jpg") for l in cfg["coleccion"]["libros"]]}
+    pasos(cfg, out)
     vista(cfg, ims, 970, False).save(out / "vista_escritorio.jpg", quality=88)
     vista(cfg, ims, 390, True).save(out / "vista_movil.jpg", quality=88)
 

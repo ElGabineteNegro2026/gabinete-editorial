@@ -47,3 +47,12 @@ Revisión del Editor Jefe de la plantilla `plantillas/aplus.md`, del script `scr
 - KDP revisa el A+ en un máximo de ocho días hábiles; hay que crearlo por separado en cada mercado.
 
 — Editor Jefe
+
+## Aplicado el 22-12-2026 (aprobación del responsable: «aplica los cambios necesarios»)
+- Estancia 2: imagen sin texto; la cita y el autor, en el cuadro superpuesto de KDP (opción A). El script simula el cuadro
+  en las vistas previas.
+- Estancia 3: «El rayo calórico» sustituida por «El *Thunder Child*» (lámina 11), legible en cuadrado.
+- Estancia 4: texto reducido a la edición, sin repetir la descripción; «×» en las medidas.
+- Plantilla `plantillas/aplus.md`: normas nuevas y sección «Montaje en KDP».
+- Nuevo: el script genera `aplus/KDP_PASOS.md`, la guía de montaje módulo a módulo con los textos de cada campo. Incluye
+  borrar el módulo «Logotipo estándar de la empresa» (600:180) que KDP pone por defecto: no es de la plantilla.

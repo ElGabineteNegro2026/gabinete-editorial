@@ -16,16 +16,17 @@ alt = "Grabado en sepia: tres trípodes marcianos cruzan el Támesis ante el cas
 [voz]
 ilustracion = "laminas/05_goble_formas-negras_horizontal.jpg"
 foco = [0.5, 0.35]
-cita = "«…intelectos vastos, fríos|y despiadados, contemplaban|esta Tierra con ojos codiciosos…»"
-autor = "H. G. Wells"
-alt = "Ilustración de Warwick Goble de 1897: las máquinas marcianas entre el humo, con una cita de la novela de H. G. Wells"
+# La cita va en el CUADRO SUPERPUESTO de KDP, no en la imagen (norma de KDP para este módulo, 22-12-2026)
+cita = "«…intelectos vastos, fríos y despiadados, contemplaban esta Tierra con ojos codiciosos…»"
+autor_cuadro = "— H. G. Wells, La guerra de los mundos"
+alt = "Ilustración de Warwick Goble de 1897: las máquinas marcianas entre el humo negro"
 
 [[laminas]]
-archivo = "laminas/03_goble_el-rayo-calorico.jpg"
-caja = [0.0, 0.08, 1.0]
-titulo = "El rayo calórico"
-texto = "Un haz invisible que prende todo lo que toca. Goble dibujó el primer disparo sobre el ejido de Horsell."
-alt = "Lámina de Warwick Goble: una máquina marciana dispara el rayo calórico"
+archivo = "laminas/11_goble_thunder-child.jpg"
+caja = [0.0, 0.02, 1.0]
+titulo = "El Thunder Child"
+texto = "Un ariete torpedero se lanza contra los trípodes en la desembocadura del Támesis para cubrir la huida de los barcos."
+alt = "Lámina de Warwick Goble: el ariete Thunder Child embiste a una máquina marciana entre las olas"
 
 [[laminas]]
 archivo = "laminas/09_goble_hacia-windsor.jpg"
@@ -47,7 +48,7 @@ interior = "interior/la-guerra-de-los-mundos_interior_6x9.pdf"
 doble_pagina = 154
 titulo = "Dieciséis láminas de 1897"
 texto_titulo = "Una pieza para leer y para conservar"
-texto = "Texto íntegro de la edición de 1898, en traducción de El Gabinete Negro. Dieciséis ilustraciones de Warwick Goble para Pearson’s Magazine, a página completa. Prólogo sobre Wells y su época, y apéndice con cronología y notas. Tapa dura, papel crema, 15,24 x 22,86 cm y 232 páginas, con el ex libris de la colección."
+texto = "Cada lámina, a página completa, frente al capítulo que ilustra, con su pie original. Tapa dura de 15,24 × 22,86 cm, papel crema y el ex libris de la colección en las primeras páginas."
 alt = "La edición en tapa dura de La guerra de los mundos junto al libro abierto por una lámina de Warwick Goble"
 
 [coleccion]
