@@ -5,8 +5,7 @@ Límite Abisal, **vol. XXI**. Traducción propia del francés de once relatos de
 volumen (3-12-2026) y precio de la tapa blanda (16-12-2026, DC-14) aprobados por el responsable.
 **Envío: semana de KDP del 27 de diciembre de 2026 al 2 de enero de 2027.** No crear el borrador antes del domingo 27.
 
-**Pendiente antes de subir**: aprobación de la cubierta (generada con la API de OpenAI, 3-12-2026), lectura de
-corrección e ISBN. Maqueta: 286 páginas, con «El viaje inmóvil».
+**Pendiente antes de subir**: el ISBN. Cubierta aprobada el 3-12-2026; lectura de corrección hecha el 14-12-2026. Maqueta: 286 páginas, con «El viaje inmóvil».
 
 ---
 
@@ -103,7 +102,7 @@ Aprobadas por el responsable el 23-12-2026 (DC-17).
 | Tamaño | 6 × 9 in, **sin sangrado** |
 | Acabado | **Mate**, como el resto de la colección |
 | Manuscrito | `interior/la-niebla-del-26-de-octubre_interior_6x9.pdf` (**286 páginas**, con «El viaje inmóvil») |
-| Cubierta | `cubierta/la-niebla-del-26-de-octubre_cubierta_kdp.pdf` (generada con la API de OpenAI, pendiente de aprobación): KDP debe pedir **12,965 × 9,250 in** (lomo 0,715 in, 286 págs. en crema). Si pide otra medida, no subirla y avisar al Editor Jefe. |
+| Cubierta | `cubierta/la-niebla-del-26-de-octubre_cubierta_kdp.pdf` (generada con la API de OpenAI, aprobada el 3-12-2026): KDP debe pedir **12,965 × 9,250 in** (lomo 0,715 in, 286 págs. en crema). Si pide otra medida, no subirla y avisar al Editor Jefe. |
 | Territorios | Todos |
 | Precio (aprobado el 16-12-2026, DC-14) | **14,95 €** (Amazon.es, IVA incluido; el mismo PVP en la tienda web, por la ley del precio fijo) · Amazon.com **14,99 $** · Reino Unido **12,99 £** · resto de mercados en euros: **14,95 €** |
 | Distribución ampliada | No |
@@ -136,7 +135,7 @@ podría entrar en KDP Select.
 | Vista previa | Revisar que los once relatos salen como capítulos |
 | KDP Select | **Sí** (traducción propia) |
 | Regalías | **70 %** |
-| Precio (**PROPUESTA, CONSULTA**) | **2,99 €**, como *El peligro azul* · Amazon.com **2,99 $** · Reino Unido **2,49 £** · resto de mercados en euros: **2,99 €** |
+| Precio (aprobado el 23-12-2026) | **2,99 €**, como *El peligro azul* · Amazon.com **2,99 $** · Reino Unido **2,49 £** · resto de mercados en euros: **2,99 €** |
 | Préstamo de libros Kindle | Activado (obligatorio con el 70 %) |
 
 ---

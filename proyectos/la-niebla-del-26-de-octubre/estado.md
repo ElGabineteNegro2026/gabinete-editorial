@@ -9,6 +9,7 @@
 - 2-12-2026: precio aprobado: 17,95 € tapa blanda (sustituido el 16-12-2026).
 - 16-12-2026 (DC-14): precio de la tapa blanda **14,95 €** · **14,99 $** · **12,99 £**; ebook sin cambios.
 - 23-12-2026 (DC-17): 7 palabras clave nuevas, aplicadas en `kdp.md`.
+- 23-12-2026: precio del ebook aprobado: **2,99 €** · **2,99 $** · **2,49 £**.
 - 3-12-2026: prólogo aprobado; volumen **XXI** de Límite Abisal; traducir e incluir «Le Voyage immobile»; nota de
   contexto en el apéndice sobre los estereotipos antijudíos de «La gloria del Comacchio»; cubierta de John Martin no
   aprobada (ver «Decisiones del responsable (3-12-2026)» al final). **Aplicado** lo que toca al interior (ver abajo).

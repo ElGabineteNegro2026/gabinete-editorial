@@ -238,7 +238,7 @@ atribuirla a un artista.
 - **Autor:** Maurice Renard (traducción de la casa; no anunciar como «primera traducción» hasta comprobarlo en la BNE).
 - **Colección:** Límite Abisal, vol. XXI.
 - **Fecha prevista:** envío a KDP la semana del 27 de diciembre de 2026 al 2 de enero de 2027.
-- **Precio:** 14,95 € tapa blanda (286 páginas).
+- **Precio:** 14,95 € tapa blanda (286 páginas); 2,99 € ebook.
 - **Sinopsis breve:** dos sabios suben en 1907 a una colina de Champaña; cuando la niebla se levanta, el paisaje ya no es
   el de su siglo. Once historias del autor de *El peligro azul*, entre el horror científico y lo maravilloso, con la novela
   corta «El viaje inmóvil».
