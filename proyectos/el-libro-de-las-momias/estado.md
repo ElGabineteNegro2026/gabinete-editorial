@@ -100,3 +100,9 @@
 
 ## 16-12-2026
 - **Cubierta nueva de Archivo Arcano (EJ-31) SUBIDA a KDP** por el responsable.
+
+## 23-12-2026 · Errata del prólogo
+- «Siguen once relatos» → **«Siguen diez relatos»** (los dos documentos más diez relatos son los doce textos). La errata estaba también en el ebook.
+- Interior, DOCX y EPUB regenerados: **290 páginas**, fuentes incrustadas, la cubierta no cambia. Cotejado página a página con el anterior:
+  solo cambian la 7 (la errata) y las 267-268 (el «II» que quedaba suelto al pie de la 267 pasa a la 268).
+- **Pendiente**: el responsable decide si lo resube a KDP (tapa dura y ebook). No consume cupo.
