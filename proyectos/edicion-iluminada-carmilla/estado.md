@@ -124,3 +124,7 @@
   cabe de sobra en la tapa. Antes de comprar en cantidad: pedir **una unidad de muestra** y confirmar las medidas interiores
   y cuál de las tres es la altura (8 cm, por la forma de la caja).
 
+
+## 23-12-2026 · Contenido A+ de Amazon
+- Tapa dura en línea en Amazon con el ASIN **B0HWWL1VSC** (sin ebook). A+ con «Las cinco estancias» en `aplus/`, a todo color
+  (paleta `bibliotheca-arcana`). Lo monta en KDP Claude, a petición del responsable.

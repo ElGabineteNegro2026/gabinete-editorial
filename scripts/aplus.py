@@ -33,6 +33,7 @@ PALETAS = {
     "camara-sellada": dict(fondo="#14110e", medio="#6e5430", luz="#ead9b4", metal="#c9a24b", texto="#efe6d2", acento="#c9a24b"),
     "limite-abisal": dict(fondo="#101617", medio="#2f5a60", luz="#d3e6e6", metal="#8fb8bd", texto="#e2efef", acento="#8fb8bd"),
     "archivo-lupin": dict(fondo="#101e27", medio="#38586a", luz="#ead9b4", metal="#c9a24b", texto="#efe6d2", acento="#b3262b"),
+    "bibliotheca-arcana": dict(fondo="#12151a", medio="#4a4f5c", luz="#f2e8d5", metal="#b9985a", texto="#f2e8d5", acento="#a3242c"),
 }
 
 
@@ -54,6 +55,13 @@ def duotono(im, p, gamma=1.0):
     """Tiñe cualquier ilustración con la paleta de la colección: así todas parecen del mismo archivo."""
     g = ImageOps.autocontrast(im.convert("L"), cutoff=1).point(lambda v: int(255 * (v / 255) ** gamma))
     return ImageOps.colorize(g, rgb(p["fondo"]), rgb(p["luz"]), rgb(p["medio"]))
+
+
+def tenir(im, p, gamma=1.0):
+    """Duotono de la colección o, en los libros impresos a todo color (`color = true` en aplus.toml), la lámina tal cual."""
+    if p.get("color"):
+        return im.convert("RGB").point([int(255 * (v / 255) ** gamma) for v in range(256)] * 3)
+    return duotono(im, p, gamma)
 
 
 def papel_negro(tam, p, semilla=7):
@@ -139,9 +147,9 @@ def voz(c, p, base):
     W, H = 1940, 600
     im = papel_negro((W, H), p)
     il = Image.open(base / c["ilustracion"])
-    il = ImageOps.crop(il, round(min(il.size) * .03))            # fuera el borde del escaneo
+    il = ImageOps.crop(il, round(min(il.size) * c.get("recorte", .03)))     # fuera el borde del escaneo
     ancho = c.get("ancho", 1440)                                 # la ilustración va a la izquierda: KDP pone el cuadro a la derecha
-    il = duotono(encajar(il, (ancho, H), c.get("foco", (.5, .5))), p, c.get("gamma", 1.0))
+    il = tenir(encajar(il, (ancho, H), c.get("foco", (.5, .5))), p, c.get("gamma", 1.0))
     im.paste(il, (0, 0), degradado((ancho, H), [(0, 1), (.5, .97), (.78, .25), (1, 0)]))
     # Sin texto en la imagen: KDP lo prohíbe en este módulo («No incluya texto a la imagen de fondo; añádalo solo al
     # cuadro superpuesto», 22-12-2026). La cita y el autor se escriben en el cuadro superpuesto (fondo oscuro), que KDP
@@ -155,7 +163,7 @@ def lamina(c, p, base):
     if "caja" in c:     # recorte en fracciones: izquierda, arriba, ancho (cuadrado)
         l, t, a = c["caja"]
         il = il.crop((int(l * w), int(t * h), int(l * w + a * w), int(t * h + a * w)))
-    il = duotono(encajar(il, (600, 600)), p, c.get("gamma", 1.1))
+    il = tenir(encajar(il, (600, 600)), p, c.get("gamma", 1.0 if p.get("color") else 1.1))
     d = ImageDraw.Draw(il)
     d.rectangle([0, 0, 599, 599], outline=rgb(p["fondo"]), width=14)
     d.rectangle([14, 14, 585, 585], outline=rgb(p["metal"]), width=2)
@@ -169,9 +177,13 @@ def pagina(pdf, n, alto):
         return im.resize((round(im.width * alto / im.height), alto), Image.LANCZOS)
 
 
-def libro_abierto(pdf, par, alto, gris=False):
-    """Doble página real del interior sobre papel crema, con la curva del medianil."""
-    a, b = pagina(pdf, par, alto), pagina(pdf, par + 1, alto)
+def libro_abierto(pdf, par, alto, gris=False, blanco=False, sangrado=0):
+    """Doble página real del interior sobre papel crema (o blanco), con la curva del medianil.
+    sangrado: fracción de la altura del PDF que se corta arriba, abajo y en el borde exterior."""
+    alto_pdf = round(alto / (1 - 2 * sangrado))
+    s = (alto_pdf - alto) // 2
+    a, b = pagina(pdf, par, alto_pdf), pagina(pdf, par + 1, alto_pdf)
+    a, b = a.crop((s, s, a.width, s + alto)), b.crop((0, s, b.width - s, s + alto))
     if gris:        # interior en blanco y negro: que la imagen no prometa láminas en color
         a, b = a.convert("L").convert("RGB"), b.convert("L").convert("RGB")
     w = a.width
@@ -179,7 +191,7 @@ def libro_abierto(pdf, par, alto, gris=False):
     pl.paste(a, (0, 0)); pl.paste(b, (w, 0))
     x = np.abs(np.arange(2 * w) - w + .5) / w
     sombra = 1 - .5 * np.exp(-x / .035) - .13 * np.exp(-x / .16)
-    v = np.asarray(pl).astype(np.float32) / 255 * np.array([243, 233, 211], np.float32) * sombra[None, :, None]
+    v = np.asarray(pl).astype(np.float32) / 255 * np.array([250, 248, 243] if blanco else [243, 233, 211], np.float32) * sombra[None, :, None]
     pl = Image.fromarray(np.clip(v, 0, 255).astype(np.uint8))
     g = 10                                        # canto de las páginas de debajo y borde de la tapa
     out = Image.new("RGBA", (2 * w + 4 * g, alto + 3 * g), (24, 21, 18, 255))
@@ -208,7 +220,8 @@ def pieza(c, p, base):
     d = ImageDraw.Draw(im)
     lineas(d, W // 2, 140, c["titulo"], f_titulo(c.get("cuerpo", 92)), rgb(p["texto"]), ancla="mm")
     filete(d, W // 2 - 280, W // 2 + 280, 226, p)
-    ab = libro_abierto(base / c["interior"], c["doble_pagina"], 800, c.get("interior_gris", False))
+    ab = libro_abierto(base / c["interior"], c["doble_pagina"], 800, c.get("interior_gris", False),
+                       c.get("papel") == "blanco", c.get("sangrado", 0))
     con_sombra(im, ab, (W - 95 - ab.width, 300))
     t = Image.open(base / c["portada"]).convert("RGBA")
     t = t.resize((round(t.width * 780 / t.height), 780), Image.LANCZOS)
@@ -355,7 +368,9 @@ def main():
     base = Path(sys.argv[1]).resolve()
     out = base / "aplus"
     cfg = tomllib.loads((out / "aplus.toml").read_text(encoding="utf-8"))
-    p = PALETAS[tomllib.loads((base / "libro.toml").read_text(encoding="utf-8"))["coleccion"]]
+    # `paleta` en aplus.toml, para los libros cuya colección no tiene paleta propia en libro.toml
+    clave = cfg.get("paleta") or tomllib.loads((base / "libro.toml").read_text(encoding="utf-8"))["coleccion"]
+    p = PALETAS[clave] | {"color": cfg.get("color", False)}
     if len(cfg["laminas"]) != 3 or len(cfg["coleccion"]["libros"]) > 5:
         sys.exit("Tienen que ser tres láminas y, como mucho, cinco libros en la tabla")
     ims = {"umbral": guardar(umbral(cfg["umbral"], p, base), out / "1_umbral.jpg"),

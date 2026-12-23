@@ -15,6 +15,8 @@ Se genera con `python3 scripts/aplus.py proyectos/<slug>` a partir de `proyectos
 
 ## Reglas
 - **Color**: ilustraciones teñidas con la paleta de la colección (`PALETAS` en el script). El color de acento, solo en el rombo.
+  En los libros impresos a todo color, `color = true` en `aplus.toml` deja las láminas en su color; `paleta` elige una paleta
+  distinta de la de `libro.toml`, y en `[pieza]`, `papel = "blanco"` y `sangrado` ajustan la doble página (ejemplo: Carmilla iluminada).
 - **Letra**: Playfair Display en los titulares y Cormorant Garamond en rótulos, citas y firmas. Nada en versales: KDP pide evitarlas.
 - **Tamaño mínimo**: 64 px sobre 1940 de ancho (unos 13 px en un móvil). El script se detiene si algo baja de ahí.
 - **Una idea por imagen**: el gancho, en tres líneas; la cita, en tres. La información va en los campos de texto.
