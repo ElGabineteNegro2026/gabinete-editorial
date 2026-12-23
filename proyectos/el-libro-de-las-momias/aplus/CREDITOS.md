@@ -1,0 +1,5 @@
+- `1_umbral.jpg`: ilustración de la cubierta (API de OpenAI, 9-12-2026). Ninguna imagen nueva generada.
+- `2_voz.jpg`: `laminas/08_louvre_generada.jpg` (generada para la edición con la API de OpenAI).
+- `3_lamina_*.jpg`: Abot según Wögel (1884), F.-C. Cécile (1809) y B. E. Minns (1898), teñidas; fuentes en `laminas/CREDITOS.md`.
+- `4_pieza.jpg`: portada y páginas 146-147 del interior de imprenta.
+- Pendiente, como en el libro: verificar las fechas de «Wögel».

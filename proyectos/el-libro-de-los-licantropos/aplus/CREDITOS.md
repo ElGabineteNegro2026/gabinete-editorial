@@ -1,0 +1,4 @@
+- `1_umbral.jpg`: ilustración de la cubierta (API de OpenAI, 9-12-2026). Ninguna imagen nueva generada.
+- `2_voz.jpg`: `laminas/06_loba-harz_generada.jpg` (generada para la edición con la API de OpenAI).
+- `3_lamina_*.jpg`: taller de Goltzius (1589), hoja volante de Neuses (h. 1685) y Henry Sandham (1900), teñidas; fuentes en `laminas/CREDITOS.md`.
+- `4_pieza.jpg`: portada y páginas 108-109 del interior de imprenta.
