@@ -4,9 +4,9 @@ Un día gris, ciego.
 
 Había dormido hasta bien entrada la mañana, sin sueños, sin conciencia, como un muerto aparente.
 
-Mi vieja asistenta no había venido, o se había olvidado de encender la estufa.
+Mi vieja asistenta no había venido, o se había olvidado de encender el fuego.
 
-En la estufa había ceniza fría.
+Ceniza fría en la estufa.
 
 Polvo sobre los muebles.
 
@@ -84,15 +84,15 @@ Es verdad: la lima, ahí. Me la metí en el bolsillo; quería tirarla en cualqui
 
 Era el chamarilero.
 
-—Na más que un momentito, señor de Pernath —suplicó, descompuesto, cuando le di a entender que no tenía tiempo—. Un momentito de na. Dos palabras.
+—No más que un momentito, señor de Pernath —suplicó, descompuesto, cuando le di a entender que no tenía tiempo—. Un momentito de nada. Dos palabras.
 
 El sudor le corría por la cara y temblaba de excitación.
 
-—¿Se puede hablar aquí con usté sin que nos molesten, señor de Pernath? No quisiera que ese… que el Hillel vuelva a entrar. Cierre mejor la puerta con llave, o vámonos al cuarto de al lao, más vale. —Y me arrastró tras de sí con su vehemencia de costumbre.
+—¿Se puede hablar aquí con usté sin que nos molesten, señor de Pernath? No quisiera que ese… que el Hillel vuelva a entrar. Cierre mejor la puerta con llave, o vámonos al cuarto de al lado, más vale. —Y me arrastró tras de sí con su vehemencia de costumbre.
 
 Luego miró un par de veces alrededor, receloso, y susurró con voz ronca:
 
-—Me lo he pensao, ¿sabe?, lo del otro día. Es mejor así. No se saca na en limpio. Bueno. Lo pasao, pasao.
+—Me lo tengo pensado, ¿sabe usté?, lo del otro día. Es mejor así. No sale nada en limpio de ahí. Bueno. Lo pasado, pasado.
 
 Intenté leer en sus ojos.
 
@@ -100,7 +100,7 @@ Sostuvo mi mirada, pero se agarraba con la mano al respaldo de la silla, crispad
 
 —Me alegro, señor Wassertrum —dije con toda la amabilidad de que fui capaz—; la vida es ya demasiado triste para que encima nos la amarguemos unos a otros con el odio.
 
-—Talmente como oír leer un libro impreso —gruñó, aliviado; rebuscó en los bolsillos del pantalón y sacó otra vez el reloj de oro con las tapas abolladas—. Y pa que vea que voy de buena fe, tiene que aceptarme esta menudencia. De regalo.
+—Talmente como oír hablar a un libro impreso —gruñó, aliviado; rebuscó en los bolsillos del pantalón y sacó otra vez el reloj de oro con las tapas abolladas—. Y para que vea usté que voy de buena fe, me tiene que aceptar esta menudencia. De regalo.
 
 —¿Cómo se le ocurre? —me defendí—. No creerá usted que… —Entonces me acordé de lo que Mirjam me había dicho de él y le tendí la mano para no ofenderlo.
 
@@ -126,7 +126,7 @@ Esta vez no era Hillel. Entró *Charousek*, se llevó un dedo a los labios, como
 
 Comprendí, claro está, que Charousek representaba aquella comedia para el chamarilero, que escuchaba al lado, aunque no se me alcanzaba qué se proponía con ella; en modo alguno me parecía que una adulación tan burda sirviera para engañar al desconfiado Wassertrum. Era evidente que Charousek adivinó por mi gesto de duda lo que pensaba; movió la cabeza con una mueca, y también sus palabras siguientes debían de querer decirme que conocía a su hombre y sabía cuánto podía cargar las tintas.
 
-—¡Sí, señor! ¡El señor… Aaron… Wassertrum! Casi me parte el corazón no poder decirle yo mismo cuán infinitamente agradecido le estoy, y le conjuro, maestro, a que no le revele jamás que estuve aquí y se lo conté todo. Lo sé: el egoísmo de los hombres lo ha amargado y ha sembrado en su pecho una desconfianza profunda, incurable y, ¡ay!, por desgracia harto justificada.
+—¡Sí, señor! ¡El señor… Aaron… Wassertrum! Casi me parte el corazón no poder decirle yo mismo cuán infinitamente agradecido le estoy, y lo conjuro, maestro, a que no le revele jamás que estuve aquí y se lo conté todo. Lo sé: el egoísmo de los hombres lo ha amargado y ha sembrado en su pecho una desconfianza profunda, incurable y, ¡ay!, por desgracia harto justificada.
 
 »Soy médico de almas, pero también el sentimiento me dice que lo mejor es que el señor Wassertrum no sepa nunca, ni aun por mi boca, en cuán alta estima lo tengo. Sería sembrar la duda en su desdichado corazón. ¡Lejos de mí tal cosa! Prefiero que me crea ingrato.
 
@@ -224,7 +224,7 @@ Que llamaran al director, porque tenía muchísima prisa y pensaba salir de viaj
 
 Que no recibía a nadie, y que tampoco él podía cambiar las normas del banco, me contestaron; y un tipo con un ojo de cristal, que se había acercado a la ventanilla al mismo tiempo que yo, se había reído de ello.
 
-¡Ocho días grises, atroces, tenía que esperar la muerte!
+¡Ocho días grises, atroces, tenía, pues, que esperar a la muerte!
 
 Se me antojaba un tiempo sin fin…
 
@@ -282,7 +282,7 @@ Comprendí: el muy bribón era policía secreta y me detenía.
 
 —Pero, por el amor de Dios, dígame qué pasa.
 
-—Ya s'enterará usté. En la comisaría —replicó, grosero—. ¡Hala, andando!
+—Ya se enterará usté. En la comisaría —replicó, grosero—. ¡Hala, andando!
 
 Le propuse tomar un coche.
 
@@ -300,7 +300,7 @@ Un gendarme me condujo hasta una puerta.
 
 leí en la placa de porcelana.
 
-—Pué usté pasar p'adentro —dijo el gendarme.
+—Pué usté pasar pa dentro —dijo el gendarme.
 
 Dos mugrientos escritorios, con casilleros de un metro de altura, se alzaban uno frente al otro.
 

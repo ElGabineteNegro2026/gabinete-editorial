@@ -60,7 +60,7 @@ Al instante siguiente saltó el pestillo.
 
 Pude abarcar la habitación con la vista y, aunque estaba casi a oscuras y la vela no hacía más que deslumbrarme, vi que un hombre con un largo abrigo negro se levantaba de un salto, aterrado, de delante de un escritorio, dudaba un segundo hacia dónde volverse, hacía un movimiento como si fuera a abalanzarse sobre mí, se arrancaba luego el sombrero de la cabeza y se tapaba con él la cara a toda prisa.
 
-«¡Qué busca usted aquí!», iba a gritar; pero el hombre se me adelantó:
+«¿Qué busca usted aquí?», iba a gritar; pero el hombre se me adelantó:
 
 —¡Pernath! ¿Es usted? ¡Por el amor de Dios! ¡Apague la luz! —La voz me resultó conocida, pero no era, desde luego, la del chamarilero Wassertrum.
 
@@ -236,7 +236,7 @@ Le di un leve empujón: una de las hojas voló hacia la claridad.
 
 ¿Una estampa?
 
-Me agaché: ¿un Pagad?
+Me agaché: ¿un *Pagad*?
 
 Lo que me había parecido una caja blanca era una baraja de tarot.
 
@@ -258,7 +258,7 @@ Sentí que el esqueleto se me volvía de hielo, y tuve conciencia de cada uno de
 
 No servía de nada correr en círculo, ni patear el suelo, ni batir los brazos. Apreté los dientes para no oírlos castañetear.
 
-Esto es la muerte, me dije, que te pone las manos frías en la coronilla.
+«Esto es la muerte», me dije, «que te pone las manos frías en la coronilla».
 
 Y me defendí como un demente contra el sueño aturdidor de la congelación, que venía, lanoso y asfixiante, a envolverme como un manto.
 
@@ -274,25 +274,25 @@ Era un traje raído, de paño grueso y oscuro, de corte antiquísimo y extraño.
 
 Desprendía un olor a podrido.
 
-Después me acurruqué en el rincón de enfrente y noté que la piel se me iba calentando despacio, muy despacio. Solo la pavorosa sensación de llevar dentro mi propio esqueleto helado se resistía a ceder. Permanecí allí sentado, inmóvil, y dejé vagar la vista: el naipe que había visto primero, el Pagad, seguía en medio de la habitación, en la franja de luz.
+Después me acurruqué en el rincón de enfrente y noté que la piel se me iba calentando despacio, muy despacio. Solo la pavorosa sensación de llevar dentro mi propio esqueleto helado se resistía a ceder. Permanecí allí sentado, inmóvil, y dejé vagar la vista: el naipe que había visto primero, el *Pagad*, seguía en medio de la habitación, en la franja de luz.
 
 No podía apartar los ojos de él.
 
 Parecía, hasta donde se distinguía a aquella distancia, pintado a la acuarela con torpeza, por mano de niño, y representaba la letra hebrea álef en forma de un hombre vestido a la antigua usanza, con la perilla gris bien recortada y el brazo izquierdo en alto, mientras el otro señalaba hacia abajo.
 
-¿No tenía la cara de aquel hombre un extraño parecido con la mía?, empecé a sospechar. La barba… no le pegaba en absoluto a un Pagad… Me arrastré hasta el naipe y lo arrojé al rincón, con el resto de los trastos, para librarme de aquella visión torturante.
+¿No tenía la cara de aquel hombre un extraño parecido con la mía?, empecé a sospechar. La barba… no le pegaba en absoluto a un *Pagad*… Me arrastré hasta el naipe y lo arrojé al rincón, con el resto de los trastos, para librarme de aquella visión torturante.
 
 Allí estaba ahora, una mancha blancuzca, indefinida, que brillaba hacia mí desde la oscuridad.
 
-A la fuerza me obligué a pensar en lo que debía hacer para volver a casa:
+Me obligué a pensar en lo que debía hacer para volver a casa:
 
 ¡Esperar a que amaneciera! ¡Llamar desde la ventana a los transeúntes para que me subieran desde fuera, con una escalera de mano, unas velas o un farol! Sin luz no conseguiría jamás desandar los pasadizos interminables que se cruzaban y volvían a cruzarse; lo sentía con angustiosa certeza. O bien, si la ventana estaba demasiado alta, que alguien, desde el tejado, con una cuerda… ¡Dios del cielo!, fue como si me atravesara un rayo: ahora sabía dónde estaba. Una habitación sin acceso, con una sola ventana enrejada: ¡la vieja casa de la calle de la Escuela Vieja, la que todos evitaban! Una vez ya, hacía muchos años, un hombre se había descolgado del tejado con una cuerda para mirar por la ventana, y la cuerda se había roto y… Sí: ¡estaba en la casa en la que desaparecía cada vez el espectral Golem!
 
 Un hondo espanto, contra el que me debatí en vano y que ni siquiera el recuerdo de las cartas logró ya vencer, paralizó todo pensamiento, y el corazón empezó a contraérseme.
 
-A toda prisa me repetí con los labios rígidos que no era más que el viento aquello que soplaba tan helado desde el rincón; me lo repetí más y más deprisa, con el aliento silbando… Ya no servía de nada: allá enfrente, la mancha blanquecina, el naipe, se hinchaba en grumos como ampollas, avanzaba a tientas hasta el borde de la franja de luna y reptaba de nuevo hacia las tinieblas… Un gotear de sonidos, medio pensados, presentidos, medio reales, en la habitación y a la vez fuera, a mi alrededor y a la vez en otra parte, en lo hondo de mi propio corazón y otra vez en medio del cuarto, despertó: ¡ruidos como cuando cae un compás y se queda clavado de punta en la madera!
+A toda prisa me repetí con los labios rígidos que no era más que el viento aquello que soplaba tan helado desde el rincón; me lo repetí más y más deprisa, con el aliento silbando… Ya no servía de nada: allá enfrente, la mancha blanquecina, el naipe, se hinchaba en grumos como ampollas, avanzaba a tientas hasta el borde de la franja de luna y reptaba de nuevo hacia las tinieblas… Un gotear de sonidos —medio pensados, presentidos, medio reales— despertó en la habitación y a la vez fuera, a mi alrededor y a la vez en otra parte, en lo hondo de mi propio corazón y otra vez en medio del cuarto: ¡ruidos como cuando cae un compás y se queda clavado de punta en la madera!
 
-Una y otra vez: la mancha blanquecina…, ¡la mancha blanquecina…! ¡Es un naipe, un miserable, estúpido, ridículo naipe!, me gritaba a mí mismo dentro del cerebro… En vano… Ahora, a pesar de todo…, a pesar de todo, se ha forzado una figura… el Pagad…, y está acuclillado en el rincón y me mira fijamente desde allí con *mi propio rostro*.
+Una y otra vez: la mancha blanquecina…, ¡la mancha blanquecina…! ¡Es un naipe, un miserable, estúpido, ridículo naipe!, me gritaba a mí mismo dentro del cerebro… En vano… Ahora, a pesar de todo…, a pesar de todo, se ha forzado una figura… el *Pagad*…, y está acuclillado en el rincón y me mira fijamente desde allí con *mi propio rostro*.
 
 ***
 
@@ -304,7 +304,7 @@ Mudo e inmóvil.
 
 Así nos mirábamos a los ojos, el uno espantoso reflejo del otro…
 
-¿Verá él también cómo los rayos de la luna se van sorbiendo por el suelo con pereza de caracol y, como agujas de un reloj invisible en el infinito, trepan por la pared y se vuelven más y más pálidos?
+¿Verá él también cómo los rayos de la luna avanzan por el suelo, como sorbiéndolo, con pereza de caracol y, como agujas de un reloj invisible en el infinito, trepan por la pared y se vuelven más y más pálidos?
 
 Lo tuve clavado con la mirada, y de nada le valió querer disolverse en el resplandor del alba que desde la ventana acudía en su ayuda.
 
@@ -312,7 +312,7 @@ Lo sujeté firme.
 
 Palmo a palmo he luchado con él por mi vida, por la vida que es mía porque ya no me pertenece…
 
-Y cuando se fue haciendo más y más pequeño, y al romper el día volvió a refugiarse en su naipe, me levanté, fui hasta él y me lo metí en el bolsillo: el Pagad.
+Y cuando se fue haciendo más y más pequeño, y al romper el día volvió a refugiarse en su naipe, me levanté, fui hasta él y me lo metí en el bolsillo: el *Pagad*.
 
 ***
 
@@ -340,7 +340,7 @@ Dos viejas se acercaban por la calle con paso cansino; metí a duras penas media
 
 Con la boca abierta miraron pasmadas hacia lo alto y deliberaron. Pero en cuanto me vieron soltaron un chillido penetrante y echaron a correr.
 
-Me han tomado por el Golem, comprendí.
+«Me han tomado por el Golem», comprendí.
 
 Y esperaba que se formase un corro de gente con la que poder entenderme, pero pasó por lo menos una hora, y solo de vez en cuando una cara pálida atisbaba con cautela hacia mí desde abajo, para retirarse al punto, muerta de miedo.
 

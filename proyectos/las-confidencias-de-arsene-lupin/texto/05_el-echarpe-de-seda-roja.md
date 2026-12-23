@@ -1,4 +1,4 @@
-## EL ECHARPE DE SEDA ROJA
+## V. EL ECHARPE DE SEDA ROJA
 
 Aquella mañana, al salir de su casa a la hora en que solía dirigirse al Palacio de Justicia, el inspector jefe Ganimard reparó en los curiosos manejos de un individuo que caminaba delante de él por la calle Pergolèse.
 
@@ -60,7 +60,7 @@ Y, fingiendo responder a una objeción:
 
 —Animal —rechinó Ganimard entre dientes.
 
-Lupin pareció desolado y, en tono afectuoso:
+Lupin pareció desolado y dijo en tono afectuoso:
 
 —¿Estás enfadado? Sí, sí, te lo veo en los ojos… El caso Dugrival, ¿verdad? ¿Debería haber esperado a que vinieras a detenerme?… ¡Caracoles, no se me ocurrió! Te juro que otra vez…
 
@@ -78,19 +78,19 @@ Ganimard, que aún no se había movido, pareció salir de su estupor. Miró a su
 
 —Tienes razón, yo de palique y tú con prisa. Perdona, no será largo… Cinco minutos… Empiezo… ¿Un puro? No. Perfecto. Yo tampoco.
 
-Se sentó también, tocó el piano sobre la mesa mientras reflexionaba y se expresó de esta suerte:
+Se sentó también, tamborileó con los dedos en la mesa mientras reflexionaba y se expresó de esta suerte:
 
-—El 17 de octubre de 1599, en un hermoso día cálido y alegre… ¿Me sigues bien?… Así pues, el 17 de octubre de 1599… Por cierto, ¿es de todo punto necesario remontarse al reinado de Enrique IV y documentarte sobre la crónica del Pont-Neuf? No, no debes de estar muy fuerte en historia de Francia, y corro el riesgo de embrollarte las ideas. Bástete saber, pues, que esta noche, hacia la una de la madrugada, un barquero que pasaba bajo el último arco de ese mismo Pont-Neuf, por el lado de la orilla izquierda, oyó caer en la proa de su gabarra una cosa que habían arrojado desde lo alto del puente y que estaba destinada, a todas luces, a las profundidades del Sena. Su perro se abalanzó ladrando y, cuando el barquero llegó al extremo de la gabarra, vio que el animal sacudía con el hocico un pedazo de periódico que había servido para envolver diversos objetos. Recogió los que no habían caído al agua y, de vuelta en su camarote, los examinó. El examen le pareció interesante y, como el hombre está en relación con uno de mis amigos, mandó avisarme. Y esta mañana me despertaban para ponerme al corriente del asunto y en posesión de los objetos recogidos. Aquí los tienes.
+—El 17 de octubre de 1599, en un hermoso día cálido y alegre… ¿Me sigues bien?… Así pues, el 17 de octubre de 1599… Por cierto, ¿es de todo punto necesario remontarse al reinado de Enrique IV y documentarte sobre la crónica del Pont-Neuf? No, no debes de estar muy fuerte en historia de Francia, y corro el riesgo de embrollarte las ideas. Bástete saber, pues, que esta madrugada, hacia la una, un barquero que pasaba bajo el último arco de ese mismo Pont-Neuf, por el lado de la orilla izquierda, oyó caer en la proa de su gabarra una cosa que habían arrojado desde lo alto del puente y que estaba destinada, a todas luces, a las profundidades del Sena. Su perro se abalanzó ladrando y, cuando el barquero llegó al extremo de la gabarra, vio que el animal sacudía con el hocico un pedazo de periódico que había servido para envolver diversos objetos. Recogió los que no habían caído al agua y, de vuelta en su camarote, los examinó. El examen le pareció interesante y, como el hombre está en relación con uno de mis amigos, mandó avisarme. Y esta mañana me despertaban para ponerme al corriente del asunto y en posesión de los objetos recogidos. Aquí los tienes.
 
 Se los mostró, alineados sobre una mesa. Estaban, en primer lugar, los jirones de un número de periódico. Había después un grueso tintero de cristal, a cuya tapa estaba atado un largo trozo de cordel. Había una esquirla de vidrio y luego una especie de cartón flexible, hecho un guiñapo. Y había, por último, un pedazo de seda de un rojo escarlata, rematado por una borla de la misma tela y del mismo color.
 
-—Ya ves nuestras piezas de convicción, amigo mío —continuó Lupin—. Cierto que el problema sería más fácil de resolver si tuviéramos los demás objetos, los que dispersó la estupidez del perro. Pero me parece que, aun así, podemos salir del paso con un poco de reflexión y de inteligencia. Y esas son precisamente tus cualidades maestras. ¿Qué me dices?
+—Ya ves nuestras piezas de convicción, amigo mío —continuó Lupin—. Cierto que el problema sería más fácil de resolver si tuviéramos los demás objetos, los que dispersó la estupidez del perro. Pero me parece que, aun así, podemos salir del paso con un poco de reflexión y de inteligencia. Y esas son precisamente tus mejores cualidades. ¿Qué me dices?
 
 Ganimard no se inmutó. Consentía en soportar la cháchara de Lupin, pero su dignidad le ordenaba no responder ni con una sola palabra, ni siquiera con un movimiento de cabeza que pudiera pasar por aprobación o por crítica.
 
-—Veo que estamos en todo de acuerdo —prosiguió Lupin, como si no advirtiera el silencio del inspector jefe—. Y resumo así, en una frase definitiva, el caso tal como lo cuentan estas piezas de convicción: *Anoche, entre las nueve y las doce, una señorita de aspecto excéntrico fue herida a cuchilladas y después apretada por la garganta hasta que le sobrevino la muerte, por un caballero bien vestido, con monóculo, perteneciente al mundo de las carreras, y con el cual la susodicha señorita acababa de comerse tres merengues y un* éclair *de café*.
+—Veo que estamos en todo de acuerdo —prosiguió Lupin, como si no advirtiera el silencio del inspector jefe—. Y resumo así, en una frase definitiva, el caso tal como lo cuentan estas piezas de convicción: *Anoche, entre las nueve y las doce, una señorita de aspecto excéntrico fue herida a cuchilladas y después estrangulada hasta la muerte por un caballero bien vestido, con monóculo, perteneciente al mundo de las carreras, y con el cual la susodicha señorita acababa de comerse tres merengues y un* éclair *de café*.
 
-Lupin encendió un cigarrillo y, agarrando a Ganimard por la manga:
+Lupin encendió un cigarrillo y agarró a Ganimard por la manga:
 
 —¿Eh? ¡Te he dejado patidifuso, inspector jefe! Te figurabas que, en el terreno de las deducciones policiales, semejantes proezas le estaban vedadas al profano. Error, caballero. Lupin hace malabarismos con las deducciones como un detective de novela. ¿Mis pruebas? Cegadoras e infantiles.
 
@@ -102,11 +102,11 @@ Observó a Ganimard para calibrar el efecto que su discurso había producido en 
 
 Lupin se echó a reír.
 
-—En el fondo, estás turulato. Pero desconfías. «¿Por qué ese diablo de Lupin me pasa a mí este asunto, en vez de guardárselo, de correr tras el asesino y de desvalijarlo, si es que hubo robo?». Evidentemente, la pregunta es lógica. Pero… hay un pero: no tengo tiempo. A estas horas estoy hasta el cuello de trabajo. Un robo en Londres, otro en Lausana, una sustitución de niño en Marsella, el salvamento de una joven en torno a la cual ronda la muerte: todo se me viene encima a la vez. Así que me dije: «¿Y si le pasara el asunto al bueno de Ganimard? Ahora que está medio desenredado, es muy capaz de salir airoso. ¡Y menudo favor le hago! ¡Cómo se va a lucir!». Dicho y hecho. A las ocho de la mañana, te mandaba al encuentro al tipo de las pieles de naranja. Mordías el anzuelo y, a las nueve, llegabas aquí coleando.
+—En el fondo, estás turulato. Pero desconfías. «¿Por qué ese diablo de Lupin me pasa a mí este asunto, en vez de guardárselo, de correr tras el asesino y de desvalijarlo, si es que hubo robo?». Evidentemente, la pregunta es lógica. Pero… hay un pero: no tengo tiempo. A estas horas estoy hasta el cuello de trabajo. Un robo en Londres, otro en Lausana, la suplantación de un niño en Marsella, el rescate de una joven a la que ronda la muerte: todo se me viene encima a la vez. Así que me dije: «¿Y si le pasara el asunto al bueno de Ganimard? Ahora que está medio desenredado, es muy capaz de salir airoso. ¡Y menudo favor le hago! ¡Cómo se va a lucir!». Dicho y hecho. A las ocho de la mañana, te mandaba al encuentro al tipo de las pieles de naranja. Mordías el anzuelo y, a las nueve, llegabas aquí coleando.
 
 Lupin se había levantado. Se inclinó un poco hacia el inspector y le dijo, con los ojos clavados en los suyos:
 
-—Y punto. Se acabó la historia. Dentro de un rato, probablemente, conocerás a la víctima… alguna bailarina de *ballet*, alguna cantante de café concierto. Por otro lado, es probable que el culpable viva en los alrededores del Pont-Neuf, más bien en la orilla izquierda. En fin, aquí tienes todas las piezas de convicción. Te las regalo. Trabaja. Solo me quedo con este trozo de echarpe. Si necesitas reconstruirlo entero, tráeme el otro trozo, el que la justicia recogerá en el cuello de la víctima. Tráemelo dentro de un mes, día por día, es decir, el próximo veintiocho de diciembre, a las diez. Puedes estar seguro de encontrarme. Y no temas: todo esto va en serio, amigo mío, te lo juro. Nada de camelos. Puedes tirar adelante. ¡Ah! Por cierto, un detalle que tiene su importancia. Cuando detengas al tipo del monóculo, ¡cuidado! Es zurdo. ¡Adiós, viejo, y buena suerte!
+—Y punto. Se acabó la historia. Dentro de un rato, probablemente, conocerás a la víctima… alguna bailarina de *ballet*, alguna cantante de café concierto. Por otro lado, es probable que el culpable viva en los alrededores del Pont-Neuf, más bien en la orilla izquierda. En fin, aquí tienes todas las piezas de convicción. Te las regalo. Trabaja. Solo me quedo con este trozo de echarpe. Si necesitas reconstruirlo entero, tráeme el otro trozo, el que la justicia recogerá en el cuello de la víctima. Tráemelo dentro de un mes justo, es decir, el próximo veintiocho de diciembre, a las diez. Puedes estar seguro de encontrarme. Y no temas: todo esto va en serio, amigo mío, te lo juro. Nada de camelos. Puedes tirar adelante. ¡Ah! Por cierto, un detalle que tiene su importancia. Cuando detengas al tipo del monóculo, ¡cuidado! Es zurdo. ¡Adiós, viejo, y buena suerte!
 
 Lupin dio media vuelta sobre los talones, llegó a la puerta, la abrió y desapareció antes de que Ganimard pensara siquiera en tomar una decisión. El inspector se precipitó de un salto, pero comprobó enseguida que la manija, gracias a un mecanismo que él desconocía, no giraba. Necesitó diez minutos para desatornillar aquella cerradura y otros diez para desatornillar la del recibidor. Cuando hubo bajado los tres pisos a trompicones, Ganimard ya no tenía la menor esperanza de alcanzar a Arsène Lupin.
 
@@ -184,7 +184,7 @@ El señor Dudouis se llevó aparte al inspector jefe y le dijo:
 
 —Nada en absoluto, jefe.
 
-—Lástima. En la Sûreté necesitamos un golpe brillante. Van ya varios crímenes de este género cuyo autor no ha podido descubrirse. Esta vez necesitamos al culpable, y pronto.
+—Lástima. En la Sûreté necesitamos un éxito sonado. Van ya varios crímenes de este género cuyo autor no ha podido descubrirse. Esta vez necesitamos al culpable, y pronto.
 
 —Difícil, jefe.
 
@@ -276,7 +276,7 @@ La mano derecha blandía un pesado bastón, mientras la izquierda, deslizada a l
 
 Ganimard tuvo la impresión de que podía huir por allí, por alguna salida secreta.
 
-—Vamos, menos bromas —dijo acercándose—. Estás cogido… Ríndete.
+—Vamos, menos bromas —dijo acercándose—. Estás atrapado… Ríndete.
 
 Pero, en el momento en que agarraba el bastón de Prévailles, Ganimard se acordó de la advertencia de Lupin: Prévailles era zurdo, y lo que buscaba con la mano izquierda era el revólver.
 
@@ -372,7 +372,7 @@ Se volvió y vio en el umbral a un viejo obrero con un largo blusón de pintor.
 
 Observaba a Ganimard con una sonrisa gozosa, y exclamó:
 
-—¡De verdad! ¡Qué minuto más tremendo te debo, viejo! No lo vendería ni por diez años de tu vida, ¡y mira que te quiero! ¿Qué te parece, artista? ¿Está combinado, está previsto? ¿Previsto de la A a la Z? ¿Lo pillé o no lo pillé, el asunto? ¿Le calé o no le calé el misterio al echarpe? No te digo que no hubiera agujeros en mi argumentación, eslabones que le faltaban a la cadena… Pero ¡qué obra maestra de inteligencia! ¡Qué reconstrucción, Ganimard! ¡Qué intuición de todo lo que había ocurrido y de todo lo que iba a ocurrir, desde el descubrimiento del crimen hasta tu llegada aquí en busca de una prueba! ¡Qué adivinación tan maravillosa! ¿Traes el echarpe?
+—¡De verdad! ¡Qué minuto más tremendo te debo, viejo! No lo vendería ni por diez años de tu vida, ¡y mira que te quiero! ¿Qué te parece, artista? ¿Está bien tramado, está previsto? ¿Previsto de la A a la Z? ¿Lo pillé o no lo pillé, el asunto? ¿Le calé o no le calé el misterio al echarpe? No te digo que no hubiera agujeros en mi argumentación, eslabones que le faltaban a la cadena… Pero ¡qué obra maestra de inteligencia! ¡Qué reconstrucción, Ganimard! ¡Qué intuición de todo lo que había ocurrido y de todo lo que iba a ocurrir, desde el descubrimiento del crimen hasta tu llegada aquí en busca de una prueba! ¡Qué adivinación tan maravillosa! ¿Traes el echarpe?
 
 —La mitad, sí. ¿Tienes tú la otra?
 
@@ -410,7 +410,7 @@ Levantó la cabeza. El inspector, lívido, con los ojos extraviados, parecía al
 
 —Animal —murmuró, recuperando el insulto de la primera entrevista.
 
-Los dos hombres estaban erguidos el uno contra el otro.
+Los dos hombres se erguían frente a frente.
 
 —Devuélveme eso —dijo el inspector.
 
@@ -426,7 +426,7 @@ Lupin le tendió el trozo de tela.
 
 —¡Devuélveme eso!
 
-—Pero ¿tú te has visto? ¡Cómo! Llevo cuatro semanas haciéndote correr como a un gamo, y pretendes… Vamos, Ganimard, un pequeño esfuerzo, grandullón… Comprende que desde hace cuatro semanas no eres más que un buen perro de aguas… Ganimard, trae… tráeselo al señor… ¡Ah, qué buen perrito es mi perrito!… A dos patas… ¿Un terroncito?
+—Pero ¿tú te has visto? ¡Cómo! Llevo cuatro semanas haciéndote correr como a un gamo, y pretendes… Vamos, Ganimard, un pequeño esfuerzo, grandullón… Comprende que desde hace cuatro semanas no eres más que un buen caniche… Ganimard, trae… tráeselo al señor… ¡Ah, qué buen perrito es mi perrito!… A dos patas… ¿Un terroncito?
 
 Conteniendo la cólera que hervía en él, Ganimard no pensaba más que en una cosa: llamar a sus agentes. Y, como la habitación en que se hallaba daba al patio, poco a poco, con un movimiento envolvente, trataba de volver a la puerta de comunicación. Entonces, de un salto, llegaría a la ventana y rompería uno de los cristales.
 
@@ -462,7 +462,7 @@ Ganimard tuvo un arranque de rabia, se guardó el arma y se lanzó sobre Lupin.
 
 Sus ropas casi se rozaban. Sus miradas se desafiaban, como las de dos adversarios que van a llegar a las manos.
 
-No hubo pelea, sin embargo. El recuerdo de las luchas anteriores hacía inútil la lucha. Y Ganimard, que se acordaba de todas las derrotas pasadas, de sus ataques vanos, de las réplicas fulminantes de Lupin, no se movía. No había nada que hacer, lo notaba. Lupin disponía de unas fuerzas contra las cuales se quebraba toda fuerza individual. Entonces, ¿para qué?
+No hubo pelea, sin embargo. El recuerdo de las luchas anteriores hacía inútil el combate. Y Ganimard, que se acordaba de todas las derrotas pasadas, de sus ataques vanos, de las réplicas fulminantes de Lupin, no se movía. No había nada que hacer, lo notaba. Lupin disponía de unas fuerzas contra las cuales se quebraba toda fuerza individual. Entonces, ¿para qué?
 
 —¿Verdad que sí? —dijo Lupin con voz amistosa—. Más vale dejarlo aquí. Además, amigo mío, piensa bien en todo lo que te ha reportado la aventura: la gloria, la certeza de un próximo ascenso y, gracias a él, la perspectiva de una vejez feliz. ¡No querrás añadir a eso el descubrimiento del zafiro y la cabeza de este pobre Lupin! No sería justo. Sin contar con que este pobre Lupin te ha salvado la vida… ¡Sí, señor! ¿Quién le advirtió a usted, aquí mismo, que Prévailles era zurdo?… ¿Y así es como me lo agradeces? Qué feo, Ganimard. De verdad, me das un disgusto.
 

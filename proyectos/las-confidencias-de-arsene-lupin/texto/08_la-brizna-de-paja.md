@@ -1,4 +1,4 @@
-## LA BRIZNA DE PAJA
+## VIII. LA BRIZNA DE PAJA
 
 Aquel día, hacia las cuatro, cuando ya caía la tarde, maese Goussot volvió de caza con sus cuatro hijos. Eran los cinco hombres recios, zanquilargos, de torso robusto y rostro curtido por el sol y el aire libre.
 
@@ -162,7 +162,7 @@ Al romper el día empezó la batida.
 
 Duró cuatro horas.
 
-En cuatro horas, las cinco hectáreas de la finca fueron visitadas, registradas y recorridas en todas direcciones por una veintena de hombres que apaleaban los matorrales, pisoteaban las matas de hierba, escudriñaban los huecos de los árboles y levantaban los montones de hojas secas. Y el tío Traînard siguió invisible.
+En cuatro horas, las cinco hectáreas de la finca fueron exploradas, registradas y recorridas en todas direcciones por una veintena de hombres que apaleaban los matorrales, pisoteaban las matas de hierba, escudriñaban los huecos de los árboles y levantaban los montones de hojas secas. Y el tío Traînard siguió invisible.
 
 —¡Pues esta sí que es buena! —decía maese Goussot rechinando los dientes.
 
@@ -232,7 +232,7 @@ Y les daba con la puerta en las narices.
 
 Hacía ya cuatro semanas que el tío Traînard se ocultaba entre los muros de Héberville. Los Goussot proseguían la búsqueda por terquedad, con la misma convicción, pero con una esperanza que menguaba de día en día, como si hubieran tropezado con uno de esos obstáculos misteriosos que desalientan cualquier esfuerzo. Y empezaba a arraigar en ellos la idea de que no volverían a ver su dinero.
 
-Ahora bien, una mañana, a eso de las diez, un automóvil que cruzaba la plaza del pueblo a toda marcha se detuvo en seco a causa de una avería.
+Pero una mañana, a eso de las diez, un automóvil que cruzaba la plaza del pueblo a toda marcha se detuvo en seco a causa de una avería.
 
 Como el mecánico, tras examinarla, declaró que la reparación llevaría un buen rato, el dueño del automóvil decidió esperar en la posada y almorzar allí.
 
@@ -348,7 +348,7 @@ El desconocido descolgó del armero una carabina pequeña.
 
 De repente su rostro se volvió autoritario. Agarró al granjero por el brazo y recalcó, en tono imperioso:
 
-—Escuche, maese Goussot: yo no soy de la policía, y no quiero entregar a ese pobre diablo a ningún precio. Cuatro semanas de dieta y de miedo… Ya está bien. Así que me van a jurar ustedes, usted y sus hijos, que lo dejarán marchar libremente sin hacerle ningún daño.
+—Escuche, maese Goussot: yo no soy de la policía, y no quiero entregar a ese pobre diablo por nada del mundo. Cuatro semanas de dieta y de miedo… Ya está bien. Así que me van a jurar ustedes, usted y sus hijos, que lo dejarán marchar libremente sin hacerle ningún daño.
 
 —¡Que devuelva el dinero!
 
@@ -356,7 +356,7 @@ De repente su rostro se volvió autoritario. Agarró al granjero por el brazo y 
 
 —Jurado.
 
-El caballero estaba de nuevo en el umbral de la puerta, a la entrada del huerto. Con un gesto rápido se echó la carabina a la cara, apuntando un poco al aire, en dirección al cerezo que dominaba la fuente. Salió el tiro. Allá lejos resonó un grito ronco, y el espantapájaros que desde hacía un mes se veía a horcajadas en la rama maestra se desplomó al suelo, se levantó en el acto y puso pies en polvorosa.
+El caballero estaba de nuevo en el umbral de la puerta, a la entrada del huerto. Con un gesto rápido se echó la carabina a la cara, apuntando un poco al aire, en dirección al cerezo que dominaba la fuente. Salió el tiro. Allá lejos resonó un grito ronco, y el espantapájaros que desde hacía un mes se veía a horcajadas en la rama principal se desplomó al suelo, se levantó en el acto y puso pies en polvorosa.
 
 Hubo un segundo de estupor, y luego exclamaciones. Los hijos se precipitaron tras el fugitivo y no tardaron en darle alcance, trabado como iba por sus andrajos y debilitado por las privaciones. Pero el desconocido ya lo protegía de su cólera.
 

@@ -345,3 +345,31 @@ atribuirla a un artista.
 - **Fechas**: 6 de enero (nace Doré, 1832), 19 de enero (nace Poe, 1809), 29 de enero (se publica *El cuervo*, 1845).
 - **Portada** (propuesta): `proyectos/el-viejo-marinero-y-el-cuervo/cubierta/el-viejo-marinero-y-el-cuervo_portada_ebook.jpg`.
   Grabados (dominio público) en `proyectos/el-viejo-marinero-y-el-cuervo/laminas/`.
+
+
+## El Golem · Archivo Arcano XIV propuesto (envío a KDP: semana del 17 al 23 de enero de 2027)
+
+- **Formato**: tapa dura (316 págs.) y ebook, con 23 litografías de Hugo Steiner-Prag. Precio, volumen y cubierta: **pendientes de
+  aprobación del responsable; no publicar todavía**.
+- **Sinopsis breve**: Un hombre se lleva por error el sombrero de un desconocido y sueña, en una sola noche, la vida de otro en el gueto de
+  Praga. Allí, cada treinta y tres años, reaparece alguien a quien nadie ha sabido nunca describir. La novela de Gustav Meyrink (1915), en
+  traducción nueva y con las láminas que la acompañaron.
+- **Ganchos para redes:**
+  1. Este Golem no es un monstruo de barro: es un desconocido que llama a tu puerta con un libro, y tiene tu cara.
+  2. Cuando se publicó la novela, el gueto de Praga que describe ya había sido derribado.
+  3. Meyrink fue banquero, lo acusaron de estafa y pasó por la cárcel. Los capítulos de la prisión los conocía de primera mano.
+- **Fechas**: 19 de enero (nace Meyrink, 1868); 11 de febrero (ley de derribo del gueto, 1893).
+- **Portada** (propuesta): `proyectos/el-golem-ilustrado/cubierta/el-golem-ilustrado_portada_ebook.jpg`. Láminas (dominio público) en
+  `proyectos/el-golem-ilustrado/laminas/`.
+
+
+## Las confidencias de Arsène Lupin · Archivo Lupin, Dossier VI (envío a KDP: semana del 24 al 30 de enero de 2027)
+
+- **Formato**: tapa blanda (220 págs., 14,95 €) y ebook (2,99 €). Cubierta **pendiente de aprobación; no publicar todavía**.
+- **Sinopsis breve**: Un rayo de sol en una fachada, un anillo que no sale del dedo, un echarpe de seda roja partido en dos. De casi nada,
+  Lupin saca una historia. Nueve relatos del caballero ladrón en plena juventud.
+- **Ganchos para redes:**
+  1. Reto: 19-15-2-18-5-20-15-4-15. El primer relato empieza con un mensaje cifrado. ¿Quién lo resuelve? (A = 1, sin la ñ.)
+  2. Un puñado de basura pescada en el Sena basta para reconstruir un crimen: «El echarpe de seda roja».
+  3. Arsène Lupin anunció su boda en los periódicos. La novia se enteró por la prensa.
+- **Portada** (propuesta): `proyectos/las-confidencias-de-arsene-lupin/cubierta/las-confidencias-de-arsene-lupin_portada_ebook.jpg`.

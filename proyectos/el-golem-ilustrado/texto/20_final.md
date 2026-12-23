@@ -110,7 +110,7 @@ La camarera hace memoria:
 
 —¿Entre los clientes? No… Pero espere: el marcador de billar, aquel que está jugando a la carambola con un estudiante, ¿lo ve? El de la nariz ganchuda, el viejo; ese ha vivido siempre aquí y se lo dirá todo. ¿Quiere que lo llame cuando acabe?
 
-Seguí la mirada de la muchacha:
+Sigo la mirada de la muchacha:
 
 Un hombre viejo, esbelto, de pelo blanco, se apoya allá enfrente en el espejo y da tiza al taco. Un rostro devastado, pero de extraña distinción. ¿A quién me recuerda?
 
@@ -120,15 +120,15 @@ La camarera, de pie, apoya el codo en la mesa, chupa un lápiz, escribe a la vel
 
 —Señorita, ¿cómo se llama el marcador? —repito mi pregunta. Le noto que habría preferido oír: «Señorita, ¿por qué no lleva usted solo un frac?», o algo por el estilo, pero no se lo pregunto; tengo la cabeza demasiado llena de mi sueño.
 
-—Pues cómo se va a llamar —dice, enfurruñada—: Ferri. Ferri Athenstädt.
+—¿Pues cómo se va a llamar? —dice, enfurruñada—. Ferri. Ferri Athenstädt.
 
-«¿Conque sí? ¡Ferri Athenstädt! Hum, otra vez un viejo conocido».
+«Vaya, vaya. ¡Ferri Athenstädt! Hum, otra vez un viejo conocido».
 
 —Cuénteme muchas, muchas cosas de él, señorita —arrullo, pero enseguida tengo que reconfortarme con un coñac—. ¡Es que tiene usted una conversación tan encantadora! —Me doy asco a mí mismo.
 
 Se inclina, misteriosa, muy cerca de mí, para que su pelo me haga cosquillas en la cara, y susurra:
 
-—El Ferri, ese era antes un pájaro de cuenta. Dicen que era de una nobleza antiquísima, pero son habladurías, claro, porque no lleva barba, y que tenía un montón espantoso de dinero. Luego una judía pelirroja, que ya de jovencita era una «cualquiera» —volvió a escribir deprisa su nombre un par de veces—, lo desplumó del todo. En lo del dinero, quiero decir, claro. Bueno, y cuando ya no le quedó dinero, ella se largó y consiguió que se casara con ella un señorón: el… —Me susurra al oído un nombre que no entiendo—. Después el señorón, claro, tuvo que renunciar a todos los honores y desde entonces solo ha podido llamarse caballero de Dämmerich. Ya ve. Pero que antes había sido una «cualquiera», eso no pudo quitárselo de encima ni lavándola. Yo siempre digo…
+—El Ferri, ese era antes un pájaro de cuenta. Dicen que era de una nobleza antiquísima, pero son habladurías, claro, porque no lleva barba, y que tenía un montón espantoso de dinero. Luego una judía pelirroja, que ya de jovencita era una «cualquiera» —vuelve a escribir deprisa su nombre un par de veces—, lo desplumó del todo. En lo del dinero, quiero decir, claro. Bueno, y cuando ya no le quedó dinero, ella se largó y consiguió que se casara con ella un señorón: el… —Me susurra al oído un nombre que no entiendo—. Después el señorón, claro, tuvo que renunciar a todos los honores y desde entonces solo ha podido llamarse caballero de Dämmerich. Ya ve. Pero que antes había sido una «cualquiera», eso no pudo quitárselo de encima ni lavándola. Yo siempre digo…
 
 —¡Fritzi! ¡La cuenta! —grita alguien desde el estrado.
 
@@ -216,7 +216,7 @@ Ferri Athenstädt vuelve a hacer memoria.
 
 —Si no me equivoco, en su día pasaba por loco. Una vez afirmó que se llamaba… espere un momento… sí: ¡Laponder! Y otra se hizo pasar por un tal… Charousek.
 
-—¡De eso no hay ni una palabra verdad! —salta el bizco—. El *Charousek* existió de veras. Si mi padre heredó de él varios miles de florines.
+—¡Ni una palabra de eso es verdad! —salta el bizco—. El *Charousek* existió de veras. Si mi padre heredó de él varios miles de florines.
 
 —¿Quién es ese hombre? —le pregunto a media voz al marcador.
 

@@ -10,7 +10,7 @@ Notaba cada vez con mayor nitidez el olor de la niebla que entraba de la calle e
 
 Salimos a la calle y vi a Prokop agachado, buscando la marioneta.
 
-—Me alegro de que no encuentres esa estúpida cabeza —gruñó Vrieslander. Se había arrimado a la pared, y su cara se encendía con un vivo resplandor y volvía a apagarse a breves intervalos, según aspiraba con un siseo la llama de una cerilla hacia el interior de su corta pipa.
+—Me alegro de que no encuentres esa estúpida cabeza —gruñó Vrieslander. Se había arrimado a la pared, y su cara se encendía con un vivo resplandor y volvía a apagarse a breves intervalos, según aspiraba con un siseo la llama de una cerilla en su corta pipa.
 
 Prokop hizo con el brazo un violento ademán de rechazo y se inclinó todavía más. Estaba casi de rodillas sobre el empedrado:
 
@@ -32,7 +32,7 @@ Echamos a andar a lo largo de la hilera de casas.
 
 Prokop nos seguía de mala gana.
 
-—Me apostaría el cuello a que ahí abajo ha gritado alguien con la muerte encima.
+—Me apostaría el cuello a que ahí abajo ha gritado alguien con angustia de muerte.
 
 Ninguno le contestó, pero sentí que algo semejante a un miedo que apenas despuntaba nos tenía la lengua encadenada.
 

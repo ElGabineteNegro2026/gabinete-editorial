@@ -1,4 +1,4 @@
-## EL SIGNO DE LA SOMBRA
+## III. EL SIGNO DE LA SOMBRA
 
 —He recibido su telegrama —me dijo, al entrar en mi casa, un señor de bigote gris, vestido con una levita marrón y tocado con un sombrero de ala ancha—. Y aquí me tiene. ¿Qué ocurre?
 
@@ -84,7 +84,7 @@ Hacia la mitad lo perforaba una puerta baja, en forma de arco, ante la cual se d
 
 —En cualquier caso —me dijo Lupin—, no tiene nada que ocultar, porque no se ha vuelto ni una sola vez…
 
-Apenas había terminado la frase cuando sonaron pasos a nuestra espalda. Eran dos viejos mendigos, un hombre y una mujer, desastrados, sucios, mugrientos, cubiertos de harapos. Pasaron sin reparar en nuestra presencia. El hombre sacó de las alforjas una llave semejante a la de mi vecina y la introdujo en la cerradura. La puerta se cerró tras ellos.
+Apenas había terminado la frase cuando sonaron pasos a nuestra espalda. Eran dos viejos mendigos, un hombre y una mujer, desastrados, sucios, mugrientos, cubiertos de harapos. Pasaron sin reparar en nuestra presencia. El hombre sacó del zurrón una llave semejante a la de mi vecina y la introdujo en la cerradura. La puerta se cerró tras ellos.
 
 Y enseguida, al extremo de la callejuela, el ruido de un automóvil que se para… Lupin me arrastró cincuenta metros más abajo, hasta un entrante que bastaba para ocultarnos. Y vimos bajar, con un perrito bajo el brazo, a una joven muy elegante, cargada de joyas, con los ojos demasiado negros, los labios demasiado rojos y el pelo demasiado rubio. Ante la puerta, la misma maniobra, la misma llave… La señorita del perrito desapareció.
 
@@ -132,7 +132,7 @@ Más ágil, el cabo se abalanzó sobre él, y acto seguido lo agarraron el ayuda
 
 En unos segundos, al niño no le quedaba más que la camisa. Dueño de la ropa, el ayuda de cámara echó a correr, perseguido por el cabo, que le arrancó el pantalón, el cual le fue arrebatado al cabo por una de las hermanas flacas.
 
-—¡Están locos! —murmuré, atónito por completo.
+—¡Están locos! —murmuré, atónito.
 
 —No, no —dijo Lupin.
 
@@ -214,11 +214,11 @@ El notario Valandier se interrumpió, con los ojos vueltos hacia el calendario q
 
 —Quedaba, por lo menos —dijo Lupin—, la casa de Passy.
 
-—La casa de Passy la compró a precio vil el propio delegado de la Comuna que había detenido a Ernemont, el ciudadano Broquet. El ciudadano Broquet se encerró en ella, atrancó las puertas, fortificó los muros y, cuando Charles d’Ernemont, liberado por fin, se presentó, lo recibió a tiros. Charles entabló pleitos, los perdió, prometió grandes sumas. El ciudadano Broquet fue intratable. Había comprado la casa y con ella se quedó, y con ella se habría quedado hasta la muerte si Charles no hubiera obtenido el apoyo de Bonaparte. El 12 de febrero de 1803, el ciudadano Broquet desalojó la finca; pero la alegría de Charles fue tan grande, y sin duda tantas pruebas le habían trastornado el cerebro con tal violencia, que al llegar al umbral de la casa por fin reconquistada, antes incluso de abrir la puerta, se puso a bailar y a cantar. ¡Estaba loco!
+—La casa de Passy la compró a vil precio el propio delegado de la Comuna que había detenido a Ernemont, el ciudadano Broquet. El ciudadano Broquet se encerró en ella, atrancó las puertas, fortificó los muros y, cuando Charles d’Ernemont, liberado por fin, se presentó, lo recibió a tiros. Charles entabló pleitos, los perdió, prometió grandes sumas. El ciudadano Broquet se mostró inflexible. Había comprado la casa y con ella se quedó, y con ella se habría quedado hasta la muerte si Charles no hubiera obtenido el apoyo de Bonaparte. El 12 de febrero de 1803, el ciudadano Broquet desalojó la finca; pero la alegría de Charles fue tan grande, y sin duda tantas pruebas le habían trastornado el cerebro con tal violencia, que al llegar al umbral de la casa por fin reconquistada, antes incluso de abrir la puerta, se puso a bailar y a cantar. ¡Estaba loco!
 
 —¡Caramba! —murmuró Lupin—. ¿Y qué fue de él?
 
-—Como habían muerto su madre y su hermana Pauline (que había acabado casándose en Ginebra con un primo suyo), la vieja sirvienta se hizo cargo de él, y vivieron juntos en la casa de Passy. Pasaron los años sin ningún suceso notable, pero de repente, en 1812, un golpe de teatro. En su lecho de muerte, ante dos testigos a los que mandó llamar, la vieja sirvienta hizo extrañas revelaciones. Declaró que, al principio de la Revolución, el recaudador general había trasladado a su casa de Passy unos sacos llenos de oro y plata, y que esos sacos habían desaparecido unos días antes de la detención. Según confidencias anteriores de Charles d’Ernemont, que lo sabía por su padre, los tesoros se hallaban escondidos en el jardín, entre la rotonda, el reloj de sol y el pozo. Como prueba mostró tres cuadros o, mejor dicho, porque no estaban enmarcados, tres telas que el recaudador general había pintado durante su cautiverio y que había conseguido hacerle llegar, con la orden de entregárselas a su mujer, a su hijo y a su hija. Tentados por el cebo de las riquezas, Charles y la vieja criada habían guardado silencio. Luego vinieron los pleitos, la conquista de la casa, la locura de Charles y las búsquedas personales e inútiles de la sirvienta. Y los tesoros seguían allí.
+—Como habían muerto su madre y su hermana Pauline (que había acabado casándose en Ginebra con un primo suyo), la vieja sirvienta se hizo cargo de él, y vivieron juntos en la casa de Passy. Pasaron los años sin ningún suceso notable, pero de repente, en 1812, un vuelco inesperado. En su lecho de muerte, ante dos testigos a los que mandó llamar, la vieja sirvienta hizo extrañas revelaciones. Declaró que, al principio de la Revolución, el recaudador general había trasladado a su casa de Passy unos sacos llenos de oro y plata, y que esos sacos habían desaparecido unos días antes de la detención. Según confidencias anteriores de Charles d’Ernemont, que lo sabía por su padre, los tesoros se hallaban escondidos en el jardín, entre la rotonda, el reloj de sol y el pozo. Como prueba mostró tres cuadros o, mejor dicho, porque no estaban enmarcados, tres telas que el recaudador general había pintado durante su cautiverio y que había conseguido hacerle llegar, con la orden de entregárselas a su mujer, a su hijo y a su hija. Tentados por el cebo de las riquezas, Charles y la vieja criada habían guardado silencio. Luego vinieron los pleitos, la conquista de la casa, la locura de Charles y las búsquedas personales e inútiles de la sirvienta. Y los tesoros seguían allí.
 
 —Y allí siguen todavía —se burló Lupin.
 
@@ -288,7 +288,7 @@ El notario dio un respingo.
 
 —Digo —repitió Lupin, al tiempo que sacaba cinco billetes del bolsillo y los extendía sobre la mesa con la mayor calma—, digo que aquí tiene el depósito de cinco mil francos. Tenga la bondad de darme un recibo y de convocar a todos los herederos de Ernemont para el 15 de abril del año que viene, en Passy.
 
-El notario no salía de su asombro. Yo mismo, aunque Lupin me tenía acostumbrado a aquellos golpes de teatro, estaba muy sorprendido.
+El notario no salía de su asombro. Yo mismo, aunque Lupin me tenía acostumbrado a aquellos golpes de efecto, estaba muy sorprendido.
 
 —¿Es en serio? —articuló el notario Valandier.
 
@@ -298,9 +298,9 @@ El notario no salía de su asombro. Yo mismo, aunque Lupin me tenía acostumbrad
 
 —No soy de su parecer —declaró Lupin.
 
-El notario lo miró como se mira a un señor cuya razón no está muy sana. Luego se decidió, cogió la pluma y redactó, en papel timbrado, un contrato que hacía constar el depósito del capitán retirado Janniot y le garantizaba un tercio de las sumas que descubriera.
+El notario lo miró como se mira a un señor que no está del todo en su juicio. Luego se decidió, cogió la pluma y redactó, en papel timbrado, un contrato que hacía constar el depósito del capitán retirado Janniot y le garantizaba un tercio de las sumas que descubriera.
 
-—Si cambia de idea —añadió—, le ruego que me avise con ocho días de antelación. No prevendré a la familia Ernemont hasta el último momento, para no dar a esa pobre gente una esperanza demasiado larga.
+—Si cambia de idea —añadió—, le ruego que me avise con ocho días de antelación. No avisaré a la familia Ernemont hasta el último momento, para no dar a esa pobre gente una esperanza demasiado larga.
 
 —Puede avisarlos hoy mismo, señor Valandier. Así pasarán un año mejor.
 
@@ -328,7 +328,7 @@ Nada más entrar en la callejuela divisé a los cuatro chiquillos del obrero, pl
 
 —¿No está aquí?
 
-—No, y le ruego que crea que lo esperan con impaciencia.
+—No, y le aseguro que lo esperan con impaciencia.
 
 En efecto, los grupos se apiñaban en torno al notario, y todos aquellos rostros, que reconocí, no tenían ya la expresión sombría y desalentada del año anterior.
 
@@ -358,7 +358,7 @@ El ruido de un motor retumbaba al otro lado del muro. A riesgo de romperse los h
 
 Bajo la capa de polvo que lo envolvía como una funda podía verse que su traje azul marino y su pantalón, de raya bien marcada, no eran los de un turista, como tampoco lo eran el sombrero de fieltro negro ni los botines de charol.
 
-—Pero ¡si este no es el capitán Janniot! —clamó el notario, que dudaba en reconocerlo.
+—Pero ¡si este no es el capitán Janniot! —clamó el notario, que no acababa de reconocerlo.
 
 —Sí —afirmó Lupin, y nos tendió la mano—, soy el capitán Janniot, solo que me he afeitado el bigote… Señor Valandier, aquí tiene el recibo que me firmó.
 
@@ -394,7 +394,7 @@ El capitán cogió la navaja que le tendían. La abrió. Y con la punta, muy sua
 
 Casi enseguida, a diez centímetros del borde, se detuvo, como si la navaja hubiera tropezado con un obstáculo; metió el índice y el pulgar, y sacó un objeto menudo que frotó entre las palmas de las manos y ofreció después al notario.
 
-—Tenga, señor Valandier, aquí hay ya algo.
+—Tenga, señor Valandier: algo, para empezar.
 
 Era un diamante enorme, del tamaño de una avellana y admirablemente tallado.
 
@@ -432,7 +432,7 @@ Tuvieron que pasar varios años para que se me presentase la ocasión de interro
 
 —Entonces, ¿la cifra 2 significaba las dos?
 
-—Evidentemente. Y esto es lo que debió de ocurrir. El recaudador general empezó por convertir su fortuna en buenas monedas de oro y plata. Luego, para mayor precaución, con ese oro y esa plata compró dieciocho diamantes maravillosos. Sorprendido por la llegada de la patrulla, huyó al jardín. ¿Dónde esconder los diamantes? El azar quiso que sus ojos se posaran en el reloj de sol. Eran las dos. La sombra de la flecha seguía entonces la hendidura del mármol. Obedeció a aquel signo de la sombra, hundió en el polvo los dieciocho diamantes y volvió a entregarse a los soldados.
+—Evidentemente. Y esto es lo que debió de ocurrir. El recaudador general empezó por convertir su fortuna en buenas monedas de oro y plata. Luego, para mayor precaución, con ese oro y esa plata compró dieciocho diamantes maravillosos. Sorprendido por la llegada de la patrulla, huyó al jardín. ¿Dónde esconder los diamantes? El azar quiso que sus ojos se posaran en el reloj de sol. Eran las dos. La sombra de la flecha seguía entonces la hendidura del mármol. Obedeció a aquel signo de la sombra, hundió en el polvo los dieciocho diamantes y regresó para entregarse a los soldados.
 
 —Pero la sombra de la flecha coincide todos los días, a las dos, con la hendidura del mármol, y no solo el 15 de abril.
 

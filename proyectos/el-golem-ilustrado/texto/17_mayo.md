@@ -54,7 +54,7 @@ Por fin. La barra de hierro rechinó contra la puerta. Y Vósatka, radiante de a
 
 El uniforme de presidiario lo fue tirando al suelo, prenda por prenda, con una maldición cada una.
 
-—Na de na m’han podío probar, los muy zánganos. ¡Incendio provocado! ¡Sí, sí, y un jamón! —Se tiró con el índice del párpado inferior—. ¡Pa pillar al negro Vósatka tién que nacer otra vez! Ha sío el viento, les he dicho. Y d’ahí no m’han sacao. Ahora que l’echen el guante, si lo pescan, al señor don Viento. ¡Pues servidor de ustedes, y hasta la noche! Menuda s’armará. En el Loisitschek. —Abrió los brazos y se marcó un zapateado—. «Solo una vez en la viiida flooorece mayo…». —Con un golpe sonoro se encasquetó en el cráneo un bombín tieso, adornado con una plumita de arrendajo moteada de azul—. Ah, es verdá, esto le va a interesar, señor conde: ¿sabe la última? ¡Su amigo, el Loisa, s’ha fugao! M’acabo d’enterar arriba, con los zánganos esos. Ya el mes pasao, pa últimos, puso pies en polvorienta, y hace la mar que anda… ¡fiuuu! —se dio con los dedos en el dorso de la mano— al otro lao de las montaaañas.
+—Na de na me han podío probar, los muy zánganos. ¡Incendio provocado! ¡Sí, sí, y un jamón! —Se tiró con el índice del párpado inferior—. ¡Pa pillar al negro Vósatka tién que nacer otra vez! Ha sío el viento, les he dicho. Y de ahí no me han sacao. Ahora que le echen el guante, si lo pescan, al señor don Viento. ¡Pues servidor de ustedes, y hasta la noche! Menuda se va a armar. En el Loisitschek. —Abrió los brazos y se marcó un zapateado—. «Solo una vez en la viiida flooorece mayo…». —Con un golpe sonoro se encasquetó en el cráneo un bombín tieso, adornado con una plumita de arrendajo moteada de azul—. Ah, es verdá, esto le va a interesar, señor conde: ¿sabe la última? ¡Su amigo, el Loisa, se ha fugao! Me acabo de enterar arriba, con los zánganos esos. Ya el mes pasao, pa últimos, puso pies en polvorienta, y hace la mar que anda… ¡fiuuu! —se dio con los dedos en el dorso de la mano— al otro lao de las montaaañas.
 
 «Ajá, la lima», pensé, y sonreí.
 
@@ -202,7 +202,7 @@ Febril de impaciencia, desplegué la carta de Charousek y leí:
 
 > Semana tras semana he esperado que por fin lo pusieran en libertad, siempre en vano; he intentado todos los pasos posibles para reunir pruebas en su descargo, pero no he encontrado ninguna.
 
-> Rogué al juez de instrucción que acelerara el procedimiento, pero una y otra vez me dijeron que él no podía hacer nada, que era cosa de la fiscalía y no suya.
+> Rogué al juez de instrucción que acelerara el procedimiento, pero una y otra vez me contestó que no podía hacer nada, que era cosa de la fiscalía y no suya.
 
 > ¡La santa burocracia!
 
@@ -264,7 +264,7 @@ Dejé caer la mano con la carta, y se me llenaron los ojos de lágrimas de alegr
 
 > Que me nombrara heredero a mí, eso, desde luego, no me lo figuré. De habérseme ocurrido, es probable que me hubiera dado el baile de San Vito de puro contento.
 
-> Me nombró heredero porque soy el único en la tierra con quien, según creía, podía reparar todavía algo. La conciencia lo engañó con sus artes.
+> Me nombró heredero porque soy el único en la tierra con quien, según creía él, aún podía reparar algo. La conciencia lo engañó con sus artes.
 
 > Quizá fuera también la esperanza de que yo lo bendijera cuando, tras su muerte, me viera de pronto millonario por su gracia, y quedara así compensada la maldición que en el cuarto de usted tuvo que oír de mi boca.
 

@@ -98,7 +98,7 @@ Las imágenes solemnes que me rodeaban se diluyeron en una sobria claridad. El d
 
 Balbuceé unas cuantas palabras triviales.
 
-—… Pero no sabía de otro sitio donde esté más a salvo de pesquisas y peligros que este. Aquí, a la catedral, seguro que no nos ha seguido nadie.
+—… Pero no conocía otro sitio donde estuviera más a salvo de pesquisas y peligros que este. Aquí, a la catedral, seguro que no nos ha seguido nadie.
 
 Saqué la carta y se la tendí a la dama.
 
@@ -148,7 +148,7 @@ Le di de la fuerza que había entrado en mí al leer la carta y que ahora volví
 
 *¡El recuerdo!*
 
-Los dedos de la rigidez buscaban a tientas mi garganta. Un vislumbre, como venido de un país del anhelo, lejano y olvidado, surgió ante mí, repentino y pavoroso: una niña con vestido blanco y, alrededor, la pradera oscura del parque de un palacio, bordeada de viejos olmos. Volvía a verla ante mí con toda claridad.
+Los dedos de la rigidez buscaban a tientas mi garganta. Un vislumbre, como venido de una tierra de añoranza, lejana y olvidada, surgió ante mí, repentino y pavoroso: una niña con vestido blanco y, alrededor, la pradera oscura del parque de un palacio, bordeada de viejos olmos. Volvía a verla ante mí con toda claridad.
 
 ***
 

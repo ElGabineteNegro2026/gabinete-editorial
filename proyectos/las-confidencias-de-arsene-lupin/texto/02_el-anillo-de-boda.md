@@ -1,4 +1,4 @@
-## EL ANILLO DE BODA
+## II. EL ANILLO DE BODA
 
 Yvonne d’Origny besó a su hijo y le recomendó que fuera muy bueno.
 
@@ -102,7 +102,7 @@ Un hombre avanzaba hacia ella, vestido de frac, con el macferlán y el clac bajo
 
 —Le pido perdón, señora, su carta no me la han entregado hasta muy tarde.
 
-—¡Es posible! ¡Es posible que sea usted!… ¡Que haya podido!…
+—¡No es posible! ¡No es posible que sea usted!… ¡Que haya podido!…
 
 Pareció muy sorprendido.
 
@@ -118,7 +118,7 @@ Examinó las tiras de lienzo de las que Yvonne había logrado librarse y meneó 
 
 Empujó las dos hojas. Yvonne se asustó.
 
-—¡Si le oyeran!
+—¡Si lo oyeran!
 
 —No hay nadie en la casa. La he recorrido.
 
@@ -148,7 +148,7 @@ Contaba aquello con la mayor naturalidad del mundo, como quien cuenta en un sal�
 
 Con el rostro crispado y los gestos febriles, intentaba apartar a Velmont. Con mucha dulzura, él la obligó a sentarse e, inclinado hacia ella, en actitud respetuosa, le dijo en tono grave:
 
-—Escúcheme, señora, y no perdamos un tiempo en el que cada minuto es precioso. Ante todo, recuerde esto: nos vimos cuatro veces, hace seis años… Y la cuarta, en los salones de esta casa, como le hablaba con demasiada…, ¿cómo lo diría?, con demasiada emoción, me dio usted a entender que mis visitas la contrariaban. Desde entonces no he vuelto a verla. Y, sin embargo, pese a todo, era tal su confianza en mí que conservó usted la tarjeta que yo había puesto entre las páginas de este libro y, seis años después, ha sido a mí, y no a otro, a quien ha llamado. Esa confianza se la pido de nuevo. Tiene que obedecerme a ciegas. Lo mismo que he venido a través de todos los obstáculos, la salvaré, sea cual sea la situación.
+—Escúcheme, señora, y no perdamos un tiempo en el que cada minuto es precioso. Ante todo, recuerde esto: nos vimos cuatro veces, hace seis años… Y la cuarta, en los salones de esta casa, como le hablaba con demasiada…, ¿cómo lo diría?, con demasiada emoción, me dio usted a entender que mis visitas la contrariaban. Desde entonces no he vuelto a verla. Y, sin embargo, pese a todo, era tal su confianza en mí que conservó usted la tarjeta que yo había puesto entre las páginas de este libro y, seis años después, ha sido a mí, y no a otro, a quien ha llamado. Esa confianza se la pido de nuevo. Tiene que obedecerme a ciegas. Igual que he venido a través de todos los obstáculos, la salvaré, sea cual sea la situación.
 
 La tranquilidad de Horace Velmont, su voz imperiosa de inflexiones amistosas, iban calmando a la joven. Aunque débil todavía, volvía a experimentar ante aquel hombre una sensación de alivio y seguridad.
 
@@ -328,7 +328,7 @@ Ella sollozaba.
 
 —Tengo miedo… Tengo miedo… Este anillo me quema… Rómpalo… Lléveselo… ¡Que no lo encuentren!…
 
-—Y si no lo encuentran en su dedo, ¿quién lo habrá roto? Otra vez un cómplice… No, hay que afrontar la lucha, y con valentía, puesto que yo respondo de todo… Crea en mí… Respondo de todo… Aunque tenga que atacar a la condesa d’Origny para retrasar la entrevista…, aunque tenga que venir yo mismo antes de mediodía, lo que le arrancarán del dedo será el anillo de boda…, se lo juro…, y le devolverán a su hijo…
+—Y si no lo encuentran en su dedo, ¿quién lo habrá roto? Otra vez un cómplice… No, hay que afrontar la lucha, y con valentía, puesto que yo respondo de todo… Confíe en mí… Respondo de todo… Aunque tenga que atacar a la condesa d’Origny para retrasar la entrevista…, aunque tenga que venir yo mismo antes de mediodía, lo que le arrancarán del dedo será el anillo de boda…, se lo juro…, y le devolverán a su hijo…
 
 Dominada, sumisa, Yvonne se ofrecía por instinto a las ligaduras. Cuando él se incorporó, estaba atada como antes.
 
@@ -346,7 +346,7 @@ Al despertar no supo a ciencia cierta cuánto tiempo había dormido. Pero la cla
 
 Él replicó, con una voz en la que se notaba la burla:
 
-—Nuestro hijo está en lugar seguro. Y por ahora no se trata de él, sino de usted. Nos hallamos frente a frente sin duda por última vez, y la explicación que vamos a tener es muy grave. Debo advertirle que tendrá lugar delante de mi madre. ¿No ve usted inconveniente?
+—Nuestro hijo está en lugar seguro. Y por ahora no se trata de él, sino de usted. Nos hallamos frente a frente sin duda por última vez, y la conversación que vamos a mantener es muy grave. Debo advertirle que se celebrará delante de mi madre. ¿No ve usted inconveniente?
 
 Yvonne se esforzó en ocultar su turbación y respondió:
 
@@ -368,7 +368,7 @@ Yvonne se esforzó en ocultar su turbación y respondió:
 
 —¿Por qué?… ¿Por qué no esta noche?… ¿Mañana?
 
-—Hoy, y ahora mismo —declaró el conde—. Durante la noche se ha producido un incidente bastante raro que no me explico: me han hecho ir a casa de mi madre con el propósito evidente de alejarme de aquí. Eso me decide a adelantar el momento de la explicación. ¿No desea tomar algo antes?
+—Hoy, y ahora mismo —declaró el conde—. Durante la noche se ha producido un incidente bastante raro que no me explico: me han hecho ir a casa de mi madre con el propósito evidente de alejarme de aquí. Eso me decide a adelantar el momento de aclararlo todo. ¿No desea tomar algo antes?
 
 —No…, no…
 
@@ -380,11 +380,11 @@ Se dirigió al dormitorio de Yvonne. Ella echó una ojeada al reloj. ¡Marcaba l
 
 ¡Las diez y treinta y cinco! Horace Velmont no la salvaría, y nadie en el mundo, y nada en el mundo la salvaría, porque no había milagro capaz de conseguir que el anillo de oro no estuviera en su dedo.
 
-El conde volvió con la condesa d’Origny y le rogó que se sentase. Era una mujer seca, angulosa, que siempre había manifestado sentimientos hostiles hacia Yvonne. Ni siquiera saludó a su nuera, con lo que dejaba ver que estaba ganada para la acusación.
+El conde volvió con la condesa d’Origny y le rogó que se sentase. Era una mujer seca, angulosa, que siempre había manifestado sentimientos hostiles hacia Yvonne. Ni siquiera saludó a su nuera, con lo que dejaba ver que ya se había puesto del lado del acusador.
 
-—Creo —dijo— que es inútil extenderse demasiado. En dos palabras, mi hijo pretende…
+—Creo —dijo— que es inútil extenderse demasiado. En dos palabras, mi hijo supone…
 
-—No lo pretendo, madre —dijo el conde—; lo afirmo. Afirmo bajo juramento que hace tres meses, durante las vacaciones, el tapicero, al volver a colocar las alfombras de este gabinete y del dormitorio, encontró en una ranura del entarimado el anillo de boda que yo le había dado a mi mujer. Aquí está ese anillo. Lleva grabada por dentro la fecha del veintitrés de octubre.
+—No lo supongo, madre —dijo el conde—; lo afirmo. Afirmo bajo juramento que hace tres meses, durante las vacaciones, el tapicero, al volver a colocar las alfombras de este gabinete y del dormitorio, encontró en una ranura del entarimado el anillo de boda que yo le había dado a mi mujer. Aquí está ese anillo. Lleva grabada por dentro la fecha del veintitrés de octubre.
 
 —Entonces —dijo la condesa—, el anillo que lleva su mujer…
 
@@ -406,7 +406,7 @@ Estaba resignada. En una especie de visión evocaba el porvenir, el escándalo, 
 
 Su suegra le dijo:
 
-—Ha sido usted muy ligera, Yvonne.
+—Ha obrado usted con mucha ligereza, Yvonne.
 
 Yvonne estuvo a punto de confesarse a ella y pedirle protección. ¿Para qué? ¿Cómo admitir que la condesa d’Origny pudiera creerla inocente? No replicó.
 

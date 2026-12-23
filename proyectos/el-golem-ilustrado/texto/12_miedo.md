@@ -4,7 +4,7 @@
 
 Tenía la intención de coger el abrigo y el bastón e irme a cenar a la pequeña taberna «El viejo Ungelt», donde Zwakh, Vrieslander y Prokop se reunían todas las noches hasta muy tarde y se contaban historias disparatadas; pero apenas entré en mi cuarto, el propósito se desprendió de mí, como si unas manos me hubiesen arrancado un paño o cualquier otra cosa que llevara sobre el cuerpo.
 
-Había en el aire una tensión de la que no podía dar cuenta, pero que estaba allí como algo palpable y que en pocos segundos se me contagió con tal violencia que al principio, de pura inquietud, apenas supe por dónde empezar: si encender la luz, cerrar con llave, sentarme o andar de un lado a otro.
+Había en el aire una tensión que no acertaba a explicarme, pero que estaba allí como algo palpable y que en pocos segundos se me transmitió con tal violencia que al principio, de pura inquietud, apenas supe por dónde empezar: si encender la luz, cerrar con llave, sentarme o andar de un lado a otro.
 
 ¿Se habría colado alguien en mi ausencia y estaría escondido? ¿Era el miedo de un ser humano a ser visto lo que se me contagiaba? ¿Estaba allí Wassertrum, acaso?
 
@@ -46,7 +46,7 @@ Tenía la esperanza de que se transformaran ante mis ojos y me dieran motivo par
 
 Tampoco. Permanecían rígidos, fieles a su forma. Demasiado rígidos para la penumbra que reinaba; no era natural.
 
-«Están bajo la misma coacción que tú —sentí—. No se atreven a hacer ni el más leve movimiento».
+«Están bajo la misma coacción que tú —pensé—. No se atreven a hacer ni el más leve movimiento».
 
 ¿Por qué no suena el reloj de pared?
 
@@ -170,7 +170,7 @@ Hasta había dejado de respirar.
 
 Levanté el brazo, sin saber todavía lo que debía hacer, y… golpeé la mano tendida del fantasma, y los granos rodaron por el suelo.
 
-Por un instante, brusco como una descarga eléctrica, se me escapó la conciencia y creí precipitarme en abismos sin fondo; luego me vi firme sobre los pies.
+Por un instante, brusco como una descarga eléctrica, se me escapó la conciencia y creí precipitarme en abismos sin fondo; luego me encontré de pie, firme.
 
 La criatura gris había desaparecido. También los seres del círculo rojizo.
 

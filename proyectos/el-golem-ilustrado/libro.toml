@@ -17,13 +17,17 @@ capitulos_en_impar = false
 papel = "crema"
 
 [cubierta_maestra]
+paginas = 316            # maqueta del 23-12-2026; lomo PROVISIONAL hasta tener la plantilla de KDP
 volumen = "XIV"
 autores = "Gustav Meyrink"
 titulo = "El Golem"
 subtitulo = "Con las litografías originales|de Hugo Steiner-Prag"
 lomo = "El Golem"
+ilustracion = "cubierta/ilustracion_20261223_2215_1.png"   # API de OpenAI (gpt-image-2), 23-12-2026
+ilustracion_contra = "cubierta/eco_contra.png"   # recorte del Hradschin de la misma ilustración
+aire_subtitulo = 0.22
 ventana = [318.0, 640.0]
-gancho = "Cada treinta y tres años, alguien sin rostro vuelve al gueto de Praga"
+gancho = "Cada treinta y tres años, un desconocido vuelve al gueto de Praga"
 sinopsis = "Un hombre se lleva por error el sombrero de un desconocido y sueña, en una sola noche, la vida de otro: la de Athanasius Pernath, tallador de gemas en el gueto de Praga, que ha olvidado su pasado y recibe la visita de alguien que le encarga reparar un libro. En las calles torcidas de la Ciudad Judía acechan el chamarilero Wassertrum y sus venganzas, una habitación sin puerta y una criatura de barro que nadie ha sabido nunca describir.\n\nLa novela más famosa de la literatura fantástica alemana, en traducción nueva y con las litografías que Hugo Steiner-Prag dibujó para ella en 1915."
 pie_contra = "Edición ilustrada · Litografías de Hugo Steiner-Prag"
 autor_lomo = "GUSTAV|MEYRINK"

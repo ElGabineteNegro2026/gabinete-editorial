@@ -47,3 +47,7 @@ Abierto el 23-12-2026. Cada traductor añade al final (con `cat >>`) lo que fije
 - (Relatos 7-9) Victoire llama a Lupin «mi niño» («mon petit»). «gentleman-cambrioleur» → «caballero ladrón». «D’» con mayúscula si el apellido va solo
   (D’Emboise, D’Andrésy), minúscula tras nombre o título (Jacques d’Emboise, el conde d’Andrésy). «valet de chambre» → «ayuda de cámara»;
   «femme de chambre» → «doncella». Tío Traînard, vagabundo. Sonia Krichnoff: grafía única.
+
+## Fijado en la revisión (23-12-2026)
+- Relato 6: «Paul Daubreuil» unificado en **Jean Daubreuil**. «Quai des Orfèvres» → «muelle de Orfèvres» también en el relato 7.
+- «Combiner / combinaison» → urdir, tramar, jugada, manejos (nunca «combinar»). «Coup de théâtre» → «golpe de efecto» o «vuelco». «Prétendre» → suponer, asegurar.

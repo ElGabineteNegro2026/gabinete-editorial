@@ -5,6 +5,8 @@ Uso:  python3 scripts/cubierta_archivo_arcano_dracula.py proyectos/<slug> [--sal
 
 Usa la misma sección [cubierta_maestra] de libro.toml que scripts/cubierta_archivo_arcano.py, más (opcional):
   autor_lomo   autor en el lomo («BRAM|STOKER»; «|» = salto de línea). Por defecto, nada.
+  aire_subtitulo      espacio entre título y subtítulo, en pulgadas (0.05; con títulos de una sola línea, 0.20)
+  ilustracion_contra  imagen para el eco de la contracubierta (por defecto, el pie de `ilustracion`)
 Diseño: marco dorado de filigrana (colecciones/recursos/archivo-arcano/marco_dracula_ia.png, generado con la API de OpenAI)
 recompuesto por tramos para cada tamaño; fondo de bucarán; autores en oro, título en marfil con desgaste suave, subtítulo en
 rojo; separadores dorados; ilustración grande en la mitad inferior, fundida con el fondo; contracubierta con el mismo marco.
@@ -142,7 +144,7 @@ def main():
   v(0.10in)
   set par(leading: 0.15em)
   {" ; ".join(tit)}
-  {"v(0.05in) ; set par(leading: 0.30em) ; text(font: \"Cinzel\", weight: \"bold\", size: " + f"{tam_sub:.1f}" + "pt, fill: rgb(\"" + ROJO + "\"), tracking: 0.02em)[" + sub + "]" if sub else ""}
+  {f"v({float(cfg.get('aire_subtitulo', 0.05))}in) ; set par(leading: 0.30em) ; text(font: \"Cinzel\", weight: \"bold\", size: " + f"{tam_sub:.1f}" + "pt, fill: rgb(\"" + ROJO + "\"), tracking: 0.02em)[" + sub + "]" if sub else ""}
   v(0.12in)
   {separador(bw * 0.82)}
 }})
@@ -165,7 +167,7 @@ def main():
                      round((fx_p + 0.15) * P), round(v0 * P))
     y_pie_c = min(fy + fh - 0.66, 0.709 + 9 - 0.25 - 1.2 - 0.30)   # «EL GABINETE NEGRO», por encima del código de barras
     ch = 2.6                                                        # contracubierta: eco de la ilustración al pie
-    lienzo = aclarar(lienzo, ilustracion_fundida(ilu, round(iw * P), round(ch * P), arriba=0.50, lados=0.15, abajo=0.12, opacidad=0.8),
+    lienzo = aclarar(lienzo, ilustracion_fundida(dir_proy / cfg.get("ilustracion_contra", cfg["ilustracion"]), round(iw * P), round(ch * P), arriba=0.50, lados=0.15, abajo=0.12, opacidad=0.8),
                      round((fx_c + 0.15) * P), round((y_pie_c - 0.12 - ch) * P))   # termina sobre «EL GABINETE NEGRO»
     # marcos
     marco = marco_dracula(round(fw * P), round(fh * P))

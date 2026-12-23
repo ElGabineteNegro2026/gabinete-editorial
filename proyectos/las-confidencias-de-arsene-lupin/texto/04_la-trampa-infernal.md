@@ -1,4 +1,4 @@
-## LA TRAMPA INFERNAL
+## IV. LA TRAMPA INFERNAL
 
 Terminada la carrera, una oleada de gente que se dirigía a la salida de la tribuna pasó rozándolo, y Nicolas Dugrival se llevó vivamente la mano al bolsillo interior de la chaqueta. Su mujer le dijo:
 
@@ -16,7 +16,7 @@ Ella murmuró:
 
 —Sí, tía —dijo un joven que estaba a su lado.
 
-El matrimonio Dugrival y su sobrino Gabriel eran muy conocidos en los hipódromos, donde los habituales los veían casi a diario: Dugrival, un hombre grueso, de tez colorada y aspecto de vividor; su mujer, igual de maciza, de cara vulgar, siempre con un vestido de seda color ciruela cuyo desgaste saltaba a la vista; el sobrino, jovencísimo, delgado, de rostro pálido, ojos negros y cabello rubio, un poco rizado.
+El matrimonio Dugrival y su sobrino Gabriel eran muy conocidos en los hipódromos, donde los habituales los veían casi a diario: Dugrival, un hombre grueso, de tez colorada y aspecto de hombre dado a la buena vida; su mujer, igual de maciza, de cara vulgar, siempre con un vestido de seda color ciruela cuyo desgaste saltaba a la vista; el sobrino, jovencísimo, delgado, de rostro pálido, ojos negros y cabello rubio, un poco rizado.
 
 Por lo general, el matrimonio permanecía sentado durante toda la reunión. Era Gabriel quien jugaba por cuenta de su tío, vigilaba los caballos en el *paddock*, recogía soplos a diestro y siniestro entre los corros de jinetes y mozos de cuadra, e iba y venía de las tribunas a las taquillas de apuestas.
 
@@ -36,7 +36,7 @@ Y al punto, con un gesto de espanto, se plantó la mano en el bolsillo de la cha
 
 —¡Ah! —exclamó, trastornado—. ¡De buena me he librado!… Pero, aun así, ¿cómo han podido?… ¿Se conoce al granuja?
 
-—Sí, lo tenemos, está en el puesto. Tenga la bondad de seguirme y aclararemos este asunto.
+—Sí, lo tenemos, está en el puesto de policía. Tenga la bondad de seguirme y aclararemos este asunto.
 
 —¿Con quién tengo el honor…?
 
@@ -58,7 +58,7 @@ Apartó a unas personas que lo apretaban demasiado.
 
 —¡Ah, si usted supiera cómo operan esos caballeros! No se entera uno de nada. El primero te pisa, el segundo te salta un ojo con el bastón y el tercero te birla la cartera. En tres movimientos, listo… A mí mismo, aquí donde me ve, me la han jugado.
 
-Se interrumpió y, con aire furioso:
+Se interrumpió y exclamó, furioso:
 
 —Pero, maldita sea, ¡no vamos a echar raíces aquí! ¡Qué gentío! Esto es insoportable… ¡Ah! El señor Marquenne, allí, nos hace señas… Un momento, por favor… y, sobre todo, no se mueva.
 
@@ -86,7 +86,7 @@ Ella se puso a dar auténticos alaridos.
 
 —¡Al ladrón! ¡Han robado a mi marido!… Cincuenta mil francos, estamos perdidos… ¡Al ladrón!…
 
-Enseguida se vieron rodeados de agentes y conducidos a la comisaría. Dugrival se dejaba llevar, alelado por completo. Su mujer seguía vociferando, amontonaba explicaciones, perseguía con sus invectivas al falso inspector.
+Enseguida se vieron rodeados de agentes y conducidos a la comisaría. Dugrival se dejaba llevar, alelado por completo. Su mujer seguía vociferando, amontonaba explicaciones, cubría de improperios al falso inspector.
 
 —¡Que lo busquen!… ¡Que lo encuentren!… Un chaqué marrón… La barba en punta… ¡Ah, el miserable, cómo nos la ha dado!… Cincuenta mil francos… Pero… pero… ¿Qué haces, Dugrival?
 
@@ -94,9 +94,9 @@ De un salto se arrojó sobre su marido. ¡Demasiado tarde! Se había apoyado en 
 
 Nadie ha olvidado el ruido que armaron los periódicos a propósito de aquel caso, ni cómo aprovecharon la ocasión para acusar una vez más a la policía de incuria y de torpeza. ¿Era admisible que un carterista pudiera así, en pleno día y en un lugar público, representar el papel de inspector y desvalijar impunemente a un hombre honrado?
 
-La mujer de Nicolas Dugrival alimentaba las polémicas con sus lamentos y con las entrevistas que concedía. Un reportero había logrado fotografiarla ante el cadáver de su marido, en el momento en que extendía la mano y juraba vengar al muerto. De pie junto a ella, su sobrino Gabriel mostraba un rostro cargado de odio. También él, con unas palabras pronunciadas en voz baja y en un tono de feroz resolución, había hecho el juramento de perseguir y alcanzar al asesino.
+La mujer de Nicolas Dugrival alimentaba las polémicas con sus lamentos y con las entrevistas que concedía. Un reportero había logrado fotografiarla ante el cadáver de su marido, en el momento en que extendía la mano y juraba vengar al muerto. De pie junto a ella, su sobrino Gabriel mostraba un rostro cargado de odio. También él, con unas palabras pronunciadas en voz baja y en un tono de feroz resolución, había jurado perseguir al asesino y dar con él.
 
-Se describía el modesto interior que ocupaban en Batignolles y, como habían quedado privados de todo recurso, un diario deportivo abrió una suscripción en su favor.
+Se describía el modesto hogar que ocupaban en Batignolles y, como habían quedado privados de todo recurso, un diario deportivo abrió una suscripción en su favor.
 
 En cuanto al misterioso Delangle, seguía sin aparecer. Se detuvo a dos individuos, a los que hubo que soltar enseguida. Se siguieron varias pistas, abandonadas de inmediato; se barajaron varios nombres y, por último, se acusó a Arsène Lupin, lo que provocó el famoso telegrama del célebre ladrón, enviado desde Nueva York seis días después del incidente:
 
@@ -104,9 +104,9 @@ En cuanto al misterioso Delangle, seguía sin aparecer. Se detuvo a dos individu
 
 -->*Lupin*
 
-En efecto, al día siguiente mismo de publicarse aquel telegrama, un desconocido llamaba a la puerta de la señora Dugrival y le entregaba en mano un sobre. El sobre contenía cincuenta billetes de mil francos.
+En efecto, justo al día siguiente de publicarse aquel telegrama, un desconocido llamaba a la puerta de la señora Dugrival y le entregaba en mano un sobre. El sobre contenía cincuenta billetes de mil francos.
 
-Aquel golpe de teatro no era como para apaciguar los comentarios. Pero se produjo otro suceso que volvió a suscitar una emoción considerable. Dos días más tarde, a eso de las cuatro de la madrugada, unos gritos espantosos despertaron a los vecinos de la casa en que vivían la señora Dugrival y Gabriel. Todos acudieron. El portero consiguió abrir la puerta. A la luz de la vela que había llevado un vecino, encontró a Gabriel en su cuarto, tendido en el suelo, con las muñecas y los tobillos atados y una mordaza en la boca, y, en la habitación contigua, a la señora Dugrival, que se desangraba por una ancha herida en el pecho.
+Aquel golpe de efecto no era como para apaciguar los comentarios. Pero se produjo otro suceso que volvió a suscitar una emoción considerable. Dos días más tarde, a eso de las cuatro de la madrugada, unos gritos espantosos despertaron a los vecinos de la casa en que vivían la señora Dugrival y Gabriel. Todos acudieron. El portero consiguió abrir la puerta. A la luz de la vela que había llevado un vecino, encontró a Gabriel en su cuarto, tendido en el suelo, con las muñecas y los tobillos atados y una mordaza en la boca, y, en la habitación contigua, a la señora Dugrival, que se desangraba por una ancha herida en el pecho.
 
 La mujer murmuró:
 
@@ -116,7 +116,7 @@ Y se desmayó.
 
 ¿Qué había pasado?
 
-Gabriel contó —y la señora Dugrival, en cuanto pudo hablar, completó el relato de su sobrino— que lo había despertado la agresión de dos hombres, uno de los cuales lo amordazaba mientras el otro lo cubría de ligaduras. En la oscuridad no había podido verlos, pero sí había oído el ruido de la lucha que su tía sostenía contra ellos. Una lucha espantosa, declaró la señora Dugrival. Los bandidos, que sin duda conocían el lugar, guiados por quién sabe qué intuición, habían ido derechos al mueblecito que guardaba el dinero y, a pesar de la resistencia que ella había opuesto, a pesar de sus gritos, habían arramblado con el fajo de billetes. Al marcharse, uno de ellos, al que ella mordía en el brazo, le había asestado una cuchillada, y luego habían huido.
+Gabriel contó —y la señora Dugrival, en cuanto pudo hablar, completó el relato de su sobrino— que lo había despertado la agresión de dos hombres, uno de los cuales lo amordazaba mientras el otro lo ataba de arriba abajo. En la oscuridad no había podido verlos, pero sí había oído el ruido de la lucha que su tía sostenía contra ellos. Una lucha espantosa, declaró la señora Dugrival. Los bandidos, que sin duda conocían el lugar, guiados por quién sabe qué intuición, habían ido derechos al mueblecito que guardaba el dinero y, a pesar de la resistencia que ella había opuesto, a pesar de sus gritos, habían arramblado con el fajo de billetes. Al marcharse, uno de ellos, al que ella mordía en el brazo, le había asestado una cuchillada, y luego habían huido.
 
 —¿Por dónde? —le preguntaron.
 
@@ -274,7 +274,7 @@ Temblaba de alegría, y empezó a recorrer la habitación con andares de fiera q
 
 Se contuvo de pronto, volvió junto a él y, en un tono muy distinto, con voz sorda, recalcó:
 
-—Hace doce días, Lupin, que aprovecho el tiempo gracias a los papeles que llevabas en el bolsillo. Conozco todos tus negocios, todas tus combinaciones, todos tus nombres falsos, toda la organización de tu banda, todos los pisos que tienes en París y fuera de París. Hasta he visitado uno, el más secreto, ese donde escondes tus papeles, tus registros y la historia detallada de tus operaciones financieras. ¿El resultado de mis pesquisas? No está mal. Aquí tienes cuatro cheques arrancados de cuatro talonarios, que corresponden a cuatro cuentas que tienes en varios bancos con cuatro nombres diferentes. En cada uno he puesto la cantidad de diez mil francos. Más habría sido peligroso. Ahora, firma.
+—Hace doce días, Lupin, que aprovecho el tiempo gracias a los papeles que llevabas en el bolsillo. Conozco todos tus negocios, todos tus manejos, todos tus nombres falsos, toda la organización de tu banda, todos los pisos que tienes en París y fuera de París. Hasta he visitado uno, el más secreto, ese donde escondes tus papeles, tus registros y la historia detallada de tus operaciones financieras. ¿El resultado de mis pesquisas? No está mal. Aquí tienes cuatro cheques arrancados de cuatro talonarios, que corresponden a cuatro cuentas que tienes en varios bancos con cuatro nombres diferentes. En cada uno he puesto la cantidad de diez mil francos. Más habría sido peligroso. Ahora, firma.
 
 —¡Caramba! —dijo Lupin con ironía—. Esto es chantaje puro y simple, honrada señora Dugrival.
 
@@ -284,7 +284,7 @@ Se contuvo de pronto, volvió junto a él y, en un tono muy distinto, con voz so
 
 —¿Y te parece que el adversario está a tu altura?
 
-—El adversario me supera. De modo que la trampa…, llamémosla infernal…, la trampa infernal en la que he caído no la tendió solo una viuda sedienta de venganza, sino también una excelente industrial deseosa de aumentar su capital.
+—El adversario me supera. De modo que la trampa…, llamémosla infernal…, la trampa infernal en la que he caído no la tendió solo una viuda sedienta de venganza, sino también una excelente mujer de negocios deseosa de aumentar su capital.
 
 —Exacto.
 
@@ -308,9 +308,9 @@ Se contuvo de pronto, volvió junto a él y, en un tono muy distinto, con voz so
 
 —Después, por mi alma, por mi salvación eterna, quedarás libre.
 
-—Me falta confianza.
+—No acabo de fiarme.
 
-—¿Tienes elección?
+—¿Te queda otro remedio?
 
 —Es verdad. Trae.
 
@@ -386,7 +386,7 @@ Avanzó hacia la cama.
 
 —Entonces…
 
-—Una palabra, sin embargo.
+—Bueno, sí, una cosa.
 
 —Habla.
 
@@ -408,7 +408,7 @@ Su tía y él se quedaron un momento inmóviles, atónitos.
 
 —¿Será posible? —balbució ella—. ¿Quién ha podido…? ¿Un inspector?… ¿El juez de instrucción?…
 
-Se detuvo y, con voz estrangulada:
+Se detuvo y dijo, con voz estrangulada:
 
 —Escucha… un ruido…
 
@@ -428,7 +428,7 @@ Gabriel se alejó corriendo. La viuda pataleaba de rabia.
 
 —¡Mejor! —gritó la viuda Dugrival, medio loca—. ¡Mejor! ¡Haré la faena yo misma!
 
-Agarró a Lupin por la garganta y lo atenazó con sus diez dedos crispados, a manos llenas, a zarpas llenas, y empezó a apretar con desesperación. Lupin soltó un estertor y se abandonó. Estaba perdido.
+Agarró a Lupin por la garganta y lo atenazó con sus diez dedos crispados, con las dos manos, con las dos garras, y empezó a apretar con desesperación. Lupin soltó un estertor y se abandonó. Estaba perdido.
 
 De repente, un estrépito por el lado de la ventana. Uno de los cristales había saltado en pedazos.
 
@@ -514,11 +514,11 @@ La viuda salió con su sobrino y dejó a Lupin encadenado a la cama.
 
 En el acto movió el brazo libre y trató de soltarse. Pero al primer intento comprendió que jamás tendría fuerza para romper los cordones de acero que lo sujetaban. Agotado por la fiebre y por la angustia, ¿qué podía hacer en los veinte o treinta minutos que le quedaban, acaso, antes de la llegada de Ganimard?
 
-Tampoco contaba con sus amigos. Si tres veces se había salvado de la muerte, se debía a todas luces a unas casualidades prodigiosas, no a la intervención de los suyos. De lo contrario, no se habrían conformado con aquellos golpes de teatro inverosímiles. Lo habrían liberado, y punto.
+Tampoco contaba con sus amigos. Si tres veces se había salvado de la muerte, se debía a todas luces a unas casualidades prodigiosas, no a la intervención de los suyos. De lo contrario, no se habrían conformado con aquellos golpes de efecto inverosímiles. Lo habrían liberado, y punto.
 
 No, había que renunciar a toda esperanza. Ganimard venía, Ganimard lo encontraría allí. Era inevitable. Era un hecho consumado.
 
-Y la perspectiva del acontecimiento lo irritaba de un modo singular. Oía ya los sarcasmos de su viejo enemigo. Adivinaba la carcajada con que al día siguiente se acogería la increíble noticia. Que lo detuvieran en plena acción, en el campo de batalla, por así decirlo, y a manos de una imponente escuadra de adversarios, ¡pase! Pero detenido, o más bien cosechado, recogido del suelo en semejantes condiciones, la verdad, era demasiado estúpido. Y Lupin, que tantas veces había puesto en ridículo a los demás, se daba cuenta de lo ridículo que resultaba para él el desenlace del caso Dugrival, de lo grotesco que era haberse dejado coger en la trampa infernal de la viuda y, a fin de cuentas, ser «servido» a la policía como un plato de caza, en su punto y sabiamente sazonado.
+Y la perspectiva del acontecimiento lo irritaba de un modo singular. Oía ya los sarcasmos de su viejo enemigo. Adivinaba la carcajada con que al día siguiente se acogería la increíble noticia. Que lo detuvieran en plena acción, en el campo de batalla, por así decirlo, y a manos de una imponente escuadra de adversarios, ¡pase! Pero detenido, o más bien pescado, recogido del suelo en semejantes condiciones, la verdad, era demasiado estúpido. Y Lupin, que tantas veces había puesto en ridículo a los demás, se daba cuenta de lo ridículo que resultaba para él el desenlace del caso Dugrival, de lo grotesco que era haberse dejado coger en la trampa infernal de la viuda y, a fin de cuentas, ser «servido» a la policía como un plato de caza, en su punto y sabiamente sazonado.
 
 —¡Condenada viuda! —rezongó—. Más le habría valido degollarme sin más ceremonias.
 

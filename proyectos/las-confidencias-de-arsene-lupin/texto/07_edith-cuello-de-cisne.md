@@ -1,4 +1,4 @@
-## ÉDITH CUELLO DE CISNE
+## VII. ÉDITH CUELLO DE CISNE
 
 —Arsène Lupin, ¿qué piensa usted, en el fondo, del inspector Ganimard?
 
@@ -8,7 +8,7 @@
 
 —Una mala costumbre, de la que me arrepiento. Pero ¿qué quiere usted? Es la regla. He ahí un buen hombre, un policía; he ahí montones de buenos hombres encargados de velar por el orden, que nos defienden de los apaches, que se dejan matar por nosotros, las personas honradas, y a cambio no tenemos para ellos más que sarcasmos y desdén. Es una estupidez.
 
-—¡Enhorabuena, Lupin! Habla usted como un buen burgués.
+—¡Así me gusta, Lupin! Habla usted como un buen burgués.
 
 —¿Y qué soy, si no? Es cierto que tengo ideas un tanto especiales sobre la propiedad ajena, pero le juro que la cosa cambia por completo cuando se trata de la mía. ¡Caramba, que a nadie se le ocurra tocar lo que me pertenece! Entonces me vuelvo feroz. ¡Ah, no! *Mi* bolsa, *mi* cartera, *mi* reloj… ¡Quietas las manos! Tengo alma de conservador, querido amigo, instintos de pequeño rentista y respeto por todas las tradiciones y todas las autoridades. Y por eso Ganimard me inspira tanta estima y tanta gratitud.
 
@@ -18,13 +18,13 @@
 
 —Como todo el mundo.
 
-—Es decir, nada en absoluto. Pues bien, ese asunto es quizá el que mejor he combinado, con más esmero y más precauciones; aquel en que acumulé más tinieblas y más misterios, y cuya ejecución exigió mayor maestría. Una verdadera partida de ajedrez, sabia, rigurosa, matemática. Y, sin embargo, Ganimard acabó por desenredar la madeja. Hoy, gracias a él, en el Quai des Orfèvres se sabe la verdad. Y le aseguro que es una verdad nada vulgar.
+—Es decir, nada en absoluto. Pues bien, ese asunto es quizá el que mejor he urdido, con más esmero y más precauciones; aquel en que acumulé más tinieblas y más misterios, y cuya ejecución exigió mayor maestría. Una verdadera partida de ajedrez, sabia, rigurosa, matemática. Y, sin embargo, Ganimard acabó por desenredar la madeja. Hoy, gracias a él, en el muelle de Orfèvres se sabe la verdad. Y le aseguro que es una verdad nada vulgar.
 
 —¿Se puede conocer?
 
 —Desde luego… un día de estos… cuando tenga tiempo… Pero esta noche la Brunelli baila en la Ópera, ¡y como no me vea en mi butaca!…
 
-Mis encuentros con Lupin son raros. Se confiesa con dificultad, y solo cuando le apetece. Poco a poco, a retazos, entre confidencias que se le escapaban, he podido anotar las diversas fases de la historia y reconstruirla en su conjunto y en sus detalles.
+Mis encuentros con Lupin son poco frecuentes. Le cuesta confesarse, y solo lo hace cuando le apetece. Poco a poco, a retazos, entre confidencias que se le escapaban, he podido anotar las diversas fases de la historia y reconstruirla en su conjunto y en sus detalles.
 
 Los comienzos están en la memoria de todos, y me contentaré con mencionar los hechos.
 
@@ -58,7 +58,7 @@ Cuando todos los invitados estuvieron reunidos, se cerraron las verjas del jard�
 
 Eran obras de arte incomparables que, inspiradas en el famoso tapiz de Bayeux, atribuido a la reina Matilde, representaban la historia de la conquista de Inglaterra. Encargados en el siglo XVI por el descendiente de un hombre de armas que acompañaba a Guillermo el Conquistador y ejecutados por un célebre tejedor de Arras, Jehan Gosset, habían aparecido cuatrocientos años después en el fondo de una vieja casa solariega de Bretaña. Avisado a tiempo, el coronel se había hecho con ellos por cincuenta mil francos. Valían diez veces más.
 
-Pero la más bella de las doce piezas de la serie, y la más original, aunque la reina Matilde no hubiera tratado el asunto, era precisamente la que Arsène Lupin había robado y habían logrado arrebatarle. Representaba a Édith Cuello de Cisne buscando entre los muertos de Hastings el cadáver de su amado Harold, el último rey sajón.
+Pero la más bella de las doce piezas de la serie, y la más original, aunque la reina Matilde no hubiera tratado el tema, era precisamente la que Arsène Lupin había robado y habían logrado arrebatarle. Representaba a Édith Cuello de Cisne buscando entre los muertos de Hastings el cadáver de su amado Harold, el último rey sajón.
 
 Ante aquel tapiz, ante la belleza ingenua del dibujo, ante los colores apagados, la animada agrupación de los personajes y la espantosa tristeza de la escena, los invitados se entusiasmaron. Édith Cuello de Cisne, la reina infortunada, se doblaba como un lirio demasiado pesado. El vestido blanco revelaba su cuerpo desfallecido. Las manos, largas y finas, se tendían en un gesto de espanto y de súplica. Y nada más doloroso que aquel perfil, animado por la más melancólica y la más desesperada de las sonrisas.
 
@@ -68,7 +68,7 @@ Y como la observación pareció acertada, insistió:
 
 —Hay otras semejanzas que me han llamado la atención desde el primer momento, como la curva tan graciosa de la nuca, como la finura de las manos… y también algo en la silueta, en la actitud habitual…
 
-—Tan cierto es —confesó el coronel—, que fue ese parecido lo que me decidió a comprar los tapices. Y había además otra razón. Por una coincidencia verdaderamente curiosa, mi mujer se llama precisamente Édith… Édith Cuello de Cisne, la llamo desde entonces.
+—Tan cierto es —confesó el coronel—, que fue ese parecido lo que me decidió a comprar los tapices. Y había además otra razón. Por una coincidencia de veras curiosa, mi mujer se llama precisamente Édith… Édith Cuello de Cisne, la llamo desde entonces.
 
 Y el coronel añadió riendo:
 
@@ -128,7 +128,7 @@ Cuando se rehízo y recobró el dominio de sí, pasó a la galería, examinó la
 
 Y, como los inspectores lo observaban, añadió:
 
-—Es la impresión que tengo, que le comunico al comisario… Una sospecha que se me ha ocurrido… Que la compruebe… Por mi parte, voy a ponerme en campaña…
+—Es la impresión que tengo, que le comunico al comisario… Una sospecha que se me ha ocurrido… Que la compruebe… Por mi parte, voy a ponerme en movimiento…
 
 Se marchó corriendo, con unos ademanes cuya agitación recordarían después los inspectores.
 
@@ -140,11 +140,11 @@ Así, en un momento de locura, tras aquella noche en que la tensión nerviosa le
 
 Avisaron a la señora Sparmiento.
 
-Mientras se hacían pesquisas y se trataba de dar con el rastro del coronel, ella esperó, jadeante de horror.
+Mientras se hacían pesquisas y se trataba de dar con el rastro del coronel, ella esperó, transida de horror.
 
 Hacia el final de la tarde se recibió una llamada telefónica de Ville-d’Avray. A la salida de un túnel, tras el paso de un tren, unos empleados habían encontrado el cuerpo de un hombre horriblemente mutilado, cuyo rostro ya no tenía forma humana. En los bolsillos no había ningún documento. Pero las señas correspondían a las del coronel.
 
-A las siete, la señora Sparmiento bajaba de un automóvil en Ville-d’Avray. La condujeron a una de las dependencias de la estación. Cuando apartaron la sábana que lo cubría, Édith, Édith Cuello de Cisne, reconoció el cadáver de su marido.
+A las siete de la tarde, la señora Sparmiento bajaba de un automóvil en Ville-d’Avray. La condujeron a una de las dependencias de la estación. Cuando apartaron la sábana que lo cubría, Édith, Édith Cuello de Cisne, reconoció el cadáver de su marido.
 
 En aquella ocasión Lupin no tuvo, como suele decirse, buena prensa.
 
@@ -188,7 +188,7 @@ Pasaron otras cuarenta y ocho horas. Una mañana el señor Dudouis recibió una 
 
 Transcurrió el día sin noticias, y luego otro más.
 
-Pero el señor Dudouis tenía confianza. Conocía a su Ganimard y no ignoraba que el viejo policía no era de los que se embalan sin motivo. Si Ganimard se ponía en marcha, era que tenía serias razones para hacerlo.
+Pero el señor Dudouis tenía confianza. Conocía a su Ganimard y no ignoraba que el viejo policía no era de los que se lanzan sin motivo. Si Ganimard se ponía en marcha, era que tenía serias razones para hacerlo.
 
 En efecto, la noche del segundo día llamaron al señor Dudouis por teléfono.
 
@@ -316,7 +316,7 @@ El señor Dudouis reflexionó y se encogió de hombros.
 
 Ganimard cogió un fajo de periódicos, lo desató y tendió uno al señor Dudouis.
 
-—¿Recuerda, jefe?… Cuando vino usted, yo estaba hojeando los periódicos… Buscaba si por aquellas fechas no se habría producido algún incidente que pudiera tener relación con esta historia y confirmar mi hipótesis. Haga el favor de leer este suelto.
+—¿Recuerda, jefe?… Cuando vino usted, yo estaba hojeando los periódicos… Quería ver si por aquellas fechas no se había producido algún incidente que pudiera tener relación con esta historia y confirmar mi hipótesis. Haga el favor de leer este suelto.
 
 El señor Dudouis cogió el periódico y leyó en voz alta:
 
@@ -406,7 +406,7 @@ El jefe de la Sûreté calló un buen rato, aturdido, y luego masculló:
 
 Ganimard asintió con la cabeza.
 
-—Sí, jefe, un canalla, pero, hay que reconocerlo, todo un hombre. Para que su plan saliese bien, tenía que haber maniobrado de tal suerte que, durante cuatro o cinco semanas, nadie pudiera expresar, ni concebir siquiera, la menor duda sobre el coronel Sparmiento. Era preciso que todas las iras y todas las pesquisas se concentraran solo en Lupin. Era preciso que, en última instancia, no hubiera ante nosotros más que una viuda doliente, digna de lástima, la pobre Édith Cuello de Cisne, visión de gracia y de leyenda, criatura tan conmovedora que los señores de los seguros casi se sentían dichosos de depositar en sus manos algo con que mitigar su pena. Y así ha sido.
+—Sí, jefe, un canalla, pero, hay que reconocerlo, un hombre formidable. Para que su plan saliese bien, tenía que haber maniobrado de tal suerte que, durante cuatro o cinco semanas, nadie pudiera expresar, ni concebir siquiera, la menor duda sobre el coronel Sparmiento. Era preciso que todas las iras y todas las pesquisas se concentraran solo en Lupin. Era preciso que, en última instancia, no hubiera ante nosotros más que una viuda doliente, digna de lástima, la pobre Édith Cuello de Cisne, visión de gracia y de leyenda, criatura tan conmovedora que los señores de los seguros casi se sentían dichosos de depositar en sus manos algo con que mitigar su pena. Y así ha sido.
 
 Los dos hombres estaban muy cerca el uno del otro y no se quitaban los ojos de encima.
 
@@ -468,9 +468,9 @@ Ganimard rio con sorna:
 
 —¿Lo ha reconocido?
 
-—A Lupin no se lo reconoce. Tiene una ciencia del maquillaje y de la transformación que lo hace irreconocible. Y además yo estaba a mil leguas de pensar… Pero esta noche, cuando espiaba a Sonia en la sombra de la escalera, he oído a Victoire, que hablaba con el criado y lo llamaba «mi niño». Se ha hecho la luz en mí. «Mi niño» es como lo ha llamado siempre: ya no me cabía duda.
+—A Lupin no se le reconoce. Tiene una ciencia del maquillaje y de la transformación que lo hace irreconocible. Y además yo estaba a mil leguas de pensar… Pero esta noche, cuando espiaba a Sonia en la sombra de la escalera, he oído a Victoire, que hablaba con el criado y lo llamaba «mi niño». Se ha hecho la luz en mí. «Mi niño» es como lo ha llamado siempre: ya no me cabía duda.
 
-También el señor Dudouis parecía ahora trastornado por la presencia del enemigo, tantas veces perseguido y siempre inaprensible.
+También el señor Dudouis parecía ahora trastornado por la presencia del enemigo, tantas veces perseguido y siempre escurridizo.
 
 —Esta vez es nuestro… es nuestro —dijo con voz sorda—. Ya no puede escapársenos.
 
@@ -496,7 +496,7 @@ Y Ganimard, indignado, trémulo de impaciencia, salió, atravesó el jardín e h
 
 —¡Ya está, jefe! He mandado dar la orden en la calle Dufrénoy de empuñar el revólver y apuntar a las ventanas. Vamos allá.
 
-Aquellas idas y venidas habían producido cierto ruido, que sin duda no había pasado inadvertido a los habitantes del palacete. El señor Dudouis comprendía que le habían forzado la mano. Se decidió.
+Aquellas idas y venidas habían producido cierto ruido, que sin duda no había pasado inadvertido a los habitantes del palacete. El señor Dudouis comprendió que ya no le quedaba otra salida. Se decidió.
 
 —Vamos allá.
 
@@ -534,6 +534,6 @@ Sí había una razón, y Ganimard la conoció cuando descubrió sobre la mesa un
 
 > El abajo firmante, Arsène Lupin, caballero ladrón, excoronel, exlacayo, excadáver, certifica que el llamado Ganimard ha dado prueba, durante su estancia en este palacete, de las más notables cualidades. De conducta ejemplar, abnegado, atento, ha desbaratado, sin la ayuda de ningún indicio, una parte de mis planes y ha ahorrado cuatrocientos cincuenta mil francos a las compañías de seguros. Lo felicito por ello, y le disculpo de muy buen grado no haber previsto que el teléfono de abajo comunica con el instalado en la habitación de Sonia Krichnoff, y que, al telefonear al señor jefe de la Sûreté, me telefoneaba al mismo tiempo a mí para que me largase cuanto antes. Falta venial, que no podría empañar el brillo de sus servicios ni menguar el mérito de su victoria.
 >
-> En consecuencia de lo cual, le ruego que tenga a bien aceptar el homenaje de mi admiración y de mi viva simpatía.
+> En virtud de lo cual, le ruego que tenga a bien aceptar el homenaje de mi admiración y de mi viva simpatía.
 
 -->*Arsène Lupin*

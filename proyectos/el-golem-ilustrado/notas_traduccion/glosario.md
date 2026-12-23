@@ -139,3 +139,8 @@ Abierto el 23-12-2026. Cada traductor añade al final, bajo «Añadidos (tramo N
 - «Weg des Lebens / des Todes» (caps. 7 y 18) → «el camino (la senda) de la vida / de la muerte». «Ichgestalt» → «forma del yo»; «Iche» → «los “yoes”».
 - «Schloßstiege» → «la escalera del castillo»; «Holzgitter» (casa blanca) → «la cancela de madera»; «Mauer zur letzten Latern» → «el muro del último farol».
 - «Assanierung» → «el saneamiento» (de la Ciudad Judía). «Dachrinne» (caps. 1 y 20) → «el canalón». Versos: `| ` al principio de cada línea.
+
+## Añadidos (revisión, caps. 11-20)
+- «Springbrunnen» (caps. 8, 14 y 19) → **«la fuente»** (anula «el surtidor»): es la misma donde se despidieron Angelina y Pernath.
+- «Pfad / Weg des Todes» → «la senda de la muerte» (Hillel, caps. 7 y 11); entre comillas en boca de Laponder, «camino de la muerte» (cap. 18).
+- Wassertrum, sin apócopes tampoco en el cap. 15 (solo «usté» y sintaxis popular). Vósatka y los presos sí los llevan, pero sin apóstrofos.

@@ -1,0 +1,19 @@
+# Archivo Lupin, Dossier VI · tapa blanda + ebook (14,95 € / 2,99 €, aprobado el 2-12-2026). Envío a KDP: 24-30 ene. 2027.
+# Maurice Leblanc, †6-11-1941: dominio público. Texto: fr.wikisource (ed. Pierre Lafitte, 1921).
+coleccion = "archivo-lupin"
+titulo = "Las confidencias de Arsène Lupin"   # espacios de no separación: la portadilla parte bien
+autor = "Maurice Leblanc"
+volumen = "VI"
+isbn = "En trámite"
+creditos_obra = ["Título original: Les Confidences d’Arsène Lupin", "Maurice Leblanc, 1911-1913 (relatos en la revista Je sais tout; libro, Pierre Lafitte, París, 1913)"]
+traduccion = "Traducción: El Gabinete Negro"
+capitulos_en_impar = false
+
+[cubierta]
+ilustracion = "cubierta/ilustracion_20261223_2226_1_x2.png"   # propuesta única (OpenAI, 23-12-2026; ampliada ×2)
+grabado = false
+dossier = "VI"
+paginas = 220                     # maqueta del 23-12-2026
+titulo_portada = "LAS CONFIDENCIAS|DE ARSÈNE LUPIN"
+papel = "crema"
+sinopsis = "Un rayo de sol que parpadea en una fachada. Un anillo que no sale del dedo. Un cuadro sin valor que alguien besa todos los años, el mismo día y a la misma hora. Un echarpe de seda roja partido en dos. Una brizna de paja en una pared.\n\nDe casi nada, Arsène Lupin saca una historia. En estos nueve relatos, el caballero ladrón se tiende en el diván de su biógrafo, enciende un cigarrillo y cuenta, por fin, lo que los periódicos nunca supieron: sus golpes más ingeniosos, sus buenas acciones menos confesables, la noche en que estuvo a punto de morir y la mañana en que París leyó en la prensa el anuncio de su boda.\n\nPublicadas en 1913, *Las confidencias de Arsène Lupin* reúnen al ladrón en plena juventud y al inspector Ganimard en plena desesperación."

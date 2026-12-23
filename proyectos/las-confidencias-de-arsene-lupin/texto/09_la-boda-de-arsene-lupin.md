@@ -1,4 +1,4 @@
-## LA BODA DE ARSÈNE LUPIN
+## IX. LA BODA DE ARSÈNE LUPIN
 
 > *El señor Arsène Lupin tiene el honor de participar a usted su enlace con la señorita Angélique de Sarzeau-Vendôme, princesa de Borbón-Condé, y le ruega que asista a la bendición nupcial, que tendrá lugar en la iglesia de Sainte-Clotilde.*
 
@@ -8,7 +8,7 @@ El duque Jean de Sarzeau-Vendôme no pudo terminar la lectura de las participaci
 
 —¡Ahí tiene! —dijo a su hija, tendiéndole los dos papeles—. ¡Ahí tiene lo que han recibido nuestros amigos! ¡Ahí tiene lo que anda por las calles desde ayer! ¿Eh? ¿Qué piensa usted de esta infamia, Angélique? ¿Qué pensaría su pobre madre, si aún viviera?
 
-Angélique era alta y flaca como su padre, huesuda y seca como él. Tenía treinta y tres años, vestía siempre de lana negra y era tímida, apagada, con una cabeza demasiado pequeña, comprimida a derecha e izquierda, de la que la nariz brotaba como una protesta contra semejante exigüidad. Y, sin embargo, no podía decirse que fuera fea, de tan hermosos como eran sus ojos, tiernos y graves, de una altivez un poco triste; uno de esos pares de ojos turbadores que no se olvidan una vez que se han visto.
+Angélique era alta y flaca como su padre, huesuda y seca como él. Tenía treinta y tres años, vestía siempre de lana negra y era tímida, apagada, con una cabeza demasiado pequeña, comprimida a derecha e izquierda, de la que la nariz brotaba como una protesta contra semejante exigüidad. Y, sin embargo, no podía decirse que fuera fea, de tan hermosos como eran sus ojos, tiernos y graves, de una altivez un poco triste; ojos turbadores, de los que no se olvidan una vez vistos.
 
 Primero se había sonrojado de vergüenza al oír a su padre y enterarse por él de la ofensa de que era víctima. Pero, como lo quería entrañablemente, aunque él se mostrara duro con ella, injusto y despótico, le dijo:
 
@@ -130,7 +130,7 @@ Todo aquello sacaba de quicio al viejo aristócrata. Su odio a Lupin alcanzaba p
 
 —Entonces, ¿su conclusión, señor prefecto?
 
-—Que vuelva usted a casa, señor duque, o que, si todo este ruido lo irrita, se vaya al campo y se quede allí bien tranquilo, sin alterarse.
+—Que vuelva usted a casa, señor duque, o que, si todo este ruido lo irrita, se vaya al campo y se quede allí muy tranquilo, sin alterarse.
 
 La conversación no hizo sino avivar los temores del viejo aristócrata. Lupin se le antojó un personaje terrible, que se valía de procedimientos diabólicos y mantenía cómplices en todos los ambientes. Había que desconfiar.
 
@@ -278,7 +278,7 @@ Dijo, con voz sorda:
 
 El extraño prosiguió:
 
-—¡Ay! La historia es fácil de reconstruir y se resume en unas pocas frases. Helas aquí: durante su visita a mi casa, y de las confidencias que cometí el error de hacerle, el conde d’Andrésy retuvo varias cosas. La primera, que yo era sobrino suyo y que, sin embargo, usted me conocía relativamente poco, puesto que me fui de Sarzeau siendo muy niño y después nuestras relaciones se limitaron a las pocas semanas que pasé aquí hace quince años, cuando pedí la mano de mi prima Angélique. La segunda, que, como había roto con todo mi pasado, ya no recibía correspondencia alguna. Y, por último, que entre él, D’Andrésy, y yo había cierto parecido físico que podía acentuarse hasta hacerlo llamativo. Sobre esos tres puntos levantó su plan. Sobornó a mis dos criados árabes, que debían avisarlo en caso de que yo saliera de Argelia. Luego volvió a París con mi nombre y mi aspecto exacto, se dio a conocer a usted, que lo invitaba a su casa cada quince días, y vivió bajo mi nombre, convertido así en una de las numerosas etiquetas con que oculta su verdadera personalidad. Hace tres meses, «madura ya la breva», como dice en sus cartas, comenzó el ataque con una serie de comunicados a la prensa y, al mismo tiempo, temiendo sin duda que algún periódico revelase en Argelia el papel que alguien representaba en París con mi nombre, hizo que mis criados me redujeran y que sus cómplices me secuestraran. ¿Debo decirle más en lo que a usted concierne, tío?
+—¡Ay! La historia es fácil de reconstruir y se resume en unas pocas frases. Helas aquí: durante su visita a mi casa, y gracias a las confidencias que cometí el error de hacerle, el conde d’Andrésy tomó buena nota de varias cosas. La primera, que yo era sobrino suyo y que, sin embargo, usted me conocía relativamente poco, puesto que me fui de Sarzeau siendo muy niño y después nuestras relaciones se limitaron a las pocas semanas que pasé aquí hace quince años, cuando pedí la mano de mi prima Angélique. La segunda, que, como había roto con todo mi pasado, ya no recibía correspondencia alguna. Y, por último, que entre él, D’Andrésy, y yo había cierto parecido físico que podía acentuarse hasta hacerlo llamativo. Sobre esos tres puntos levantó su plan. Sobornó a mis dos criados árabes, que debían avisarlo en caso de que yo saliera de Argelia. Luego volvió a París con mi nombre y mi aspecto exacto, se dio a conocer a usted, que lo invitaba a su casa cada quince días, y vivió bajo mi nombre, convertido así en una de las numerosas etiquetas con que oculta su verdadera personalidad. Hace tres meses, «madura ya la breva», como dice en sus cartas, comenzó el ataque con una serie de comunicados a la prensa y, al mismo tiempo, temiendo sin duda que algún periódico revelase en Argelia el papel que alguien representaba en París con mi nombre, hizo que mis criados me redujeran y que sus cómplices me secuestraran. ¿Debo decirle más en lo que a usted concierne, tío?
 
 Un temblor nervioso agitaba al duque de Sarzeau-Vendôme. La espantosa verdad, a la que se negaba a abrir los ojos, se le aparecía entera y tomaba el rostro odioso del enemigo. Se aferró a las manos de su interlocutor y le dijo con aspereza, con desesperación:
 
@@ -286,7 +286,7 @@ Un temblor nervioso agitaba al duque de Sarzeau-Vendôme. La espantosa verdad, a
 
 —Sí, tío.
 
-—Y es a él… ¡es a él a quien he dado a mi hija en matrimonio!
+—Y a él… ¡a él le he dado a mi hija en matrimonio!
 
 —Sí, tío, a él, que me ha robado a mí el nombre de Jacques d’Emboise y a usted le ha robado a su hija. Angélique es la mujer legítima de Arsène Lupin, y lo es conforme a las órdenes de usted. Aquí tengo una carta suya que da fe de ello. Ha trastornado su existencia, ha turbado su espíritu, ha asediado «los pensamientos de sus vigilias y los sueños de sus noches», ha robado en su palacete, hasta el instante en que usted, presa del miedo, se refugió aquí y, creyendo escapar a sus maniobras y a su chantaje, dijo a su hija que designara por esposo a uno de sus tres primos, Mussy, D’Emboise o Caorches.
 
@@ -304,7 +304,7 @@ El duque dio un respingo.
 
 —De Arsène Lupin, no; pero sí del hombre al que cree D’Emboise y que ha prometido entregarle cien mil francos a los ocho días de la boda.
 
-—¡Ah, el bandido!… Todo lo ha combinado, todo lo ha previsto.
+—¡Ah, el bandido!… Todo lo ha tramado, todo lo ha previsto.
 
 —Todo, tío, hasta simular un atentado contra sí mismo para desviar las sospechas, hasta simular una herida recibida en servicio de usted.
 
@@ -332,7 +332,7 @@ El sobrino se levantó a su vez y, dirigiéndose a un armero del que colgaban ar
 
 —¿Qué estás diciendo?
 
-—Digo que allí he adquirido la costumbre de prescindir de los gendarmes. Es una manera algo sumaria de hacer justicia, pero es la buena, créame, y hoy, en el caso que nos ocupa, es la única. Muerta la fiera, usted y yo la enterramos en cualquier rincón… y si te he visto no me acuerdo.
+—Digo que allí he adquirido la costumbre de prescindir de los gendarmes. Es una manera algo sumaria de hacer justicia, pero es la buena, créame, y hoy, en el caso que nos ocupa, es la única. Muerta la fiera, usted y yo la enterramos en cualquier rincón… y aquí no ha pasado nada.
 
 —¿Y Angélique?…
 
@@ -374,7 +374,7 @@ Entonces sacó de un armario una gruesa cartera de cuero atiborrada de papeles, 
 
 -->*A. L.*
 
-> *Post scriptum.* — Al pasar por el Gran Roble, di a los camaradas que voy a reunirme con ellos. Tengo instrucciones que darles. Por lo demás, todo va bien. Aquí nadie tiene la menor sospecha.
+> *Post scriptum*: Al pasar por el Gran Roble, di a los camaradas que voy a reunirme con ellos. Tengo instrucciones que darles. Por lo demás, todo va bien. Aquí nadie tiene la menor sospecha.
 
 Sujetó la carta al paquete y lo bajó todo por la ventana con ayuda de un cordel.
 
@@ -414,7 +414,7 @@ Aquel camino, que rodeaba una colina y seguía luego la ladera de un valle escar
 
 Se detuvo, creyendo oír un ruido. Pero no, era un roce de hojas. Sin embargo, una piedra rodó por la pendiente, rebotando en las asperezas de la roca. Pero, cosa extraña, nada lo inquietaba, y echó a andar de nuevo. El aire vivo del mar llegaba hasta él por encima de las llanuras de la península, y él se llenaba los pulmones con deleite.
 
-«¡Qué bueno es vivir! —se dijo—. Joven todavía, de rancia nobleza, multimillonario… ¿Qué más se puede pedir, Lupin de Sarzeau-Vendôme?».
+«¡Qué hermoso es vivir! —se dijo—. Joven todavía, de rancia nobleza, multimillonario… ¿Qué más se puede pedir, Lupin de Sarzeau-Vendôme?».
 
 A escasa distancia divisó en la oscuridad la silueta aún más negra de la capilla, cuyas ruinas dominaban el camino desde unos metros de altura. Empezaban a caer gotas de lluvia, y oyó un reloj dar nueve campanadas. Apretó el paso. Hubo una corta bajada, después una subida. Y, bruscamente, se detuvo otra vez.
 
@@ -540,9 +540,9 @@ Se quedó estupefacto, y de pronto comprendió toda la conducta de Angélique. A
 
 —Mi padre no quiere escándalo —dijo ella.
 
-—Precisamente —replicó él con viveza—, precisamente. Yo había contado con todo eso, y por esa razón traje a su primo D’Emboise a las inmediaciones. Desaparecido yo, su marido es él. Es con él con quien se ha casado ante los hombres.
+—Precisamente —replicó él con viveza—, precisamente. Yo había contado con todo eso, y por esa razón traje a su primo D’Emboise a las inmediaciones. Desaparecido yo, su marido es él. Ante los hombres, se ha casado usted con él.
 
-—Es con usted con quien me he casado ante la Iglesia.
+—Ante la Iglesia, me he casado con usted.
 
 —¡La Iglesia! ¡La Iglesia! Con ella siempre hay arreglos… Haremos anular el matrimonio.
 
@@ -572,7 +572,7 @@ Ella bajó la cabeza y balbució:
 
 Ante su turbación, tuvo él la súbita intuición de los sentimientos más oscuros que la agitaban y que ella misma ignoraba. En aquella alma de solterona, cuya imaginación novelesca, cuyos sueños insatisfechos, cuyas lecturas trasnochadas conocía, ¿no representaba él de pronto, en aquel minuto excepcional y a consecuencia de las circunstancias anormales de sus encuentros, algo especial, el héroe a lo Byron, el bandido romántico y caballeresco? Una noche, a despecho de los obstáculos, aventurero famoso, ennoblecido ya por la leyenda y engrandecido por su audacia, una noche había entrado en su casa y le había puesto en el dedo el anillo nupcial. Esponsales místicos y apasionados, como los que se veían en tiempos de *El corsario* y de *Hernani*…
 
-Emocionado, enternecido, estuvo a punto de ceder a un arranque de exaltación y de exclamar: «¡Partamos!… ¡Huyamos!… Es usted mi esposa… mi compañera… Comparta mis peligros, mis alegrías y mis angustias… Es una existencia extraña y fuerte, soberbia y magnífica…».
+Emocionado, enternecido, estuvo a punto de ceder a un arranque de exaltación y de exclamar: «¡Vámonos!… ¡Huyamos!… Es usted mi esposa… mi compañera… Comparta mis peligros, mis alegrías y mis angustias… Es una existencia extraña y fuerte, soberbia y magnífica…».
 
 Pero los ojos de Angélique se habían alzado de nuevo hacia él, y eran tan puros y tan altivos que le tocó a él ruborizarse. No era aquella una mujer a la que se le pudiera hablar así. Murmuró:
 
@@ -581,6 +581,8 @@ Pero los ojos de Angélique se habían alzado de nuevo hacia él, y eran tan pur
 —No —dijo ella con dulzura—. Al contrario: me ha mostrado usted mi verdadero camino.
 
 Estuvo a punto de preguntarle. Pero ella había abierto la puerta y le indicaba el paso. Entre ambos no cabía ya ninguna palabra. Sin decir nada, salió, inclinándose profundamente ante ella.
+
+***
 
 Un mes después, Angélique de Sarzeau-Vendôme, princesa de Borbón-Condé, esposa legítima de Arsène Lupin, tomaba el velo y, con el nombre de sor Marie-Auguste, se enterraba en el convento de las religiosas dominicas.
 

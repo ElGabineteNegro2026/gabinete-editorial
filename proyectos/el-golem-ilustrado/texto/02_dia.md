@@ -22,7 +22,7 @@ Esquivé su mirada.
 
 Me repugnaban su sonrisa importuna y aquella cara de cera, de caballo de balancín.
 
-«Debe de tener la carne blanca y esponjosa, como el ajolote que he visto hace un rato en la jaula de las salamandras, en la tienda del pajarero», sentí.
+«Debe de tener la carne blanca y esponjosa, como el ajolote que he visto hace un rato en la jaula de las salamandras, en la tienda del pajarero», pensé.
 
 Las pestañas de los pelirrojos me resultan tan repulsivas como las de un conejo.
 
@@ -76,7 +76,7 @@ Y delante, en el suelo, tan apretadas unas contra otras que nadie puede cruzar e
 
 Todas aquellas cosas ni aumentaban ni disminuían nunca, y si alguna que otra vez un transeúnte se detenía de verdad y preguntaba el precio de una u otra, el chamarilero caía en una violenta agitación.
 
-Alzaba entonces de un modo espeluznante el labio leporino y soltaba, irritado, algo incomprensible, un borbotón de voz baja, gorgoteante y atropellada, de suerte que al comprador se le quitaban las ganas de seguir preguntando y proseguía, asustado, su camino.
+Alzaba entonces de un modo espeluznante el labio leporino y soltaba, irritado, algo incomprensible a borbotones, con voz de bajo, gorgoteante y atropellada, de suerte que al comprador se le quitaban las ganas de seguir preguntando y proseguía, asustado, su camino.
 
 Con la rapidez del rayo, la mirada de Aaron Wassertrum había resbalado de mis ojos y descansaba ahora, con el más vivo interés, en los muros desnudos de la casa vecina, los que lindan con mi ventana.
 
@@ -120,13 +120,13 @@ Ahora Loisa anda todo el día detrás de la muchacha judía pelirroja.
 
 A veces la busca en vano durante horas, y cuando no la encuentra en ninguna parte, se desliza hasta mi puerta y espera, con el rostro desencajado, a que ella acuda a escondidas.
 
-Entonces, sentado a mi trabajo, lo veo en espíritu ahí fuera, al acecho en el pasillo tortuoso, con la cabeza adelantada sobre el cuello descarnado, escuchando.
+Entonces, sentado a mi trabajo, lo veo en la imaginación ahí fuera, al acecho en el pasillo tortuoso, con la cabeza adelantada sobre el cuello descarnado, escuchando.
 
 A veces un alboroto salvaje rompe de pronto el silencio.
 
 ![Hugo Steiner-Prag, *El vicio* (litografía, 1915-1916)](laminas/10_steiner-prag_el-vicio.jpg){10.5cm}
 
-Jaromir, que es sordomudo y cuyo pensamiento entero lo llena un ansia incesante y demente de Rosina, vaga por la casa como una fiera, y el aullido inarticulado que lanza, medio enloquecido por los celos y la sospecha, suena tan pavoroso que hiela la sangre en las venas.
+Jaromir, que es sordomudo y no tiene en la cabeza más que un ansia incesante y demente de Rosina, vaga por la casa como una fiera, y el aullido inarticulado que lanza, medio enloquecido por los celos y la sospecha, suena tan pavoroso que hiela la sangre en las venas.
 
 Busca a los otros dos, a quienes siempre supone juntos, escondidos en alguno de los mil sucios escondrijos; los busca con furor ciego, fustigado sin tregua por la idea de que ha de pisarle los talones a su hermano para que con Rosina no suceda nada de lo que él no se entere.
 
@@ -140,7 +140,7 @@ De tiempo en tiempo, para tensar el potro hasta el límite, Rosina discurre por 
 
 Cambia entonces de golpe su conducta con Jaromir y hace como si de pronto le agradara.
 
-Con aquel gesto suyo, eternamente sonriente, le comunica deprisa cosas que lo sumen en una excitación rayana en la locura; y para ello ha ideado un lenguaje de señas de apariencia misteriosa, comprensible solo a medias, que por fuerza ha de enredar sin remedio al sordomudo en una maraña de incertidumbre y de esperanzas que lo consumen.
+Con aquel gesto suyo, eternamente sonriente, le comunica deprisa cosas que lo sumen en una excitación rayana en la locura; y para ello ha ideado un lenguaje de señas de apariencia misteriosa, comprensible solo a medias, que ha de enredar sin remedio al sordomudo en una maraña de incertidumbre y de esperanzas que lo consumen.
 
 Una vez lo vi en el patio delante de ella, que le hablaba con movimientos de labios y gestos tan violentos que creí que de un momento a otro iba a desplomarse de pura agitación.
 
@@ -196,7 +196,7 @@ Y miré dentro del sombrero ajeno —entonces— y… sí, sí, allí estaba esc
 
 El sombrero me había inspirado recelo y temor, no sabía por qué.
 
-De pronto la voz, que yo había olvidado y que siempre quería saber de mí dónde está la piedra que parecía sebo, se abalanza sobre mí como una flecha.
+De pronto la voz, que yo había olvidado y que siempre quería saber de mí dónde estaba la piedra que parecía sebo, se abalanza sobre mí como una flecha.
 
 Me represento a toda prisa el perfil afilado, de sonrisa dulzona, de Rosina, la pelirroja, y así logro esquivar la flecha, que se pierde al instante en las tinieblas.
 

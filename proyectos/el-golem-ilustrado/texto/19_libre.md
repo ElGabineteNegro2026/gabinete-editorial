@@ -54,7 +54,7 @@ A la luz de las antorchas cavaba y paleaba un ejército de obreros.
 
 Montañas de cascotes y pedazos de muro cerraban el paso. Trepé por ellas, me hundí hasta la rodilla.
 
-Aquello, ¿aquello tenía que ser la calle Hahnpass?
+Aquello… ¿no tenía que ser aquello la calle Hahnpass?
 
 Me orienté a duras penas. Nada más que ruinas alrededor.
 
@@ -86,7 +86,7 @@ Tampoco ninguno de sus compañeros.
 
 El Loisitschek estaba cerrado, me dijeron; reformaban la casa.
 
-Pues despertar a alguien de la vecindad. ¿No era posible?
+¡Pues a despertar a alguien del vecindario! ¿O no era posible?
 
 —Aquí no vive ni un gato en todo lo que abarca la vista —dijo el obrero—. Lo tiene prohibido la autoridad. Por el tifus.
 
@@ -270,7 +270,7 @@ Había en mí una constante sonrisa de felicidad, y cuando posaba la mano sobre 
 
 Había ido otra vez al pequeño café, para traerme a Jaromir a pasar conmigo la Nochebuena. No había vuelto a dejarse ver, me dijeron, y ya me iba, apenado, cuando entró un viejo buhonero con su cajón a ofrecer pequeñas antigüedades sin valor.
 
-Revolví en la caja, entre dijes de reloj, crucifijos, peinetas y broches, y me vino a la mano un corazón de piedra roja, colgado de una descolorida cinta de seda; y reconocí en él, lleno de asombro, el recuerdo que Angelina, cuando era todavía una niña, me había regalado un día junto al surtidor de su palacio.
+Revolví en la caja, entre dijes de reloj, crucifijos, peinetas y broches, y me vino a la mano un corazón de piedra roja, colgado de una descolorida cinta de seda; y reconocí en él, lleno de asombro, el recuerdo que Angelina, cuando era todavía una niña, me había regalado un día junto a la fuente de su palacio.
 
 Y de golpe se alzó ante mí mi juventud, como si por la lente de un cosmorama mirase muy al fondo de un cuadro pintado por una mano infantil.
 

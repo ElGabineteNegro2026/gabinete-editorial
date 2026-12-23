@@ -1,8 +1,8 @@
-## LA MUERTE QUE RONDA
+## VI. LA MUERTE QUE RONDA
 
 Después de rodear los muros del castillo, Arsène Lupin volvió a su punto de partida. Decididamente, no existía brecha alguna, y no se podía entrar en la vasta finca de Maupertuis más que por una puertecita baja, sólidamente atrancada por dentro, o por la verja principal, junto a la cual velaba el pabellón del guarda.
 
-—Sea —dijo—, recurriremos a los grandes medios.
+—Sea —dijo—, recurriremos a los grandes remedios.
 
 Se internó en el soto donde había escondido la motocicleta, desató un rollo de cuerda ligera sujeto bajo el sillín y se dirigió hacia un lugar que había observado durante su reconocimiento. En aquel lugar, alejado del camino, en la linde de un bosque, los grandes árboles plantados en el parque sobresalían por encima del muro.
 
@@ -20,7 +20,7 @@ Con los gemelos, Lupin la veía venir claramente hacia él. Era alta, rubia, de 
 
 Había recorrido más o menos dos tercios de la distancia que la separaba de Lupin cuando estallaron unos ladridos furiosos, y un perro enorme, un danés de talla colosal, surgió de una caseta cercana y se irguió al extremo de la cadena que lo retenía.
 
-La joven se apartó un poco y pasó sin prestar más atención a un incidente que debía de repetirse todos los días. El perro redobló su cólera, alzado sobre las patas, tirando del collar a riesgo de estrangularse.
+La joven se apartó un poco y pasó sin prestar más atención a un incidente que debía de repetirse todos los días. El perro se enfureció aún más, alzado sobre las patas, tirando del collar a riesgo de estrangularse.
 
 Treinta o cuarenta pasos más allá, impacientada sin duda, ella se volvió e hizo un gesto con la mano. El danés tuvo un sobresalto de rabia, retrocedió hasta el fondo de la caseta y saltó de nuevo, irresistible. La joven lanzó un grito de terror enloquecido. El perro salvaba la distancia arrastrando tras de sí la cadena rota.
 
@@ -28,7 +28,7 @@ Ella echó a correr, a correr con todas sus fuerzas, y pedía socorro con desesp
 
 Cayó, agotada enseguida, perdida. El animal estaba ya encima de ella, casi la tocaba.
 
-En aquel preciso momento sonó una detonación. El perro dio una voltereta hacia delante, recobró el equilibrio, arañó el suelo con las patas y luego se tumbó aullando repetidas veces, un aullido ronco, jadeante, que acabó en una queja sorda y en estertores confusos. Y eso fue todo.
+En aquel preciso momento sonó una detonación. El perro dio una voltereta hacia delante, recobró el equilibrio, arañó el suelo con las patas y luego se tumbó y lanzó varias veces un aullido ronco, jadeante, que acabó en una queja sorda y en estertores confusos. Y eso fue todo.
 
 —Muerto —dijo Lupin, que había acudido al instante, dispuesto a disparar el revólver por segunda vez.
 
@@ -84,7 +84,7 @@ Se le acercó un poco más y le dijo:
 
 —Es cierto… estaba paseando…
 
-—Alguien recogió esos pedazos, y al día siguiente mismo llegaron a mi conocimiento.
+—Alguien recogió esos pedazos, y al día siguiente ya obraban en mi poder.
 
 —Entonces… la ha leído… —dijo Jeanne Darcieux con cierta irritación.
 
@@ -96,7 +96,7 @@ Se le acercó un poco más y le dijo:
 
 Lupin pronunció aquella breve frase con voz muy clara. La joven se estremeció.
 
-—Yo no estoy amenazada de muerte.
+—A mí nadie me amenaza de muerte.
 
 —Sí, señorita. Hacia finales de octubre, mientras leía en un banco de la terraza donde tenía por costumbre sentarse todos los días a la misma hora, se desprendió un sillar de la cornisa, y faltaron unos centímetros para que la aplastara.
 
@@ -122,7 +122,7 @@ Lupin recogió la cadena y se la mostró.
 
 Jeanne había palidecido, y el espanto le contraía el lindo rostro.
 
-—Pero ¿quién me quiere tan mal? —balbució—. Es terrible… No he hecho daño a nadie… Y, sin embargo, es seguro que tiene usted razón… Es más…
+—Pero ¿quién me quiere tan mal? —balbució—. Es terrible… No he hecho daño a nadie… Y, sin embargo, no hay duda de que tiene usted razón… Es más…
 
 Acabó en voz más baja:
 
@@ -176,7 +176,7 @@ Le hizo una pregunta tras otra, a las que Jeanne Darcieux respondió con premura
 
 —¿Le ha contado usted los distintos atentados?…
 
-—Sí, e hice mal. Nuestro médico, el viejo doctor Guéroult, me ha prohibido darle la menor emoción.
+—Sí, e hice mal. Nuestro médico, el viejo doctor Guéroult, me ha prohibido causarle la menor emoción.
 
 —¿Y su madre?…
 
@@ -224,7 +224,7 @@ Poco deseoso de que alguien se topara con él, con el oído alerta, recorrió el
 
 El pueblo de Maupertuis estaba casi pegado al castillo. Lupin preguntó y supo que el doctor Guéroult vivía al lado de la iglesia.
 
-Llamó, lo hicieron pasar al consultorio y se presentó con el nombre de Paul Daubreuil, domiciliado en París, en la calle de Surène, y vinculado al servicio de la Sûreté por unas relaciones oficiosas sobre las que rogaba discreción. Enterado, por una carta rota, de los incidentes que habían puesto en peligro la vida de la señorita Darcieux, acudía en ayuda de la joven.
+Llamó, lo hicieron pasar al consultorio y se presentó con el nombre de Jean Daubreuil, domiciliado en París, en la calle de Surène, y vinculado al servicio de la Sûreté por unas relaciones oficiosas sobre las que rogaba discreción. Enterado, por una carta rota, de los incidentes que habían puesto en peligro la vida de la señorita Darcieux, acudía en ayuda de la joven.
 
 El doctor Guéroult, viejo médico rural que adoraba a Jeanne, admitió enseguida, ante las explicaciones de Lupin, que aquellos incidentes constituían la prueba innegable de un complot. Muy conmovido, ofreció hospitalidad a su visitante y lo invitó a cenar.
 
@@ -350,7 +350,7 @@ Sin vacilar, sin llamar, entró en la habitación de Jeanne.
 
 —Nada —respondió—, nada nuevo. ¿Y aquí?
 
-—Aquí tampoco. Acabamos de dejar al señor Darcieux. Comía con buen apetito, después de un día excelente. En cuanto a Jeanne, ya lo ve, ha recuperado sus hermosos colores.
+—Aquí tampoco. Acabamos de dejar al señor Darcieux. Comía con buen apetito, después de un día excelente. En cuanto a Jeanne, ya lo ve, ya ha recuperado el buen color.
 
 —Entonces hay que marcharse.
 
@@ -392,11 +392,11 @@ Se acercaban al pueblo cuando Lupin agarró del brazo a su compañero.
 
 —Pero ¿qué ocurre? —exclamó el doctor.
 
-—Ocurre —dijo Lupin con voz entrecortada— que, si mis cálculos son exactos, si no me cuelo de medio a medio en este asunto, ocurre que esta noche la señorita Darcieux será asesinada.
+—Ocurre —dijo Lupin con voz entrecortada— que, si mis cálculos son exactos, si no me equivoco de medio a medio en este asunto, ocurre que esta noche la señorita Darcieux será asesinada.
 
 —¿Eh? ¿Qué dice? —balbució el doctor, aterrado—. Pero, entonces, ¿por qué nos hemos ido?…
 
-—Precisamente para que el criminal, que sigue todos nuestros gestos en la sombra, no aplace su fechoría y la cometa, no a la hora que él elija, sino a la hora que he fijado yo.
+—Precisamente para que el criminal, que sigue todos nuestros movimientos en la sombra, no aplace su fechoría y la cometa, no a la hora que él elija, sino a la hora que he fijado yo.
 
 —¿Volvemos, pues, al castillo?
 
@@ -466,7 +466,7 @@ Entretanto, el doctor Guéroult, siguiendo las prescripciones de Arsène Lupin, 
 
 El doctor apagó la lamparilla y se acercó a la ventana, cuya cortina levantó. Una estrecha cornisa que corría a lo largo del primer piso no le permitía ver más que una parte alejada del patio, así que volvió a instalarse junto a la cama.
 
-Transcurrieron unos minutos muy penosos, que se les antojaron infinitamente largos. El reloj daba las horas en el pueblo, pero ellos, absortos en todos los pequeños ruidos nocturnos, apenas percibían las campanadas. Escuchaban, escuchaban con todos los nervios exasperados.
+Transcurrieron unos minutos muy penosos, que se les antojaron infinitamente largos. El reloj daba las horas en el pueblo, pero ellos, absortos en todos los pequeños ruidos nocturnos, apenas percibían las campanadas. Escuchaban, escuchaban con todos los nervios en tensión.
 
 —¿Has oído?… —susurró el doctor.
 
@@ -534,7 +534,7 @@ Descorrió los cerrojos y volvió a la habitación de Jeanne. El doctor, que sal
 
 —Duerme, no la molestemos. La sacudida ha sido dura, y necesitará tiempo para reponerse.
 
-Lupin cogió una jarra y bebió un vaso de agua. Luego se sentó y, tan tranquilo:
+Lupin cogió una jarra y bebió un vaso de agua. Luego se sentó y dijo, tan tranquilo:
 
 —¡Bah! Mañana, como si nada.
 
@@ -546,7 +546,7 @@ Lupin cogió una jarra y bebió un vaso de agua. Luego se sentó y, tan tranquil
 
 —En primer lugar, porque no me ha parecido que la señorita Darcieux sintiera por su padre un afecto muy grande…
 
-—¡Qué importa! Piense en ello… ¡un padre que quiere matar a su hija! ¡Un padre que durante meses repite cuatro, cinco, seis veces su monstruosa tentativa!… Vamos a ver, ¿no es como para marchitar por siempre un alma menos sensible que la de Jeanne? ¡Qué recuerdo tan odioso!
+—¡Qué importa! Piense en ello… ¡un padre que quiere matar a su hija! ¡Un padre que durante meses repite cuatro, cinco, seis veces su monstruosa tentativa!… Vamos a ver, ¿no es como para marchitar para siempre un alma menos sensible que la de Jeanne? ¡Qué recuerdo tan odioso!
 
 —Olvidará.
 
@@ -570,7 +570,7 @@ El doctor estaba atónito. Murmuró:
 
 —¿Está usted seguro de esos detalles?
 
-—Me he pasado el día en las alcaldías de París. He compulsado los registros civiles, he interrogado a dos notarios, he visto todas las actas. No cabe la duda.
+—Me he pasado el día en las alcaldías de París. He examinado los registros civiles, he interrogado a dos notarios, he visto todas las actas. No cabe duda.
 
 —Pero eso no explica el crimen, o más bien la serie de crímenes.
 
@@ -594,7 +594,7 @@ El doctor estaba atónito. Murmuró:
 
 —Cierto, pero a condición de que nadie sospechara de él.
 
-—Claro está, y por eso maquinó la serie de accidentes, para que la muerte pareciera fortuita. Y por eso yo, por mi parte, queriendo precipitar las cosas, le rogué a usted que le anunciara la marcha inminente de la señorita Darcieux. Desde ese momento ya no bastaba con que el supuesto enfermo vagara por el parque o por los pasillos al amparo de la noche y pusiera en práctica un golpe largamente combinado. No, había que actuar, y actuar enseguida, sin preparación, brutalmente, a mano armada. No dudaba de que se decidiría a ello. Y vino.
+—Claro está, y por eso maquinó la serie de accidentes, para que la muerte pareciera fortuita. Y por eso yo, por mi parte, queriendo precipitar las cosas, le rogué a usted que le anunciara la marcha inminente de la señorita Darcieux. Desde ese momento ya no bastaba con que el supuesto enfermo vagara por el parque o por los pasillos al amparo de la noche y pusiera en práctica un golpe largamente tramado. No, había que actuar, y actuar enseguida, sin preparación, brutalmente, a mano armada. No dudaba de que se decidiría a ello. Y vino.
 
 —¿Así que no desconfiaba?
 
@@ -620,4 +620,4 @@ El doctor asintió con la cabeza.
 
 Lupin se echó a reír.
 
-—¡Desde luego! Una carta de ese género me será provechosa. Escriba, pues, a mi superior directo, el inspector jefe Ganimard. Le encantará saber que su protegido, Paul Daubreuil, de la calle de Surène, ha vuelto a distinguirse con una acción brillante. Precisamente acabo de llevar a cabo una hermosa campaña a sus órdenes, en un caso del que habrá oído usted hablar, el caso del echarpe rojo… ¡El bueno del señor Ganimard! ¡Lo que se va a alegrar!
+—¡Desde luego! Una carta de ese género me será provechosa. Escriba, pues, a mi superior directo, el inspector jefe Ganimard. Le encantará saber que su protegido, Jean Daubreuil, de la calle de Surène, ha vuelto a distinguirse con una acción brillante. Precisamente acabo de llevar a cabo una hermosa campaña a sus órdenes, en un caso del que habrá oído usted hablar, el caso del echarpe rojo… ¡El bueno del señor Ganimard! ¡Lo que se va a alegrar!

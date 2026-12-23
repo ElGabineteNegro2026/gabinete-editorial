@@ -14,7 +14,7 @@ Cómo la vieja que me servía se había precipitado en mi cuarto, la mañana sig
 
 Qué extraño: ¡hundido! Quizá en la misma hora en que yo los granos… No, no, no había que pensar en ello; lo que entonces había ocurrido podía cobrar un tinte de sensatez, y yo me había propuesto dejarlo enterrado en el pecho hasta que despertara por sí solo. ¡No tocarlo, sobre todo no tocarlo!
 
-Cuánto hacía que yo había cruzado aún el puente y contemplado las estatuas de piedra; y ahora yacía en ruinas, el puente que había resistido siglos.
+¿Cuánto hacía que aún cruzaba yo el puente y contemplaba las estatuas de piedra? Y ahora yacía en ruinas, el puente que había resistido siglos.
 
 Casi me ponía melancólico pensar que nunca más pondría el pie en él. Aunque lo reconstruyeran, ya no sería el viejo, el misterioso puente de piedra.
 
@@ -98,7 +98,7 @@ Ya por ser hija de Hillel tenía que ser distinta de las demás muchachas.
 
 ¡Cómo había podido tener la osadía de inmiscuirme de un modo tan necio en una vida interior que tal vez estuviera a la altura del cielo por encima de la mía!
 
-Solo ya el corte de su cara, que encajaba cien veces mejor en la época de la sexta dinastía egipcia, y aun para esta resultaba demasiado espiritual, que en la nuestra, con sus tipos de hombre cerebral, debería haberme puesto sobre aviso.
+Ya solo el corte de su cara, que encajaba cien veces mejor en la época de la sexta dinastía egipcia (y aun para esta resultaba demasiado espiritual) que en la nuestra, con sus tipos cerebrales, debería haberme puesto sobre aviso.
 
 «Solo el tonto de remate desconfía de las apariencias», había leído una vez no sé dónde. ¡Qué cierto! ¡Qué cierto!
 
@@ -192,7 +192,7 @@ Wassertrum casi me tiró la lupa de un manotazo:
 
 —Está bien, si tanto le importa…
 
-—¡Que si me importa! —De puro empeño se le quebró la voz en un gallo—. Si es para llevarlo yo mismo, el reloj. Y cuando se lo enseñe a alguien, quiero poder decir: «Miren, miren cómo trabaja el señor von Pernath».
+—¡Que si me importa! —De puro empeño se le quebró la voz en un gallo—. Si es para llevarlo yo mismo, el reloj. Y cuando se lo enseñe a alguien, quiero poder decir: «Miren, miren cómo trabaja el señor de Pernath».
 
 Me daba asco aquel individuo; sus adulaciones repugnantes me las escupía literalmente a la cara.
 
@@ -218,7 +218,7 @@ Pausa.
 
 —La *duksel* le habrá dicho, claro, que si se descubre la cosa, usté no sabe nada. ¿Eeeh? —me espetó de pronto a chorro, sin preámbulo alguno, y dio un puñetazo en la mesa.
 
-Había algo singularmente aterrador en la brusquedad con que pasaba de una manera de hablar a otra y saltaba como un rayo del tono lisonjero a la brutalidad, y me pareció muy probable que la mayoría de la gente, sobre todo las mujeres, cayera en su poder en un abrir y cerrar de ojos con que él tuviese contra ellas la menor arma.
+Había algo singularmente aterrador en la brusquedad con que pasaba de una manera de hablar a otra y saltaba como un rayo del tono lisonjero a la brutalidad, y me pareció muy probable que la mayoría de la gente, sobre todo las mujeres, caería en su poder en un abrir y cerrar de ojos a poco que él dispusiera de la menor arma.
 
 Mi primer pensamiento fue saltar, agarrarlo del cuello y ponerlo en la puerta; luego me pregunté si no sería más sensato sonsacarlo antes a fondo.
 
@@ -236,9 +236,9 @@ Ceniciento, se desplomó en la silla y tartamudeó:
 
 Di unas cuantas vueltas por el cuarto para calmarme. No escuché todo lo que babeó en su disculpa.
 
-Luego me senté frente a él, muy cerca, con el firme propósito de dejar zanjado con él de una vez por todas el asunto en lo que tocaba a Angelina y, si no podía ser por las buenas, forzarlo a romper al fin las hostilidades y a disparar antes de tiempo sus cuatro débiles flechas.
+Luego me senté frente a él, muy cerca, con el firme propósito de zanjar de una vez por todas el asunto en lo que tocaba a Angelina y, si no podía ser por las buenas, forzarlo a romper al fin las hostilidades y a disparar antes de tiempo sus cuatro débiles flechas.
 
-Sin hacer el menor caso de sus interrupciones, le dije a la cara que los chantajes de cualquier clase (recalqué la palabra) estaban condenados al fracaso, puesto que no podría sustentar con pruebas ni una sola acusación, y que yo, con toda *seguridad*, sabría sustraerme a prestar testimonio, suponiendo que alguna vez se llegara a tal cosa. Angelina me era demasiado cercana como para no salvarla en la hora de la necesidad, costara lo que costase, *¡incluso un perjurio!*
+Sin hacer el menor caso de sus interrupciones, le dije a la cara que los chantajes de cualquier clase (recalqué la palabra) estaban condenados al fracaso, puesto que no podría sustentar con pruebas ni una sola acusación, y que yo, con toda *seguridad*, sabría sustraerme a prestar testimonio, suponiendo que alguna vez se llegara a tal cosa. Angelina significaba demasiado para mí como para no salvarla en la hora de la necesidad, costara lo que costase: *¡incluso un perjurio!*
 
 Todos los músculos de la cara se le contraían, el labio leporino se le abrió hasta la nariz, enseñaba los dientes y, gluglutando como un pavo, me cortaba una y otra vez la palabra:
 
@@ -264,7 +264,7 @@ Se levantó de un salto. Se tambaleó. Soltó unos cloqueos.
 
 Cogió despacio el sombrero, se lo puso y se volvió para irse. Entonces se detuvo una vez más y dijo, con una calma de la que nunca lo habría creído capaz:
 
-—Pues muy bien. Yo a usted quería dejarlo fuera. Bien. Si no, no. Barbero piadoso hace la llaga podrida. Mi librito de penas está lleno. Si hubiera sido usté listo… ¿¡Si a usté Savioli no hace más que estorbarle!? *Ahora… con ustedes tres… hago…* —con un gesto de estrangular dio a entender lo que quería decir— *presscolleeh*.
+—Pues muy bien. Yo a usté quería dejarlo fuera. Bien. Si no, no. Barbero piadoso hace la llaga podrida. Mi librito de penas está lleno. Si hubiera sido usté listo… ¿¡Si a usté Savioli no hace más que estorbarle!? *Ahora… con ustedes tres… hago…* —con un gesto de estrangular dio a entender lo que quería decir— *presscolleeh*.
 
 Su semblante expresaba una crueldad tan satánica y parecía estar tan seguro de lo suyo que se me heló la sangre en las venas. Debía de tener en las manos un arma de la que yo nada sospechaba y que tampoco Charousek conocía. Sentí vacilar el suelo bajo mis pies.
 

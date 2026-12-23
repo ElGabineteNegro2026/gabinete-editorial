@@ -44,7 +44,7 @@ De repugnancia y horror no pude articular sonido.
 
 Él pareció notarlo y apartó discretamente la mirada, pero ni la más leve alteración en su cara, sonriente como la de un autómata, reveló que lo hubiera herido mi repentino cambio de actitud.
 
-No cruzamos una palabra más y, mudos, cada uno miró hacia donde no estaba el otro…
+No cruzamos una palabra más y, mudos, evitamos mirarnos…
 
 Cuando me acosté, ya anochecido, siguió enseguida mi ejemplo, se desnudó, colgó con cuidado la ropa del clavo de la pared, se tendió y, a juzgar por su respiración sosegada y profunda, pareció quedarse dormido al instante.
 
@@ -355,7 +355,7 @@ Laponder hizo con la mano un gesto de rechazo.
 
 »Al convertirme en asesino, lo espiritual que hay en mí ejecutó en mí una sentencia; al colgarme los hombres de la horca, mi destino se desprende del suyo: alcanzo la libertad.
 
-Es un santo, sentí, y se me erizó el cabello de estremecimiento ante mi propia pequeñez.
+Es un santo, pensé, y se me erizó el cabello, sobrecogido ante mi propia pequeñez.
 
 —Me ha contado que, por la intervención hipnótica de un médico en su conciencia, perdió durante largo tiempo el recuerdo de su juventud —prosiguió—. Esa es la señal, el estigma, de todos los mordidos por la «serpiente del reino espiritual». Casi parece que en nosotros hubieran de injertarse dos vidas, una sobre otra, como el esqueje noble en el árbol silvestre, antes de que pueda producirse el *milagro del despertar*; lo que de ordinario separa la muerte, lo separa aquí la extinción del recuerdo; a veces, tan solo una súbita conversión interior.
 
@@ -363,7 +363,7 @@ Es un santo, sentí, y se me erizó el cabello de estremecimiento ante mi propia
 
 »Todos los hombres podrían lograrlo si tuvieran la llave. Y la llave está única y exclusivamente en cobrar conciencia, durante el sueño, de la propia «forma del yo», de la propia *piel*, por así decirlo; en encontrar la estrecha rendija por la que se cuela la conciencia entre la vigilia y el sueño profundo.
 
-»Por eso le he dicho antes: «camino», y no: «sueño».
+»Por eso le he dicho antes «camino» y no «sueño».
 
 »La lucha por la inmortalidad es un combate por el cetro contra los sones y los fantasmas que habitan en nosotros; y la espera de que el propio «yo» sea rey es la espera del Mesías.
 
@@ -379,7 +379,7 @@ Durante mucho rato no pude decir palabra. Su discurso me había dejado casi atur
 
 —Se equivoca —dijo Laponder—; estoy muy por *debajo* de usted. Le preguntaba porque sentí que tenía la llave que aún me faltaba.
 
-—¿Yo? ¿Una llave? ¡Oh, Dios!
+—¿Yo? ¿Una llave? ¡Dios mío!
 
 —¡Sí, *usted*! Y me la ha dado. No creo que haya hoy sobre la tierra un hombre más feliz que yo.
 
@@ -401,7 +401,7 @@ Adiviné lo que significaba y me tapé los oídos durante horas, desesperado.
 
 Pasó un mes tras otro. Vi cómo se escurría el verano en el enfermar del mísero follaje del patio; lo olí en el hálito mohoso que rezumaban los muros.
 
-Cuando en las rondas mi mirada caía sobre el árbol moribundo y la imagen de la Virgen, pintada sobre vidrio, incrustada en su corteza, comparaba siempre sin querer lo hondo que también el rostro de Laponder se había grabado en mí. A todas horas lo llevaba dentro, aquel rostro de Buda de piel sin arrugas y extraña sonrisa perpetua.
+Cuando en las rondas mi mirada caía sobre el árbol moribundo y la imagen de la Virgen, pintada sobre vidrio, incrustada en su corteza, no podía evitar pensar, cada vez, cuán hondo se había grabado también en mí el rostro de Laponder. A todas horas lo llevaba dentro, aquel rostro de Buda de piel sin arrugas y extraña sonrisa perpetua.
 
 Una sola vez más, en septiembre, me había mandado llamar el juez de instrucción y me había preguntado, receloso, cómo justificaba haber dicho en la ventanilla del banco que tenía que salir de viaje con urgencia, y por qué en las horas anteriores a mi detención había estado tan inquieto y me había echado al bolsillo todas mis piedras preciosas.
 
@@ -477,7 +477,7 @@ Luego se irguió, orgulloso, y dijo, con el tono exacto de su superior el barón
 
 ***
 
-Como hacía mucho, mucho tiempo, el hombre del sable y los calzoncillos, en el cuarto de entrada, se había quitado otra vez del regazo el molinillo de café; solo que en esta ocasión no me registró, sino que me devolvió mis piedras preciosas, el portamonedas con los diez florines dentro, mi abrigo y todo lo demás.
+Igual que mucho, mucho tiempo atrás, el hombre del sable y los calzoncillos se quitó del regazo, en el cuarto de entrada, el molinillo de café; solo que esta vez no me registró, sino que me devolvió mis piedras preciosas, el portamonedas con los diez florines dentro, mi abrigo y todo lo demás.
 
 ***
 

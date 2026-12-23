@@ -10,7 +10,7 @@ De los abigarrados arabescos que los sucesos habían tejido a mi alrededor resal
 
 No acababa de convencerme que Loisa, el picado de viruelas, tuviera que ver con aquello, aunque no lograba sacudirme una oscura sospecha: casi inmediatamente después de que Prokop, aquella noche, creyera oír un ruido siniestro que salía de la reja de la alcantarilla, habíamos visto al mozo en el Loisitschek. Claro que no había motivo para interpretar el grito bajo tierra, que por lo demás podía haber sido una ilusión de los sentidos, como la llamada de auxilio de un ser humano…
 
-La ventisca me deslumbraba, y empecé a verlo todo en franjas danzantes. Volví a poner la atención en la gema que tenía delante. El modelo de cera que había hecho del rostro de Mirjam debía de trasladarse a las mil maravillas a aquella piedra de luna de resplandor azulado. Me alegré: era una feliz casualidad haber encontrado algo tan apropiado entre mis reservas de minerales. La matriz de hornablenda, de un negro profundo, daba a la piedra la luz justa, y los contornos coincidían con tal exactitud como si la naturaleza la hubiese creado expresamente para convertirse en imagen perdurable del fino perfil de Mirjam.
+La ventisca me deslumbraba, y empecé a verlo todo en franjas danzantes. Volví a poner la atención en la gema que tenía delante. El modelo de cera que había hecho del rostro de Mirjam se dejaría trasladar a las mil maravillas a aquella piedra de luna de resplandor azulado. Me alegré: era una feliz casualidad haber encontrado algo tan apropiado entre mis reservas de minerales. La matriz de hornablenda, de un negro profundo, daba a la piedra la luz justa, y los contornos coincidían con tal exactitud como si la naturaleza la hubiese creado expresamente para convertirse en imagen perdurable del fino perfil de Mirjam.
 
 En un principio mi intención había sido tallar con ella un camafeo que representara al dios egipcio Osiris, y la visión del Hermafrodita del libro *Ibbur*, que podía evocar en cualquier momento con llamativa nitidez, me estimulaba mucho como artista; pero, tras los primeros cortes, fui descubriendo tal parecido con la hija de Schemajah Hillel que eché por tierra mis planes…
 
@@ -44,7 +44,7 @@ Es el marido de Angelina, me pasó por la cabeza. ¡Ella no podía ser! ¡Presen
 
 Negar, naturalmente: negar.
 
-A toda prisa barajé las posibilidades. Solo puede ser el marido. Ha recibido un anónimo, de Wassertrum, según el cual ella ha estado aquí en una cita, y ella ha buscado una excusa: probablemente, que me había encargado una gema o algo así… ¡Ya está! Golpes furiosos en la puerta y… Angelina apareció ante mí.
+A toda prisa barajé las posibilidades. Solo puede ser el marido. Ha recibido un anónimo, de Wassertrum, según el cual ella ha estado aquí en una cita, y ella ha buscado una excusa: probablemente, que me había encargado una gema o algo así… ¡Ahora! Golpes furiosos en la puerta y… Angelina apareció ante mí.
 
 No podía articular palabra, pero la expresión de su cara me lo dijo todo: ya no tenía que esconderse. Se había acabado.
 
@@ -136,7 +136,7 @@ En las mejillas del estudiante aparecieron unas manchas rojas, redondas como cí
 
 —¿Lo ha… aceptado? —balbucí.
 
-—¡Nunca hubiera creído que se pudiera sentir en la tierra una alegría tan pura! —Charousek se detuvo un instante e hizo una mueca—. ¿No es un sentimiento sublime contemplar cómo, en la economía de la naturaleza, el dedo ahorrador de «mamaíta Providencia» reina por doquier con sabiduría y prudencia? —Hablaba como un pastor y hacía tintinear el dinero en el bolsillo—. En verdad tengo por excelso deber destinar un día, hasta el último céntimo, el tesoro que una mano benigna me ha confiado al más noble de todos los fines.
+—¡Nunca hubiera creído que se pudiera sentir en la tierra una alegría tan pura! —Charousek se detuvo un instante e hizo una mueca—. ¿No es un sentimiento sublime contemplar cómo, en la economía de la naturaleza, el dedo ahorrador de «mamaíta Providencia» obra por doquier con sabiduría y prudencia? —Hablaba como un pastor y hacía tintinear el dinero en el bolsillo—. En verdad tengo por excelso deber destinar un día, hasta el último céntimo, el tesoro que una mano benigna me ha confiado al más noble de todos los fines.
 
 ¿Estaba borracho? ¿O loco?
 
@@ -212,21 +212,21 @@ Charousek calló un momento. Vi que miraba al vacío, ausente. Sus dedos acarici
 
 »Cuando reflexiono sobre mí y me asombro de que no haya en el mundo nadie ni nada que sea capaz de odiar, ni aun de sentir como antipático, excepto «él» y su estirpe, me invade muchas veces la repugnante sensación de que yo podría ser lo que llaman un «hombre bueno». Pero por suerte no es así. Ya se lo he dicho: no queda sitio en mí.
 
-»Y no vaya a creer que me ha amargado un triste destino; por lo demás, lo que le hizo a mi madre solo lo supe años después. He vivido *un* día de alegría que deja muy en la sombra cuanto le es dado a un mortal. No sé si conoce usted la devoción íntima, auténtica, ardiente; tampoco yo la había conocido hasta entonces. Pero aquel día en que Wassory se exterminó a sí mismo, cuando estaba yo abajo, junto a la tienda, y vi cómo «él» recibía la noticia; cómo la encajaba «embotado», según habría creído un profano que no conociera el verdadero teatro de la vida; cómo se quedaba quizá una hora de pie, indiferente, con el labio leporino, rojo como la sangre, un poquitín más alzado que de costumbre sobre los dientes, y la mirada tan… tan… tan peculiarmente vuelta hacia dentro… entonces sentí el aroma de incienso de las alas del arcángel… ¿Conoce la imagen milagrosa de la Virgen negra en la iglesia de Tein? Allí me postré, y las tinieblas del paraíso envolvieron mi alma.
+»Y no vaya a creer que me ha amargado un triste destino; por lo demás, lo que le hizo a mi madre solo lo supe años después. He vivido *un* día de alegría que eclipsa con creces cuanto le es dado a un mortal. No sé si conoce usted la devoción íntima, auténtica, ardiente; tampoco yo la había conocido hasta entonces. Pero aquel día en que Wassory se exterminó a sí mismo, cuando estaba yo abajo, junto a la tienda, y vi cómo «él» recibía la noticia; cómo la encajaba «embotado», según habría creído un profano que no conociera el verdadero teatro de la vida; cómo se quedaba quizá una hora de pie, indiferente, con el labio leporino, rojo como la sangre, un poquitín más alzado que de costumbre sobre los dientes, y la mirada tan… tan… tan peculiarmente vuelta hacia dentro… entonces sentí el aroma de incienso de las alas del arcángel… ¿Conoce la imagen milagrosa de la Virgen negra en la iglesia de Tein? Allí me postré, y las tinieblas del paraíso envolvieron mi alma.
 
-Al ver a Charousek allí de pie, con los grandes ojos soñadores llenos de lágrimas, me vinieron a la memoria las palabras de Hillel sobre lo incomprensible del oscuro sendero que recorren los hermanos de la muerte.
+Al ver a Charousek allí de pie, con los grandes ojos soñadores llenos de lágrimas, me vinieron a la memoria las palabras de Hillel sobre lo incomprensible de la oscura senda que recorren los hermanos de la muerte.
 
 Charousek prosiguió:
 
 —Las circunstancias externas que «justifican» mi odio, o que podrían hacerlo comprensible para los cerebros de los jueces a sueldo del Estado, quizá no le interesen en absoluto: los hechos tienen aspecto de mojones y, sin embargo, no son más que cáscaras de huevo vacías. Son el estampido impertinente de los tapones de champán en las mesas de los ricachones, que solo un imbécil toma por lo esencial de un banquete. Wassertrum, con todos los medios infernales que son costumbre entre los de su calaña, forzó a mi madre a someterse a su voluntad, si es que no fue algo mucho peor. Y después… en fin… y después la vendió a… a una casa de placer… Eso no es difícil cuando se tiene a consejeros de policía por amigos de negocios. Pero no porque se hubiera cansado de ella, ¡oh, no! Conozco los escondrijos de su corazón: la vendió el *mismo* día en que se dio cuenta, aterrado, de lo ardientemente que en realidad la amaba. Uno como él actúa entonces de un modo en apariencia absurdo, pero siempre igual. Lo que hay de hámster en su naturaleza chilla en cuanto alguien llega y le compra cualquier cosa de su tenderete, por caro que se la pague: él no siente más que la obligación de «tener que desprenderse». Si pudiera, se tragaría el concepto de «tener» y, si fuese capaz de imaginar un ideal, sería el de disolverse un día en la idea abstracta de «posesión»…
 
-»Y aquella vez creció en él, gigantesca, hasta hacerse una montaña, la angustia de «no estar ya seguro de sí mismo»; no de *querer* dar algo por amor, sino de *tener* que darlo; de presentir dentro de sí la presencia de un ser invisible que encadenaba en secreto su voluntad, o lo que él desearía que fuese su voluntad. Ese fue el principio. Lo que siguió ocurrió de forma automática. Como el lucio tiene que morder maquinalmente, quiera o no, cuando un objeto reluciente pasa nadando a su lado en el momento oportuno.
+»Y aquella vez creció en él, gigantesca, hasta hacerse una montaña, la angustia de «no estar ya seguro de sí mismo»; no de *querer* dar algo por amor, sino de *tener* que darlo; de presentir dentro de sí la presencia de un ser invisible que encadenaba en secreto su voluntad, o lo que él desearía que fuese su voluntad. Ese fue el principio. Lo que siguió ocurrió de forma automática. Como el lucio, que por fuerza ha de morder, quiera o no, cuando un objeto reluciente pasa nadando a su lado en el momento oportuno.
 
 »Malvender a mi madre fue para Wassertrum la consecuencia natural. Satisfacía las restantes cualidades que dormitaban en él: la codicia de oro y el deleite perverso en atormentarse a sí mismo… Perdone, maestro Pernath —la voz de Charousek sonó de repente tan dura y sobria que me asusté—, perdone que hable de un modo tan espantosamente erudito, pero en la universidad le pasan a uno por las manos un montón de libros chiflados, y sin querer acaba expresándose como un cretino.
 
 Por complacerlo me forcé a sonreír; en mi fuero interno comprendía muy bien que luchaba por no llorar.
 
-De algún modo tengo que ayudarlo, pensé; al menos intentar aliviar su necesidad más amarga, en la medida en que esté a mi alcance. Con disimulo saqué del cajón de la cómoda el billete de cien florines que aún me quedaba en casa y me lo metí en el bolsillo.
+De algún modo tengo que ayudarlo, pensé; al menos intentar aliviar su necesidad más amarga, en lo que esté a mi alcance. Con disimulo saqué del cajón de la cómoda el billete de cien florines que aún me quedaba en casa y me lo metí en el bolsillo.
 
 —Cuando más adelante viva usted en un ambiente mejor y ejerza de médico, encontrará la paz, señor Charousek —dije, para dar a la conversación un rumbo conciliador—. ¿Se doctora pronto?
 
@@ -234,7 +234,7 @@ De algún modo tengo que ayudarlo, pensé; al menos intentar aliviar su necesida
 
 Quise oponer lo de siempre, que lo veía todo demasiado negro, pero él lo rechazó sonriendo:
 
-—Es lo mejor. No debe de ser ningún placer, además, hacer de comediante de la curación y, para remate, ganarse un título nobiliario como envenenador de pozos diplomado… Por otra parte —añadió con su humor bilioso—, lástima que se me corte de una vez por todas cualquier otra benéfica actividad aquí, en el gueto del más acá. —Cogió el sombrero—. Pero no quiero molestar más. ¿O queda algo que hablar del asunto Savioli? Creo que no. En todo caso, avíseme si se entera de algo nuevo. Lo mejor es que cuelgue usted un espejo aquí, en la ventana, como señal de que debo venir a verlo. A mi sótano no vaya de ninguna manera: Wassertrum sospecharía enseguida que estamos compinchados. Por cierto, siento mucha curiosidad por ver qué hace ahora, después de haber visto que la dama ha venido a su casa. Diga simplemente que le ha traído una joya para reparar y, si se pone pesado, hágase el furioso.
+—Es lo mejor. No debe de ser ningún placer, además, hacer de comediante de la curación y, para remate, ganarse un título nobiliario como envenenador de pozos diplomado… Por otra parte —añadió con su humor bilioso—, lástima que con eso se acabe de una vez por todas mi benéfica labor aquí, en el gueto del más acá. —Cogió el sombrero—. Pero no quiero molestar más. ¿O queda algo que hablar del asunto Savioli? Creo que no. En todo caso, avíseme si se entera de algo nuevo. Lo mejor es que cuelgue usted un espejo aquí, en la ventana, como señal de que debo venir a verlo. A mi sótano no vaya de ninguna manera: Wassertrum sospecharía enseguida que estamos compinchados. Por cierto, siento mucha curiosidad por ver qué hace ahora, después de haber visto que la dama ha venido a su casa. Diga simplemente que le ha traído una joya para reparar y, si se pone pesado, hágase el furioso.
 
 No se presentaba ninguna ocasión propicia para endosarle el billete a Charousek; así que volví a coger del alféizar la cera de modelar y dije:
 
@@ -314,7 +314,7 @@ Evitábamos, azorados, encontrarnos con la mirada. Ella no sabía dónde poner l
 
 Mientras hablaba, sentía ya lo radicalmente falso que era todo cuanto decía.
 
-Durante años había repetido y obedecido, obtuso como quien reza de carrerilla, el erróneo principio de los pintores de que hay que estudiar la naturaleza exterior para poder crear arte; solo desde que Hillel me despertó aquella noche se me había abierto la contemplación interior: el verdadero poder de ver tras los párpados cerrados, que se extingue en cuanto uno abre los ojos; el don que todos creen tener y que, entre millones, nadie posee de verdad.
+Durante años había repetido y obedecido, obtuso como quien reza de carrerilla, el erróneo principio de los pintores de que hay que estudiar la naturaleza exterior para poder crear arte; solo desde que Hillel me despertó aquella noche se me había abierto la contemplación interior: la auténtica facultad de ver tras los párpados cerrados, que se extingue en cuanto uno abre los ojos; el don que todos creen tener y que, entre millones, nadie posee de verdad.
 
 ¡Cómo podía hablar siquiera de la *posibilidad* de medir la norma infalible de la visión espiritual con los toscos instrumentos de lo que se ve a simple vista!
 
@@ -322,7 +322,7 @@ Mirjam parecía pensar algo semejante, a juzgar por el asombro de su semblante.
 
 —No debe tomarlo tan al pie de la letra —me disculpé.
 
-Miraba con toda atención cómo yo ahondaba la forma con el buril.
+Miraba con toda atención cómo ahondaba yo la forma con el punzón.
 
 —Tiene que ser infinitamente difícil trasladarlo luego todo a la piedra con exactitud, sin desviarse un pelo.
 
@@ -416,7 +416,7 @@ Mirjam sacudió alegre la cabeza:
 
 »El mundo está ahí para que lo hagamos pedazos con el pensamiento, le oí decir una vez a mi padre; entonces, solo entonces empieza la vida. No sé qué quería decir con «la vida», pero a veces siento que un día habré de… «despertar», por así decirlo. Aunque no pueda imaginarme a qué estado. Y siempre pienso que antes tendrán que ocurrir milagros.
 
-»«¿Es que has vivido ya alguno, para estar siempre esperándolos?», me preguntaban a menudo mis amigas, y cuando les decía que no, de repente se ponían contentas y triunfantes. Dígame, señor Pernath, ¿puede *usted* comprender corazones así? Que *sí* he vivido milagros, aunque solo fueran pequeños, pequeñísimos —a Mirjam le brillaban los ojos—, no se lo quise revelar…
+»Mis amigas me preguntaban a menudo: «¿Es que has vivido ya alguno, para estar siempre esperándolos?», y cuando les decía que no, de repente se ponían contentas y triunfantes. Dígame, señor Pernath, ¿puede *usted* comprender corazones así? Que *sí* he vivido milagros, aunque solo fueran pequeños, pequeñísimos —a Mirjam le brillaban los ojos—, no se lo quise revelar…
 
 Oí cómo las lágrimas de alegría casi le ahogaban la voz.
 

@@ -58,7 +58,7 @@ Alegre sorpresa: era Mirjam.
 
 ***
 
-—¿Sabe, Mirjam, que ahora mismo pensaba bajar a su casa para pedirle que viniera a dar un paseo en coche conmigo? —No era del todo verdad, pero no me paré a pensarlo—. No me dirá que no, ¿verdad? Tengo hoy el corazón tan lleno de alegría que ha de ser usted, precisamente usted, Mirjam, quien le ponga la corona.
+—¿Sabe, Mirjam, que ahora mismo pensaba bajar a su casa para pedirle que viniera a dar un paseo en coche conmigo? —No era del todo verdad, pero no me paré a pensarlo—. No me dirá que no, ¿verdad? Tengo hoy el corazón tan lleno de alegría que ha de ser usted, precisamente usted, Mirjam, quien la corone.
 
 —¿A pasear en coche? —repitió, tan perpleja que solté una carcajada.
 
@@ -90,7 +90,7 @@ Esperaba que me contradijese, pero se limitó a asentir, absorta en sus pensamie
 
 Hizo un esfuerzo por reponerse:
 
-—A veces también yo quisiera casi que no hubiese ocurrido.
+—A veces casi quisiera yo también que no hubiese ocurrido.
 
 Aquello me sonó como un rayo de esperanza.
 
@@ -122,7 +122,7 @@ Callamos los dos largo rato. Luego, de pronto, me cogió la mano y sonrió. Casi
 
 Puso cara de convicción:
 
-—¡Sí! ¡De verdad! ¡Contenta! Cuando subía a verle tenía un miedo indescriptible, no sé por qué: no podía librarme de la sensación de que corría usted un gran peligro. —Agucé el oído—. Pero, en vez de alegrarme de encontrarle sano y salvo, le he estado agorando desgracias y…
+—¡Sí! ¡De verdad! ¡Contenta! Cuando subía a verlo tenía un miedo indescriptible, no sé por qué: no podía librarme de la sensación de que corría usted un gran peligro. —Agucé el oído—. Pero, en vez de alegrarme de encontrarlo sano y salvo, le he estado agorando desgracias y…
 
 Me obligué a bromear:
 
@@ -130,7 +130,7 @@ Me obligué a bromear:
 
 De repente se puso muy alegre:
 
-—Pero ¿qué le pasa hoy, señor Pernath? ¡Nunca le había visto así! Y a propósito del «viento del deshielo»: entre nosotras, las muchachas judías, como es sabido, ese viento lo gobiernan los padres, y a nosotras solo nos toca obedecer. Y lo hacemos, claro está. Lo llevamos en la sangre. Yo no, desde luego —añadió, más seria—: mi madre se plantó a base de bien cuando quisieron casarla con el horrible Aaron Wassertrum.
+—Pero ¿qué le pasa hoy, señor Pernath? ¡Nunca lo había visto así! Y a propósito del «viento del deshielo»: entre nosotras, las muchachas judías, como es sabido, ese viento lo gobiernan los padres, y a nosotras solo nos toca obedecer. Y lo hacemos, claro está. Lo llevamos en la sangre. Yo no, desde luego —añadió, más seria—: mi madre se plantó a base de bien cuando quisieron casarla con el horrible Aaron Wassertrum.
 
 —¿Cómo? ¿A su madre? ¿Con el chamarilero de ahí abajo?
 
@@ -274,7 +274,7 @@ A mi alrededor, un oleaje de vida tal que, medio aturdido, solo distinguía ya l
 
 El viento cortante que nos daba en la cara me hacía sentir el calor del cuerpo de Angelina de un modo doblemente turbador.
 
-En los cruces, los guardias se apartaban de un salto, respetuosos, a nuestro paso.
+En los cruces, los guardias se apartaban de un salto, respetuosos, al vernos llegar disparados.
 
 Luego seguimos al paso por el muelle, que era una sola fila de coches, y dejamos atrás el puente de piedra hundido, rodeado por una apretada multitud de caras boquiabiertas.
 
@@ -284,7 +284,7 @@ Avenidas de un parque. Después, tierra apisonada, elástica. Después, crujir d
 
 Solo con unas breves palabras, casi con indiferencia, mencionó Angelina al doctor Savioli.
 
-—Ahora que ha pasado el peligro —dijo con una deliciosa naturalidad de niña— y que sé que él también está mejor, todo lo que he vivido me parece horriblemente aburrido. Quiero volver a alegrarme de una vez, cerrar los ojos y sumergirme en la espuma brillante de la vida. Creo que todas las mujeres son así. Solo que no lo confiesan. O son tan tontas que ni ellas mismas lo saben. ¿No le parece a usted? —Ni siquiera escuchó lo que le contesté—. Además, las mujeres no me interesan lo más mínimo. No vaya usted a tomarlo por una lisonja, claro; pero, de verdad, la mera cercanía de un hombre simpático vale más para mí, en el dedo meñique, que la conversación más estimulante con una mujer, por lista que sea. Al fin y al cabo, no son más que bobadas lo que se parlotea. A lo sumo, un poco de trapos… ¿y qué? Tampoco las modas cambian tan a menudo. ¿Verdad que soy frívola? —preguntó de pronto, tan coqueta que, preso de su encanto, tuve que contenerme para no tomar su cabecita entre las manos y besarla en la nuca—. ¡Diga que soy frívola!
+—Ahora que ha pasado el peligro —dijo con una deliciosa naturalidad de niña— y que sé que él también está mejor, todo lo que he vivido me parece horriblemente aburrido. Quiero volver a alegrarme de una vez, cerrar los ojos y sumergirme en la espuma brillante de la vida. Creo que todas las mujeres son así. Solo que no lo confiesan. O son tan tontas que ni ellas mismas lo saben. ¿No le parece a usted? —Ni siquiera escuchó lo que le contesté—. Además, las mujeres no me interesan lo más mínimo. No vaya usted a tomarlo por una lisonja, claro; pero, de verdad, la mera cercanía de un hombre simpático me dice más, aunque solo la sienta en el dedo meñique, que la conversación más estimulante con una mujer, por lista que sea. Al fin y al cabo, no son más que bobadas lo que se parlotea. A lo sumo, un poco de trapos… ¿y qué? Tampoco las modas cambian tan a menudo. ¿Verdad que soy frívola? —preguntó de pronto, tan coqueta que, preso de su encanto, tuve que contenerme para no tomar su cabecita entre las manos y besarla en la nuca—. ¡Diga que soy frívola!
 
 Se arrimó todavía más y se colgó de mi brazo.
 
@@ -326,7 +326,7 @@ Horas después caminaba como un borracho por la niebla del anochecer, cuesta aba
 
 Luego me vi junto al río, inclinado sobre una barandilla de hierro, con la mirada clavada en las olas que bramaban.
 
-Sentía aún los brazos de Angelina alrededor del cuello; veía ante mí la pila de piedra del surtidor junto al que ya una vez, muchos años atrás, nos habíamos dicho adiós, con las hojas de olmo pudriéndose dentro; y de nuevo caminaba ella a mi lado, como hacía tan poco, con la cabeza apoyada en mi hombro, muda, por el parque aterido y en penumbra de su palacio.
+Sentía aún los brazos de Angelina alrededor del cuello; veía ante mí la pila de piedra de la fuente junto a la que ya una vez, muchos años atrás, nos habíamos dicho adiós, con las hojas de olmo pudriéndose dentro; y de nuevo caminaba ella a mi lado, como hacía tan poco, con la cabeza apoyada en mi hombro, muda, por el parque aterido y en penumbra de su palacio.
 
 Me senté en un banco y me calé el sombrero hasta los ojos para soñar.
 
@@ -456,7 +456,7 @@ Prokop se puso de inmediato a buscar otra vez la llave, pero Zwakh lo contuvo.
 
 »Las consecuencias que de ello se derivaron fueron sobremanera halagüeñas.
 
-»Cada vez que la superiora lo mandaba a la taberna, los sábados por la noche, para que se alegrase un poco el ánimo, volvía puntual a casa antes de que oscureciera, haciendo notar que la decadencia de la moral pública lo entristecía y que tanta chusma de la peor ralea, amiga de las tinieblas, volvía inseguros los caminos, que para toda persona de paz era un mandato de la prudencia encaminar a tiempo los pasos hacia el hogar.
+»Cada vez que la superiora lo mandaba a la taberna, los sábados por la noche, para que se alegrase un poco el ánimo, volvía puntual a casa antes de que oscureciera, haciendo notar que la decadencia de la moral pública lo entristecía y que tanta chusma de la peor ralea, amiga de las tinieblas, volvía inseguros los caminos que para toda persona de paz era un mandato de la prudencia encaminar a tiempo los pasos hacia el hogar.
 
 »Por aquel entonces, los cereros de Praga habían dado en la mala costumbre de poner a la venta unas figuritas con un mantito rojo que representaban al asesino Babinski.
 

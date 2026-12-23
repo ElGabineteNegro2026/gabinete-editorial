@@ -46,4 +46,4 @@ Solo sé que mi cuerpo yace dormido en la cama y que mis sentidos se han despren
 
 ¿Quién es ahora «yo»?, quiero preguntar de pronto; pero caigo en la cuenta de que ya no poseo órgano alguno con el que hacer preguntas, y luego temo que la estúpida voz se despierte otra vez y reanude el interminable interrogatorio sobre la piedra y el sebo.
 
-Y así, me doy la vuelta.
+Y entonces me aparto.

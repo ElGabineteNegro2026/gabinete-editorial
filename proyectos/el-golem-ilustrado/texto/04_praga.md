@@ -22,7 +22,7 @@ Alguien se rio con fuerza a nuestras espaldas.
 
 Al volverme vi que había sido un señor viejo, vestido con distinción, de cabello blanco y rostro abotargado, como de sapo.
 
-Charousek miró también un momento hacia atrás y masculló algo.
+Charousek miró también un momento hacia atrás y masculló unas palabras.
 
 Algo desagradable emanaba del viejo; aparté de él mi atención y me puse a examinar las casas descoloridas que se acurrucaban ante mis ojos bajo la lluvia, unas junto a otras, como viejos animales malhumorados.
 
@@ -30,9 +30,9 @@ Algo desagradable emanaba del viejo; aparté de él mi atención y me puse a exa
 
 Plantadas sin reflexión alguna, parecían malas hierbas que brotaran del suelo.
 
-Las habían adosado a un muro bajo de piedra amarilla, único resto que sigue en pie de un antiguo edificio alargado, hace dos o tres siglos, según venía al caso, sin tener en cuenta a las demás. Allí, media casa torcida, con la frente hundida; a su lado otra, saliente como un colmillo.
+Las adosaron hace dos o tres siglos, según se terciaba, sin tener en cuenta a las demás, a un muro bajo de piedra amarilla, único resto en pie de un antiguo edificio alargado. Allí, media casa torcida, con la frente hundida; a su lado otra, saliente como un colmillo.
 
-Bajo el cielo turbio parecían dormidas, y no se percibía nada de la vida pérfida y hostil que a veces irradian, cuando la niebla de las noches de otoño llena las calles y ayuda a ocultar el juego silencioso, apenas perceptible, de sus gestos.
+Bajo el cielo turbio parecían dormidas, y no se percibía nada de la vida pérfida y hostil que a veces irradian, cuando la niebla de los anocheceres de otoño llena las calles y ayuda a ocultar el juego silencioso, apenas perceptible, de sus gestos.
 
 En los muchos años que llevo viviendo aquí se me ha fijado la impresión, de la que no logro librarme, de que hay para ellas ciertas horas de la noche y del primer amanecer en que celebran, agitadas, un conciliábulo mudo y misterioso. Y a veces recorre entonces sus muros un débil temblor que no tiene explicación, hay ruidos que corren por los tejados y caen por los canalones, y nosotros los aceptamos, distraídos, con los sentidos embotados, sin indagar su causa.
 
@@ -58,7 +58,7 @@ Nadie parece lo bastante débil para que les quede el valor de apoderarse de él
 
 ¿Cómo podía saber en qué pensaba yo?
 
-«A veces avivamos con tanta fuerza nuestros pensamientos», sentí, «que son capaces de saltar al cerebro del que está al lado, como chispas».
+«A veces avivamos con tanta fuerza nuestros pensamientos», pensé, «que son capaces de saltar al cerebro del que está al lado, como chispas».
 
 —¿De qué vivirán? —pregunté al cabo de un rato.
 
@@ -82,7 +82,7 @@ Se me cortó literalmente la respiración.
 
 —¡Aaron Wassertrum! ¿¡El chamarilero Aaron Wassertrum, millonario!?
 
-—Oh, lo conozco muy bien —prosiguió Charousek con encono, como si solo hubiera esperado a que le preguntase—. También conocí a su hijo, el doctor Wassory. ¿No ha oído hablar de él? ¿Del doctor Wassory, el… célebre… oculista? Hace un año toda la ciudad hablaba todavía de él con entusiasmo, del gran… sabio. Nadie sabía entonces que se había cambiado el nombre y que antes se llamaba Wassertrum. Le gustaba hacerse pasar por el hombre de ciencia retirado del mundo, y si alguna vez la conversación recaía sobre los orígenes, dejaba caer a medias palabras, modesto y profundamente conmovido, que su padre procedía aún del gueto, que había tenido que abrirse camino hasta la luz desde los comienzos más humildes, entre penas de toda clase e indecibles desvelos.
+—Oh, lo conozco muy bien —prosiguió Charousek con encono, como si solo hubiera esperado a que le preguntase—. También conocí a su hijo, el doctor Wassory. ¿No ha oído hablar de él? ¿Del doctor Wassory, el… célebre… oculista? Hace un año toda la ciudad hablaba todavía de él con entusiasmo, del gran… sabio. Nadie sabía entonces que se había cambiado de nombre y que antes se llamaba Wassertrum. Le gustaba hacerse pasar por el hombre de ciencia retirado del mundo, y si alguna vez la conversación recaía sobre los orígenes, dejaba caer a medias palabras, modesto y profundamente conmovido, que su padre procedía aún del gueto, que había tenido que abrirse camino hasta la luz desde los comienzos más humildes, entre penas de toda clase e indecibles desvelos.
 
 »¡Sí! ¡Entre penas y desvelos!
 
@@ -154,7 +154,7 @@ Bajó la voz como quien de pronto recobra toda la calma. Negué con la cabeza.
 
 »Primero hacía al enfermo el interrogatorio habitual, pero solo anotaba, con mucha maña, para tener después las espaldas cubiertas en cualquier caso, las respuestas que permitían pensar en un glaucoma.
 
-»Y sondeaba con cautela si no existiría ya un diagnóstico anterior.
+»Y tanteaba con cautela si no habría ya un diagnóstico anterior.
 
 »En el curso de la charla dejaba caer que había recibido del extranjero una llamada urgente, para importantes asuntos científicos, y que por eso debía salir de viaje al día siguiente mismo.
 
@@ -164,9 +164,7 @@ Bajó la voz como quien de pronto recobra toda la calma. Negué con la cabeza.
 
 »Cuando había terminado el interrogatorio y llegaba la consabida y angustiada pregunta del paciente, si había motivo para temer algo, Wassory hacía su primera jugada.
 
-»Se sentaba frente al enfermo, dejaba pasar un minuto y pronunciaba luego, mesurado y con voz sonora, la frase:
-
-»“¡La ceguera de ambos ojos es ya, en muy breve plazo, inevitable!”.
+»Se sentaba frente al enfermo, dejaba pasar un minuto y pronunciaba luego, mesurado y con voz sonora, la frase: «¡La ceguera de ambos ojos es ya, en muy breve plazo, inevitable!».
 
 ***
 
@@ -184,11 +182,11 @@ Bajó la voz como quien de pronto recobra toda la calma. Negué con la cabeza.
 
 »La víctima desvalida, en cambio, seguía sentada ante él, deshecha, con el corazón lleno de preguntas ardientes y el sudor de la angustia en la frente, y no se atrevía ni a interrumpirlo, por miedo a enojar al único que todavía podía ayudarla.
 
-»Y con las palabras de que, por desgracia, no podría proceder a la operación hasta pasados unos meses, cuando volviera de su viaje, el doctor Wassory concluía su discurso.
+»Y, para concluir su discurso, el doctor Wassory decía que, por desgracia, no podría proceder a la operación hasta pasados unos meses, cuando volviera de su viaje.
 
-»Era de esperar —en tales casos había que esperar siempre lo mejor— que entonces no fuera demasiado tarde, decía.
+»Era de esperar —en tales casos había que esperar siempre lo mejor— que entonces no fuera demasiado tarde, añadía.
 
-»Los enfermos, claro está, se levantaban de un salto, aterrados, declaraban que de ningún modo querían esperar ni un día más y rogaban con súplicas que les aconsejara cuál de los otros oculistas de la ciudad podría hacerse cargo de la operación.
+»Los enfermos, claro está, se levantaban de un salto, aterrados, declaraban que de ningún modo querían esperar ni un día más y le suplicaban que les aconsejara cuál de los otros oculistas de la ciudad podría hacerse cargo de la operación.
 
 »Había llegado el instante en que el doctor Wassory asestaba el golpe decisivo.
 
@@ -252,13 +250,13 @@ Pero antes de que encontrara las palabras me cruzó la memoria, como un rayo, el
 
 Quise preguntar a Charousek, contarle deprisa, lleno de angustia, todo lo que yo había vivido aquel día, cuando vi que un violento ataque de tos se había apoderado de él y casi lo derribaba. Solo alcancé a distinguir cómo salía a la lluvia dando tumbos, apoyándose con esfuerzo en el muro, y me dirigía una fugaz inclinación de cabeza.
 
-«Sí, sí, tiene razón, no hablaba por la fiebre», sentí; «es el fantasma inasible del crimen, que se desliza día y noche por estas calles y busca encarnarse».
+«Sí, sí, tiene razón, no hablaba por la fiebre», pensé; «es el fantasma inasible del crimen, que se desliza día y noche por estas calles y busca encarnarse».
 
 Está en el aire y no lo vemos. De pronto se precipita en un alma humana, aquí, allá, sin que lo sospechemos, y antes de que podamos asirlo ha perdido la forma y hace mucho que todo pasó.
 
 Y solo nos llegan ya palabras oscuras sobre algún suceso atroz.
 
-De golpe comprendí en lo más íntimo de su ser a esas criaturas enigmáticas que vivían a mi alrededor: van sin voluntad a la deriva por la existencia, animadas por una invisible corriente magnética, igual que poco antes pasaba flotando el ramo de novia en el sucio arroyo.
+De golpe comprendí en lo más íntimo de su ser a esas criaturas enigmáticas que vivían a mi alrededor: van sin voluntad a la deriva por la existencia, animadas por una invisible corriente magnética, igual que poco antes había pasado flotando el ramo de novia por el sucio arroyo.
 
 Me pareció que todas las casas me miraban fijamente con rostros pérfidos, llenos de una maldad sin nombre: los portales, bocas negras abiertas de par en par, con la lengua podrida y caída; fauces que en cualquier momento podían lanzar un alarido, tan estridente y cargado de odio que tendría que aterrarnos hasta lo más hondo.
 
@@ -266,7 +264,7 @@ Me pareció que todas las casas me miraban fijamente con rostros pérfidos, llen
 
 ¿Qué habrá querido decir con lo de la muñeca de cera?
 
-«Tiene que haber sido una metáfora», me tranquilicé, «una de esas metáforas enfermizas con las que suele asaltarlo a uno, que no se entienden y que, cuando más tarde cobran de improviso forma visible, pueden asustarnos tanto como los objetos de forma insólita sobre los que cae de pronto una franja de luz cruda».
+«Tiene que haber sido una metáfora», me dije para tranquilizarme, «una de esas metáforas enfermizas con las que suele asaltarlo a uno, que no se entienden y que, cuando más tarde cobran de improviso forma visible, pueden asustarnos tanto como los objetos de forma insólita sobre los que cae de pronto una franja de luz cruda».
 
 Respiré hondo para calmarme y sacudirme la terrible impresión que me había causado el relato de Charousek.
 

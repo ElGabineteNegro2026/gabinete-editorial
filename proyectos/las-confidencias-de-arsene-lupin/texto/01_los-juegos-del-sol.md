@@ -1,4 +1,4 @@
-## LOS JUEGOS DEL SOL
+## I. LOS JUEGOS DEL SOL
 
 —Lupin, cuénteme usted algo.
 
@@ -64,7 +64,7 @@ Y de pronto comprendí…, o, mejor dicho, creí comprender. Porque ¿cómo admi
 
 —5 – 12… —me dijo Lupin.
 
-El reflejo desapareció unos segundos; luego, golpe tras golpe, a intervalos regulares, hirió la fachada y desapareció de nuevo.
+El reflejo desapareció unos segundos; luego hirió la fachada varias veces seguidas, a intervalos regulares, y desapareció de nuevo.
 
 Por instinto, yo había ido contando, y dije en voz alta:
 
@@ -78,7 +78,7 @@ Se dirigió a la ventana y se asomó como para averiguar la dirección exacta qu
 
 Obedecí, hasta tal punto parecía saber aquel diablo de hombre adónde quería ir a parar. Además, no podía por menos de reconocer que era cosa bastante curiosa aquella regularidad de los golpes de luz en la fachada, aquellas apariciones y desapariciones que se sucedían como las señales de un faro.
 
-Aquello procedía, evidentemente, de una casa situada en nuestra misma acera, puesto que a esa hora el sol entraba oblicuo por mis ventanas. Se habría dicho que alguien abría y cerraba una vidriera o, más bien, que se divertía en lanzar destellos con ayuda de un espejito de bolsillo.
+Aquello procedía, evidentemente, de una casa situada en nuestra misma acera, puesto que a esa hora el sol entraba oblicuo por mis ventanas. Se habría dicho que alguien abría y cerraba una ventana o, más bien, que se divertía en lanzar destellos con ayuda de un espejito de bolsillo.
 
 —Es un niño que está jugando —exclamé al cabo de un momento, algo irritado por la estúpida ocupación que se me imponía.
 
@@ -140,7 +140,7 @@ Daban las cinco y media.
 
 Dio unos pasos a un lado y a otro de la habitación, encendió un cigarrillo y me dijo:
 
-—Tenga la bondad de telefonear al barón Repstein y avisarle de que estaré en su casa a las diez de la noche.
+—Tenga la bondad de telefonear al barón Repstein y avisarlo de que estaré en su casa a las diez de la noche.
 
 —¿El barón Repstein? —pregunté—. ¿El marido de la famosa baronesa?
 
@@ -164,7 +164,7 @@ Empuñó a toda prisa el bastón y el sombrero.
 
 En la escalera me cogió del brazo y me dijo:
 
-—Sé lo que sabe todo el mundo. El barón Repstein, financiero y *sportsman*, cuyo caballo *Etna* ha ganado este año el Derby de Epsom y el Gran Premio de Longchamp, ha sido víctima de su mujer; la cual mujer, muy conocida por su melena rubia, sus vestidos y su lujo, se fugó hace quince días, llevándose una suma de tres millones, robada a su marido, y toda una colección de diamantes, perlas y joyas que la princesa de Berny le había confiado y que tenía intención de comprar. Desde hace dos semanas se persigue a la baronesa por Francia y por Europa, cosa fácil, ya que va sembrando el camino de oro y de joyas. A cada instante creen que la detienen. Anteayer mismo, en Bélgica, nuestro policía nacional, el inefable Ganimard, le echó el guante, en un gran hotel, a una viajera contra la que se acumulaban las pruebas más irrefutables. Hechas las averiguaciones, resultó ser una conocida comicastra, Nelly Darbel. En cuanto a la baronesa, ilocalizable. Por su parte, el barón Repstein ofrece una prima de cien mil francos a quien encuentre a su mujer. El dinero está en manos de un notario. Además, para resarcir a la princesa de Berny, acaba de vender en bloque su cuadra de carreras, su palacete del bulevar Haussmann y su castillo de Roquencourt.
+—Sé lo que sabe todo el mundo. El barón Repstein, financiero y *sportsman*, cuyo caballo *Etna* ha ganado este año el Derby de Epsom y el Gran Premio de Longchamp, ha sido víctima de su mujer; la cual mujer, muy conocida por su melena rubia, sus vestidos y su lujo, se fugó hace quince días, llevándose una suma de tres millones, robada a su marido, y toda una colección de diamantes, perlas y joyas que la princesa de Berny le había confiado y que tenía intención de comprar. Desde hace dos semanas se persigue a la baronesa por Francia y por Europa, cosa fácil, ya que va sembrando el camino de oro y de joyas. A cada instante creen que la detienen. Anteayer mismo, en Bélgica, nuestro policía nacional, el inefable Ganimard, le echó el guante, en un gran hotel, a una viajera contra la que se acumulaban las pruebas más irrefutables. Hechas las averiguaciones, resultó ser una conocida comicastra, Nelly Darbel. De la baronesa, en cambio, ni rastro. Por su parte, el barón Repstein ofrece una prima de cien mil francos a quien encuentre a su mujer. El dinero está en manos de un notario. Además, para resarcir a la princesa de Berny, acaba de vender en bloque su cuadra de carreras, su palacete del bulevar Haussmann y su castillo de Roquencourt.
 
 —Y el importe de la venta —añadí— tenía que cobrarlo hoy. Mañana, según los periódicos, la princesa de Berny recibirá el dinero. Lo que no veo, la verdad, es qué relación hay entre esa historia, que ha resumido usted de maravilla, y la frase enigmática…
 
@@ -453,7 +453,7 @@ No hacía ni diez minutos que Lupin se hallaba frente al barón, y ya empezaba e
 
 Repitió:
 
-—Usted mismo, ataviado con una barba postiza y unas gafas, y doblado en dos como un anciano. En resumen, usted, el barón Repstein. Y es usted por una buena razón en la que nadie ha pensado: que, si no fue usted quien urdió toda esta maquinación, el asunto es inexplicable. Mientras que con usted de culpable, usted asesinando a la baronesa para librarse de ella y comerse los millones con otra mujer, usted asesinando a su administrador Lavernoux para suprimir a un testigo irrecusable…, ¡ah!, entonces todo se explica.
+—Usted mismo, ataviado con una barba postiza y unas gafas, y doblado en dos como un anciano. En resumen, usted, el barón Repstein. Y es usted por una buena razón en la que nadie ha pensado: que, si no fue usted quien urdió toda esta maquinación, el asunto es inexplicable. En cambio, si el culpable es usted, si usted asesinó a la baronesa para librarse de ella y comerse los millones con otra mujer, si usted asesinó a su administrador Lavernoux para suprimir a un testigo irrecusable…, ¡ah!, entonces todo se explica.
 
 El barón, que al principio de la entrevista permanecía inclinado hacia su interlocutor, atento a cada una de sus palabras con avidez febril, se había erguido y miraba a Lupin como si, decididamente, tuviera que habérselas con un loco. Cuando Lupin terminó su discurso, retrocedió dos o tres pasos, pareció a punto de decir algo que a la postre no dijo, y luego se dirigió a la chimenea y tocó el timbre.
 
@@ -479,11 +479,11 @@ Y Lupin no dudó de que aquel alfiler, adornado con la magnífica perla, era el 
 
 Murmuró:
 
-—Es usted rematadamente bueno, señor barón.
+—Es usted endiabladamente hábil, señor barón.
 
 El otro, siempre grave, guardó silencio, como si no comprendiera y aguardase las explicaciones a las que tenía derecho. Y, a pesar de todo, aquella actitud impasible turbaba a Arsène Lupin.
 
-—Sí, rematadamente bueno, porque es evidente que la baronesa no hizo más que obedecer sus órdenes al liquidar sus valores, lo mismo que al tomar prestadas, con el pretexto de comprarlas, las joyas de la princesa. Y es evidente que la persona que salió de esta casa con un bolso de viaje no era su mujer, sino una cómplice, probablemente su amiga, y que es su amiga la que se deja perseguir a propósito por toda Europa por nuestro buen Ganimard. Y la combinación me parece maravillosa. ¿Qué arriesga esa mujer, si a quien buscan es a la baronesa? ¿Y cómo iban a buscar a otra mujer que no fuera la baronesa, si ha prometido usted una prima de cien mil francos a quien encuentre a la baronesa? ¡Ah, los cien mil francos depositados ante notario, qué golpe de genio! Han deslumbrado a la policía. Les han puesto una venda en los ojos a los más perspicaces. Un señor que deposita cien mil francos ante notario dice la verdad. ¡Y venga a perseguir a la baronesa! ¡Y a usted le dejan que cueza tranquilamente sus negocitos, que venda al mejor precio la cuadra de carreras y los muebles, y que prepare la fuga! ¡Dios mío, qué gracia tiene!
+—Sí, endiabladamente hábil, porque es evidente que la baronesa no hizo más que obedecer sus órdenes al liquidar sus valores, lo mismo que al tomar prestadas, con el pretexto de comprarlas, las joyas de la princesa. Y es evidente que la persona que salió de esta casa con un bolso de viaje no era su mujer, sino una cómplice, probablemente su amiga, y que es su amiga la que se deja perseguir a propósito por toda Europa por nuestro buen Ganimard. Y la jugada me parece maravillosa. ¿Qué arriesga esa mujer, si a quien buscan es a la baronesa? ¿Y cómo iban a buscar a otra mujer que no fuera la baronesa, si ha prometido usted una prima de cien mil francos a quien encuentre a la baronesa? ¡Ah, los cien mil francos depositados ante notario, qué genialidad! Han deslumbrado a la policía. Les han puesto una venda en los ojos a los más perspicaces. Un señor que deposita cien mil francos ante notario dice la verdad. ¡Y venga a perseguir a la baronesa! ¡Y a usted le dejan que cueza tranquilamente sus negocitos, que venda al mejor precio la cuadra de carreras y los muebles, y que prepare la fuga! ¡Dios mío, qué gracia tiene!
 
 El barón no pestañeaba. Avanzó hacia Lupin y le dijo, con la misma flema de siempre:
 
@@ -515,7 +515,7 @@ De pronto, Lupin sintió un dolor en el pecho.
 
 Se tensó con desesperación, dominó al barón y lo aferró por el cuello, vencedor al fin y todopoderoso.
 
-—¡Imbécil! Si no llegas a enseñar tu juego, era yo capaz de abandonar la partida. ¡Con esa cara de hombre honrado que tienes! Pero ¡qué músculos, monseñor! Por un momento he llegado a creer… Solo que esta vez, ¡se acabó! Vamos, mi buen amigo, deme el alfiler y ponga buena cara… No, hombre, no, eso es una mueca… ¿Aprieto demasiado, quizá? ¿El señor se nos va a desmayar? Entonces, sea bueno… Eso es, un cordelito de nada alrededor de las muñecas… ¿Me permite? ¡Dios mío, qué perfecto acuerdo entre nosotros! ¡Es conmovedor!… En el fondo, ¿sabes?, me caes simpático… Y ahora, hermanito, ¡atención! ¡Y mil perdones!…
+—¡Imbécil! Si no llegas a enseñar tu juego, era yo capaz de abandonar la partida. ¡Con esa cara de hombre honrado que tienes! Pero ¡qué músculos, monseñor! Por un momento he llegado a creer… Solo que esta vez, ¡se acabó! Vamos, mi buen amigo, deme el alfiler y écheme una sonrisita… No, hombre, no, eso es una mueca… ¿Aprieto demasiado, quizá? ¿El señor se nos va a desmayar? Entonces, sea bueno… Eso es, un cordelito de nada alrededor de las muñecas… ¿Me permite? ¡Dios mío, qué perfecto acuerdo entre nosotros! ¡Es conmovedor!… En el fondo, ¿sabes?, me caes simpático… Y ahora, hermanito, ¡atención! ¡Y mil perdones!…
 
 Se incorporó a medias y, con todas sus fuerzas, le asestó en la boca del estómago un puñetazo terrible. El otro soltó un estertor y quedó aturdido, sin conocimiento.
 
@@ -525,7 +525,7 @@ Se puso a registrar los bolsillos del barón, cogió un manojo de llaves, se cer
 
 Pero en ese momento se paró en seco: oía ruido en alguna parte. ¿Los criados? ¡Imposible! Dormían en las buhardillas, en el tercer piso. Escuchó. El ruido venía de abajo. Y de pronto comprendió: los agentes, que habían oído las dos detonaciones, llamaban al portón sin esperar a que amaneciera.
 
-—¡Demonios! —dijo—. En buena me he metido. Ahora, esos señores… Y en el preciso instante en que íbamos a recoger el fruto de nuestros laboriosos esfuerzos. Veamos, veamos, Lupin, ¡sangre fría! ¿De qué se trata? De abrir en veinte segundos una caja cuya combinación ignoras. ¿Y por tan poca cosa pierdes la cabeza? Vamos, hombre, si no tienes más que averiguarla. ¿Cuántas letras tiene la palabra? ¿Cuatro?
+—¡Demonios! —dijo—. En buena me he metido. Ahora llegan esos señores… Y en el preciso instante en que íbamos a recoger el fruto de nuestros laboriosos esfuerzos. Veamos, veamos, Lupin, ¡sangre fría! ¿De qué se trata? De abrir en veinte segundos una caja cuya combinación ignoras. ¿Y por tan poca cosa pierdes la cabeza? Vamos, hombre, si no tienes más que averiguarla. ¿Cuántas letras tiene la palabra? ¿Cuatro?
 
 Seguía cavilando mientras hablaba y escuchaba las idas y venidas del exterior. Cerró con dos vueltas de llave la puerta de la antecámara y volvió a la caja.
 
@@ -593,7 +593,7 @@ Le pregunté:
 
 —¿Las faltas de ortografía?
 
-—¡Pues claro, hombre! ¡Eran intencionadas! ¿Sería admisible que el secretario, el administrador del barón, cometiese faltas de ortografía y escribiera *huire* con una *e* al final, *attaques* con dos *tes*, *ennemigas* con dos *enes* y *prudancia* con una *a*? A mí me chocó al instante. Reuní las cuatro letras y obtuve la palabra ETNA, el nombre del famoso caballo.
+—¡Pues claro, hombre! ¡Eran intencionadas! ¿Sería admisible que el secretario, el administrador del barón, cometiese faltas de ortografía y escribiera *huire* con una *e* al final, *attaques* con dos *tes*, *ennemigas* con dos *enes* y *prudancia* con *a* en lugar de *e*? A mí me chocó al instante. Reuní las cuatro letras y obtuve la palabra ETNA, el nombre del famoso caballo.
 
 —¿Y bastó con esa palabra?
 
@@ -601,4 +601,4 @@ Le pregunté:
 
 —¡Y ya está! —exclamé—. ¡Es sencillísimo!
 
-—Sencillísimo. Y la aventura demuestra una vez más que en el descubrimiento de los crímenes hay algo muy superior al examen de los hechos, a la observación, la deducción, el razonamiento y demás pamplinas, y es, lo repito, la intuición… La intuición y la inteligencia… Y a Arsène Lupin, dicho sea sin jactancia, no le falta ni la una ni la otra.
+—Sencillísimo. Y la aventura demuestra una vez más que en el esclarecimiento de los crímenes hay algo muy superior al examen de los hechos, a la observación, la deducción, el razonamiento y demás pamplinas, y es, lo repito, la intuición… La intuición y la inteligencia… Y a Arsène Lupin, dicho sea sin jactancia, no le falta ni la una ni la otra.

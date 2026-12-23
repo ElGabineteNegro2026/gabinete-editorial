@@ -51,7 +51,7 @@ Vrieslander tallaba una marioneta.
 
 »Una oscura sospecha me asaltó entonces: ¿y si a la postre también nosotros, los seres vivos, fuéramos algo parecido a esos jirones de papel? ¿No será que un «viento» invisible, incomprensible, nos lleva también a nosotros de acá para allá y determina nuestros actos, mientras en nuestra simpleza creemos regirnos por nuestra propia y libre voluntad?
 
-»¿Y si la vida en nosotros no fuera más que un remolino enigmático? Ese viento del que dice la Biblia: ¿sabes de dónde viene y adónde va?… ¿Acaso no soñamos a veces que metemos las manos en aguas profundas y atrapamos peces de plata, cuando lo único que ha ocurrido es que una corriente de aire frío nos ha rozado las manos?
+»¿Y si la vida en nosotros no fuera más que un remolino enigmático? Ese viento del que dice la Biblia: «¿Sabes de dónde viene y adónde va?»… ¿Acaso no soñamos a veces que metemos las manos en aguas profundas y atrapamos peces de plata, cuando lo único que ha ocurrido es que una corriente de aire frío nos ha rozado las manos?
 
 —Prokop, habla usted con palabras de Pernath, ¿qué le pasa? —dijo Zwakh, y miró al músico con desconfianza.
 
@@ -59,7 +59,7 @@ Vrieslander tallaba una marioneta.
 
 —¿Una historia de un libro?
 
-—En realidad, de un hombre que trajo un libro y que tenía un aspecto extraño. Pernath no sabe cómo se llama, ni dónde vive, ni qué quería, y dice que, aunque su aspecto era muy llamativo, no hay manera de describirlo.
+—En realidad, de un hombre extraño que trajo un libro. Pernath no sabe cómo se llama, ni dónde vive, ni qué quería, y dice que, aunque su aspecto era muy llamativo, no hay manera de describirlo.
 
 Zwakh aguzó el oído.
 
@@ -99,7 +99,7 @@ Al verlo allí sentado a la mesa, con la cabeza apoyada en la mano y las mejilla
 
 ¡La misma expresión y el mismo corte de cara!
 
-«Hay cosas en la tierra que no pueden desprenderse unas de otras», sentí, y mientras hacía desfilar ante mí el sencillo destino de Zwakh, me pareció de pronto fantasmal y monstruoso que un hombre como él, que había recibido mejor educación que sus antepasados y que habría debido ser actor, hubiera podido volver de repente al mísero cajón de las marionetas, para recorrer de nuevo las ferias y poner a los mismos muñecos que ya habían sido el pobre sustento de sus abuelos a repetir sus torpes reverencias y a representar sus soñolientas aventuras.
+«Hay cosas en la tierra que no pueden desprenderse unas de otras», pensé, y mientras hacía desfilar ante mí el sencillo destino de Zwakh, me pareció de pronto fantasmal y monstruoso que un hombre como él, que había recibido mejor educación que sus antepasados y que habría debido ser actor, hubiera podido volver de repente al mísero cajón de las marionetas, para recorrer de nuevo las ferias y poner a los mismos muñecos que ya habían sido el pobre sustento de sus abuelos a repetir sus torpes reverencias y a representar sus soñolientas aventuras.
 
 Comprendí que no era capaz de separarse de ellos; viven de la vida de él, y cuando estuvo lejos se transformaron en pensamientos, habitaron en su cerebro y no le dieron paz ni sosiego hasta que regresó a casa. Por eso los trata ahora con tanto cariño y los viste, orgulloso, de oropeles.
 
@@ -119,7 +119,7 @@ Comprendí que no era capaz de separarse de ellos; viven de la vida de él, y cu
 
 »Se comprobó además que en esa casa existe de verdad una habitación con ventana enrejada a la que no hay acceso.
 
-»Habían colgado ropa blanca en todas las ventanas para verlo con los propios ojos desde la calle, y así fue como dieron con el hecho.
+»Habían colgado ropa blanca en todas las ventanas para comprobarlo desde la calle, y así fue como dieron con el hecho.
 
 »Como no había otro medio de llegar, un hombre se descolgó del tejado con una cuerda para mirar dentro. Pero apenas estuvo cerca de la ventana, la cuerda se rompió, y el desdichado se destrozó el cráneo contra el empedrado. Y cuando más adelante quisieron repetir el intento, las opiniones sobre la situación de la ventana eran tan dispares que se desistió.
 
@@ -135,9 +135,9 @@ Comprendí que no era capaz de separarse de ellos; viven de la vida de él, y cu
 
 »Me sorprendió, de veras, poder moverme, y cobré clara conciencia de que, aunque no fuera más que durante una fracción de latido, había debido de hallarme en una especie de rigidez cataléptica.
 
-»Sobre todo esto he reflexionado mucho y a menudo, y me parece que como más me acerco a la verdad es diciendo: una vez en el tiempo de cada generación recorre la Ciudad Judía, rápida como el rayo, una epidemia del espíritu; ataca las almas de los vivos con algún fin que se nos oculta y hace surgir, como un espejismo, los contornos de un ser característico, que tal vez vivió aquí hace siglos y está sediento de forma y de figura.
+»Sobre todo esto he reflexionado mucho y a menudo, y me parece que como más me acerco a la verdad es diciendo: una vez en cada generación recorre la Ciudad Judía, rápida como el rayo, una epidemia del espíritu; ataca las almas de los vivos con algún fin que se nos oculta y hace surgir, como un espejismo, los contornos de un ser característico, que tal vez vivió aquí hace siglos y está sediento de forma y de figura.
 
-»Quizá esté entre nosotros, hora tras hora, y no lo percibimos. Tampoco oímos el tono de un diapasón que vibra hasta que toca la madera y la hace vibrar con él.
+»Quizá esté entre nosotros, hora tras hora, y no lo percibimos. Tampoco oímos el sonido de un diapasón hasta que toca la madera y la hace vibrar con él.
 
 »Quizá sea solo algo así como una obra de arte del alma, sin conciencia propia; una obra de arte que nace igual que crece un cristal de lo informe, según una ley siempre idéntica.
 
@@ -151,7 +151,7 @@ Comprendí que no era capaz de separarse de ellos; viven de la vida de él, y cu
 
 »Como si hubiera brotado del suelo se ha alzado ante mí.
 
-»Y durante un instante me ha asaltado un vago temor a que vuelva a ser inminente algo inexplicable; la misma angustia que ya sentí una vez, en mis años de niño, cuando las primeras manifestaciones fantasmales del Golem proyectaban por delante su sombra.
+»Y durante un instante me ha asaltado un vago temor a que se avecine de nuevo algo inexplicable; la misma angustia que ya sentí una vez, en mis años de niño, cuando las primeras manifestaciones fantasmales del Golem proyectaban por delante su sombra.
 
 »De eso hará ya sesenta y seis años, y va unido a una noche en que el novio de mi hermana había venido de visita y la familia tenía que fijar el día de la boda.
 
@@ -231,7 +231,7 @@ El cuchillo de Vrieslander bailaba de un lado a otro y recogía la luz que bajab
 
 Cayó una palabra, algo así como «estar loco», y presté oído a la conversación que corría en torno a la mesa.
 
-—Terrenos como ese del Golem no deberían tocarse nunca delante de Pernath —dijo Josua Prokop en tono de reproche—. Cuando antes contó lo del libro *Ibbur*, nos quedamos callados y no preguntamos más. Apostaría a que lo ha soñado todo.
+—Asuntos como el del Golem no deberían tocarse nunca delante de Pernath —dijo Josua Prokop en tono de reproche—. Cuando antes contó lo del libro *Ibbur*, nos quedamos callados y no preguntamos más. Apostaría a que lo ha soñado todo.
 
 Zwakh asintió:
 
@@ -275,7 +275,7 @@ Durante un momento el cuchillo del pintor pareció buscar algo, vacilante; luego
 
 Reconocí el rostro amarillo del desconocido que me había traído el libro.
 
-Después no pude distinguir nada más; la visión había durado solo un segundo, y sentí que mi corazón dejaba de latir y aleteaba, medroso.
+Después no pude distinguir nada más; la visión había durado solo un segundo, y sentí que el corazón me dejaba de latir y aleteaba, medroso.
 
 Y sin embargo, como aquella otra vez, seguía teniendo conciencia del rostro.
 
@@ -301,4 +301,4 @@ Pero esos pensamientos no llegaron a hacerse palabra ni pudieron abrirse paso en
 
 Zwakh me echó a la fuerza el abrigo por los hombros y exclamó:
 
-—Véngase con nosotros al Loisitschek, maestro Pernath, le reanimará los espíritus vitales.
+—Véngase con nosotros al Loisitschek, maestro Pernath, le levantará el ánimo.

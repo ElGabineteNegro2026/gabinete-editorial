@@ -74,7 +74,7 @@ Pronto sería medianoche.
 
 A mi espalda oía roncar. Solo uno parecía no poder dormir: se revolvía en la paja de un lado a otro y a ratos se le escapaba un gemido.
 
-¿Es que no iba a llegar nunca la mañana? ¡Ahí! Daba otra vez la hora.
+¿Es que no iba a llegar nunca la mañana? ¡Por fin! Volvía a dar la hora.
 
 Conté con labios trémulos:
 
@@ -310,7 +310,7 @@ El tiempo pasaba en una monotonía gris, atroz.
 
 Giraba en redondo como una rueda de tormento.
 
-Había esos momentos que todos conocíamos, en que de repente uno u otro se levantaba de un salto y corría arriba y abajo durante horas como una fiera, para dejarse caer luego, roto, en el camastro y seguir, embotado, esperando… esperando… esperando.
+Había momentos, y todos los conocíamos, en que de repente uno u otro se levantaba de un salto y corría arriba y abajo durante horas como una fiera, para dejarse caer luego, roto, en el camastro y seguir, embotado, esperando… esperando… esperando.
 
 Cuando llegaba la noche, las chinches desfilaban por las paredes en tropel, como hormigas, y yo me preguntaba, asombrado, por qué el tipo del sable y los calzoncillos me habría indagado tan a conciencia si no tenía bichos.
 
@@ -320,7 +320,7 @@ Los miércoles por la mañana solía entrar una cabeza de cerdo con un chambergo
 
 Y si alguno se quejaba, daba igual de qué, le recetaba… pomada de zinc para friegas en el pecho.
 
-Una vez vino también el presidente de la Audiencia, un canalla de la «buena sociedad», alto, perfumado, que llevaba escritos en la cara los vicios más ruines, a comprobar si estaba todo en orden: «si aún no s'ha ahorcao denguno», como lo expresó el Peinado.
+Una vez vino también el presidente de la Audiencia, un canalla de la «buena sociedad», alto, perfumado, que llevaba escritos en la cara los vicios más ruines, a comprobar si estaba todo en orden: «si aún no se ha ahorcao denguno», como lo expresó el Peinado.
 
 Me había adelantado para hacerle un ruego, cuando pegó un brinco, se puso detrás del carcelero y me apuntó con un revólver. Que qué quería, me gritó.
 
