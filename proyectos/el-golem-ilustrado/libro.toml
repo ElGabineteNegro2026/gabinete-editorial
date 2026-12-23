@@ -1,0 +1,29 @@
+# Archivo Arcano XIV (propuesto) · tapa dura + ebook. Título aprobado el 21-12-2026. Envío propuesto: 17-23 ene. 2027.
+# Meyrink, †1932; Steiner-Prag, †1945: dominio público. Texto: Gutenberg n.º 51476 (Kurt Wolff, 1915). Láminas: LACMA (ver laminas/CREDITOS.md).
+coleccion = "archivo-arcano"
+titulo = "El Golem"
+autor = "Gustav Meyrink"
+volumen = "XIV"                    # PROPUESTO: CONSULTA
+isbn = "En trámite"
+creditos_obra = [
+  "Título original: Der Golem",
+  "Gustav Meyrink, 1913-1914 (por entregas en Die weißen Blätter, Leipzig); libro, Kurt Wolff, Leipzig, 1915",
+  "Ilustraciones: Hugo Steiner-Prag (1880-1945), litografías de la carpeta Der Golem. Prager Phantasien (Kurt Wolff, Leipzig, 1916)",
+]
+traduccion = "Traducción: El Gabinete Negro"
+capitulos_en_impar = false
+
+[cubierta]
+papel = "crema"
+
+[cubierta_maestra]
+volumen = "XIV"
+autores = "Gustav Meyrink"
+titulo = "El Golem"
+subtitulo = "Con las litografías originales|de Hugo Steiner-Prag"
+lomo = "El Golem"
+ventana = [318.0, 640.0]
+gancho = "Cada treinta y tres años, alguien sin rostro vuelve al gueto de Praga"
+sinopsis = "Un hombre se lleva por error el sombrero de un desconocido y sueña, en una sola noche, la vida de otro: la de Athanasius Pernath, tallador de gemas en el gueto de Praga, que ha olvidado su pasado y recibe la visita de alguien que le encarga reparar un libro. En las calles torcidas de la Ciudad Judía acechan el chamarilero Wassertrum y sus venganzas, una habitación sin puerta y una criatura de barro que nadie ha sabido nunca describir.\n\nLa novela más famosa de la literatura fantástica alemana, en traducción nueva y con las litografías que Hugo Steiner-Prag dibujó para ella en 1915."
+pie_contra = "Edición ilustrada · Litografías de Hugo Steiner-Prag"
+autor_lomo = "GUSTAV|MEYRINK"
