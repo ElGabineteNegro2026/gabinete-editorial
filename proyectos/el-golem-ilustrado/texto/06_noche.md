@@ -1,5 +1,7 @@
 ## NOCHE
 
+@lamina laminas/11_steiner-prag_el-grito-de-auxilio.jpg | Hugo Steiner-Prag, *El grito de auxilio* (litografía, 1915-1916)
+
 Sin voluntad, me había dejado llevar por Zwakh escaleras abajo.
 
 Notaba cada vez con mayor nitidez el olor de la niebla que entraba de la calle en la casa. Josua Prokop y Vrieslander se habían adelantado unos pasos y se los oía hablar fuera, delante del portal.
@@ -82,6 +84,8 @@ El anciano había dado un par de dentelladas al aire y abrió la boca de par en 
 | *Rititit, rititit.*
 
 ***
+
+![Hugo Steiner-Prag, *En el Loisitschek* (litografía, 1915-1916)](laminas/15_steiner-prag_en-el-loisitschek.jpg){10.5cm}
 
 Las parejas salieron a bailar.
 

@@ -1,5 +1,7 @@
 ## MUJER
 
+@lamina laminas/21_steiner-prag_la-calle-de-los-alquimistas.jpg | Hugo Steiner-Prag, *La calle de los Alquimistas* (litografía, 1915-1916)
+
 ¿Dónde se había metido Charousek?
 
 Habían pasado casi veinticuatro horas y seguía sin dejarse ver.
@@ -171,6 +173,8 @@ Mirjam calló un momento, y vi en su cara que seguía hilando en silencio sus pe
 —Dígame, Mirjam —pregunté—, ¿no ha oído contar nunca que Wassertrum tiene una figura de cera en su tienda? Ya no sé quién me lo dijo; puede que solo fuera un sueño…
 
 —No, no, es verdad, señor Pernath: hay una figura de cera de tamaño natural en el rincón donde duerme sobre su jergón de paja, en medio de los trastos más disparatados. Dicen que se la sacó hace años, a fuerza de usura, a un dueño de barraca de feria, solo porque se parecía a una muchacha, una cristiana, que por lo visto fue en tiempos su amante.
+
+![Hugo Steiner-Prag, *La muñeca de cera* (litografía, 1915-1916)](laminas/19_steiner-prag_la-muneca-de-cera.jpg){10.5cm}
 
 «¡La madre de Charousek!», fue lo primero que se me ocurrió.
 
@@ -557,3 +561,5 @@ De nuevo, en un susurro:
 —¡Señor Pernath! ¡Señor Pernath!
 
 Entré, asombrado, en el pasillo; unos brazos tibios de mujer se me enroscaron al cuello, y vi, al rayo de luz que salía de una puerta que se entreabría despacio, que era Rosina quien, ardiente, se apretaba contra mí.
+
+![Hugo Steiner-Prag, *Rosina* (litografía, 1915-1916)](laminas/22_steiner-prag_rosina.jpg){10.5cm}

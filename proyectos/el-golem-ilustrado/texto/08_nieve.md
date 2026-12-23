@@ -1,5 +1,7 @@
 ## NIEVE
 
+@lamina laminas/20_steiner-prag_en-la-catedral.jpg | Hugo Steiner-Prag, *En la catedral* (litografía, 1915-1916)
+
 > ¡Mi querido y respetado maestro Pernath!
 >
 > Le escribo esta carta a toda prisa y con la mayor angustia. Por favor, destrúyala en cuanto la haya leído; o, mejor todavía, tráigamela junto con el sobre. Si no, no tendría sosiego.

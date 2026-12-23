@@ -1,5 +1,7 @@
 ## DÍA
 
+@lamina laminas/08_steiner-prag_aaron-wassertrum.jpg | Hugo Steiner-Prag, *Aaron Wassertrum* (litografía, 1915-1916)
+
 De pronto me encontré en un patio sombrío y vi enfrente, a través del arco rojizo de un portal, al otro lado de la calle estrecha y sucia, a un chamarilero judío apoyado en la entrada de su covacha, de cuyos muros colgaban hierros viejos, herramientas rotas, estribos y patines herrumbrosos y muchas otras cosas muertas.
 
 Y aquella imagen tenía la monotonía torturante que distingue a todas las impresiones que día tras día, tantas y tantas veces, cruzan como buhoneros el umbral de nuestra percepción, y no despertó en mí curiosidad ni sorpresa.
@@ -121,6 +123,8 @@ A veces la busca en vano durante horas, y cuando no la encuentra en ninguna part
 Entonces, sentado a mi trabajo, lo veo en espíritu ahí fuera, al acecho en el pasillo tortuoso, con la cabeza adelantada sobre el cuello descarnado, escuchando.
 
 A veces un alboroto salvaje rompe de pronto el silencio.
+
+![Hugo Steiner-Prag, *El vicio* (litografía, 1915-1916)](laminas/10_steiner-prag_el-vicio.jpg){10.5cm}
 
 Jaromir, que es sordomudo y cuyo pensamiento entero lo llena un ansia incesante y demente de Rosina, vaga por la casa como una fiera, y el aullido inarticulado que lanza, medio enloquecido por los celos y la sospecha, suena tan pavoroso que hiela la sangre en las venas.
 

@@ -1,5 +1,7 @@
 ## NECESIDAD
 
+@lamina laminas/16_steiner-prag_los-marcados.jpg | Hugo Steiner-Prag, *Los marcados* (litografía, 1915-1916)
+
 Una batalla de copos rugía delante de mi ventana. Por regimientos pasaban las estrellas de nieve, soldaditos diminutos con capotillos blancos y lanudos, persiguiéndose a todo correr ante los cristales; minutos enteros, siempre en la misma dirección, como si huyeran juntas de un adversario particularmente malvado. Luego, de golpe, se hartaban de tanta fuga, parecían sufrir por misteriosas razones un acceso de furia y volvían silbando sobre sus pasos, hasta que desde arriba y desde abajo nuevos ejércitos enemigos les caían por los flancos y todo se disolvía en un remolino sin remedio.
 
 Se me antojaba que habían pasado meses desde las cosas extrañas que acababa de vivir, y si no me hubieran llegado varias veces al día rumores siempre nuevos y enrevesados sobre el Golem, que lo reavivaban todo, creo que en momentos de duda habría podido sospechar que había sido víctima de un estado crepuscular del alma.

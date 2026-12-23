@@ -1,5 +1,7 @@
 ## PONCHE
 
+@lamina laminas/06_steiner-prag_la-aparicion-del-golem.jpg | Hugo Steiner-Prag, *La aparición del Golem* (litografía, 1915-1916)
+
 Habíamos abierto la ventana para que el humo del tabaco saliera de mi pequeña habitación.
 
 El viento frío de la noche entraba a ráfagas y soplaba en los abrigos peludos colgados de la puerta, que se mecían suavemente de un lado a otro.

@@ -1,5 +1,7 @@
 ## DESPIERTO
 
+@lamina laminas/18_steiner-prag_schemajah-hillel.jpg | Hugo Steiner-Prag, *Schemajah Hillel* (litografía, 1915-1916)
+
 Zwakh había subido corriendo las escaleras delante de nosotros, y oí cómo Mirjam, la hija del archivero Hillel, lo interrogaba asustada y él procuraba tranquilizarla.
 
 No me tomé la molestia de escuchar lo que hablaban; más que entenderlo por las palabras, adiviné que Zwakh contaba que yo había sufrido un percance y que venían a rogar que me prestaran los primeros auxilios y me hicieran volver en mí.

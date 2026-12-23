@@ -132,3 +132,10 @@ Abierto el 23-12-2026. Cada traductor añade al final, bajo «Añadidos (tramo N
 - La amnesia de Pernath (cap. 5): «eingemauert» → «tapiado» / «tapiar» la enfermedad; «Hypnose» → la hipnosis; «Irrenhaus» → el manicomio.
 - «Rabbi» → **«rabí»** (vocativo y título: «rabí ben Akiba»); el *Pagad* en cursiva. Dialecto de Wassertrum: solo «usté» y faltas de sintaxis
   («de haberlo metido prisa», «aprenderle a usté el alemán»); nada de «pa», «na», «to». «Glaswand» → «pared de cristal».
+
+## Añadidos (tramo 5, caps. 17-20)
+- Wenzel, «der Schlot mit der Soldatenmütze» (caps. 4 y 17) → «el granuja de la gorra militar». «Sträfling» → «penado» / «preso».
+- El corazón que reaparece en el cap. 19 → «un corazón de piedra roja, colgado de una descolorida cinta de seda». «Springbrunnen» → «el surtidor».
+- «Weg des Lebens / des Todes» (caps. 7 y 18) → «el camino (la senda) de la vida / de la muerte». «Ichgestalt» → «forma del yo»; «Iche» → «los “yoes”».
+- «Schloßstiege» → «la escalera del castillo»; «Holzgitter» (casa blanca) → «la cancela de madera»; «Mauer zur letzten Latern» → «el muro del último farol».
+- «Assanierung» → «el saneamiento» (de la Ciudad Judía). «Dachrinne» (caps. 1 y 20) → «el canalón». Versos: `| ` al principio de cada línea.

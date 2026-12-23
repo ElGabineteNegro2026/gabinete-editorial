@@ -1,5 +1,7 @@
 ## PRAGA
 
+@lamina laminas/09_steiner-prag_el-estudiante-charousek.jpg | Hugo Steiner-Prag, *El estudiante Charousek* (litografía, 1915-1916)
+
 A mi lado estaba el estudiante Charousek, con el cuello de su abrigo ligero y raído levantado, y yo oía cómo le castañeteaban los dientes de frío.
 
 «Puede costarle la vida estar bajo este arco helado, con tanta corriente», me dije, y lo invité a cruzar conmigo hasta mi casa.
@@ -33,6 +35,8 @@ Las habían adosado a un muro bajo de piedra amarilla, único resto que sigue en
 Bajo el cielo turbio parecían dormidas, y no se percibía nada de la vida pérfida y hostil que a veces irradian, cuando la niebla de las noches de otoño llena las calles y ayuda a ocultar el juego silencioso, apenas perceptible, de sus gestos.
 
 En los muchos años que llevo viviendo aquí se me ha fijado la impresión, de la que no logro librarme, de que hay para ellas ciertas horas de la noche y del primer amanecer en que celebran, agitadas, un conciliábulo mudo y misterioso. Y a veces recorre entonces sus muros un débil temblor que no tiene explicación, hay ruidos que corren por los tejados y caen por los canalones, y nosotros los aceptamos, distraídos, con los sentidos embotados, sin indagar su causa.
+
+![Hugo Steiner-Prag, *La calle Hahnpass* (litografía, 1915-1916)](laminas/03_steiner-prag_la-calle-hahnpass.jpg){10.5cm}
 
 A menudo soñaba que había espiado a esas casas en sus manejos fantasmales y descubierto, con angustiado asombro, que son las verdaderas dueñas secretas de la calle, que pueden desprenderse de su vida y de su sentir y recobrarlos; que durante el día se los prestan a los inquilinos que aquí se cobijan, para reclamárselos a la noche siguiente con intereses de usura.
 

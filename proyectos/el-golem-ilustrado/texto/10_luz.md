@@ -1,5 +1,7 @@
 ## LUZ
 
+@lamina laminas/05_steiner-prag_en-el-gueto.jpg | Hugo Steiner-Prag, *En el gueto* (litografía, 1915-1916)
+
 Varias veces, a lo largo del día, había llamado a la puerta de Hillel. No hallaba sosiego: tenía que hablar con él y preguntarle qué significaban todas aquellas extrañas vivencias; pero siempre me decían que aún no había vuelto a casa.
 
 En cuanto regresara del ayuntamiento judío, su hija me avisaría.

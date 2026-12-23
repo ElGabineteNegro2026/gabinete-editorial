@@ -1,5 +1,7 @@
 ## MIEDO
 
+@lamina laminas/17_steiner-prag_miedo.jpg | Hugo Steiner-Prag, *Miedo* (litografía, 1915-1916)
+
 Tenía la intención de coger el abrigo y el bastón e irme a cenar a la pequeña taberna «El viejo Ungelt», donde Zwakh, Vrieslander y Prokop se reunían todas las noches hasta muy tarde y se contaban historias disparatadas; pero apenas entré en mi cuarto, el propósito se desprendió de mí, como si unas manos me hubiesen arrancado un paño o cualquier otra cosa que llevara sobre el cuerpo.
 
 Había en el aire una tensión de la que no podía dar cuenta, pero que estaba allí como algo palpable y que en pocos segundos se me contagió con tal violencia que al principio, de pura inquietud, apenas supe por dónde empezar: si encender la luz, cerrar con llave, sentarme o andar de un lado a otro.

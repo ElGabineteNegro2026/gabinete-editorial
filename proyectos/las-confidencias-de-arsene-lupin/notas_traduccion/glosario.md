@@ -32,3 +32,18 @@ Abierto el 23-12-2026. Cada traductor añade al final (con `cat >>`) lo que fije
 ## Referencias cruzadas
 - El relato 6 menciona «l’affaire de l’Écharpe rouge» → «el caso del echarpe rojo»; en el 5, «écharpe» → «el echarpe» (masculino).
 - Relato 7: coronel barón Sparmiento; tapices («tapisseries») de Bayeux → «los tapices».
+
+### Añadido por el traductor de los relatos 1-3
+- Vocativo «Maître X» (notario) → «señor X». «Fermier général» → «recaudador general». «Horace Velmont», alias de Lupin (relato 2).
+- «Mon cher» → «amigo mío»; «mon cher ami» → «(mi) querido amigo»; «mon bon ami» → «mi buen amigo». «Crebleu» → «¡demonios!» / «¡maldita sea!».
+- En el relato 1 se citan como títulos *El signo de la sombra*, *El anillo de boda* y *La muerte que ronda*; también Nicolas Dugrival (relato 4) y su mujer.
+- Las faltas de ortografía del mensaje cifrado del relato 1 (*huire, attaques, ennemigas, prudancia*) son deliberadas: no corregir.
+
+## Fijado en los relatos 4-6
+- «L’affaire Dugrival» → «el caso Dugrival»; alias de Lupin: Jean Daubreuil (relatos 5 y 6) y Paul Daubreuil (relato 6), calle de Surène.
+- «Crebleu (de crebleu)» → «Rayos» / «Rayos y truenos»; «officier de paix» → «oficial de paz»; «36, quai des Orfèvres» → «el número 36 del muelle de Orfèvres»;
+  «pièces à conviction» → «piezas de convicción»; «le Dépôt» → «los calabozos de la Prefectura»; «café-concert» → «café concierto».
+- Trato Lupin–Ganimard en el 5: tuteo mutuo («mon bon ami» → «amigo mío», «mon gros» → «grandullón»).
+- (Relatos 7-9) Victoire llama a Lupin «mi niño» («mon petit»). «gentleman-cambrioleur» → «caballero ladrón». «D’» con mayúscula si el apellido va solo
+  (D’Emboise, D’Andrésy), minúscula tras nombre o título (Jacques d’Emboise, el conde d’Andrésy). «valet de chambre» → «ayuda de cámara»;
+  «femme de chambre» → «doncella». Tío Traînard, vagabundo. Sonia Krichnoff: grafía única.

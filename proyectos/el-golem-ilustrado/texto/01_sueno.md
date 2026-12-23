@@ -1,5 +1,7 @@
 ## SUEÑO
 
+@lamina laminas/02_steiner-prag_el-golem.jpg | Hugo Steiner-Prag, *El Golem* (litografía, 1915-1916)
+
 La luz de la luna cae a los pies de mi cama y se queda allí como una piedra grande, clara y lisa.
 
 Cuando la luna llena empieza a encoger y su lado derecho a desmoronarse —como un rostro que se acerca a la vejez y muestra primero en una sola mejilla las arrugas y la flacura—, a esas horas de la noche se apodera de mí una inquietud turbia y torturante.

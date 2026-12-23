@@ -1,5 +1,7 @@
 ## APARICIÓN
 
+@lamina laminas/12_steiner-prag_el-camino-al-horror.jpg | Hugo Steiner-Prag, *El camino al horror* (litografía, 1915-1916)
+
 Hasta bien entrada la noche había recorrido sin descanso mi cuarto de un lado a otro, devanándome los sesos para dar con el modo de ayudarla a «ella».
 
 A menudo había estado a punto de bajar a casa de Schemajah Hillel, contarle lo que me habían confiado y pedirle consejo. Pero una y otra vez desechaba la decisión.
@@ -294,6 +296,8 @@ Una y otra vez: la mancha blanquecina…, ¡la mancha blanquecina…! ¡Es un na
 
 ***
 
+![Hugo Steiner-Prag, *Fantasma nocturno* (litografía, 1915-1916)](laminas/13_steiner-prag_fantasma-nocturno.jpg){10.5cm}
+
 Horas y horas estuve acurrucado allí, inmóvil, en mi rincón, ¡un esqueleto aterido con ropas ajenas y podridas! Y él, enfrente: yo mismo.
 
 Mudo e inmóvil.
@@ -359,3 +363,5 @@ Bajé los ojos, asombrado, y comprendí: aún llevaba sobre el traje las extrañ
 Deprisa, doblé la esquina corriendo, me metí detrás de un portal y me arranqué del cuerpo los harapos podridos.
 
 Un momento después pasó por delante de mí la multitud enfurecida, vociferando, con los bastones en alto y las bocas babeantes.
+
+![Hugo Steiner-Prag, *El perseguido* (litografía, 1915-1916)](laminas/14_steiner-prag_el-perseguido.jpg){10.5cm}
