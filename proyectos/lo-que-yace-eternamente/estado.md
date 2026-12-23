@@ -178,3 +178,5 @@
 
 ## Tapa dura publicada (9-12-2026)
 - El responsable confirma que la **tapa dura ilustrada** está a la venta en Amazon y en la web: **ASIN B0HTFDNL52** (ISBN 9798147764626).
+
+- 23-12-2026: contenido A+ «Las cinco estancias» creado en `aplus/` a petición del responsable, para subirlo a KDP (tapa dura, tapa blanda y ebook).
