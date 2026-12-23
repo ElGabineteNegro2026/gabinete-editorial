@@ -9,8 +9,8 @@ Después, con *Añadir módulo*, crea estos cinco en este orden:
 
 ## 1. Encabezado de imagen con texto estándar · «El umbral»
 - Imagen (970 × 600): `1_umbral.jpg` (1940 × 1200, la misma proporción, al doble).
-- Título: El monstruo que sale de casa
-- Texto: El vampiro viene de la tumba y el fantasma, de otro tiempo. El hombre lobo sale de casa: le bastan un bosque cerca y una puerta que se abre sin ruido. En estas páginas casi nadie espera a la luna llena. Uno se transforma por un ungüento, por un pacto, por una herencia o porque es su naturaleza.
+- Título: El monstruo que vive en casa
+- Texto: El vampiro viene de la tumba y el fantasma, de otro tiempo. El hombre lobo vive en casa: le bastan un bosque cerca y una puerta que se abre sin ruido. En estas páginas casi nadie espera a la luna llena. Uno se transforma por un ungüento, por un pacto, por una herencia o porque es su naturaleza.
 - Texto alternativo: Un hombre lobo entre tumbas. «Hay algo en el bosque que no termina de ser un animal»
 
 ## 2. Superposición estándar de imagen y texto · «La voz»
@@ -18,7 +18,7 @@ Después, con *Añadir módulo*, crea estos cinco en este orden:
 - Módulo «Superposición de texto **oscuro** e imagen estándar»: el cuadro sale siempre a la **derecha**.
 - Título del cuadro: (vacío)
 - Texto del cuadro (en cursiva): «…en cuanto se convirtió en lobo empezó a aullar y huyó al bosque.»
-- Segunda línea, sin cursiva: — Petronio, El soldado lobo
+- Segunda línea, sin cursiva: Petronio, El soldado lobo
 - Texto alternativo: Un gran lobo blanco en la nieve, de noche
 
 ## 3. Tres imágenes y texto estándar · «Las láminas»

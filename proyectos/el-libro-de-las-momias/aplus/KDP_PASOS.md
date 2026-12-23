@@ -18,7 +18,7 @@ Después, con *Añadir módulo*, crea estos cinco en este orden:
 - Módulo «Superposición de texto **oscuro** e imagen estándar»: el cuadro sale siempre a la **derecha**.
 - Título del cuadro: (vacío)
 - Texto del cuadro (en cursiva): «…¿quién pondrá límite a las cosas oscuras que pueden encontrar quienes las buscan?»
-- Segunda línea, sin cursiva: — Arthur Conan Doyle, Lote n.º 249
+- Segunda línea, sin cursiva: Arthur Conan Doyle, Lote n.º 249
 - Texto alternativo: Un anciano con una lámpara en la sala egipcia del Louvre, de noche
 
 ## 3. Tres imágenes y texto estándar · «Las láminas»

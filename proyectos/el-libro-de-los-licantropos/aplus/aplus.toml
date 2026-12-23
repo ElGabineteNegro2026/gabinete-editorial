@@ -10,8 +10,8 @@ rotulo = "Archivo Arcano · V"
 gancho = "Hay algo en|el bosque que|no termina de|ser un animal"
 cuerpo = 112
 firma = "Petronio, Marie de France,|Marryat, Bierce, Saki y otros"
-texto_titulo = "El monstruo que sale de casa"
-texto = "El vampiro viene de la tumba y el fantasma, de otro tiempo. El hombre lobo sale de casa: le bastan un bosque cerca y una puerta que se abre sin ruido. En estas páginas casi nadie espera a la luna llena. Uno se transforma por un ungüento, por un pacto, por una herencia o porque es su naturaleza."
+texto_titulo = "El monstruo que vive en casa"
+texto = "El vampiro viene de la tumba y el fantasma, de otro tiempo. El hombre lobo vive en casa: le bastan un bosque cerca y una puerta que se abre sin ruido. En estas páginas casi nadie espera a la luna llena. Uno se transforma por un ungüento, por un pacto, por una herencia o porque es su naturaleza."
 alt = "Un hombre lobo entre tumbas. «Hay algo en el bosque que no termina de ser un animal»"
 
 [voz]
@@ -19,7 +19,7 @@ ilustracion = "laminas/06_loba-harz_generada.jpg"
 foco = [0.5, 0.45]
 # La cita va en el CUADRO SUPERPUESTO de KDP, no en la imagen (norma de KDP para este módulo, 22-12-2026)
 cita = "«…en cuanto se convirtió en lobo empezó a aullar y huyó al bosque.»"
-autor_cuadro = "— Petronio, El soldado lobo"
+autor_cuadro = "Petronio, El soldado lobo"
 alt = "Un gran lobo blanco en la nieve, de noche"
 
 [[laminas]]

@@ -34,6 +34,7 @@ Se genera con `python3 scripts/aplus.py proyectos/<slug>` a partir de `proyectos
   Por eso la cita ya no se dibuja en la imagen.
 - **Cuadro a la derecha** (editor de KDP, 23-12-2026): no se puede mover, así que la ilustración va a la izquierda.
 - **Texto alternativo**: máximo 100 caracteres por imagen.
+- **Palabras que KDP rechaza al enviar** (comprobado el 23-12-2026): la raya «—» en cualquier texto y «sale», que el filtro toma por la palabra inglesa de rebajas. La firma de la cita va sin raya.
 - **Tres imágenes**: KDP desaconseja el texto en estas imágenes; elegir láminas que se entiendan en un cuadrado pequeño.
 - **No repetir la descripción**: KDP rechaza la información repetida. El texto de la estancia 4 habla de la edición
   (cómo se ve el libro), no del argumento ni de lo que ya cuenta la descripción.

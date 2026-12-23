@@ -19,7 +19,7 @@ ilustracion = "laminas/08_louvre_generada.jpg"
 foco = [0.5, 0.33]
 # La cita va en el CUADRO SUPERPUESTO de KDP, no en la imagen (norma de KDP para este módulo, 22-12-2026)
 cita = "«…¿quién pondrá límite a las cosas oscuras que pueden encontrar quienes las buscan?»"
-autor_cuadro = "— Arthur Conan Doyle, Lote n.º 249"
+autor_cuadro = "Arthur Conan Doyle, Lote n.º 249"
 alt = "Un anciano con una lámpara en la sala egipcia del Louvre, de noche"
 
 [[laminas]]
