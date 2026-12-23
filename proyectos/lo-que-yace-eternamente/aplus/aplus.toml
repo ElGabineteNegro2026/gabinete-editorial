@@ -1,0 +1,96 @@
+# Contenido A+ de Lo que yace eternamente (Límite Abisal, edición especial).
+# ASIN: tapa blanda B0HTBNNZQK, tapa dura ilustrada B0HTFDNL52, ebook B0H92HMQ91.
+# Genera las imágenes:  python3 scripts/aplus.py proyectos/lo-que-yace-eternamente
+# Los campos «texto_titulo», «titulo», «texto», «alt» y la tabla se copian tal cual en KDP. Guía: plantillas/aplus.md
+# El mismo A+ sirve para los tres formatos: las láminas solo están en la tapa dura, y el texto de «La pieza» lo dice.
+
+[umbral]
+ilustracion = "cubierta/responsable_cthulhu_ruinas.png"
+ancho = 1080
+desde = 60
+rotulo = "Límite Abisal"
+gancho = "Cthulhu|espera|soñando"
+firma = "H. P. Lovecraft,|nueve relatos y novelas"
+texto_titulo = "Lovecraft esencial, en el orden en que lo escribió"
+texto = "De Dagón, en 1917, a La sombra sobre Innsmouth, en 1931. Los nueve textos de este volumen siguen el camino por el que el relato de terror se convirtió en horror cósmico: marineros, anticuarios y científicos que no huyen de un monstruo, sino de lo que acaban de saber. Traducción de El Gabinete Negro."
+alt = "Una criatura de tentáculos se alza tras unas ruinas ante el mar. «Cthulhu espera soñando»"
+
+[voz]
+ilustracion = "laminas/03_roberts-petra.jpg"
+foco = [0.5, 0.45]
+gamma = 1.9
+# La cita va en el CUADRO SUPERPUESTO de KDP, no en la imagen (norma de KDP para este módulo, 22-12-2026)
+cita = "«No está muerto lo que yace eternamente, y con el paso de los evos, incluso la muerte puede morir.»"
+autor_cuadro = "H. P. Lovecraft, La ciudad sin nombre"
+alt = "Templos excavados en la roca de un desfiladero, en una litografía de David Roberts"
+
+[[laminas]]
+archivo = "laminas/01_dore-serpientes-marinas.jpg"
+caja = [0.1, 0.2, 0.9]
+titulo = "Dagón"
+texto = "Un marinero a la deriva despierta sobre un fango negro que no debería existir. Algo lo ha levantado del fondo del Pacífico."
+alt = "Grabado de Gustave Doré: un marinero contempla las serpientes del mar desde su barco"
+
+[[laminas]]
+archivo = "laminas/06_sibly-kelly-nigromancia.jpg"
+caja = [0.0, 0.18, 1.0]
+titulo = "El caso de Charles Dexter Ward"
+texto = "Un joven de Providence busca a un antepasado que huyó de Salem. Encuentra algo que no estaba muerto."
+alt = "Grabado de 1806: dos magos en un círculo invocan a un difunto en un cementerio"
+
+[[laminas]]
+archivo = "laminas/08_ponting-castle-berg.jpg"
+caja = [0.12, 0.0, 0.8]
+gamma = 1.3
+titulo = "En las montañas de la locura"
+texto = "Una expedición científica perfora el hielo de la Antártida y descubre que no fuimos los primeros."
+alt = "Fotografía de Herbert Ponting, 1911: un trineo de perros ante un iceberg enorme"
+
+[pieza]
+portada = "aplus/fuente/portada_tapa_dura.jpg"
+interior = "interior/lo-que-yace-eternamente_interior_tapa_dura_6x9.pdf"
+doble_pagina = 84
+interior_gris = true
+titulo = "La tapa dura, con nueve láminas"
+texto_titulo = "Una puerta grande al universo de Cthulhu"
+texto = "Todas las ediciones incluyen un prólogo sobre Lovecraft y un amplio apéndice con cronología, guía de cada texto, la geografía de Arkham, Dunwich e Innsmouth, el Necronomicón y los Grandes Antiguos. La edición en tapa dura, de 548 páginas en papel crema, añade nueve láminas de época en blanco y negro, una frente a cada texto. Aquí, el pulpo colosal de Denys de Montfort, de 1801."
+alt = "Lo que yace eternamente en tapa dura y abierto por la lámina de un pulpo que abraza un barco"
+
+[coleccion]
+titulo = "Otras lecturas del abismo"
+filas = ["Qué acecha", "Quién lo cuenta", "Qué guarda además"]
+
+[[coleccion.libros]]
+slug = "lo-que-yace-eternamente"
+asin = "B0HTFDNL52"
+titulo = "Lo que yace eternamente"
+portada = "aplus/fuente/portada_tapa_dura.jpg"
+valores = ["Los Mitos de Cthulhu", "H. P. Lovecraft", "Nueve láminas de época en la tapa dura"]
+
+[[coleccion.libros]]
+slug = "el-gran-dios-pan"
+asin = "B0GT8FCXKD"
+titulo = "El gran dios Pan"
+portada = "../el-gran-dios-pan/cubierta/el-gran-dios-pan_portada_ebook.jpg"
+valores = ["Lo que hay detrás del velo", "Arthur Machen", "Prólogo y apéndice explicativo"]
+
+[[coleccion.libros]]
+slug = "el-mar-de-las-tinieblas"
+asin = "B0HR1C3D5S"
+titulo = "El mar de las tinieblas"
+portada = "aplus/fuente/mar-de-las-tinieblas.jpg"
+valores = ["Lo que vive bajo las aguas", "William Hope Hodgson", "Los relatos del mar de los Sargazos"]
+
+[[coleccion.libros]]
+slug = "el-peligro-azul"
+asin = "B0HSNR7D2X"
+titulo = "El peligro azul"
+portada = "../el-peligro-azul/cubierta/el-peligro-azul_portada_ebook.jpg"
+valores = ["Desapariciones sin una huella", "Maurice Renard", "Croquis de 1911 de las huellas en la nieve"]
+
+[[coleccion.libros]]
+slug = "la-guerra-de-los-mundos"
+asin = "B0HW7ZKGH9"
+titulo = "La guerra de los mundos"
+portada = "../la-guerra-de-los-mundos/aplus/fuente/portada_tapa_dura.jpg"
+valores = ["Los marcianos", "H. G. Wells", "Dieciséis láminas de Warwick Goble"]

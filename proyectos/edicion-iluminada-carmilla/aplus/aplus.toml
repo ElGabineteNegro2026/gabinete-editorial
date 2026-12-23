@@ -1,0 +1,101 @@
+# Contenido A+ de Carmilla, edición iluminada (Bibliotheca Arcana I, tapa dura 7 x 10, ASIN B0HWWL1VSC).
+# Genera las imágenes:  python3 scripts/aplus.py proyectos/edicion-iluminada-carmilla
+# Los campos «texto_titulo», «titulo», «texto», «alt» y la tabla se copian tal cual en KDP. Guía: plantillas/aplus.md
+# El libro se imprime a todo color sobre papel blanco: las láminas van en color, sin el duotono de las demás colecciones.
+# En la tabla no van la Carmilla de Cámara Sellada ni Noche de difuntos (contienen el mismo relato), ni los libros de
+# Archivo Arcano pendientes de cambio de cubierta (Drácula, Casas encantadas, Cultos prohibidos; 23-12-2026).
+
+paleta = "bibliotheca-arcana"
+color = true
+
+[umbral]
+ilustracion = "ilustraciones/cubierta_d/D_portada_cielo.png"
+ancho = 1120
+desde = 440
+rotulo = "Bibliotheca Arcana · I"
+gancho = "Antes de|Drácula fue|Carmilla"
+firma = "J. Sheridan Le Fanu,|1871-1872"
+texto_titulo = "La invitada del castillo de Estiria"
+texto = "Laura vive con su padre en un castillo solitario. Una noche de luna, un carruaje vuelca ante su puerta y deja en la casa a una joven hermosa, lánguida y demasiado parecida a un retrato de 1698. Joseph Sheridan Le Fanu publicó Carmilla veinticinco años antes que Drácula. Aquí vuelve ilustrada a todo color y acompañada de otros tres casos del doctor Hesselius."
+alt = "Carmilla, con chal rojo, ante una capilla en ruinas. «Antes de Drácula fue Carmilla»"
+
+[voz]
+ilustracion = "ilustraciones/maqueta/01_retrato_mircalla.jpg"
+recorte = 0.11
+ancho = 1240
+foco = [0.5, 0.17]
+# La cita va en el CUADRO SUPERPUESTO de KDP, no en la imagen (norma de KDP para este módulo, 22-12-2026)
+cita = "«Eres mía, serás mía, y tú y yo seremos una para siempre.»"
+autor_cuadro = "J. Sheridan Le Fanu, Carmilla"
+alt = "Carmilla junto al retrato antiguo de Mircalla, que tiene su mismo rostro"
+
+[[laminas]]
+archivo = "ilustraciones/imprenta/T1_omnibus.jpg"
+caja = [0.06, 0.12, 0.9]
+titulo = "Té verde"
+texto = "Un clérigo erudito sube a un ómnibus casi a oscuras. En el rincón hay un mono pequeño y negro, y ya no va a separarse de él."
+alt = "Lámina en color: un clérigo descubre un mono negro en el asiento de un ómnibus"
+
+[[laminas]]
+archivo = "ilustraciones/imprenta/F2_vigilante.jpg"
+caja = [0.06, 0.06, 0.88]
+titulo = "El familiar"
+texto = "Un capitán de marina vuelve a casa de noche por las calles vacías de Dublín. Alguien camina detrás. Al final, verá quién es."
+alt = "Lámina en color: un capitán de marina mira a un hombre parado bajo un farol"
+
+[[laminas]]
+archivo = "ilustraciones/imprenta/H1_ahorcado.jpg"
+caja = [0.05, 0.14, 0.9]
+titulo = "El juez Harbottle"
+texto = "Ha enviado a la horca a demasiados hombres. Ahora lo cita a él un tribunal que no se reúne a la luz del día."
+alt = "Lámina en color: el juez Harbottle ve desde su coche a un ahorcado en la calle"
+
+[pieza]
+portada = "promo/carmilla_iluminada_portada.png"
+interior = "interior/edicion-iluminada-carmilla_iluminada_7x10.pdf"
+doble_pagina = 226
+papel = "blanco"
+sangrado = 0.0122        # 9 pt de sangrado sobre 738 pt de alto
+titulo = "Una edición iluminada, a todo color"
+texto_titulo = "Hay libros que merecen ser custodiados"
+texto = "Diecisiete láminas a todo color, una de ellas a doble página, además de emblemas, cabeceras y letras capitulares. Traducción propia, prólogo, notas y un apéndice con el grabado que D. H. Friston dibujó para la primera publicación de Carmilla. Tapa dura de gran formato, 17,78 × 25,4 cm, con 290 páginas impresas en color sobre papel blanco."
+alt = "La edición iluminada de Carmilla y su lámina a doble página: Laura, la bestia negra y Carmilla"
+
+[coleccion]
+titulo = "Otras lecturas para después de medianoche"
+filas = ["Qué acecha", "Quién lo cuenta", "Qué guarda además"]
+
+[[coleccion.libros]]
+slug = "carmilla-iluminada"
+asin = "B0HWWL1VSC"
+titulo = "Carmilla, edición iluminada"
+portada = "promo/carmilla_iluminada_portada.png"
+valores = ["Una invitada que no envejece", "J. Sheridan Le Fanu", "Diecisiete láminas a todo color"]
+
+[[coleccion.libros]]
+slug = "el-huesped-de-dracula"
+asin = "B0HWFS35JP"
+titulo = "El huésped de Drácula"
+portada = "../el-huesped-de-dracula/cubierta/el-huesped-de-dracula_portada_ebook.jpg"
+valores = ["Lo que espera en la noche de Walpurgis", "Bram Stoker", "Seis relatos y una cronología del autor"]
+
+[[coleccion.libros]]
+slug = "el-fantasma-de-la-opera"
+asin = "B0HX8XWMMF"
+titulo = "El fantasma de la Ópera"
+portada = "../el-fantasma-de-la-opera/aplus/fuente/portada_tapa_dura.jpg"
+valores = ["Erik, el hombre de la máscara", "Gaston Leroux", "Cinco láminas de André Castaigne, de 1911"]
+
+[[coleccion.libros]]
+slug = "licantropos"
+asin = "B0HTFB3YCF"
+titulo = "El libro de los licántropos"
+portada = "../el-libro-de-los-licantropos/cubierta/el-libro-de-los-licantropos_portada_ebook.jpg"
+valores = ["El hombre lobo", "De Petronio a Saki", "Actas de los procesos de licantropía"]
+
+[[coleccion.libros]]
+slug = "momias"
+asin = "B0HV9BKNDH"
+titulo = "El libro de las momias"
+portada = "../el-libro-de-las-momias/cubierta/el-libro-de-las-momias_portada_ebook.jpg"
+valores = ["Los muertos de Egipto", "De Heródoto a Lovecraft", "Doce láminas, con grabados de la Description de l’Égypte"]

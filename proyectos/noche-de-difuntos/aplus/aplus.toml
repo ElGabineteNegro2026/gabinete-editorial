@@ -1,0 +1,96 @@
+# Contenido A+ de Noche de difuntos (Cámara Sellada, edición especial).
+# ASIN: tapa blanda B0HTC54NYS, tapa dura ilustrada B0HV74VZW1, ebook B0HCNGZXSW.
+# Genera las imágenes:  python3 scripts/aplus.py proyectos/noche-de-difuntos
+# Los campos «texto_titulo», «titulo», «texto», «alt» y la tabla se copian tal cual en KDP. Guía: plantillas/aplus.md
+# El mismo A+ sirve para los tres formatos: las láminas solo están en la tapa dura, y el texto de «La pieza» lo dice.
+
+[umbral]
+ilustracion = "cubierta/responsable_pasillo_difuntos.png"
+ancho = 1120
+desde = 330
+rotulo = "Cámara Sellada"
+gancho = "Diecisiete|puertas|cerradas"
+firma = "Ábralas solo de noche"
+texto_titulo = "El gran siglo del miedo, de Hoffmann a Bierce"
+texto = "Una casa de Londres en la que nadie consigue pasar la noche. Una habitación que desaparece en cuanto su dueño la abandona. Una muchacha pálida que llega al castillo y ya no se marcha. Dieciséis relatos y una novela breve, publicados entre 1816 y 1893 y ordenados según aparecieron: el romanticismo alemán, las leyendas de Bécquer, los fantasmas victorianos, Maupassant y la sombra americana."
+alt = "Una figura blanca tras una puerta entreabierta, a la luz de las velas. «Diecisiete puertas cerradas»"
+
+[voz]
+ilustracion = "laminas/08_dore-juicio-final.jpg"
+foco = [0.5, 0.62]
+# La cita va en el CUADRO SUPERPUESTO de KDP, no en la imagen (norma de KDP para este módulo, 22-12-2026)
+cita = "«La noche de difuntos me despertó a no sé qué hora el doble de las campanas.»"
+autor_cuadro = "Gustavo Adolfo Bécquer, El monte de las ánimas"
+alt = "Grabado de Gustave Doré: los muertos se levantan alrededor de un anciano sentado"
+
+[[laminas]]
+archivo = "laminas/13_julian-damazy-horla.jpg"
+caja = [0.08, 0.2, 0.84]
+titulo = "El Horla"
+texto = "Un hombre finge escribir junto a la lámpara. Está seguro de que algo lee por encima de su hombro. De Guy de Maupassant."
+alt = "Ilustración para El Horla: un hombre en su escritorio y un rostro borroso ante él"
+
+[[laminas]]
+archivo = "laminas/16_hatfield-papel-amarillo.jpg"
+caja = [0.08, 0.12, 0.84]
+gamma = 1.4
+titulo = "El papel amarillo"
+texto = "Una mujer enferma mira noche y día la pared de su cuarto. Detrás del dibujo hay alguien que se mueve. De Charlotte Perkins Gilman."
+alt = "Ilustración de 1892 para El papel amarillo: una mujer escribe en una mecedora junto a la ventana"
+
+[[laminas]]
+archivo = "laminas/05_fussli-pesadilla.jpg"
+caja = [0.0, 0.2, 0.98]
+gamma = 0.9
+titulo = "¿Qué fue eso?"
+texto = "En la oscuridad, algo se arroja sobre un huésped y lo agarra del cuello. Al encender la luz, no ve nada. De Fitz-James O’Brien."
+alt = "La pesadilla, según Füssli: un demonio sentado sobre una mujer dormida"
+
+[pieza]
+portada = "aplus/fuente/portada_tapa_dura.jpg"
+interior = "interior/noche-de-difuntos_interior_tapa_dura_6x9.pdf"
+doble_pagina = 202
+interior_gris = true
+titulo = "La tapa dura, con once láminas"
+texto_titulo = "Una antología para leer y para conservar"
+texto = "Todas las ediciones incluyen un prólogo sobre el relato gótico y de fantasmas y un apéndice con cronología y guía de cada relato. La edición en tapa dura, de 418 páginas en papel crema, añade once láminas en blanco y negro, de Doré, Redon, Füssli o el propio Hoffmann. Aquí, la catedral de Sevilla de Doré, frente a Maese Pérez el organista."
+alt = "Noche de difuntos en tapa dura y abierto por la lámina de la catedral de Sevilla"
+
+[coleccion]
+titulo = "Otras puertas del Gabinete"
+filas = ["Qué acecha", "Quién lo cuenta", "Qué guarda además"]
+
+[[coleccion.libros]]
+slug = "noche-de-difuntos"
+asin = "B0HV74VZW1"
+titulo = "Noche de difuntos"
+portada = "aplus/fuente/portada_tapa_dura.jpg"
+valores = ["Lo que hay tras la puerta", "Bécquer, Hoffmann, Le Fanu, Maupassant y otros", "Once láminas en la tapa dura"]
+
+[[coleccion.libros]]
+slug = "el-huesped-de-dracula"
+asin = "B0HWFS35JP"
+titulo = "El huésped de Drácula"
+portada = "../el-huesped-de-dracula/cubierta/el-huesped-de-dracula_portada_ebook.jpg"
+valores = ["Lo que espera en la noche de Walpurgis", "Bram Stoker", "Seis relatos y una cronología del autor"]
+
+[[coleccion.libros]]
+slug = "bajo-la-luz-roja"
+asin = "B0HX49YKC9"
+titulo = "Bajo la luz roja"
+portada = "../bajo-la-luz-roja/cubierta/bajo-la-luz-roja_portada_ebook.jpg"
+valores = ["La crueldad de los vivos", "Maurice Level", "Cuentos crueles de 1910"]
+
+[[coleccion.libros]]
+slug = "el-fantasma-de-la-opera"
+asin = "B0HX8XWMMF"
+titulo = "El fantasma de la Ópera"
+portada = "../el-fantasma-de-la-opera/aplus/fuente/portada_tapa_dura.jpg"
+valores = ["Erik, el hombre de la máscara", "Gaston Leroux", "Cinco láminas de André Castaigne, de 1911"]
+
+[[coleccion.libros]]
+slug = "objetos-malditos"
+asin = "B0HPL6ZSRT"
+titulo = "El libro de los objetos malditos"
+portada = "../el-libro-de-los-objetos-malditos/cubierta/el-libro-de-los-objetos-malditos_portada_ebook.jpg"
+valores = ["Lo que conviene no comprar", "Jacobs, Stevenson, Poe, M. R. James y otros", "Catorce ilustraciones y los «Expedientes reservados»"]
