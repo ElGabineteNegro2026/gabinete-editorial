@@ -134,8 +134,8 @@ el ebook tendría el 35 % de regalías y no podría entrar en KDP Select.
 
 1. Comprobar a las 48-72 h que las dos ediciones están unidas, que la serie Archivo Arcano muestra el volumen 6 y que
    el libro aparece en las páginas de autor (Conan Doyle, Lovecraft, Poe).
-2. Contenido A+: la cubierta, la frase «Alguien tenía que despertarlos», tres láminas del interior y una banda con los
-   otros volúmenes de Archivo Arcano.
+2. Contenido A+: **preparado (22-12-2026)** con la plantilla de la casa. Imágenes y textos en `aplus/` (`aplus.toml`);
+   lo sube el responsable (guía: `plantillas/aplus.md`).
 3. Efeméride para redes: el 4 de noviembre (hallazgo de la tumba de Tutankamón, 1922) y el 26 de noviembre (apertura
    de la cámara).
 4. Revisión de categorías y palabras clave a los 30 y a los 90 días.

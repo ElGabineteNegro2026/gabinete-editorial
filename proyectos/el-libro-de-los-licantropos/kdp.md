@@ -145,8 +145,8 @@ regalías y no podría entrar en KDP Select.
 
 1. Comprobar a las 48-72 h que las dos ediciones están unidas, que la serie Archivo Arcano muestra el volumen 5 y
    que el libro aparece en las páginas de autor (sobre todo Bierce).
-2. Contenido A+: la cubierta con el grabado, la frase «Hay algo en el bosque que no termina de ser un animal»,
-   la cronología de Petronio a Saki y una banda con los otros volúmenes de Archivo Arcano.
+2. Contenido A+: **preparado (22-12-2026)** con la plantilla de la casa. Imágenes y textos en `aplus/` (`aplus.toml`);
+   lo sube el responsable (guía: `plantillas/aplus.md`).
 3. Fichas de *Los muertos y los invisibles* y *Noche de difuntos*: añadir «Bierce también en *El libro de los
    licántropos*».
 4. Lanzamiento en Navidad y campaña de Halloween de 2027 en redes: los procesos reales (Grenier, Garnier) dan mucho juego para publicaciones
