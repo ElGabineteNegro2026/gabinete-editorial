@@ -1,0 +1,95 @@
+# Contenido A+ de El fantasma de la Ópera (Archivo Arcano VIII, tapa dura, ASIN B0HX8XWMMF).
+# Genera las imágenes:  python3 scripts/aplus.py proyectos/el-fantasma-de-la-opera
+# Los campos «texto_titulo», «titulo», «texto», «alt» y la tabla se copian tal cual en KDP. Guía: plantillas/aplus.md
+# En la tabla no van Drácula, Casas encantadas ni Cultos prohibidos: tienen pendiente un cambio de cubierta (23-12-2026).
+
+[umbral]
+ilustracion = "cubierta/ilustracion_20261221_1019_rojo.png"
+ancho = 1000
+desde = 150
+rotulo = "Archivo Arcano · VIII"
+gancho = "El fantasma|de la Ópera|existió"
+firma = "Gaston Leroux, 1910"
+texto_titulo = "El expediente del palacio Garnier"
+texto = "Bajo la Ópera de París hay cinco sótanos, un lago y alguien que exige un palco y veinte mil francos al mes. Gaston Leroux lo cuenta como quien cierra una investigación, con cartas, testigos y memorias. Esta es su novela íntegra, en traducción propia del francés y con sus notas a pie de página."
+alt = "Un hombre con capa y farol rojo en una barca, bajo la Ópera. «El fantasma de la Ópera existió»"
+
+[voz]
+ilustracion = "laminas/03_castaigne_lira-de-apolo.jpg"
+foco = [0.5, 0.02]
+# La cita va en el CUADRO SUPERPUESTO de KDP, no en la imagen (norma de KDP para este módulo, 22-12-2026)
+cita = "«Sí, existió, en carne y hueso, aunque se diera todas las apariencias de un verdadero fantasma, es decir, de una sombra.»"
+autor_cuadro = "Gaston Leroux, El fantasma de la Ópera"
+alt = "Una figura enmascarada se asoma tras la estatua de Apolo, en el tejado de la Ópera"
+
+[[laminas]]
+archivo = "laminas/01_castaigne_muerte-roja.jpg"
+caja = [0.0, 0.3, 0.88]
+titulo = "La Muerte Roja"
+texto = "Un desconocido baja la gran escalera en pleno baile de máscaras. Lleva escrito en el manto que nadie lo toque."
+alt = "Lámina de André Castaigne: la Muerte Roja baja la gran escalera de la Ópera"
+
+[[laminas]]
+archivo = "laminas/03_castaigne_lira-de-apolo.jpg"
+caja = [0.2, 0.5, 0.66]
+gamma = 0.9
+titulo = "La lira de Apolo"
+texto = "En el tejado de la Ópera, Christine le cuenta a Raoul su secreto. Los dos creen que están solos."
+alt = "Lámina de André Castaigne: Christine y Raoul, abrazados en el tejado de la Ópera"
+
+[[laminas]]
+archivo = "laminas/04_castaigne_cabeza-de-fuego.jpg"
+caja = [0.03, 0.03, 0.8]
+gamma = 0.8
+titulo = "La cabeza de fuego"
+texto = "En los sótanos, el Persa y Raoul ven venir hacia ellos un rostro en llamas, sin cuerpo."
+alt = "Lámina de André Castaigne: una cabeza en llamas se acerca a dos hombres en un sótano oscuro"
+
+[pieza]
+portada = "aplus/fuente/portada_tapa_dura.jpg"
+interior = "interior/el-fantasma-de-la-opera_interior_6x9.pdf"
+doble_pagina = 120
+interior_gris = true      # el interior se imprime en blanco y negro; el PDF lleva las láminas en color
+titulo = "La novela íntegra y sus cinco láminas"
+texto_titulo = "Una pieza para leer y para conservar"
+texto = "Las cinco láminas que André Castaigne pintó para la edición estadounidense de 1911 van a página completa, en blanco y negro, frente al capítulo que ilustran. Aquí, la Muerte Roja en el baile de máscaras. Encuadernación en tapa dura de 15,24 × 22,86 cm, 348 páginas en papel crema y el ex libris de la colección al principio."
+alt = "El fantasma de la Ópera en tapa dura y abierto por la lámina de la Muerte Roja en la gran escalera"
+
+[coleccion]
+titulo = "Otras puertas de Archivo Arcano"
+filas = ["Qué acecha", "Quién lo cuenta", "Qué guarda además"]
+
+[[coleccion.libros]]
+slug = "el-fantasma-de-la-opera"
+asin = "B0HX8XWMMF"
+titulo = "El fantasma de la Ópera"
+portada = "../el-fantasma-de-la-opera/aplus/fuente/portada_tapa_dura.jpg"
+valores = ["Erik, el hombre de la máscara", "Gaston Leroux", "Cinco láminas de André Castaigne, de 1911"]
+
+[[coleccion.libros]]
+slug = "objetos-malditos"
+asin = "B0HPL6ZSRT"
+titulo = "El libro de los objetos malditos"
+portada = "../el-libro-de-los-objetos-malditos/cubierta/el-libro-de-los-objetos-malditos_portada_ebook.jpg"
+valores = ["Lo que conviene no comprar", "Jacobs, Stevenson, Poe, M. R. James y otros", "Catorce ilustraciones y los «Expedientes reservados»"]
+
+[[coleccion.libros]]
+slug = "momias"
+asin = "B0HV9BKNDH"
+titulo = "El libro de las momias"
+portada = "../el-libro-de-las-momias/cubierta/el-libro-de-las-momias_portada_ebook.jpg"
+valores = ["Los muertos de Egipto", "De Heródoto a Lovecraft", "Doce láminas, con grabados de la Description de l’Égypte"]
+
+[[coleccion.libros]]
+slug = "licantropos"
+asin = "B0HTFB3YCF"
+titulo = "El libro de los licántropos"
+portada = "../el-libro-de-los-licantropos/cubierta/el-libro-de-los-licantropos_portada_ebook.jpg"
+valores = ["El hombre lobo", "De Petronio a Saki", "Actas de los procesos de licantropía"]
+
+[[coleccion.libros]]
+slug = "la-guerra-de-los-mundos"
+asin = "B0HW7ZKGH9"
+titulo = "La guerra de los mundos"
+portada = "../la-guerra-de-los-mundos/aplus/fuente/portada_tapa_dura.jpg"
+valores = ["Los marcianos", "H. G. Wells", "Dieciséis láminas de Warwick Goble"]

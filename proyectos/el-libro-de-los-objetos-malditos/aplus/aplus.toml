@@ -1,0 +1,95 @@
+# Contenido A+ de El libro de los objetos malditos (Archivo Arcano III, tapa dura, ASIN B0HPL6ZSRT).
+# Genera las imágenes:  python3 scripts/aplus.py proyectos/el-libro-de-los-objetos-malditos
+# Los campos «texto_titulo», «titulo», «texto», «alt» y la tabla se copian tal cual en KDP. Guía: plantillas/aplus.md
+# En la tabla no van Drácula, Casas encantadas ni Cultos prohibidos: tienen pendiente un cambio de cubierta (23-12-2026).
+# El interior está solo en el repositorio privado: hace falta gabinete-coordinacion clonado junto a este repositorio.
+
+[umbral]
+ilustracion = "cubierta/ilustracion_20261215_1042_1.png"
+ancho = 1000
+desde = 200
+rotulo = "Archivo Arcano · III"
+gancho = "Hay objetos que|nunca deberían|haber llegado a|nuestras manos"
+cuerpo = 98
+firma = "Jacobs, Stevenson, Poe,|M. R. James y otros"
+texto_titulo = "Hay cosas que conviene no comprar"
+texto = "Una pata de mono que concede tres deseos. Una botella que hay que vender por menos de lo que costó. Un silbato hallado entre ruinas templarias. En estos catorce relatos el horror cabe en un bolsillo, en un estante o en una sombrerera, y siempre tiene un dueño anterior."
+alt = "Vela, calavera y pata de mono. «Hay objetos que nunca deberían haber llegado a nuestras manos»"
+
+[voz]
+ilustracion = "laminas/01_pata-de-mono.jpg"
+foco = [0.5, 0.5]
+ancho = 1180
+# La cita va en el CUADRO SUPERPUESTO de KDP, no en la imagen (norma de KDP para este módulo, 22-12-2026)
+cita = "«Más vale dejar que arda.»"
+autor_cuadro = "W. W. Jacobs, La pata de mono"
+alt = "Una pata de mono reseca, con las uñas largas y curvadas"
+
+[[laminas]]
+archivo = "laminas/02_botella.jpg"
+caja = [0.17, 0.0, 0.66]
+titulo = "La botella"
+texto = "Concede cuanto se le pide. Solo hay que venderla, por menos de lo que costó, antes de morir. Robert Louis Stevenson."
+alt = "Una botella de panza redonda, tapada con un corcho, con una sombra que se agita dentro"
+
+[[laminas]]
+archivo = "laminas/06_grabado-mansion.jpg"
+caja = [0.26, 0.12, 0.49]
+titulo = "El grabado"
+texto = "Una casa cualquiera a la luz de la luna. Cada vez que alguien lo mira, la imagen ha cambiado. M. R. James."
+alt = "Grabado de una mansión a la luz de la luna, con una figura oscura agachada en el césped"
+
+[[laminas]]
+archivo = "laminas/12_calavera.jpg"
+caja = [0.09, 0.0, 0.66]
+titulo = "La calavera"
+texto = "Vive en una sombrerera, en el armario de la alcoba. No le gusta que la cambien de sitio. F. Marion Crawford."
+alt = "Una calavera junto a una sombrerera abierta"
+
+[pieza]
+portada = "cubierta/el-libro-de-los-objetos-malditos_portada_ebook.jpg"
+interior = "../../../gabinete-coordinacion/privado/el-libro-de-los-objetos-malditos/interior/el-libro-de-los-objetos-malditos_interior_6x9.pdf"
+doble_pagina = 12
+titulo = "Catorce relatos, catorce objetos"
+texto_titulo = "Una pieza para leer y para conservar"
+texto = "Cada objeto tiene su ilustración, a página completa, frente al comienzo del relato. Aquí, la de «La pata de mono», en traducción íntegra. Al final, los «Expedientes reservados» reúnen la ficha de las catorce piezas. Encuadernación en tapa dura de 15,24 × 22,86 cm, 308 páginas en papel crema y el ex libris de la colección al principio."
+alt = "El libro de los objetos malditos en tapa dura y abierto por «La pata de mono», con su ilustración"
+
+[coleccion]
+titulo = "Otras puertas de Archivo Arcano"
+filas = ["Qué acecha", "Quién lo cuenta", "Qué guarda además"]
+
+[[coleccion.libros]]
+slug = "objetos-malditos"
+asin = "B0HPL6ZSRT"
+titulo = "El libro de los objetos malditos"
+portada = "../el-libro-de-los-objetos-malditos/cubierta/el-libro-de-los-objetos-malditos_portada_ebook.jpg"
+valores = ["Lo que conviene no comprar", "Jacobs, Stevenson, Poe, M. R. James y otros", "Catorce ilustraciones y los «Expedientes reservados»"]
+
+[[coleccion.libros]]
+slug = "el-fantasma-de-la-opera"
+asin = "B0HX8XWMMF"
+titulo = "El fantasma de la Ópera"
+portada = "../el-fantasma-de-la-opera/aplus/fuente/portada_tapa_dura.jpg"
+valores = ["Erik, el hombre de la máscara", "Gaston Leroux", "Cinco láminas de André Castaigne, de 1911"]
+
+[[coleccion.libros]]
+slug = "momias"
+asin = "B0HV9BKNDH"
+titulo = "El libro de las momias"
+portada = "../el-libro-de-las-momias/cubierta/el-libro-de-las-momias_portada_ebook.jpg"
+valores = ["Los muertos de Egipto", "De Heródoto a Lovecraft", "Doce láminas, con grabados de la Description de l’Égypte"]
+
+[[coleccion.libros]]
+slug = "licantropos"
+asin = "B0HTFB3YCF"
+titulo = "El libro de los licántropos"
+portada = "../el-libro-de-los-licantropos/cubierta/el-libro-de-los-licantropos_portada_ebook.jpg"
+valores = ["El hombre lobo", "De Petronio a Saki", "Actas de los procesos de licantropía"]
+
+[[coleccion.libros]]
+slug = "la-guerra-de-los-mundos"
+asin = "B0HW7ZKGH9"
+titulo = "La guerra de los mundos"
+portada = "../la-guerra-de-los-mundos/aplus/fuente/portada_tapa_dura.jpg"
+valores = ["Los marcianos", "H. G. Wells", "Dieciséis láminas de Warwick Goble"]

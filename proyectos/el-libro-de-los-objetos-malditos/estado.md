@@ -70,3 +70,6 @@
 - **16-12-2026: reedición SUBIDA a KDP por el responsable** (interior de 308 págs. y cubierta nueva, mismo ISBN).
 
 - 16-12-2026: ASIN de la tapa dura **B0HPL6ZSRT** (dato del responsable).
+
+## 23-12-2026 · Contenido A+
+- Preparado en `aplus/` con el estilo «Las cinco estancias» (petición del responsable, 23-12-2026). Doble página: «La pata de mono» (traducción de la casa).

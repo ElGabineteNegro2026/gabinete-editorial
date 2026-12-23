@@ -84,4 +84,4 @@
 - ISBN de KDP de la tapa dura: **9798155640530**. Interior regenerado: 348 págs. (sin cambios), fuentes incrustadas, créditos revisados. La cubierta vale salvo que la plantilla de KDP dé otra medida (14,634 × 10,417 in, lomo 1,059 in).
 
 ## Enviado a KDP
-- ASIN de la tapa dura dado por el responsable: **B0HX8XWMMF**. Pendiente: contenido A+ («Las cinco estancias»).
+- ASIN de la tapa dura dado por el responsable: **B0HX8XWMMF**. Contenido A+ preparado el 23-12-2026 (`aplus/`).
