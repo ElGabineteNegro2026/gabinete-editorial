@@ -11,11 +11,11 @@ Después, con *Añadir módulo*, crea estos cinco en este orden:
 - Imagen (970 × 600): `1_umbral.jpg` (1940 × 1200, la misma proporción, al doble).
 - Título: Antes de dar miedo, la momia fue un remedio
 - Texto: En las boticas del Renacimiento se vendía polvo de momia contra las contusiones. El miedo llegó después, con los sabios de Napoleón y las salas de los museos. Este libro sigue ese camino en orden, texto a texto: de la receta de los embalsamadores a la aventura que Houdini contó a Lovecraft.
-- Texto alternativo: Grabado en sepia: un explorador alza una antorcha ante una momia que se incorpora en su sarcófago, junto a la frase «Alguien tenía que despertarlos»
+- Texto alternativo: Una momia se incorpora ante un explorador con antorcha. «Alguien tenía que despertarlos»
 
 ## 2. Superposición estándar de imagen y texto · «La voz»
 - Imagen de fondo (1940 × 600): `2_voz.jpg`. **No lleva texto**: KDP lo prohíbe en este módulo.
-- Estilo del cuadro: **oscuro**; posición: **izquierda**.
+- Módulo «Superposición de texto **oscuro** e imagen estándar»: el cuadro sale siempre a la **derecha**.
 - Título del cuadro: (vacío)
 - Texto del cuadro (en cursiva): «…¿quién pondrá límite a las cosas oscuras que pueden encontrar quienes las buscan?»
 - Segunda línea, sin cursiva: — Arthur Conan Doyle, Lote n.º 249
@@ -31,7 +31,7 @@ Después, con *Añadir módulo*, crea estos cinco en este orden:
 - Imagen (970 × 600): `4_pieza.jpg` (1940 × 1200).
 - Título: Una pieza para leer y para conservar
 - Texto: La lámina va a página completa, frente al comienzo de cada relato, con su pie. Aquí, la de W. T. Smedley para «Lote n.º 249». Encuadernación en tapa dura de 15,24 × 22,86 cm, 290 páginas en papel crema y el ex libris de la colección al principio.
-- Texto alternativo: La edición en tapa dura de El libro de las momias junto al libro abierto por «Lote n.º 249», con la ilustración de W. T. Smedley
+- Texto alternativo: El libro de las momias en tapa dura y abierto por «Lote n.º 249», con la lámina de W. T. Smedley
 
 ## 5. Tabla comparativa estándar · «La colección»
 - Título: Otras puertas de Archivo Arcano

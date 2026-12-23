@@ -12,7 +12,7 @@ cuerpo = 112
 firma = "Petronio, Marie de France,|Marryat, Bierce, Saki y otros"
 texto_titulo = "El monstruo que sale de casa"
 texto = "El vampiro viene de la tumba y el fantasma, de otro tiempo. El hombre lobo sale de casa: le bastan un bosque cerca y una puerta que se abre sin ruido. En estas páginas casi nadie espera a la luna llena. Uno se transforma por un ungüento, por un pacto, por una herencia o porque es su naturaleza."
-alt = "Grabado en sepia: un hombre lobo entre las tumbas de una iglesia, bajo la luna, junto a la frase «Hay algo en el bosque que no termina de ser un animal»"
+alt = "Un hombre lobo entre tumbas. «Hay algo en el bosque que no termina de ser un animal»"
 
 [voz]
 ilustracion = "laminas/06_loba-harz_generada.jpg"
@@ -50,7 +50,7 @@ doble_pagina = 108
 titulo = "Trece textos y trece láminas"
 texto_titulo = "Una pieza para leer y para conservar"
 texto = "La lámina va a página completa, frente al comienzo de cada texto, con su pie. Aquí, el grabado de Émile Bayard para «Hugo el Lobo». Encuadernación en tapa dura de 15,24 × 22,86 cm, 288 páginas en papel crema y el ex libris de la colección al principio."
-alt = "La edición en tapa dura de El libro de los licántropos junto al libro abierto por «Hugo el Lobo», con el grabado de Émile Bayard"
+alt = "El libro de los licántropos en tapa dura y abierto por «Hugo el Lobo», con el grabado de Bayard"
 
 [coleccion]
 titulo = "Otras puertas de Archivo Arcano"

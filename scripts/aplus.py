@@ -140,12 +140,12 @@ def voz(c, p, base):
     im = papel_negro((W, H), p)
     il = Image.open(base / c["ilustracion"])
     il = ImageOps.crop(il, round(min(il.size) * .03))            # fuera el borde del escaneo
-    ancho = c.get("ancho", 1440)                                 # la ilustración entra por la derecha
+    ancho = c.get("ancho", 1440)                                 # la ilustración va a la izquierda: KDP pone el cuadro a la derecha
     il = duotono(encajar(il, (ancho, H), c.get("foco", (.5, .5))), p, c.get("gamma", 1.0))
-    im.paste(il, (W - ancho, 0), degradado((ancho, H), [(0, 0), (.3, .22), (.62, .95), (1, 1)]))
+    im.paste(il, (0, 0), degradado((ancho, H), [(0, 1), (.5, .97), (.78, .25), (1, 0)]))
     # Sin texto en la imagen: KDP lo prohíbe en este módulo («No incluya texto a la imagen de fondo; añádalo solo al
     # cuadro superpuesto», 22-12-2026). La cita y el autor se escriben en el cuadro superpuesto (fondo oscuro), que KDP
-    # coloca a la izquierda, sobre la zona oscura de la imagen.
+    # coloca siempre a la derecha, sobre la zona oscura de la imagen (comprobado en el editor, 23-12-2026).
     return im
 
 
@@ -268,7 +268,7 @@ def vista(cfg, ims, ancho, movil):
 
     def cuadro(y0, alto):
         """Simula el cuadro superpuesto de KDP (fondo oscuro, 70 % de opacidad) con la cita en la letra de Amazon."""
-        w = W - 2 * pad; bw = int(w * (0.9 if movil else 0.4)); x0 = pad + int(w * .04)
+        w = W - 2 * pad; bw = int(w * (0.9 if movil else 0.4)); x0 = pad + int(w * .96) - bw
         lineas_ = envolver(d, cfg["voz"]["cita"].replace("|", " "), C(15 if movil else 17), bw - 40 * s)
         bh = int(len(lineas_) * 17 * 1.4 * s + 52 * s)
         yb = y0 + max(0, (alto - bh) // 2)
@@ -328,7 +328,7 @@ def pasos(cfg, out):
          f"- Título: {u['texto_titulo']}", f"- Texto: {u['texto']}", f"- Texto alternativo: {u['alt']}", "",
          "## 2. Superposición estándar de imagen y texto · «La voz»",
          "- Imagen de fondo (1940 × 600): `2_voz.jpg`. **No lleva texto**: KDP lo prohíbe en este módulo.",
-         "- Estilo del cuadro: **oscuro**; posición: **izquierda**.",
+         "- Módulo «Superposición de texto **oscuro** e imagen estándar»: el cuadro sale siempre a la **derecha**.",
          f"- Título del cuadro: (vacío)", f"- Texto del cuadro (en cursiva): {v['cita'].replace('|', ' ')}",
          f"- Segunda línea, sin cursiva: {v['autor_cuadro']}", f"- Texto alternativo: {v['alt']}", "",
          "## 3. Tres imágenes y texto estándar · «Las láminas»",

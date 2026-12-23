@@ -11,11 +11,11 @@ Después, con *Añadir módulo*, crea estos cinco en este orden:
 - Imagen (970 × 600): `1_umbral.jpg` (1940 × 1200, la misma proporción, al doble).
 - Título: El monstruo que sale de casa
 - Texto: El vampiro viene de la tumba y el fantasma, de otro tiempo. El hombre lobo sale de casa: le bastan un bosque cerca y una puerta que se abre sin ruido. En estas páginas casi nadie espera a la luna llena. Uno se transforma por un ungüento, por un pacto, por una herencia o porque es su naturaleza.
-- Texto alternativo: Grabado en sepia: un hombre lobo entre las tumbas de una iglesia, bajo la luna, junto a la frase «Hay algo en el bosque que no termina de ser un animal»
+- Texto alternativo: Un hombre lobo entre tumbas. «Hay algo en el bosque que no termina de ser un animal»
 
 ## 2. Superposición estándar de imagen y texto · «La voz»
 - Imagen de fondo (1940 × 600): `2_voz.jpg`. **No lleva texto**: KDP lo prohíbe en este módulo.
-- Estilo del cuadro: **oscuro**; posición: **izquierda**.
+- Módulo «Superposición de texto **oscuro** e imagen estándar»: el cuadro sale siempre a la **derecha**.
 - Título del cuadro: (vacío)
 - Texto del cuadro (en cursiva): «…en cuanto se convirtió en lobo empezó a aullar y huyó al bosque.»
 - Segunda línea, sin cursiva: — Petronio, El soldado lobo
@@ -31,7 +31,7 @@ Después, con *Añadir módulo*, crea estos cinco en este orden:
 - Imagen (970 × 600): `4_pieza.jpg` (1940 × 1200).
 - Título: Una pieza para leer y para conservar
 - Texto: La lámina va a página completa, frente al comienzo de cada texto, con su pie. Aquí, el grabado de Émile Bayard para «Hugo el Lobo». Encuadernación en tapa dura de 15,24 × 22,86 cm, 288 páginas en papel crema y el ex libris de la colección al principio.
-- Texto alternativo: La edición en tapa dura de El libro de los licántropos junto al libro abierto por «Hugo el Lobo», con el grabado de Émile Bayard
+- Texto alternativo: El libro de los licántropos en tapa dura y abierto por «Hugo el Lobo», con el grabado de Bayard
 
 ## 5. Tabla comparativa estándar · «La colección»
 - Título: Otras puertas de Archivo Arcano

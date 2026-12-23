@@ -8,7 +8,7 @@ Se genera con `python3 scripts/aplus.py proyectos/<slug>` a partir de `proyectos
 | Estancia | Módulo de KDP | Imagen | Qué lleva |
 |---|---|---|---|
 | 1. El umbral | Encabezado de imagen con texto | 1940 × 1200 | La ilustración de la cubierta, sin el título, y la frase gancho |
-| 2. La voz | Superposición estándar de imagen y texto | 1940 × 600 | Una lámina **sin texto**; la cita literal y su autor van en el **cuadro superpuesto** de KDP (oscuro, a la izquierda) |
+| 2. La voz | Superposición estándar de imagen y texto | 1940 × 600 | Una lámina **sin texto**; la cita literal y su autor van en el **cuadro superpuesto** de KDP (oscuro, siempre a la derecha) |
 | 3. Las láminas | Tres imágenes y texto | 600 × 600 (×3) | Tres imágenes del interior, sin texto; título y pie en los campos de KDP |
 | 4. La pieza | Encabezado de imagen con texto | 1940 × 1200 | El libro cerrado y una doble página real del interior |
 | 5. La colección | Tabla comparativa | 300 × 600 (hasta 5) | El libro y otros cuatro de la colección, con enlace |
@@ -32,6 +32,8 @@ Se genera con `python3 scripts/aplus.py proyectos/<slug>` a partir de `proyectos
 ## Revisión del 22-12-2026 (normas de KDP)
 - **Superposición**: «No incluya texto a la imagen de fondo; añádalo solo al cuadro superpuesto» (página de ejemplos de KDP).
   Por eso la cita ya no se dibuja en la imagen.
+- **Cuadro a la derecha** (editor de KDP, 23-12-2026): no se puede mover, así que la ilustración va a la izquierda.
+- **Texto alternativo**: máximo 100 caracteres por imagen.
 - **Tres imágenes**: KDP desaconseja el texto en estas imágenes; elegir láminas que se entiendan en un cuadrado pequeño.
 - **No repetir la descripción**: KDP rechaza la información repetida. El texto de la estancia 4 habla de la edición
   (cómo se ve el libro), no del argumento ni de lo que ya cuenta la descripción.

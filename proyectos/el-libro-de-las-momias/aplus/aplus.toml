@@ -12,7 +12,7 @@ cuerpo = 120
 firma = "Poe, Gautier, Alcott,|Conan Doyle, Lovecraft y otros"
 texto_titulo = "Antes de dar miedo, la momia fue un remedio"
 texto = "En las boticas del Renacimiento se vendía polvo de momia contra las contusiones. El miedo llegó después, con los sabios de Napoleón y las salas de los museos. Este libro sigue ese camino en orden, texto a texto: de la receta de los embalsamadores a la aventura que Houdini contó a Lovecraft."
-alt = "Grabado en sepia: un explorador alza una antorcha ante una momia que se incorpora en su sarcófago, junto a la frase «Alguien tenía que despertarlos»"
+alt = "Una momia se incorpora ante un explorador con antorcha. «Alguien tenía que despertarlos»"
 
 [voz]
 ilustracion = "laminas/08_louvre_generada.jpg"
@@ -50,7 +50,7 @@ doble_pagina = 146
 titulo = "Doce textos y doce láminas"
 texto_titulo = "Una pieza para leer y para conservar"
 texto = "La lámina va a página completa, frente al comienzo de cada relato, con su pie. Aquí, la de W. T. Smedley para «Lote n.º 249». Encuadernación en tapa dura de 15,24 × 22,86 cm, 290 páginas en papel crema y el ex libris de la colección al principio."
-alt = "La edición en tapa dura de El libro de las momias junto al libro abierto por «Lote n.º 249», con la ilustración de W. T. Smedley"
+alt = "El libro de las momias en tapa dura y abierto por «Lote n.º 249», con la lámina de W. T. Smedley"
 
 [coleccion]
 titulo = "Otras puertas de Archivo Arcano"
