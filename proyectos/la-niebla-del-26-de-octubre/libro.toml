@@ -14,7 +14,7 @@ capitulos_en_impar = false
 
 [cubierta]
 # Propuesta única (3-12-2026): ilustración generada con la API de OpenAI; ver cubierta/CREDITOS.md.
-# Precio aprobado: 17,95 € tapa blanda.
+# Precio aprobado: 14,95 € tapa blanda (DC-14, 16-12-2026).
 ilustracion = "cubierta/ilustracion_20261203_1802_1_x2.png"   # propuesta única (OpenAI, 3-12-2026; ampliada ×2)
 grabado = false
 encuadre = [0.5, 0.4]

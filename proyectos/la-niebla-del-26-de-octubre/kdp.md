@@ -2,7 +2,7 @@
 
 Preparada por el Editor Jefe el 3-12-2026, en el orden de las pantallas de KDP. Mercado principal: Amazon.es.
 Límite Abisal, **vol. XXI**. Traducción propia del francés de once relatos de Maurice Renard (1909-1921). Prólogo,
-volumen y precio de la tapa blanda aprobados por el responsable (2 y 3-12-2026).
+volumen (3-12-2026) y precio de la tapa blanda (16-12-2026, DC-14) aprobados por el responsable.
 **Envío: semana de KDP del 27 de diciembre de 2026 al 2 de enero de 2027.** No crear el borrador antes del domingo 27.
 
 **Pendiente antes de subir**: aprobación de la cubierta (generada con la API de OpenAI, 3-12-2026), lectura de
@@ -80,12 +80,14 @@ Alternativa: «Literatura y ficción › Terror › Ocultismo y sobrenatural». 
 
 ## 4. Palabras clave (7 × ≤ 50 caracteres)
 
+Aprobadas por el responsable el 23-12-2026 (DC-17).
+
 | # | Palabra clave | Qué captura |
 |---|---|---|
 | 1 | `relatos de terror y ciencia ficción para adultos` | género |
 | 2 | `maravilloso científico literatura francesa` | el subgénero de Renard |
-| 3 | `autor de las manos de orlac y el peligro azul` | lectores que llegan por sus títulos conocidos |
-| 4 | `viajes en el tiempo prehistoria dinosaurios niebla` | el relato titular |
+| 3 | `ciencia ficción francesa clásica relatos` | el género y la época |
+| 4 | `viajes en el tiempo prehistoria dinosaurios` | el relato titular |
 | 5 | `cuentos fantásticos weird fiction horror cósmico` | lector de *weird* |
 | 6 | `hipnotismo rayos x sabios locos relatos raros` | temas de los relatos |
 | 7 | `regalo para amantes de la ciencia ficción` | intención de regalo |
@@ -103,7 +105,7 @@ Alternativa: «Literatura y ficción › Terror › Ocultismo y sobrenatural». 
 | Manuscrito | `interior/la-niebla-del-26-de-octubre_interior_6x9.pdf` (**286 páginas**, con «El viaje inmóvil») |
 | Cubierta | `cubierta/la-niebla-del-26-de-octubre_cubierta_kdp.pdf` (generada con la API de OpenAI, pendiente de aprobación): KDP debe pedir **12,965 × 9,250 in** (lomo 0,715 in, 286 págs. en crema). Si pide otra medida, no subirla y avisar al Editor Jefe. |
 | Territorios | Todos |
-| Precio (aprobado) | **17,95 €** (Amazon.es, IVA incluido; el mismo PVP en la tienda web, por la ley del precio fijo) · Amazon.com **18,99 $** · Reino Unido **15,49 £** · resto de mercados en euros: **17,95 €** |
+| Precio (aprobado el 16-12-2026, DC-14) | **14,95 €** (Amazon.es, IVA incluido; el mismo PVP en la tienda web, por la ley del precio fijo) · Amazon.com **14,99 $** · Reino Unido **12,99 £** · resto de mercados en euros: **14,95 €** |
 | Distribución ampliada | No |
 
 ---
