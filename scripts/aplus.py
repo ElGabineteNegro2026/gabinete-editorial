@@ -169,9 +169,11 @@ def pagina(pdf, n, alto):
         return im.resize((round(im.width * alto / im.height), alto), Image.LANCZOS)
 
 
-def libro_abierto(pdf, par, alto):
+def libro_abierto(pdf, par, alto, gris=False):
     """Doble página real del interior sobre papel crema, con la curva del medianil."""
     a, b = pagina(pdf, par, alto), pagina(pdf, par + 1, alto)
+    if gris:        # interior en blanco y negro: que la imagen no prometa láminas en color
+        a, b = a.convert("L").convert("RGB"), b.convert("L").convert("RGB")
     w = a.width
     pl = Image.new("RGB", (2 * w, alto))
     pl.paste(a, (0, 0)); pl.paste(b, (w, 0))
@@ -206,7 +208,7 @@ def pieza(c, p, base):
     d = ImageDraw.Draw(im)
     lineas(d, W // 2, 140, c["titulo"], f_titulo(c.get("cuerpo", 92)), rgb(p["texto"]), ancla="mm")
     filete(d, W // 2 - 280, W // 2 + 280, 226, p)
-    ab = libro_abierto(base / c["interior"], c["doble_pagina"], 800)
+    ab = libro_abierto(base / c["interior"], c["doble_pagina"], 800, c.get("interior_gris", False))
     con_sombra(im, ab, (W - 95 - ab.width, 300))
     t = Image.open(base / c["portada"]).convert("RGBA")
     t = t.resize((round(t.width * 780 / t.height), 780), Image.LANCZOS)
