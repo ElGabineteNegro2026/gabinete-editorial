@@ -127,4 +127,4 @@
 
 ## 23-12-2026 · Contenido A+ de Amazon
 - Tapa dura en línea en Amazon con el ASIN **B0HWWL1VSC** (sin ebook). A+ con «Las cinco estancias» en `aplus/`, a todo color
-  (paleta `bibliotheca-arcana`). Lo monta en KDP Claude, a petición del responsable.
+  (paleta `bibliotheca-arcana`). Montado en KDP y enviado a aprobación por Claude el 23-12-2026, a petición del responsable.
