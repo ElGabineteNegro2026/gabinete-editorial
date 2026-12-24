@@ -1,6 +1,6 @@
 ## TAM O’ SHANTER
 
-->*Robert Burns (1791)*<-
+-->*Robert Burns, «Tam o’ Shanter» (1791)*
 
 ->*De duendes y de fantasmas está este libro lleno.*<-
 

@@ -24,3 +24,13 @@ Abierto el 23-12-2026. Cada traductor añade al final (con `cat >>`) lo que afec
 01 `01_auto-de-fe.md` EL AUTO DE FE DE LOGROÑO · 02 `02_cervantes.md` LA CAÑIZARES · 03 `03_mather.md` EL PROCESO DE BRIDGET BISHOP · 04 `04_burns.md` TAM O’ SHANTER ·
 05 `05_merimee.md` LAS BRUJAS ESPAÑOLAS · 06 `06_gogol.md` EL VIY · 07 `07_hawthorne.md` EL JOVEN GOODMAN BROWN · 08 `08_becquer.md` LA TÍA CASCA ·
 09 `09_stevenson.md` JANET LA TORCIDA · 10 `10_freeman.md` LA NIÑA DE LA PUERTA · 11 `11_benson.md` LA NOCHE DE GAVON
+
+## Normas añadidas el 24-12-2026
+- Tras el título y la línea del autor, **nota de cabecera** de 50-90 palabras en un solo párrafo `> *…*` (de dónde viene el texto; sin destripar el final; solo datos comprobados).
+- Notas al pie: `palabra^[texto de la nota]` en la misma línea; el texto de la nota no puede contener corchetes `]`. Las del autor o editor antiguo, tal cual; las de la casa, mínimas, acabadas en «(*N. del T.*)».
+- `NN_autor.md` (notas): fuente, decisiones, dudas, avisos de contenido y 3-6 datos comprobables para el apéndice.
+- **Línea de autor (sustituye a la del primer apartado, para igualar con *Los amantes muertos*)**: `-->*Autor, «Título original» (año)*`, alineada a la derecha. Modelo: `../el-libro-de-los-amantes-muertos/texto/04_*.md`.
+
+## Añadido por 06 (Gógol), 24-12-2026
+- Nombres del relato, si se citan en prólogo, cabeceras o apéndice: **Jomá Brut, Jaliava** (no «Jalava»)**, Tiberi Gorobéts, Yavtuj, Dorosh, Spirid**; **el Viy** (título: EL VIY; en la línea de autor, «Viy»).
+- «Malorrusos / малороссияне» → «las gentes de la Pequeña Rusia». La aldea y la iglesia del sótnik no tienen nombre en el texto.
