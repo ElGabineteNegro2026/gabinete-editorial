@@ -64,7 +64,7 @@ inglés, el escocés y el francés, prólogo, apéndice y notas, de la casa. Lá
 |---|---|
 | ISBN | En trámite |
 | Tinta y papel | Blanco y negro, **papel crema** · 6 × 9 in, sin sangrado · acabado mate |
-| Manuscrito | `interior/el-libro-de-las-brujas_interior_6x9.pdf` (**244 páginas**) |
+| Manuscrito | `interior/el-libro-de-las-brujas_interior_6x9.pdf` (**246 páginas**) |
 | Cubierta | `cubierta/el-libro-de-las-brujas_cubierta_tapa_dura.pdf`, **lomo provisional** |
 | Precio (Amazon.es) | **24,95 €** tapa dura · **5,99 €** ebook (aprobados el 2-12-2026). Otros mercados: pendientes |
 
