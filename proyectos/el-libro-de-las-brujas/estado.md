@@ -21,7 +21,7 @@
 - **Texto completo** (11 textos). Traducidos Gógol (ruso, íntegro), Hawthorne, Mather, Stevenson (escocés), Freeman, Benson y Mérimée; Burns, en verso.
   Españoles, con solo la ortografía y la puntuación modernizadas: el *Auto de fe de Logroño* íntegro con las 60 notas de Moratín (≈ 25.000 palabras,
   reconstruido del impreso de 1820 y cotejado; dos páginas que faltan en ese ejemplar, suplidas con la BAE), Cervantes y Bécquer.
-- **Corrección independiente** de todos los textos menos el 01: `notas_traduccion/revision_2026-12-25.md`.
+- **Corrección independiente** de todos los textos, también del 01 (cotejado con la imagen del impreso de 1820): `notas_traduccion/revision_2026-12-25.md`.
 - **19 imágenes de época** (11 láminas y 8 en el texto; `laminas/CREDITOS.md`): Goya, Durero, Baldung, Van de Velde, las ilustraciones originales de
   Landseer (*Tam o’ Shanter*) y de Howard Pyle (*La niña de la puerta*), xilografías del *Compendium maleficarum* (1608).
 - **Maqueta: 244 páginas** (`interior/`), DOCX para Kindle Create y EPUB (`ebook/`).
@@ -33,5 +33,5 @@
 
 ## Avisos
 - El auto de fe recoge acusaciones atroces (niños, sexo con el demonio) arrancadas en un proceso inquisitorial. Se edita como documento; el apéndice lo dice.
-- El texto 01 no ha tenido corrección independiente. Lecturas de Cervantes sin cotejar con edición crítica (tabla en `02_cervantes.md`).
+- Lecturas de Cervantes sin cotejar con edición crítica (tabla en `02_cervantes.md`).
 - Las láminas de Goya, Durero y Baldung incluyen desnudos.
