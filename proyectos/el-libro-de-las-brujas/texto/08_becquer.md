@@ -2,7 +2,7 @@
 
 -->*Gustavo Adolfo Bécquer, «Cartas desde mi celda», VI (1864)*
 
-> *En 1864, Gustavo Adolfo Bécquer (1836-1870) se retiró a reponer la salud al monasterio de Veruela, al pie del Moncayo, y desde allí envió a* El Contemporáneo*, de Madrid, las cartas que luego se llamaron* Desde mi celda*. En la sexta cuenta una excursión al pueblo vecino de Trasmoz, cuyo castillo tenía fama de ser punto de reunión de brujas. Un pastor le advierte de que no tome cierta senda, y le explica por qué. No habla de leyendas antiguas: habla de hace tres años.*
+> *A finales de 1863, Gustavo Adolfo Bécquer (1836-1870) se retiró a reponer la salud al monasterio de Veruela, al pie del Moncayo, y desde allí envió en 1864 a* El Contemporáneo*, de Madrid, las cartas que luego se llamaron* Desde mi celda*. En la sexta cuenta una excursión al pueblo vecino de Trasmoz, cuyo castillo tenía fama de ser punto de reunión de brujas. Un pastor le advierte de que no tome cierta senda, y le explica por qué. No habla de leyendas antiguas: habla de hace tres años.*
 
 Queridos amigos:
 

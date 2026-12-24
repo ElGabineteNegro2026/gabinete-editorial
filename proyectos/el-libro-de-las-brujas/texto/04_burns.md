@@ -2,7 +2,7 @@
 
 -->*Robert Burns, «Tam o’ Shanter» (1791)*
 
-> *Francis Grose, anticuario y dibujante, preparaba sus* Antiquities of Scotland *cuando Robert Burns (1759-1796) le pidió que incluyera la iglesia en ruinas de Alloway, junto al Doon, la tierra natal del poeta. Grose aceptó, a condición de recibir un texto que acompañase el grabado. Burns, que conocía varias historias de brujas sobre aquellos muros, le entregó este cuento en verso, compuesto en 1790 y publicado al año siguiente: la noche de mercado en que un labrador bebió más de la cuenta y emprendió, a caballo, la vuelta a casa.*
+> *Francis Grose, anticuario y dibujante, preparaba sus* Antiquities of Scotland *cuando Robert Burns (1759-1796) le pidió que incluyera la iglesia en ruinas de Alloway, su tierra natal, a orillas del Doon. Grose aceptó, a condición de recibir un texto que acompañase el grabado. Burns, que conocía varias historias de brujas sobre aquellos muros, le entregó este cuento en verso, compuesto en 1790 y publicado al año siguiente: la noche de mercado en que un labrador bebió más de la cuenta y emprendió, a caballo, la vuelta a casa.*
 
 ->Cuento<-
 
@@ -99,7 +99,7 @@
 | los minutos, todo gusto.
 | Reyes habrá con fortuna;
 | Tam, en la gloria, y ninguna
-| pena del mundo le alcanza:
+| pena del mundo lo alcanza:
 | ¡a todas las tiene a raya!
 
 | Mas son los gustos del hombre
@@ -177,7 +177,7 @@
 | Tanto espumaba la jarra
 | de Tam en la calabaza
 | que los diablos, la verdad,
-| valen un ochavo ya.
+| no valen ni ochavo ya.
 | Mas Meg se planta, pasmada,
 | y solo, bien hostigada
 | de mano y talón, se anima

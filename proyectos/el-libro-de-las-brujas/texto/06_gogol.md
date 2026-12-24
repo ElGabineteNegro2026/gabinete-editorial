@@ -34,7 +34,7 @@ El teólogo era un hombre alto, ancho de hombros y de condición rarísima: todo
 
 El filósofo Jomá Brut era de genio alegre. Le gustaba mucho estar tumbado y fumar en pipa. Cuando bebía, no dejaba nunca de contratar músicos y bailar el *tropak*. Probaba a menudo los *garbanzos gordos*, pero con una indiferencia muy filosófica, diciendo que lo que ha de ser no se puede evitar.
 
-El retórico Tiberi Gorobéts aún no tenía derecho a llevar bigote, beber aguardiente ni fumar en pipa. No llevaba más que el mechón de los cosacos en la cabeza rapada, y por eso su carácter estaba en aquel tiempo poco formado; pero, a juzgar por los grandes chichones con que solía presentarse en clase, cabía suponer que saldría de él un buen guerrero. El teólogo Jaliava y el filósofo Jomá le tiraban con frecuencia del mechón en señal de protección y lo empleaban en calidad de emisario.
+El retórico Tiberi Gorobéts aún no tenía derecho a llevar bigote, beber aguardiente ni fumar en pipa. No llevaba más que el mechón de los cosacos en la cabeza rapada, y por eso su carácter estaba en aquel tiempo poco formado; pero, a juzgar por los grandes chichones en la frente con que solía presentarse en clase, cabía suponer que saldría de él un buen guerrero. El teólogo Jaliava y el filósofo Jomá le tiraban con frecuencia del mechón en señal de protección y lo empleaban en calidad de emisario.
 
 Caía ya la tarde cuando dejaron el camino real. El sol acababa de ponerse y duraba aún en el aire la tibieza del día. El teólogo y el filósofo andaban en silencio, fumando sus pipas; el retórico Tiberi Gorobéts descabezaba a palos los cardos que crecían a la orilla del camino. Este corría entre grupos dispersos de robles y avellanos que cubrían la pradera. Lomas y montecillos, verdes y redondos como cúpulas, cortaban de cuando en cuando la llanura. En dos lugares había asomado un campo de centeno en sazón, señal de que pronto aparecería alguna aldea. Pero hacía más de una hora que habían dejado atrás los sembrados y seguían sin encontrar vivienda alguna. El crepúsculo había oscurecido el cielo por completo, y solo en poniente palidecía un resto de resplandor encarnado.
 
@@ -48,7 +48,7 @@ El teólogo calló, miró en derredor, volvió a meterse la pipa en la boca, y t
 
 Pero entretanto se había hecho de noche, y una noche bastante oscura. Unas nubes no muy grandes aumentaban la negrura y, según todos los indicios, no había que esperar ni estrellas ni luna. Los internos notaron que se habían extraviado y que hacía rato que no iban por el camino.
 
-El filósofo, después de tantear con los pies en todas direcciones, dijo al fin con voz entrecortada:
+El filósofo, después de tantear con los pies en todas direcciones, dijo al fin, con sequedad:
 
 —¿Y el camino? ¿Dónde está?
 
@@ -94,7 +94,7 @@ Rechinó la puerta de una de las casas, y un minuto después los internos vieron
 
 —No puede ser —refunfuñó la vieja—. Tengo el corral lleno de gente y todos los rincones de la casa ocupados. ¿Dónde os meto? ¡Y encima, qué gente tan grandullona y tan robusta! Se me vendría abajo la casa si os diera cobijo. Ya conozco yo a esos filósofos y teólogos. Como se ponga una a recibir borrachos de esos, pronto se queda sin corral. ¡Fuera! ¡Fuera! Aquí no hay sitio para vosotros.
 
-—¡Ten compasión, abuelita! ¿Cómo vas a permitir que unas almas cristianas se pierdan sin más ni más? Mételos donde quieras. Y si hacemos algo, cualquier cosa, lo que sea o lo de más allá, que se nos sequen las manos y que nos pase lo que solo Dios sabe. ¡Ea!
+—¡Ten compasión, abuelita! ¿Cómo vas a permitir que unas almas cristianas se pierdan sin más ni más? Métenos donde quieras. Y si hacemos algo, cualquier cosa, lo que sea o lo de más allá, que se nos sequen las manos y que nos pase lo que solo Dios sabe. ¡Ea!
 
 La vieja pareció ablandarse un poco.
 
@@ -280,7 +280,7 @@ Salieron al zaguán. El sótnik abrió la puerta de otra sala, que estaba frente
 
 —No me duele, hija mía queridísima, que en la flor de tus años, sin llegar al término señalado, hayas dejado la tierra para tristeza y amargura mía. Lo que me duele, palomita mía, es no saber quién fue, qué enemigo feroz, el causante de tu muerte. Y si yo supiera quién pudo tan solo pensar en ofenderte, o decir siquiera algo malo de ti, juro por Dios que no volvería a ver a sus hijos, si es tan viejo como yo; ni a su padre y a su madre, si está aún en la flor de la edad; y que su cuerpo sería arrojado por pasto a las aves y a las fieras de la estepa. Pero, ¡ay de mí, caléndula de los campos, codorniz mía, lucero mío!, pasaré lo que me queda de vida sin una alegría, enjugándome con el faldón las lágrimas menudas que corren de mis viejos ojos, mientras mi enemigo se divierte y se ríe a escondidas del anciano achacoso…
 
-Se detuvo, y la causa fue el dolor desgarrador, que se resolvió en un diluvio de lágrimas.
+Se detuvo: se lo impedía un dolor desgarrador, que se resolvió en un diluvio de lágrimas.
 
 Al filósofo lo conmovió tan inconsolable pesadumbre. Tosió y soltó un carraspeo sordo para aclararse un poco la voz.
 
@@ -446,7 +446,7 @@ Los que entraron a relevar al filósofo lo hallaron medio muerto. Tenía la espa
 
 El corro que se había formado a su alrededor bajó la cabeza al oír estas palabras. Hasta un rapazuelo, a quien toda la servidumbre se creía con derecho a nombrar su apoderado cuando se trataba de limpiar la cuadra o acarrear agua, hasta aquel pobre rapaz se quedó también con la boca abierta.
 
-En ese momento pasaba por allí una mujer no del todo madura aún, con una saya muy ceñida que ponía de relieve su talle redondo y firme; era la ayudanta de la vieja cocinera, coqueta terrible, que siempre encontraba algo que prenderse en la cofia: un trozo de cinta, un clavel o hasta un papelito, si no había otra cosa.
+En ese momento pasaba por allí una mujer todavía no muy entrada en años, con una saya muy ceñida que ponía de relieve su talle redondo y firme; era la ayudanta de la vieja cocinera, coqueta terrible, que siempre encontraba algo que prenderse en la cofia: un trozo de cinta, un clavel o hasta un papelito, si no había otra cosa.
 
 —¡Buenos días, Jomá! —dijo al ver al filósofo—. ¡Ay, ay, ay! Pero ¿qué te ha pasado? —exclamó juntando las manos.
 

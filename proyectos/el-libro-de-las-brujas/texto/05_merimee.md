@@ -2,7 +2,7 @@
 
 -->*Prosper Mérimée, «Les Sorcières espagnoles» (1833)*
 
-> *Es la última de las* Cartas de España*, que Prosper Mérimée (1803-1870) fue publicando en la* Revue de Paris *entre 1831 y 1833, recuerdo de su primer viaje a la Península; está fechada en Valencia, en noviembre de 1830. El futuro autor de* Carmen *va a Murviedro, la antigua Sagunto, a ver ruinas romanas que no le importan nada, y encuentra algo mucho mejor: un guía hablador, tres días de camino y una venta en la que el hombre no quiere entrar de ninguna manera.*
+> *Es la última de las* Cartas de España*, que Prosper Mérimée (1803-1870) fue publicando en la* Revue de Paris *entre 1831 y 1833, recuerdo de su primer viaje a la Península; está fechada en Valencia, en noviembre de 1830. El futuro autor de* Carmen *va a Murviedro, la antigua Sagunto, a ver ruinas romanas que no le importan nada, y encuentra algo mucho mejor: un guía hablador, tres días de camino y una taberna en la que el hombre no quiere entrar de ninguna manera.*
 
 Las antigüedades, sobre todo las romanas, me conmueven poco. No sé cómo me dejé convencer para ir a Murviedro a ver lo que queda de Sagunto. Saqué de ello mucho cansancio, comí mal y no vi absolutamente nada. Cuando se viaja, atormenta sin cesar el temor de no poder contestar que sí a esa pregunta inevitable que nos espera a la vuelta: «Habrá visto usted, sin duda…». ¿Por qué he de estar obligado a ver lo que han visto los demás? Yo no viajo con un fin determinado; no soy anticuario. Tengo los nervios curtidos contra las emociones sentimentales, y no sé si recuerdo con más gusto el viejo ciprés de los zegríes, en el Generalife, o las granadas y las excelentes uvas sin pepitas que me comí al pie de aquel árbol venerable.
 
@@ -14,7 +14,7 @@ No olvidaré jamás un saco de bellotas dulces que Mi Señoría compró para lle
 
 Vicente, aunque había corrido mundo, pues había vendido horchata en Madrid, tenía su buena parte de las supersticiones de sus paisanos. Era muy devoto, y, en los tres días que pasamos juntos, tuve ocasión de ver qué curiosa religión era la suya. Dios no le preocupaba gran cosa, y nunca hablaba de él más que con indiferencia. Pero los santos, y sobre todo la Virgen, se llevaban todos sus homenajes. Me hacía pensar en esos viejos pretendientes, consumados en el oficio, cuya máxima es que más vale tener amigos en las oficinas que la protección del mismísimo ministro.
 
-Para comprender su devoción a la santa Virgen hay que saber que en España hay Vírgenes y Vírgenes. Cada ciudad tiene la suya y se burla de la de los vecinos. La Virgen de Peñíscola, pequeña población que había visto nacer al honorable Vicente, valía más, según él, que todas las otras juntas.
+Para comprender su devoción a la Virgen hay que saber que en España hay Vírgenes y Vírgenes. Cada ciudad tiene la suya y se burla de la de los vecinos. La Virgen de Peñíscola, pequeña población que había visto nacer al honorable Vicente, valía más, según él, que todas las otras juntas.
 
 —Pero —le dije un día—, ¿es que hay varias Vírgenes?
 

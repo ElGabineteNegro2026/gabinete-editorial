@@ -2,11 +2,11 @@
 
 -->*Mary E. Wilkins Freeman, «The Little Maid at the Door» (1892)*
 
-> *Mary E. Wilkins Freeman (1852-1930), gran cronista de la vida callada de Nueva Inglaterra, publicó este relato en el* Harper’s New Monthly Magazine *de febrero de 1892, con ilustración de Howard Pyle, y lo recogió en 1898 en* Silence, and Other Stories. *Los Proctor, los Putnam y Cotton Mather existieron: en la primavera de 1692, John y Elizabeth Proctor fueron encarcelados por brujería. La autora imagina lo que pudo ocurrir entretanto en la casa vacía, junto al camino de Boston, adonde nadie se atrevía a acercarse.*
+> *Mary E. Wilkins Freeman (1852-1930), gran cronista de la vida callada de Nueva Inglaterra, publicó este relato en el* Harper’s New Monthly Magazine *de febrero de 1892, con ilustración de Howard Pyle, y lo recogió en 1898 en* Silence, and Other Stories*. Los Proctor, los Putnam y Cotton Mather existieron: en la primavera de 1692, John y Elizabeth Proctor fueron encarcelados por brujería. La autora imagina lo que pudo ocurrir entretanto en la casa vacía, junto al camino de Boston, adonde nadie se atrevía a acercarse.*
 
 Joseph Bayley y su mujer, Ann, venían a caballo de la aldea de Salem. Habían salido de su casa de Newbury el día anterior y pasado la noche en la aldea, con un pariente, el sargento Thomas Putnam; iban a Boston, a las elecciones. El camino serpenteaba por los bosques entre Salem y Lynn, y hacía ya un buen rato que no pasaban ante una casa.
 
-Mayo tocaba a su fin; estaban en flor los claveles silvestres y las zarzas. Llenaba los bosques una fragancia indefinida y compuesta, hecha del aliento de miríadas de plantas verdes y de flores vistas y ocultas, como un ramillete de la propia primavera. Los árboles, recién vestidos de hoja, daban unas sombras que formaban parte, tanto como las flores nuevas, de la tierna sorpresa de la estación. Temblaban con delicadeza ante Joseph Bayley y su mujer, sobre los lomos de hierba del camino, pero ellos no reparaban en ellas. Sus propias figuraciones proyectaban sombras gigantescas que eclipsaban el dulce espectáculo de la primavera y casi sus propias personas. Aquel año salieron las hojas y se abrieron las flores en vano para las gentes de la aldea de Salem y sus contornos. Había una epidemia, una enfermedad del espíritu que volvía sordo y ciego a todo lo que no fueran sus dolores.
+Mayo tocaba a su fin; estaban en flor los claveles silvestres y las zarzas. Llenaba los bosques una fragancia indefinida y compuesta, hecha del aliento de miríadas de plantas verdes y de flores vistas y ocultas, como un ramillete de la propia primavera. Los árboles, recién vestidos de hoja, daban unas sombras que formaban parte, tanto como las flores nuevas, de la tierna sorpresa de la estación. Temblaban con delicadeza ante Joseph Bayley y su mujer, sobre los lomos de hierba del camino, pero ellos no reparaban en ellas. Sus figuraciones proyectaban sombras gigantescas que eclipsaban el dulce espectáculo de la primavera y casi sus propias personas. Aquel año salieron las hojas y se abrieron las flores en vano para las gentes de la aldea de Salem y sus contornos. Había una epidemia, una enfermedad del espíritu que volvía sordo y ciego a todo lo que no fueran sus dolores.
 
 Ann Bayley, en la grupa, se apretaba contra la espalda de su marido; por encima del hombro de él, sus ojos temerosos escudriñaban el camino. Era una mujer joven y hermosa; llevaba su mejor manto, de seda de color sufrido, y una fina capucha negra rematada por un lazo, pero no pensaba en eso.
 
@@ -52,9 +52,9 @@ El caballo se lanzó adelante. Hubo un gran crujido entre las matas de laurel, a
 
 El caballo tomó el camino a trote vivo. Ann no dejaba de mirar atrás y se sobresaltaba con cada ruido del bosque.
 
-—¿Recordáis lo que contó anoche Samuel Endicott? —dijo, estremecida—. Que, en su viaje a las Barbados, estando sentado en el molinete una noche de luna clara, lo sacudieron con violencia y vio la aparición de esa bruja, la comadre Bradbury, con una cofia blanca y un pañuelo blanco al cuello. Era una historia espantosa.
+—¿Recordáis lo que contó anoche Samuel Endicott? —dijo, estremecida—. Que, en su viaje a Barbados, estando sentado en el molinete una noche de luna clara, lo sacudieron con violencia y vio la aparición de esa bruja, la comadre Bradbury, con una cofia blanca y un pañuelo blanco al cuello. Era una historia espantosa.
 
-—Nada fue al lado de lo que vieron Mercy Lewis y Ann, la hija del sargento Thomas Putnam, cuando la comadre Proctor las acometió y a punto estuvo de ahogarlas. ¿Sabéis que antes de media milla hemos de pasar ante la casa de los Proctor?
+—Nada fue al lado de ver a Mercy Lewis y a Ann, la hija del sargento Thomas Putnam, cuando la comadre Proctor las acometió y a punto estuvo de ahogarlas. ¿Sabéis que antes de media milla hemos de pasar ante la casa de los Proctor?
 
 Ann exhaló un suspiro estremecido.
 
@@ -80,9 +80,9 @@ Joseph sacudió con furia las riendas sobre el lomo del caballo y le gritó en v
 
 —¿Lo visteis? —jadeó Ann cuando salieron a un lugar más claro—. ¿No era un hombre negro?
 
-—No temáis; lo hemos dejado atrás —dijo su marido, con el rostro enjuto y vehemente orgullosamente vuelto hacia delante.
+—No temáis; lo hemos dejado atrás —dijo su marido, con el rostro enjuto y vehemente vuelto con orgullo hacia delante.
 
-—¡Quién estuviera a salvo en nuestra casa de Newbury! —gimió Ann—. Ojalá no hubiéramos salido nunca. ¿No creéis que el doctor Mather volverá con nosotros de Boston, para tener a raya a las brujas? Si él no quiere, allí me quedaré para siempre. Nunca más pasaré de otro modo por este camino espantoso. ¿Qué es eso? ¡Oh! ¿Qué es eso? Una voz que sale del bosque como un gran rugido. *¡Joseph!* ¿Qué es *eso*? Era un gato negro, que cruzó el camino y se metió en las matas. Era un gato negro. ¡Joseph, volvámonos! No; el hombre negro está detrás de nosotros, y la bestia. ¿Qué haremos? ¿Qué haremos? ¡Oh, oh, que empiezan a darme sacudidas como a Ann y a Mercy anoche! ¡Se me mueven los pies y no puedo pararlos! ¡Ahora me clavan un alfiler en el brazo! ¡Me pellizcan! ¡Tengo unos dedos en la garganta! ¡Joseph! ¡Joseph!
+—¡Quién estuviera a salvo en nuestra casa de Newbury! —gimió Ann—. Ojalá no hubiéramos salido nunca. ¿No creéis que el doctor Mather volverá con nosotros de Boston, para tener a raya a las brujas? Si él no quiere, allí me quedaré para siempre. De otro modo, nunca más pasaré por este camino espantoso. ¿Qué es eso? ¡Oh! ¿Qué es eso? Una voz que sale del bosque como un gran rugido. *¡Joseph!* ¿Qué es *eso*? Era un gato negro, que cruzó el camino y se metió en las matas. Era un gato negro. ¡Joseph, volvámonos! No; el hombre negro está detrás de nosotros, y la bestia. ¿Qué haremos? ¿Qué haremos? ¡Oh, oh, que empiezan a darme sacudidas como a Ann y a Mercy anoche! ¡Se me mueven los pies y no puedo pararlos! ¡Ahora me clavan un alfiler en el brazo! ¡Me pellizcan! ¡Tengo unos dedos en la garganta! ¡Joseph! ¡Joseph!
 
 —¡Rezad, amor mío! —gritó Joseph—. ¡Rezad! No tengáis miedo. Eso los ahuyentará. ¡Fuera, comadre Bradbury! ¡Fuera, comadre Proctor! ¡Rezad, rezad!
 
@@ -160,7 +160,7 @@ Ella se echó a reír.
 
 —Hace nada teníais miedo —dijo Joseph—. ¿Ya no lo tenéis?
 
-Los ojos azules la miraron con agudeza.
+Sus ojos azules se clavaron en los de ella.
 
 Ella le sostuvo la mirada, seria e inocente.
 
@@ -276,7 +276,7 @@ La niña negó dulcemente con la cabeza.
 
 —Sí te acuerdas. Dímelo, Abigail.
 
-—Vino la bestia negra por la noche y se lo comió todo, y también la vaca, y el becerro, y los caballos.
+—Vino la bestia negra por la noche y se lo comió todo, y a la vaca también, y al becerro, y a los caballos.
 
 —¡La bestia negra!
 
@@ -302,7 +302,7 @@ También Sarah salió a la puerta, y miró camino arriba y camino abajo. A lo le
 
 —Sois vos, Sarah; habéis vuelto sana y salva —exclamó con ardor, y quiso rodearla con el brazo; pero ella se mantuvo aparte, severa.
 
-—¿Y por quién más me tomabais, por mi aparición? —dijo con voz dura.
+—¿Por qué otra cosa me tomabais? ¿Por mi aparición? —dijo con voz dura.
 
 —¡Amor mío!
 
@@ -314,7 +314,7 @@ El joven la tomó en sus brazos con ademán resuelto; y ella no lo rechazó, sin
 
 —Robaron la comida por la noche —dijo Sarah—, y los caballos, y la vaca y el becerro. Ahora mismo, de camino a casa, he encontrado a la vaca perdida en el bosque, y la he traído y la he ordeñado; mas Abigail apenas ha querido una cucharada de leche tibia. Muy poco ha comido en tres días, y ha estado fuera de sí de miedo, al verse sola. Siempre ha sido una niña delicada, y ahora temo que tenga calentura y que se muera, estando lejos su madre.
 
-—Iré por la mía, amor mío —dijo David Carr con vehemencia.
+—Iré en busca de mi madre, amor mío —dijo David Carr con vehemencia.
 
 —Traedla al amparo de la noche, entonces —dijo Sarah—; de otro modo pueden sospechar de ella, si viene a esta taberna de brujas, como la llaman. Oh, David, ¿creéis que vendrá? Me hallo en gran aprieto.
 
@@ -336,7 +336,7 @@ A la mañana siguiente del entierro de la niña Abigail Proctor, Joseph Bayley y
 
 Al acercarse a la casa de los Proctor se habló mucho de ella y de sus moradores; hubo muchos relatos extraños y espantosos, y muchas piadosas condenas. Y al llegar a la curva del camino vieron de pronto a un joven y a una muchacha alta y rubia, de pie en la orilla, junto a unos arbustos de flor blanca. Y Sarah Proctor, aun con su hermanita Abigail muerta y sus padres en peligro de muerte, le sonreía por un instante a David Carr, porque el amor y la esperanza en medio de la tragedia, que hacen posible a Dios, y el egoísmo del amor, que hace posible la vida, la habían alcanzado a su pesar.
 
-Pero cuando vio acercarse la cabalgata, el brillo de los ricos ropajes, y oyó los cascos y el tintineo, la sonrisa se le borró al punto, y se quedó detrás de David, entre los alisos blancos. Y David se plantó delante de ella y miró pasar a los señores con un ceño severo y desafiante. Y el gran Cotton Mather miró a su vez aquel hermoso rostro blanco que surgía de las matas como una flor más, y se preguntó para sí si sería el rostro de una bruja.
+Pero cuando vio acercarse la cabalgata, el brillo de los ricos ropajes, y oyó los cascos y el tintineo, la sonrisa se le borró al punto, y se quedó detrás de David, entre los arbustos blancos. Y David se plantó delante de ella y miró pasar a los señores con un ceño severo y desafiante. Y el gran Cotton Mather miró a su vez aquel hermoso rostro blanco que surgía de las matas como una flor más, y se preguntó para sí si sería el rostro de una bruja.
 
 Pero la comadre Ann Bayley no pensaba más que en la niña de la puerta. Y cuando llegaron ante la casa de los Proctor se asomó con afán desde la grupa, y sonrió, y le tiró un beso con la mano.
 
