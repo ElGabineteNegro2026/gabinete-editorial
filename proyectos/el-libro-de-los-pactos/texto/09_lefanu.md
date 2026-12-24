@@ -175,6 +175,6 @@ La misma dama, muy alarmada ya, llamó con violencia; no hubo respuesta. Volvió
 
 El entierro se celebró casi con esplendor. El cuerpo, trasladado a Dublín conforme a las últimas instrucciones de sir Robert, recibió allí sepultura entre los antiguos muros de la iglesia de Saint Audoen, donde he leído el epitafio que declara la edad y los títulos de aquel polvo. Ni blasón pintado ni lápida de mármol han servido para rescatar del olvido la historia del muerto, cuyo nombre mismo no tardará en desmoronarse con la piedra en que está labrado^[Esta profecía se ha cumplido después, pues se ha dejado que cayera en completa ruina la nave en que fueron depositados los restos de sir Robert; y el sepulcro que señalaba su tumba, con otros monumentos más curiosos, forma hoy una sola masa indistinta de escombros.]:
 
-| *Et sunt sua fata sepulchris*^[«Y también los sepulcros tienen su destino». Adapta un verso de Juvenal, *Sátiras*, X, 146 (*N. del T.*).].
+| *Et sunt sua fata sepulchris*^[«Y también los sepulcros tienen su destino». Adapta un verso de Juvenal, *Sátiras*, X, 146. (*N. del T.*)].
 
 Los sucesos que he consignado no son imaginarios. Son *hechos*; y vive una persona cuya autoridad nadie osaría poner en duda, que podría confirmar la exactitud de cuanto he escrito, y ello, además, con todos los pormenores de un testigo ocular^[Por una nota veo que este escrito es de 1803. La dama a quien se alude es, según creo, la señorita Mary F——d. No se casó nunca, y sobrevivió a sus dos hermanas hasta alcanzar una edad muy avanzada.].

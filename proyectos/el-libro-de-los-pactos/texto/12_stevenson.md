@@ -2,13 +2,13 @@
 
 -->*Robert Louis Stevenson, «The Bottle Imp» (1891)*
 
-> *Robert Louis Stevenson (1850-1894) pasó cinco meses en Hawaii en 1889, y de aquellas islas trajo el escenario de este cuento. La idea venía de más lejos: del* spiritus familiaris *de las leyendas alemanas, que el teatro londinense había llevado a escena en 1828. Se publicó en 1891, en inglés y en samoano, y pasó luego al volumen* Island Nights’ Entertainments *(1893). Un marinero hawaiano compra una botella que concede cuanto se le pide, y que solo puede venderse por menos de lo que costó.*
+> *Robert Louis Stevenson (1850-1894) pasó cinco meses en Hawái en 1889, y de aquellas islas trajo el escenario de este cuento. La idea venía de más lejos: del* spiritus familiaris *de las leyendas alemanas, que el teatro londinense había llevado a escena en 1828. Se publicó en 1891, en inglés y en samoano, y pasó luego al volumen* Island Nights’ Entertainments *(1893). Un marinero hawaiano compra una botella que concede cuanto se le pide, y que solo puede venderse por menos de lo que costó.*
 
 NOTA. — Cualquier estudioso de ese producto tan poco literario que es el teatro inglés de principios de siglo reconocerá aquí el título y la idea de partida de una pieza que en su día hizo popular el temible O. Smith. La idea de partida está ahí, y es idéntica, y aun así espero haber hecho de ella una cosa nueva. Y el hecho de que el cuento se concibiera y escribiera para un público polinesio acaso le preste, más cerca de casa, algún interés añadido. — R. L. S.
 
 ***
 
-Había un hombre de la isla de Hawaii al que llamaré Keawe, pues lo cierto es que vive todavía y su nombre ha de guardarse en secreto; pero nació no lejos de Honaunau, donde los huesos de Keawe el Grande yacen escondidos en una cueva. Este hombre era pobre, valiente y activo; sabía leer y escribir como un maestro de escuela; era además un marinero de primera, había navegado algún tiempo en los vapores de las islas y había gobernado una ballenera en la costa de Hamakua. Al cabo se le metió a Keawe en la cabeza ver el gran mundo y las ciudades extranjeras, y se embarcó en un navío que iba a San Francisco.
+Había un hombre de la isla de Hawái al que llamaré Keawe, pues lo cierto es que vive todavía y su nombre ha de guardarse en secreto; pero nació no lejos de Honaunau, donde los huesos de Keawe el Grande yacen escondidos en una cueva. Este hombre era pobre, valiente y activo; sabía leer y escribir como un maestro de escuela; era además un marinero de primera, había navegado algún tiempo en los vapores de las islas y había gobernado una ballenera en la costa de Hamakua. Al cabo se le metió a Keawe en la cabeza ver el gran mundo y las ciudades extranjeras, y se embarcó en un navío que iba a San Francisco.
 
 Es una hermosa ciudad, con un hermoso puerto y gente rica sin cuento; y hay en ella, sobre todo, una colina que está cubierta de palacios. Por esa colina paseaba un día Keawe, con el bolsillo lleno de dinero, mirando con gusto las grandes casas a un lado y a otro. «¡Qué casas tan hermosas! —iba pensando—. ¡Y qué felices deben de ser los que viven en ellas y no se inquietan por el día de mañana!». En esto pensaba cuando llegó a la altura de una casa más pequeña que otras, pero toda ella acabada y embellecida como un juguete; los escalones de aquella casa brillaban como la plata, los arriates del jardín florecían como guirnaldas y las ventanas relucían como el diamante; y Keawe se detuvo, maravillado de la excelencia de cuanto veía. Y, al detenerse, reparó en un hombre que lo miraba a través de una ventana tan clara que Keawe podía verlo como se ve un pez en una poza del arrecife. Era un hombre entrado en años, calvo y de barba negra; tenía el rostro cargado de pena y suspiraba con amargura. Y la verdad es que, mientras Keawe miraba hacia dentro al hombre y el hombre miraba hacia fuera a Keawe, cada uno envidiaba al otro.
 
@@ -40,7 +40,7 @@ Keawe tomó la botella y la estrelló contra el suelo hasta que se cansó; pero 
 
 —Extraña cosa es esta —dijo Keawe—. Porque, por el tacto y por la vista, la botella debería ser de vidrio.
 
-—Y de vidrio es —respondió el hombre, suspirando más hondo que nunca—; pero ese vidrio se templó en las llamas del infierno. Dentro vive un diablillo, y esa es la sombra que vemos moverse; o así lo supongo yo. Si un hombre compra esta botella, el diablillo queda a sus órdenes; todo cuanto desee —amor, fama, dinero, casas como esta casa, sí, o una ciudad como esta ciudad—, todo es suyo con decirlo. Napoleón tuvo esta botella, y por ella llegó a ser rey del mundo; pero al final la vendió, y cayó. El capitán Cook tuvo esta botella, y por ella encontró el camino de tantas islas; pero también él la vendió, y lo mataron en Hawaii. Porque, una vez vendida, se van el poder y la protección; y a quien no se contente con lo que tiene, le sobrevendrá algún mal.
+—Y de vidrio es —respondió el hombre, suspirando más hondo que nunca—; pero ese vidrio se templó en las llamas del infierno. Dentro vive un diablillo, y esa es la sombra que vemos moverse; o así lo supongo yo. Si un hombre compra esta botella, el diablillo queda a sus órdenes; todo cuanto desee —amor, fama, dinero, casas como esta casa, sí, o una ciudad como esta ciudad—, todo es suyo con decirlo. Napoleón tuvo esta botella, y por ella llegó a ser rey del mundo; pero al final la vendió, y cayó. El capitán Cook tuvo esta botella, y por ella encontró el camino de tantas islas; pero también él la vendió, y lo mataron en Hawái. Porque, una vez vendida, se van el poder y la protección; y a quien no se contente con lo que tiene, le sobrevendrá algún mal.
 
 —¿Y, sin embargo, habla usted de venderla? —dijo Keawe.
 
@@ -106,7 +106,7 @@ Estaban solos en el castillo de proa, y Keawe le hizo prometer que guardaría el
 
 —No es esa la mía —dijo Keawe—, sino tener una hermosa casa con jardín en la costa de Kona, donde nací, con el sol entrando por la puerta, flores en el jardín, vidrios en las ventanas, cuadros en las paredes y chucherías y tapetes finos en las mesas, igual en todo a la casa en la que he estado hoy, solo que con un piso más y con balcones alrededor, como el palacio del Rey; y vivir allí sin cuidados, y divertirme con mis amigos y mis parientes.
 
-—Pues bien —dijo Lopaka—, llevémosla con nosotros a Hawaii; y, si todo se cumple, como supones, te compraré la botella, según he dicho, y pediré una goleta.
+—Pues bien —dijo Lopaka—, llevémosla con nosotros a Hawái; y, si todo se cumple, como supones, te compraré la botella, según he dicho, y pediré una goleta.
 
 En eso quedaron, y no pasó mucho tiempo antes de que el barco volviera a Honolulu con Keawe y Lopaka y la botella. Apenas habían desembarcado cuando encontraron en la playa a un amigo, que empezó enseguida a dar el pésame a Keawe.
 
@@ -116,7 +116,7 @@ En eso quedaron, y no pasó mucho tiempo antes de que el barco volviera a Honolu
 
 Keawe se llenó de tristeza y, entre llantos y lamentos, se olvidó de la botella. Pero Lopaka estaba dándole vueltas a algo y, al rato, cuando la pena de Keawe se hubo calmado un poco, le dijo:
 
-—He estado pensando. ¿No tenía tu tío tierras en Hawaii, en el distrito de Kau?
+—He estado pensando. ¿No tenía tu tío tierras en Hawái, en el distrito de Kau?
 
 —No —dijo Keawe—, en Kau no: están en la ladera de la montaña, un poco al sur de Hookena.
 
@@ -232,7 +232,7 @@ Triste cosa es para cualquiera caer en esta enfermedad. Y triste cosa sería par
 
 Estuvo un rato sentado en el borde de la bañera; luego se levantó de un salto, con un grito, y corrió afuera; y de acá para allá, de acá para allá, a lo largo del balcón, como un desesperado.
 
-«De muy buena gana dejaría Hawaii, el hogar de mis padres —pensaba Keawe—. Muy a la ligera dejaría mi casa, la de lo alto, la de las muchas ventanas, aquí en las montañas. Con mucho ánimo iría a Molokai, a Kalaupapa, junto a los acantilados, a vivir con los heridos por el mal y a dormir allí, lejos de mis padres. Pero ¿qué daño he hecho, qué pecado pesa sobre mi alma, para que me saliera al encuentro Kokua, que venía fresca del agua del mar al atardecer? ¡Kokua, la que prende las almas! ¡Kokua, la luz de mi vida! Con ella no podré casarme nunca, a ella no podré mirarla más, a ella no podré tocarla ya con mano amorosa; ¡y es por esto, es por ti, oh, Kokua, por quien derramo mis lamentos!».
+«De muy buena gana dejaría Hawái, el hogar de mis padres —pensaba Keawe—. Muy a la ligera dejaría mi casa, la de lo alto, la de las muchas ventanas, aquí en las montañas. Con mucho ánimo iría a Molokai, a Kalaupapa, junto a los acantilados, a vivir con los heridos por el mal y a dormir allí, lejos de mis padres. Pero ¿qué daño he hecho, qué pecado pesa sobre mi alma, para que me saliera al encuentro Kokua, que venía fresca del agua del mar al atardecer? ¡Kokua, la que prende las almas! ¡Kokua, la luz de mi vida! Con ella no podré casarme nunca, a ella no podré mirarla más, a ella no podré tocarla ya con mano amorosa; ¡y es por esto, es por ti, oh, Kokua, por quien derramo mis lamentos!».
 
 Habéis de reparar en qué clase de hombre era Keawe, porque habría podido vivir años en la Casa Resplandeciente sin que nadie supiera de su enfermedad; pero eso en nada lo tenía, si había de perder a Kokua. Y además habría podido casarse con Kokua estando como estaba, y muchos lo habrían hecho, porque tienen alma de cerdo; pero Keawe amaba a la doncella como un hombre, y no quería hacerle daño ni ponerla en peligro.
 
@@ -314,7 +314,7 @@ Cuando Keawe volvió un poco en sí, cayó en la cuenta de que aquella noche toc
 
 «Hecho está —pensó—, y una vez más tomaré lo bueno con lo malo».
 
-Así fue como regresó a Hawaii en el primer vapor y, en cuanto pudo arreglarse, se casó con Kokua y la llevó montaña arriba a la Casa Resplandeciente.
+Así fue como regresó a Hawái en el primer vapor y, en cuanto pudo arreglarse, se casó con Kokua y la llevó montaña arriba a la Casa Resplandeciente.
 
 Y les pasaba a los dos que, cuando estaban juntos, el corazón de Keawe se aquietaba; pero, en cuanto se quedaba solo, caía en un horror sombrío, y oía crepitar las llamas, y veía el rojo fuego arder en el pozo sin fondo. La muchacha, en verdad, se le había entregado entera; el corazón le saltaba en el pecho al verlo, y su mano no soltaba la de él; y estaba hecha de tal modo, desde los cabellos de la cabeza hasta las uñas de los pies, que nadie podía verla sin alegría. Era de natural agradable. Tenía siempre la buena palabra. Estaba llena de canciones, e iba y venía por la Casa Resplandeciente, y era lo más resplandeciente que había en los tres pisos, gorjeando como los pájaros. Y Keawe la miraba y la oía con deleite, y luego tenía que esconderse en un rincón, y llorar y gemir al pensar en el precio que había pagado por ella; y luego tenía que secarse los ojos, y lavarse la cara, e ir a sentarse con ella en los anchos balcones, y acompañarla en las canciones y, con el espíritu enfermo, responder a sus sonrisas.
 
@@ -348,7 +348,7 @@ Mientras duraron los preparativos estuvo alegre como un pájaro; solo cuando mir
 
 Hicieron correr por la comarca que se iban de viaje de recreo a los Estados Unidos, cosa que pareció extraña, y no tan extraña, sin embargo, como la verdad, si alguien hubiera podido adivinarla. Fueron, pues, a Honolulu en el *Hall*, y de allí, en el *Umatilla*, a San Francisco, con una multitud de *haoles*, y en San Francisco tomaron pasaje en el bergantín correo, el *Tropic Bird*, para Papeete, la población principal de los franceses en las islas del sur. Llegaron allí tras un viaje agradable, un hermoso día de vientos alisios, y vieron el arrecife donde rompían las olas, y Motuiti con sus palmeras, y la goleta fondeada dentro, y las casas blancas de la ciudad, a ras de la orilla, entre árboles verdes, y por encima las montañas y las nubes de Tahití, la isla sabia.
 
-Les pareció lo más prudente alquilar una casa, y así lo hicieron, frente a la del cónsul británico, para hacer gran ostentación de dinero y llamar la atención con carruajes y caballos. Era esto muy fácil mientras tuvieran la botella en su poder; porque Kokua era más atrevida que Keawe y, siempre que le venía en gana, le pedía al diablillo veinte o cien dólares. A ese paso pronto se hicieron notar en la ciudad; y los forasteros de Hawaii, sus paseos a caballo y en coche, los finos *holokus* y los ricos encajes de Kokua, dieron mucho que hablar.
+Les pareció lo más prudente alquilar una casa, y así lo hicieron, frente a la del cónsul británico, para hacer gran ostentación de dinero y llamar la atención con carruajes y caballos. Era esto muy fácil mientras tuvieran la botella en su poder; porque Kokua era más atrevida que Keawe y, siempre que le venía en gana, le pedía al diablillo veinte o cien dólares. A ese paso pronto se hicieron notar en la ciudad; y los forasteros de Hawái, sus paseos a caballo y en coche, los finos *holokus* y los ricos encajes de Kokua, dieron mucho que hablar.
 
 Pasados los primeros días, se defendieron bien con la lengua tahitiana, que es en verdad parecida a la hawaiana, con el cambio de ciertas letras; y, en cuanto pudieron hablar con alguna soltura, empezaron a ofrecer la botella. Habéis de considerar que no era asunto fácil de sacar a colación; no era fácil persuadir a la gente de que uno hablaba en serio cuando ofrecía venderle por cuatro céntimos la fuente de la salud y de riquezas inagotables. Era preciso, además, explicar los peligros de la botella; y la gente, o no creía nada y se reía, o pensaba más en la parte sombría, se ponía muy grave y se apartaba de Keawe y Kokua como de personas que tenían tratos con el diablo. Lejos de ganar terreno, los dos empezaron a notar que los rehuían en la ciudad; los niños huían de ellos dando gritos, cosa insoportable para Kokua; los católicos se santiguaban al pasar; y todo el mundo, como de común acuerdo, empezó a zafarse de sus intentos.
 
@@ -366,7 +366,7 @@ Era mujer de manos diestras, y pronto estuvo vestida. Tomó el cambio, los preci
 
 El viejo apenas podía explicarse por la tos, pero ella entendió que era viejo y pobre, y forastero en la isla.
 
-—¿Quiere hacerme un favor? —dijo Kokua—. De forastero a forastera, y de anciano a mujer joven, ¿quiere ayudar a una hija de Hawaii?
+—¿Quiere hacerme un favor? —dijo Kokua—. De forastero a forastera, y de anciano a mujer joven, ¿quiere ayudar a una hija de Hawái?
 
 —Ah —dijo el viejo—. Conque tú eres la bruja de las ocho islas, y hasta mi vieja alma quieres enredar. Pero he oído hablar de ti, y desafío tu maldad.
 
