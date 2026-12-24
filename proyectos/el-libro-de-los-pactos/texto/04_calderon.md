@@ -584,7 +584,7 @@
 
 ***
 
-*Cipriano aloja en su casa al náufrago y, rechazado de nuevo por Justina, le confiesa su amor: por ella daría el alma. El huésped le pide que despida a los criados. Clarín finge salir y se esconde.*
+*Cipriano aloja en su casa al náufrago y, rechazado de nuevo por Justina, le confiesa al huésped el amor que le tiene: por ella daría el alma. El Demonio le pide que despida a los criados. Clarín finge salir y se esconde.*
 
 | CIPRIANO.—¿Qué quieres ahora?
 | DEMONIO.—Esa puerta

@@ -106,6 +106,8 @@ def bloques_de(lineas, base=RAIZ):
             cierra(); continue
         if s in ("***", "* * *", "---"):
             cierra(); bloques.append({"sep": True}); continue
+        if s == "@pagina":   # salto de página manual, solo en el PDF de imprenta (25-12-2026)
+            cierra(); bloques.append({"pagina": True}); continue
         if s.startswith("|"):   # verso: «| línea» conserva cada línea; una línea en blanco separa estrofas
             if tipo != "verso": cierra(); tipo = "verso"
             buf.append(s[1:].strip()); continue
@@ -313,6 +315,7 @@ def hace_docx(dir_proy, slug, meta, col, datos):
         notas.clear()
     def bloques(bs):
         for b in bs:
+            if "pagina" in b: continue
             if "sep" in b: p_runs([["* * *", ""]], WD_ALIGN_PARAGRAPH.CENTER)
             elif "cita" in b:
                 p = p_runs(b["cita"]); p.paragraph_format.left_indent = Cm(1); p.paragraph_format.right_indent = Cm(1)

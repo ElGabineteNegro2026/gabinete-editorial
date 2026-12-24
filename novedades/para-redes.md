@@ -387,3 +387,16 @@ atribuirla a un artista.
 - **Fechas**: 10 de junio (ejecución de Bridget Bishop, 1692), 7 y 8 de noviembre (auto de fe de Logroño, 1610).
 - **Portada** (propuesta): `proyectos/el-libro-de-las-brujas/cubierta/el-libro-de-las-brujas_portada_ebook.jpg`. Láminas (dominio público) en
   `proyectos/el-libro-de-las-brujas/laminas/`.
+
+
+## El libro de los pactos con el diablo · Archivo Arcano X (envío a KDP: semana del 31 de enero al 6 de febrero de 2027)
+
+- **Formato**: tapa dura (318 págs., 24,95 €) y ebook (5,99 €), con 16 imágenes de época. Subtítulo y cubierta **pendientes de aprobación; no publicar todavía**.
+- **Sinopsis breve**: Un vicario quiere recobrar su cargo, un cajero ha robado medio millón y un marinero de Hawái compra una botella que solo se puede
+  vender por menos de lo que costó. Doce historias de pactos, de Berceo a Stevenson, con láminas de Rembrandt y Delacroix.
+- **Ganchos para redes:**
+  1. Reto: una botella concede casi todo, pero solo puedes venderla por menos de lo que pagaste, y quien muera con ella se condena. ¿Hasta qué precio la comprarías?
+  2. Balzac escribió la continuación burlesca de *Melmoth el errabundo*: en el París de los banqueros, el alma cotiza a la baja.
+  3. «La más hermosa de las astucias del diablo» es de Baudelaire, y en su texto la cuenta el propio diablo.
+- **Portada** (propuesta): `proyectos/el-libro-de-los-pactos/cubierta/el-libro-de-los-pactos_portada_ebook.jpg`. Láminas (dominio público) en
+  `proyectos/el-libro-de-los-pactos/laminas/`.

@@ -14,7 +14,7 @@ Hablaba una vez el conde Lucanor con Patronio, su consejero, de esta manera:
 
 El conde le preguntó cómo había sido aquello.
 
-—Señor conde —dijo Patronio—, hubo un hombre que había sido muy rico y que llegó a tan gran pobreza que no tenía de qué mantenerse. Y como no hay en el mundo desventura tan grande como la de ser muy desdichado el que solía ser dichoso, aquel hombre, que había sido tan afortunado y había venido a tanta estrechez, lo sentía mucho. Un día iba solo por un monte, a su aire, muy triste y cavilando con mucha angustia; y yendo así, tan acongojado, se encontró con el diablo.
+—Señor conde —dijo Patronio—, hubo un hombre que había sido muy rico y que llegó a tan gran pobreza que no tenía de qué mantenerse. Y como no hay en el mundo desventura tan grande como la de ser muy desdichado el que solía ser dichoso, aquel hombre, que había sido tan afortunado y había venido a tanta estrechez, lo sentía mucho. Un día iba él solo por un monte, muy triste y cavilando con mucha angustia; y yendo así, tan acongojado, se encontró con el diablo.
 
 »El diablo, como sabe todas las cosas pasadas, sabía qué cuita traía aquel hombre, y le preguntó por qué venía tan triste. Y el hombre le dijo que para qué se lo iba a contar, si él no le podría dar remedio a la tristeza que tenía.
 
@@ -32,7 +32,7 @@ El conde le preguntó cómo había sido aquello.
 
 »Al otro día hizo otro robo muy grande, y después otro, hasta que fue tan rico que no se acordaba de la pobreza que había pasado. Y el malaventurado, que no se daba por contento con haber salido de la miseria, empezó a robar aún más; y tanto se acostumbró que acabó preso.
 
-»En cuanto lo prendieron, llamó a don Martín para que lo socorriese; y don Martín llegó muy deprisa y lo libró de la prisión. Y cuando el hombre vio que don Martín le era tan cumplidor, empezó a robar como al principio, e hizo muchos robos, de modo que fue más rico y quedó lejos de toda miseria.
+»En cuanto lo prendieron, llamó a don Martín para que lo socorriese; y don Martín llegó muy deprisa y lo libró de la prisión. Y cuando el hombre vio que don Martín cumplía tan bien su palabra, empezó a robar como al principio, e hizo muchos robos, de modo que fue más rico y quedó lejos de toda miseria.
 
 »Siguiendo en su costumbre de robar, cayó preso otra vez, y llamó a don Martín; pero don Martín no vino tan pronto como él hubiera querido, y los alcaldes del lugar donde se había cometido el robo empezaron a hacer averiguaciones. Y estando así el pleito, llegó don Martín, y el hombre le dijo:
 

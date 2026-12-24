@@ -128,7 +128,7 @@ Al cabo de cuarenta días, estando Teófilo en esta tozudez, quiso el Rey del ci
 
 —Madre —dijo Teófilo—, por Dios y por caridad, no mires a mi mérito, mira a tu bondad. En todo cuanto dices dices la verdad, que soy sucio y falso y lleno de maldad. Arrepentido estoy, Señora; que me valga la penitencia. Ella salva las almas, tal es nuestra creencia; ella salvó a Pedro, que cometió tan gran falta, y a Longinos lo lavó de una muy gran violencia.
 
-»La santa Magdalena, hermana de Lázaro, pecadora sin medida, pues fue mujer liviana, y lo mismo te digo de la Egipciaca: a las dos las sanó la que todo mal sana. David de una sola vez cometió tres pecados mortales, los tres feos y sucios, y los tres capitales; hizo su penitencia con gemidos cordiales, y le perdonó el Padre de los penitentes. Las gentes de Nínive, que estaban condenadas, hicieron penitencia, lloraron sus pecados, y todas las faltas les fueron perdonadas; muchos que iban a ser destruidos quedaron librados.
+»La santa Magdalena, hermana de Lázaro, pecadora sin medida, pues fue mujer liviana, y lo mismo te digo de la Egipciaca: a las dos las sanó la que todo mal sana. David de una sola vez cometió tres pecados mortales, los tres feos y sucios, y los tres capitales; hizo su penitencia con gemidos salidos del corazón, y le perdonó el Padre de los penitentes. Las gentes de Nínive, que estaban condenadas, hicieron penitencia, lloraron sus pecados, y todas las faltas les fueron perdonadas; muchos que iban a ser destruidos quedaron librados.
 
 »A ti te toca ver esta razón, Señora: si, haciendo penitencia, me debe valer. Madre, si tú quisieras y fuera tu placer, no debería yo perecer en este juicio.
 
@@ -152,7 +152,7 @@ Dijo Santa María:
 
 —¡Don sucio, don maldito! La carta que tú hiciste con tu mal caudillo, y que luego sellaste con tu propio sello, está en el infierno, en un rinconcillo. No querría mi Hijo, por este pleito tuyo, bajar al infierno ni hacer tal romería, que es lugar hediondo, hedionda cofradía; solo el proponérselo sería gran osadía.
 
-—Señora, bendita entre todas las mujeres, bien querrá tu Hijo lo que tú bien quieras; te dará todo aquello que le pidas: la carta vendrá a mí si tú tienes gusto en ello. Dondequiera que el diablo la tenga metida, con que él lo quiera, al punto será devuelta. Señora, que de todos eres salud y vida, no puedo rogarte más, ni sé qué más te pida.
+—Señora, bendita entre todas las mujeres, bien querrá tu Hijo lo que tú bien quieras; te dará todo aquello que le pidas: la carta vendrá a mí si tú tienes gusto en ello. Dondequiera que el diablo la tenga metida, con que tu Hijo lo quiera, al punto será devuelta. Señora, que de todos eres salud y vida, no puedo rogarte más, ni sé qué más te pida.
 
 Le dijo Santa María, buen consuelo probado:
 
@@ -160,11 +160,11 @@ Le dijo Santa María, buen consuelo probado:
 
 La Madre bendita, dicha esta razón, se le quitó de delante, y él no pudo ver nada; pero tenía la voluntad confortada, porque el consuelo que da ella es medicina probada.
 
-Si antes había tenido Teófilo gran devoción, mucho mayor fue después su compunción: tres días y tres noches estuvo en oración, y ni comió, ni bebió, ni salió de su rezo. Sus ojos parecían dos fuentes perennes; se daba con la cabeza en las duras piedras; tales golpes se daba en el pecho con los puños, y decía: «¡Ayúdame, Madre, como ayudas a otros! ¡Ayúdame, Madre santa, oye mis clamores, tú que haces cosas como esta y otras mucho mayores! Tú sabes mi cuita, entiendes mis dolores. ¡No me olvides, Madre, consuelo de pecadores!».
+Si antes había tenido Teófilo gran devoción, mucho mayor fue después su compunción: tres días y tres noches estuvo en oración, y ni comió, ni bebió, ni salió de su rezo. Sus ojos parecían dos fuentes perennes; se daba con la cabeza en las duras piedras; se daba grandes golpes en el pecho con los puños, y decía: «¡Ayúdame, Madre, como ayudas a otros! ¡Ayúdame, Madre santa, oye mis clamores, tú que haces cosas como esta y otras mucho mayores! Tú sabes mi cuita, entiendes mis dolores. ¡No me olvides, Madre, consuelo de pecadores!».
 
 Mucho penó Teófilo en aquellos tres días, tendido en la tierra, orando sin parar. Nunca en tantos días penó tanto un cristiano; pero al final no cayó en vano su pena. La Reina de la gloria, Madre Santa María, lo visitó de nuevo al tercer día, y le trajo saludos y nuevas de alegría, como los querría todo el que está en la enfermería.
 
-—Has de saber, Teófilo —le dijo—, que tus oraciones, tus grandes gemidos y tus aflicciones han subido al cielo en grandes procesiones; las llevaron los ángeles, cantando dulces sones. Con lo que has hecho está mi Hijo pagado; el tuerto que hiciste, bien lo has enmendado. Si perseveras bien como has empezado, tu pleito está bien puesto y muy bien despachado. Yo hablé de tu pleito de muy buena voluntad; hinqué las rodillas ante la Majestad. Dios te ha perdonado, te ha hecho gran caridad; conviene que tú seas firme en tu bondad.
+—Has de saber, Teófilo —le dijo—, que tus oraciones, tus grandes gemidos y tus aflicciones han subido al cielo en grandes procesiones; las llevaron los ángeles, cantando dulces sones. Con lo que has hecho está mi Hijo pagado; el agravio que hiciste, bien lo has enmendado. Si perseveras bien como has empezado, tu pleito está bien puesto y muy bien despachado. Yo hablé de tu pleito de muy buena voluntad; hinqué las rodillas ante la Majestad. Dios te ha perdonado, te ha hecho gran caridad; conviene que tú seas firme en tu bondad.
 
 —Madre de Dios, nuestro Señor —dijo Teófilo—, por ti me viene esto, bien lo sé yo: libras de mal juicio a un alma pecadora que estaría en el infierno con Judas, el traidor. Pero, con todo esto que tú has alcanzado, aún no me siento seguro ni me doy por pagado, hasta que vea la carta y recobre el escrito, el que hice cuando negué a tu Hijo.
 
@@ -194,7 +194,7 @@ Le mostró la carta, que tenía en el puño, y en la que estaba toda la fuerza d
 
 Dicho el *Ite, missa est*, la misa acabada, estaba toda la gente deseando marcharse. Hizo el obispo una seña con su mano sagrada, y se quedó la gente donde estaba sentada.
 
-—Oíd, varones —dijo—, una fiera hazaña; nunca en este mundo la oísteis tamaña. Veréis cómo el diablo, que tiene tan mala maña, a los que de él no se guardan, qué malamente los engaña. A este canónigo nuestro, a nuestro compañero, lo movió su locura, que es falso consejero: fue a buscar al diablo, sabedor y artero, por recobrar un oficio que tuvo primero.
+—Oíd, varones —dijo—, una fiera hazaña; nunca en este mundo la oísteis tamaña. Veréis cómo el diablo, que tiene tan mala maña, a los que de él no se guardan malamente los engaña. A este canónigo nuestro, a nuestro compañero, lo movió su locura, que es falso consejero: fue a buscar al diablo, sabedor y artero, por recobrar un oficio que tuvo primero.
 
 »Bien supo engañarlo el falso traidor. Le dijo que negara a Cristo, su señor, y a Santa María, que fue tan buena hermana, y que él lo repondría luego en todo su honor. Se lo otorgó este desdichado pecador, y con él hizo su carta, que esto fue lo peor. Con su propio sello confirmó esa labor. ¡De semejante amigo nos guarde Dios, nuestro Señor!
 

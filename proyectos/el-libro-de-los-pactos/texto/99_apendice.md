@@ -1,12 +1,12 @@
 **I. LOS TEXTOS ANTIGUOS**
 
-*«El milagro de Teófilo»*. Ocupa 164 coplas, el más largo de los *Milagros*, y en la última el poeta se nombra a sí mismo: «Madre, del tu Golzalvo sey remembrador». El diablo de Berceo no pide sangre, sino una carta con su sello, como cualquier señor feudal, y Teófilo pierde la sombra en cuanto la firma. El intermediario es un judío, según el tópico de la época. Se ha dejado como está, porque borrarlo sería mentir sobre el texto.
+*«El milagro de Teófilo»*. Ocupa 164 coplas, el más largo de los *Milagros*, y en la última el poeta se nombra a sí mismo: «Madre, del tu Golzalvo sey remembrador». El diablo de Berceo no pide sangre, sino una carta con su sello, como cualquier señor feudal, y Teófilo pierde la sombra en cuanto la entrega. El intermediario es un judío, según el tópico de la época. Se ha dejado como está, porque borrarlo sería mentir sobre el texto.
 
 *«El hombre que se hizo vasallo del diablo»*. Es el ejemplo XLV de *El conde Lucanor*. El diablo dice llamarse don Martín, y basta con invocarlo por su nombre. Entre los escarmientos finales don Juan Manuel cita a un enemigo suyo, Garcilaso, a quien mataron en Soria cuando iba contra sus tierras.
 
 *«La historia del doctor Fausto»*. La *Historia von D. Johann Fausten* se imprimió en Fráncfort en 1587, en el taller de Johann Spies, sin nombre de autor. Se dan completos los capítulos de los estudios, el conjuro y el pacto, y los del final; las líneas en cursiva dicen lo que se ha omitido.
 
-*«El mágico prodigioso»*. Calderón lo escribió para las fiestas del Corpus de Yepes, en 1637; el texto que se sigue es el impreso, algo distinto. Cipriano y Justina son los santos mártires de Antioquía. El demonio lo dice él mismo: puede inclinar el albedrío, pero no forzarlo.
+*«El mágico prodigioso»*. Calderón lo escribió para las fiestas del Corpus de Yepes, en 1637; el texto que se sigue es el impreso, algo distinto. Cipriano y Justina son los santos mártires de Antioquía. Lo dice el propio Demonio, en una escena que aquí no se incluye: puede inclinar el albedrío, pero no forzarlo.
 
 **II. LOS RELATOS**
 

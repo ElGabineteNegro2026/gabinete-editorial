@@ -23,7 +23,7 @@ inglés, el ruso y el francés, versiones de los textos medievales, prólogo, ap
 ## 2. Descripción (HTML)
 
 ```html
-<p><b>El diablo cumple. Quien no quiere pagar es siempre el otro.</b> Doce historias de pactos, de la Edad Media a <i>El diablillo de la botella</i>.</p>
+<p><b>El diablo cumple. Quien no quiere pagar es casi siempre el otro.</b> Doce historias de pactos, de la Edad Media a <i>El diablillo de la botella</i>.</p>
 <p>Un vicario quiere recobrar su cargo. Un cajero que ha robado medio millón tiene tres días para desaparecer. Un marinero de Hawái compra <b>una botella que solo se puede vender por menos de lo que costó</b>. Y a un preso del manicomio lo visita de noche un hombre de ojos demasiado brillantes, que conoce la salida.</p>
 <p>Del <b>doctor Fausto</b> de 1587 a <b>Melmoth el errabundo</b>: lo que valía un alma en cada época y lo que se pedía por ella. En traducciones nuevas, con láminas de Rembrandt, Delacroix y Hogarth.</p>
 <h4>Contenido</h4>
@@ -65,7 +65,7 @@ inglés, el ruso y el francés, versiones de los textos medievales, prólogo, ap
 |---|---|
 | ISBN | En trámite |
 | Tinta y papel | Blanco y negro, **papel crema** · 6 × 9 in, sin sangrado · acabado mate |
-| Manuscrito | `interior/el-libro-de-los-pactos_interior_6x9.pdf` (**@PAG@ páginas**) |
+| Manuscrito | `interior/el-libro-de-los-pactos_interior_6x9.pdf` (**318 páginas**) |
 | Cubierta | `cubierta/el-libro-de-los-pactos_cubierta_tapa_dura.pdf`, **lomo provisional** |
 | Precio (Amazon.es) | **24,95 €** tapa dura · **5,99 €** ebook (aprobados el 2-12-2026). Otros mercados: pendientes |
 

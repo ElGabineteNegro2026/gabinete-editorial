@@ -74,7 +74,8 @@
 }
 
 #let bloque(b) = {
-  if "sep" in b { align(center, block(above: 1em, below: 1em, text(tracking: 0.3em)[\* \* \*])) }
+  if "pagina" in b { pagebreak(weak: true) }
+  else if "sep" in b { align(center, block(above: 1em, below: 1em, text(tracking: 0.3em)[\* \* \*])) }
   else if "cita" in b { pad(left: 1cm, right: 1cm, par(runs(b.cita))) }
   else if "verso" in b { pad(left: 1.5cm, par(justify: false, b.verso.map(l => runs(l)).join(linebreak()))) }
   else if "centrado" in b {
@@ -89,7 +90,10 @@
     }))
   }
   // Un párrafo corto solo en negrita es un epígrafe: no se queda solo al pie de la página (22-12-2026)
-  else if b.p.len() == 1 and b.p.at(0).at(1) == "b" and b.p.at(0).at(0).len() < 90 { block(sticky: true, par(runs(b.p))) }
+  // (25-12-2026: también si es más largo o lleva nota al pie, y nunca se parte entre dos páginas)
+  else if b.p.len() > 0 and b.p.all(r => r.at(1) == "b" or r.at(1) == "fn") and b.p.map(r => r.at(0).len()).sum() < 260 {
+    block(sticky: true, breakable: false, par(justify: false, runs(b.p)))
+  }
   else { par(runs(b.p)) }
 }
 

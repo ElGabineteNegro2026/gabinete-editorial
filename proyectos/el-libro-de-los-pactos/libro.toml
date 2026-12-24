@@ -27,7 +27,7 @@ capitulos_en_impar = false
 papel = "crema"
 
 [cubierta_maestra]
-paginas = 340            # PROVISIONAL hasta la maqueta final y la plantilla de KDP
+paginas = 318            # maqueta del 25-12-2026; lomo PROVISIONAL hasta tener la plantilla de KDP
 volumen = "X"
 autores = "Balzac · Stevenson · Gógol|Le Fanu · Hawthorne · Calderón"
 titulo = "El libro de los|pactos con|el diablo"
@@ -38,4 +38,4 @@ ventana = [318.0, 640.0]
 ancla_ilustracion = 0.0
 aire_subtitulo = 0.16
 gancho = "El diablo cumple"
-sinopsis = "Un vicario quiere recobrar su cargo. Un cajero que ha robado medio millón tiene tres días para desaparecer. Un marinero de Hawái compra una botella que solo se puede vender por menos de lo que costó. Y a un preso del manicomio lo visita de noche un hombre de ojos demasiado brillantes, que conoce la salida.\n\nDoce historias de pactos, del siglo XIII a 1891. En ninguna falla el diablo. Quien no quiere pagar es siempre el otro."
+sinopsis = "Un vicario quiere recobrar su cargo. Un cajero que ha robado medio millón tiene tres días para desaparecer. Un marinero de Hawái compra una botella que solo se puede vender por menos de lo que costó. Y a un preso del manicomio lo visita de noche un hombre de ojos demasiado brillantes, que conoce la salida.\n\nDoce historias de pactos, del siglo XIII a 1891. El diablo rara vez falla. Quien no quiere pagar es casi siempre el otro."
