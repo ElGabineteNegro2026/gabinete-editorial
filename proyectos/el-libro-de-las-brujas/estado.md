@@ -15,3 +15,23 @@
 - **Archivo Arcano, vol. IX** (aprobado).
 - **Formato: tapa dura + ebook** (aprobado).
 - **Precio: 24,95 € tapa dura / 5,99 € ebook** (aprobado).
+
+## 24/25-12-2026 · Producción nocturna
+- **Fase: revisión.** Texto, láminas, maqueta y propuesta de cubierta hechos.
+- **Texto completo** (11 textos). Traducidos Gógol (ruso, íntegro), Hawthorne, Mather, Stevenson (escocés), Freeman, Benson y Mérimée; Burns, en verso.
+  Españoles, con solo la ortografía y la puntuación modernizadas: el *Auto de fe de Logroño* íntegro con las 60 notas de Moratín (≈ 25.000 palabras,
+  reconstruido del impreso de 1820 y cotejado; dos páginas que faltan en ese ejemplar, suplidas con la BAE), Cervantes y Bécquer.
+- **Corrección independiente** de todos los textos menos el 01: `notas_traduccion/revision_2026-12-25.md`.
+- **20 imágenes de época** (11 láminas y 9 en el texto; `laminas/CREDITOS.md`): Goya, Durero, Baldung, Van de Velde, las ilustraciones originales de
+  Landseer (*Tam o’ Shanter*) y de Howard Pyle (*La niña de la puerta*), xilografías del *Compendium maleficarum* (1608).
+- **Maqueta: 244 páginas** (`interior/`), DOCX para Kindle Create y EPUB (`ebook/`).
+- **Cubierta** (1 imagen de OpenAI), lomo **provisional** (244 págs.). Borrador de prólogo, apéndice y `kdp.md`.
+
+## Pendiente del responsable (EJ-58)
+- Aprobar el prólogo firmado (borrador) y la cubierta; autor principal en KDP (propuesta: Gógol); precios de otros mercados.
+- ISBN y plantilla de tapa dura de KDP (244 págs., crema).
+
+## Avisos
+- El auto de fe recoge acusaciones atroces (niños, sexo con el demonio) arrancadas en un proceso inquisitorial. Se edita como documento; el apéndice lo dice.
+- El texto 01 no ha tenido corrección independiente. Lecturas de Cervantes sin cotejar con edición crítica (tabla en `02_cervantes.md`).
+- Las láminas de Goya, Durero y Baldung incluyen desnudos.

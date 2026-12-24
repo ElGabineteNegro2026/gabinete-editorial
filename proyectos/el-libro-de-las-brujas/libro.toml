@@ -24,3 +24,17 @@ capitulos_en_impar = false
 
 [cubierta]
 papel = "crema"
+
+[cubierta_maestra]
+paginas = 244            # maqueta del 25-12-2026; lomo PROVISIONAL hasta tener la plantilla de KDP
+volumen = "IX"
+autores = "Gógol · Hawthorne · Stevenson|Cervantes · Bécquer · Mérimée"
+titulo = "El libro de|las brujas"
+subtitulo = "De Zugarramurdi a Salem"
+lomo = "El libro de las brujas"
+ilustracion = "cubierta/ilustracion_20261224_2218_1.png"   # API de OpenAI (gpt-image-2), 24-12-2026
+ventana = [318.0, 640.0]
+aire_subtitulo = 0.16
+gancho = "Antes de la bruja está la vecina"
+sinopsis = "Unos campesinos de Navarra confiesan ante la Inquisición sus noches en el prado del cabrón. Un estudiante glotón vela durante tres noches a la hija de un cosaco en una iglesia que nadie quiere pisar. Un joven puritano sale de casa al ponerse el sol, porque tiene una cita en el bosque. Y en una casa vacía de Salem, una niña espera en la puerta a que alguien vuelva.\n\nOnce textos, de 1611 a 1906: los que creyeron en las brujas, los que se rieron de ellas y los que tuvieron miedo de sus jueces."
+pie_contra = "Edición ilustrada · Traducciones nuevas"

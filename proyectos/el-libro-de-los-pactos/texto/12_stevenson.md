@@ -2,7 +2,7 @@
 
 -->*Robert Louis Stevenson, «The Bottle Imp» (1891)*
 
-> *CABECERA*
+> *Robert Louis Stevenson (1850-1894) pasó cinco meses en Hawaii en 1889, y de aquellas islas trajo el escenario de este cuento. La idea venía de más lejos: del* spiritus familiaris *de las leyendas alemanas, que el teatro londinense había llevado a escena en 1828. Se publicó en 1891, en inglés y en samoano, y pasó luego al volumen* Island Nights’ Entertainments *(1893). Un marinero hawaiano compra una botella que concede cuanto se le pide, y que solo puede venderse por menos de lo que costó.*
 
 NOTA. — Cualquier estudioso de ese producto tan poco literario que es el teatro inglés de principios de siglo reconocerá aquí el título y la idea de partida de una pieza que en su día hizo popular el temible O. Smith. La idea de partida está ahí, y es idéntica, y aun así espero haber hecho de ella una cosa nueva. Y el hecho de que el cuento se concibiera y escribiera para un público polinesio acaso le preste, más cerca de casa, algún interés añadido. — R. L. S.
 
@@ -318,7 +318,7 @@ Así fue como regresó a Hawaii en el primer vapor y, en cuanto pudo arreglarse,
 
 Y les pasaba a los dos que, cuando estaban juntos, el corazón de Keawe se aquietaba; pero, en cuanto se quedaba solo, caía en un horror sombrío, y oía crepitar las llamas, y veía el rojo fuego arder en el pozo sin fondo. La muchacha, en verdad, se le había entregado entera; el corazón le saltaba en el pecho al verlo, y su mano no soltaba la de él; y estaba hecha de tal modo, desde los cabellos de la cabeza hasta las uñas de los pies, que nadie podía verla sin alegría. Era de natural agradable. Tenía siempre la buena palabra. Estaba llena de canciones, e iba y venía por la Casa Resplandeciente, y era lo más resplandeciente que había en los tres pisos, gorjeando como los pájaros. Y Keawe la miraba y la oía con deleite, y luego tenía que esconderse en un rincón, y llorar y gemir al pensar en el precio que había pagado por ella; y luego tenía que secarse los ojos, y lavarse la cara, e ir a sentarse con ella en los anchos balcones, y acompañarla en las canciones y, con el espíritu enfermo, responder a sus sonrisas.
 
-Llegó un día en que los pies de ella empezaron a hacerse pesados y las canciones más raras; y ya no era solo Keawe el que lloraba a escondidas, sino que cada uno se apartaba del otro, y se sentaban en balcones opuestos, con toda la anchura de la Casa Resplandeciente de por medio. Keawe estaba tan hundido en la desesperación que apenas reparó en el cambio, y solo se alegraba de tener más horas para sentarse a solas a cavilar sobre su destino, y de no verse condenado tan a menudo a poner cara risueña a un corazón enfermo. Pero un día en que andaba sin ruido por la casa oyó sollozar como a un niño, y allí estaba Kokua, que restregaba la cara contra el suelo del balcón y lloraba como los perdidos.
+Llegó un día en que los pies de ella empezaron a hacerse pesados y las canciones más escasas; y ya no era solo Keawe el que lloraba a escondidas, sino que cada uno se apartaba del otro, y se sentaban en balcones opuestos, con toda la anchura de la Casa Resplandeciente de por medio. Keawe estaba tan hundido en la desesperación que apenas reparó en el cambio, y solo se alegraba de tener más horas para sentarse a solas a cavilar sobre su destino, y de no verse condenado tan a menudo a poner cara risueña a un corazón enfermo. Pero un día en que andaba sin ruido por la casa oyó sollozar como a un niño, y allí estaba Kokua, que restregaba la cara contra el suelo del balcón y lloraba como los perdidos.
 
 —Haces bien en llorar en esta casa, Kokua —dijo—. Y, sin embargo, daría la cabeza por que tú, al menos, hubieras sido feliz.
 
@@ -334,7 +334,7 @@ Y, con esto, se lo contó todo, desde el principio.
 
 —No me digas eso —dijo ella—; ningún hombre puede perderse por haber amado a Kokua, y sin otra culpa. Te digo, Keawe, que te salvaré con estas manos o pereceré contigo. ¡Cómo! ¿Me amaste y diste tu alma, y crees que yo no voy a morir por salvarte a ti?
 
-—¡Ay, querida mía! Aunque murieras cien veces, ¿qué cambiaría? —exclamó él—. Solo que me dejarías solo hasta que llegue la hora de mi condenación.
+—¡Ay, querida mía! Aunque murieras cien veces, ¿qué cambiaría? —exclamó él—. Nada, sino que me quedaría sin ti hasta que llegue la hora de mi condenación.
 
 —Tú no sabes nada —dijo ella—. Yo me eduqué en una escuela de Honolulu; no soy una muchacha cualquiera. Y te digo que salvaré a mi amor. ¿Qué es eso que dices de un centavo? No todo el mundo es americano. En Inglaterra tienen una moneda que llaman *farthing*, que viene a ser medio centavo. ¡Ay, qué pena! —exclamó—. Con eso apenas mejoramos, porque el comprador se perderá, ¡y no encontraremos a nadie tan valiente como mi Keawe! Pero luego está Francia; allí tienen una moneda pequeña que llaman céntimo, y entran cinco, poco más o menos, en un centavo. No podríamos hallar cosa mejor. Ven, Keawe, vámonos a las islas francesas; vámonos a Tahití, tan deprisa como puedan llevarnos los barcos. Allí tenemos cuatro céntimos, tres céntimos, dos céntimos, un céntimo: cuatro ventas posibles, y somos dos para empujar el trato. ¡Ven, Keawe mío! Bésame y destierra las penas. Kokua te defenderá.
 
@@ -354,7 +354,7 @@ Pasados los primeros días, se defendieron bien con la lengua tahitiana, que es 
 
 El desánimo cayó sobre ellos. Se sentaban por la noche en la casa nueva, después de un día de fatigas, y no cambiaban una sola palabra, o Kokua rompía el silencio, de pronto, con sus sollozos. Unas veces rezaban juntos; otras sacaban la botella, la ponían en el suelo y se pasaban la velada mirando cómo flotaba la sombra en el centro. En esas ocasiones les daba miedo irse a descansar. Tardaba mucho en llegarles el sueño y, si alguno de los dos se adormecía, era para despertar y encontrar al otro llorando en silencio en la oscuridad, o acaso para despertar solo, porque el otro había huido de la casa y de la vecindad de aquella botella, a pasear bajo los plátanos del jardincillo o a vagar por la playa a la luz de la luna.
 
-Así fue una noche en que Kokua despertó. Keawe no estaba. Palpó la cama, y su sitio estaba frío. Entonces le entró miedo, y se incorporó en el lecho. Un poco de luna se filtraba por los postigos. La habitación estaba clara, y podía distinguir la botella en el suelo. Fuera soplaba fuerte el viento, los grandes árboles de la avenida clamaban, y las hojas caídas crujían en la veranda. En medio de todo esto advirtió Kokua otro sonido; si era de bestia o de hombre apenas habría podido decirlo, pero era triste como la muerte y le traspasó el alma. Se levantó sin ruido, entornó la puerta y miró el patio iluminado por la luna. Allí, bajo los plátanos, yacía Keawe, con la boca en el polvo, y gemía.
+Así fue una noche en que Kokua despertó. Keawe no estaba. Palpó la cama, y su sitio estaba frío. Entonces le entró miedo, y se incorporó en el lecho. Un poco de luna se filtraba por los postigos. La habitación estaba clara, y podía distinguir la botella en el suelo. Fuera soplaba fuerte el viento, los grandes árboles de la avenida clamaban, y las hojas caídas crujían en la veranda. En medio de todo esto advirtió Kokua otro sonido; si era de bestia o de hombre apenas habría podido decirlo, pero era triste como la muerte y le traspasó el alma. Se levantó sin ruido, entreabrió la puerta y miró el patio iluminado por la luna. Allí, bajo los plátanos, yacía Keawe, con la boca en el polvo, y gemía.
 
 El primer pensamiento de Kokua fue correr a consolarlo; el segundo la retuvo con fuerza. Keawe se había portado ante su mujer como un valiente; mal le estaba a ella, en la hora de la flaqueza, entrometerse en su vergüenza. Con este pensamiento volvió a entrar en la casa.
 
@@ -412,7 +412,7 @@ Cerca del alba recobró el juicio y volvió a la casa. Era tal como había dicho
 
 Con esto se tendió en la cama, a su lado, y era tan extremada su desdicha que al instante cayó en un sueño profundo.
 
-Entrada ya la mañana la despertó su marido y le dio la buena noticia. Parecía bobo de contento, porque no prestó atención a la angustia de ella, por mal que la disimulara. A Kokua se le atascaban las palabras en la boca, y daba igual: Keawe hablaba por los dos. No probó bocado, pero ¿quién iba a notarlo, si Keawe dejó limpia la fuente? Kokua lo veía y lo oía como una cosa extraña en un sueño; había momentos en que olvidaba o dudaba, y se llevaba las manos a la frente; saberse condenada y oír parlotear a su marido parecía una monstruosidad.
+Entrada ya la mañana la despertó su marido y le dio la buena noticia. Parecía bobo de contento, porque no prestó atención a la angustia de ella, aunque la disimulaba mal. A Kokua se le atascaban las palabras en la boca, y daba igual: Keawe hablaba por los dos. No probó bocado, pero ¿quién iba a notarlo, si Keawe dejó limpia la fuente? Kokua lo veía y lo oía como una cosa extraña en un sueño; había momentos en que olvidaba o dudaba, y se llevaba las manos a la frente; saberse condenada y oír parlotear a su marido parecía una monstruosidad.
 
 Y Keawe no dejaba de comer y de hablar, y hacía planes para el regreso, y le daba las gracias por haberlo salvado, y la acariciaba, y decía que ella era, al fin y al cabo, su verdadera auxiliadora. Y se reía del viejo que había sido tan necio como para comprar aquella botella.
 
@@ -450,7 +450,7 @@ Bebía con él un *haole* viejo y brutal, uno que había sido contramaestre de u
 
 —¡Eh, tú! —dice el contramaestre—. Tú eres rico, no has parado de decirlo. Tienes una botella o no sé qué tontería.
 
-—Sí —dice Keawe—, soy rico; voy a volver a pedirle dinero a mi mujer, que es la que lo guarda.
+—Sí —dice Keawe—, soy rico; iré a casa a pedirle dinero a mi mujer, que es la que lo guarda.
 
 —Mala idea, compañero —dijo el contramaestre—. Nunca le fíes tus dólares a unas faldas. Son todas falsas como el agua; tú no le quites ojo.
 
@@ -540,4 +540,4 @@ Luego apareció el hombre en persona, a tropezones, a la luz del farol. Llevaba 
 
 Y se fue por la avenida abajo, hacia la ciudad, y con él se va la botella de este cuento.
 
-Pero Keawe corrió hacia Kokua, ligero como el viento; y grande fue su alegría aquella noche; y grande ha sido desde entonces la paz de todos sus días en la Casa Resplandeciente.
+Pero Keawe corrió hacia Kokua, ligero como el viento; y grande fue la alegría de los dos aquella noche; y grande ha sido desde entonces la paz de todos sus días en la Casa Resplandeciente.

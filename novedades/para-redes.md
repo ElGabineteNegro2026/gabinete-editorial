@@ -373,3 +373,17 @@ atribuirla a un artista.
   2. Un puñado de basura pescada en el Sena basta para reconstruir un crimen: «El echarpe de seda roja».
   3. Arsène Lupin anunció su boda en los periódicos. La novia se enteró por la prensa.
 - **Portada** (propuesta): `proyectos/las-confidencias-de-arsene-lupin/cubierta/las-confidencias-de-arsene-lupin_portada_ebook.jpg`.
+
+
+## El libro de las brujas · Archivo Arcano IX (envío a KDP: semana del 24 al 30 de enero de 2027)
+
+- **Formato**: tapa dura (244 págs., 24,95 €) y ebook (5,99 €), con 20 imágenes de época. Cubierta **pendiente de aprobación; no publicar todavía**.
+- **Sinopsis breve**: Los campesinos de Zugarramurdi ante la Inquisición, un estudiante que vela a una muerta durante tres noches, un joven puritano
+  con una cita en el bosque y una niña sola en una casa vacía de Salem. Once textos sobre brujas, de 1611 a 1906, con láminas de Goya y Durero.
+- **Ganchos para redes:**
+  1. «No hubo brujos ni embrujados hasta que se comenzó a tratar y escribir de ellos.» Lo dejó escrito un inquisidor.
+  2. En 1811, Moratín reeditó el auto de fe de Zugarramurdi solo para reírse de él al pie de cada página.
+  3. Bridget Bishop, la primera ahorcada de Salem: «Soy inocente de ser bruja. No sé lo que es una bruja».
+- **Fechas**: 10 de junio (ejecución de Bridget Bishop, 1692), 7 y 8 de noviembre (auto de fe de Logroño, 1610).
+- **Portada** (propuesta): `proyectos/el-libro-de-las-brujas/cubierta/el-libro-de-las-brujas_portada_ebook.jpg`. Láminas (dominio público) en
+  `proyectos/el-libro-de-las-brujas/laminas/`.

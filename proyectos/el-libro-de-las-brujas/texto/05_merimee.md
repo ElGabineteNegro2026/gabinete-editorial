@@ -2,6 +2,8 @@
 
 -->*Prosper Mérimée, «Les Sorcières espagnoles» (1833)*
 
+@lamina laminas/05_goya_si-amanece.jpg | Francisco de Goya, *Si amanece, nos vamos* (*Caprichos*, 71; aguafuerte y aguatinta, 1799)
+
 > *Es la última de las* Cartas de España*, que Prosper Mérimée (1803-1870) fue publicando en la* Revue de Paris *entre 1831 y 1833, recuerdo de su primer viaje a la Península; está fechada en Valencia, en noviembre de 1830. El futuro autor de* Carmen *va a Murviedro, la antigua Sagunto, a ver ruinas romanas que no le importan nada, y encuentra algo mucho mejor: un guía hablador, tres días de camino y una taberna en la que el hombre no quiere entrar de ninguna manera.*
 
 Las antigüedades, sobre todo las romanas, me conmueven poco. No sé cómo me dejé convencer para ir a Murviedro a ver lo que queda de Sagunto. Saqué de ello mucho cansancio, comí mal y no vi absolutamente nada. Cuando se viaja, atormenta sin cesar el temor de no poder contestar que sí a esa pregunta inevitable que nos espera a la vuelta: «Habrá visto usted, sin duda…». ¿Por qué he de estar obligado a ver lo que han visto los demás? Yo no viajo con un fin determinado; no soy anticuario. Tengo los nervios curtidos contra las emociones sentimentales, y no sé si recuerdo con más gusto el viejo ciprés de los zegríes, en el Generalife, o las granadas y las excelentes uvas sin pepitas que me comí al pie de aquel árbol venerable.
@@ -143,6 +145,8 @@ Vicente prosiguió:
 »“No, no te dejo en paz mientras no me des un hechizo para tener, cuando yo quiera, un viento como el que nos llevó a América”.
 
 »Entonces la bruja le dio un pergamino metido en una calabaza, que lleva siempre encima cuando está en la mar; pero yo, en su lugar, hace mucho que habría echado al fuego pergamino y todo, o se lo habría dado a un cura, porque quien trata con el diablo sale siempre perdiendo.
+
+![Francisco de Goya, *Aguarda que te unten* (*Caprichos*, 67; aguafuerte y aguatinta, 1799)](laminas/05b_goya_aguarda-que-te-unten.jpg){8.5cm}
 
 Le di las gracias a Vicente por su historia y añadí, para pagarle en la misma moneda, que en mi país las brujas prescindían de las barcas, y que su medio de transporte más corriente era una escoba, en la que aquellas señoras montaban a horcajadas.
 

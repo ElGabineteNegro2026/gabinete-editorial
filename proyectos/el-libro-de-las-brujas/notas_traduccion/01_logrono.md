@@ -44,7 +44,7 @@
 6. Napoleón abolió la Inquisición en Chamartín el 4 de diciembre de 1808 (Gómiz León): es el «gran caudillo» de la última nota. **La BAE omite ese párrafo final**; el impreso de 1820 lo trae.
 
 **No comprobados en su fuente** (no publicar sin verificar):
-- La frase de Salazar «No hubo brujas ni embrujados en el lugar hasta que se comenzó a tratar y escribir de ellos»: vista solo en Wikipedia, que la da con el memorial de 1612. Falta ver la edición de Henningsen.
+- (**Resuelto el 25-12-2026**: ver `revision_2026-12-25.md`; el tenor bueno es «brujos», sin «en el lugar».) La frase de Salazar «No hubo brujas ni embrujados en el lugar hasta que se comenzó a tratar y escribir de ellos»: vista solo en Wikipedia, que la da con el memorial de 1612. Falta ver la edición de Henningsen.
 - Pedro de Valencia presentó en abril de 1611 su discurso sobre la relación, a petición del inquisidor general (Wikipedia). Moratín lo cita en el prólogo como obra manuscrita.
 - La relación entre estas notas y las brujas de Goya: la estudia René Andioc («Sobre Goya y Moratín hijo»), citado por Gómiz León; no se ha leído.
 - Las erratas o variantes de 1820 respecto a 1811 y a 1611.

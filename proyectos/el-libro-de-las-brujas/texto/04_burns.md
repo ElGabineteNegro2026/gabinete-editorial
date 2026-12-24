@@ -2,6 +2,8 @@
 
 -->*Robert Burns, «Tam o’ Shanter» (1791)*
 
+@lamina laminas/04_landseer_el-baile-en-la-iglesia.jpg | Thomas Landseer, el baile en la iglesia de Alloway (grabado en madera para *Tam o’ Shanter*, 1830)
+
 > *Francis Grose, anticuario y dibujante, preparaba sus* Antiquities of Scotland *cuando Robert Burns (1759-1796) le pidió que incluyera la iglesia en ruinas de Alloway, su tierra natal, a orillas del Doon. Grose aceptó, a condición de recibir un texto que acompañase el grabado. Burns, que conocía varias historias de brujas sobre aquellos muros, le entregó este cuento en verso, compuesto en 1790 y publicado al año siguiente: la noche de mercado en que un labrador bebió más de la cuenta y emprendió, a caballo, la vuelta a casa.*
 
 ->Cuento<-
@@ -306,6 +308,8 @@
 | así corre Meg, y en pos
 | las brujas van, con aullidos
 | espantosos y bramidos.
+
+![Thomas Landseer, la carrera hasta el puente (grabado en madera, 1830)](laminas/04b_landseer_el-puente.jpg){10cm}
 
 | ¡Ay, Tam, Tam, te dan tu feria!
 | ¡Te asarán como a una arenca

@@ -2,7 +2,7 @@
 
 -->*Joseph Sheridan Le Fanu, «The Fortunes of Sir Robert Ardagh» (1838)*
 
-> *CABECERA*
+> *Apareció en el* Dublin University Magazine *en marzo de 1838, y figura entre los primeros relatos de Joseph Sheridan Le Fanu (1814-1873), el gran maestro irlandés de lo sobrenatural. Se presenta como extracto de los papeles de un sacerdote católico, el padre Purcell, y con ese marco pasó a* The Purcell Papers *(1880), recopilación póstuma. El cura anticuario hace aquí algo singular: cuenta dos veces la misma historia, primero como la repite la tradición y después como la refiere una testigo. El lector dirá cuál de las dos inquieta más.*
 
 *Segundo extracto de los papeles del difunto padre Purcell*
 
@@ -13,7 +13,7 @@ En el sur de Irlanda, en los confines del condado de Limerick, se extiende un pa
 
 Mas ahora, ¡ay!, ¿adónde hemos ido a parar? ¿Adónde nos ha llevado la marea de la civilización? Ha pasado sobre una tierra que no estaba preparada para ella, y tras de sí ha dejado la desnudez; hemos perdido los bosques, pero nos quedan los merodeadores; hemos destruido cuanto hay de pintoresco en la barbarie y hemos conservado cuanto hay en ella de repulsivo. Por en medio de esta arboleda corre una honda garganta o cañada, donde la quietud del paraje se ve turbada por el alboroto de un torrente de montaña, que en la estación invernal se hincha hasta hacerse una corriente rápida y temible.
 
-Hay un punto en que la cañada se vuelve en extremo honda y angosta; las laderas bajan hasta una profundidad de algunos cientos de pies, y son tan empinadas que casi caen a plomo. Los árboles silvestres que han echado raíces en las grietas y hendiduras de la roca se han cruzado y enmarañado de tal suerte que a duras penas se alcanza a entrever la corriente, que abajo gira, centellea y espumea, como si se regocijara en el silencio y la soledad que la rodean.
+Hay un punto en que la cañada se vuelve en extremo honda y angosta; las laderas bajan hasta una profundidad de un centenar de pies, y son tan empinadas que casi caen a plomo. Los árboles silvestres que han echado raíces en las grietas y hendiduras de la roca se han cruzado y enmarañado de tal suerte que a duras penas se alcanza a entrever la corriente, que abajo gira, centellea y espumea, como si se regocijara en el silencio y la soledad que la rodean.
 
 No sin acierto se eligió este sitio, por su posición de no común fortaleza, para levantar una maciza torre cuadrada, o torre del homenaje, uno de cuyos lados se alza como si prolongase el precipicio en que se asienta. En su origen no había más entrada que un estrecho portillo, abierto en el mismo muro que dominaba el despeñadero, y que daba a una cornisa de roca; ofrecía esta un paso precario, cortado además, por cautela, por un profundo foso excavado con gran trabajo en la peña viva; de modo que, en su primer estado, y antes de que la artillería se introdujera en el arte de la guerra, habría podido declararse esta torre, y sin presunción, poco menos que inexpugnable.
 
@@ -27,7 +27,7 @@ La única ocasión en que rompía la solitaria monotonía de su existencia era l
 
 No callaban, sin embargo, las lenguas; se observó que sir Robert no aparecía nunca en el hipódromo, único lugar público que frecuentaba, sino en compañía de cierto personaje de extraña catadura, al que jamás se veía en otra parte ni en otras circunstancias. Se observó también que aquel hombre, cuya relación con sir Robert nunca llegó a averiguarse con certeza, era la única persona a quien parecía hablar sin necesidad; se reparó en que, mientras que con los hidalgos de la comarca no cruzaba más palabras que las indispensables para concertar sus apuestas, con aquel sujeto conversaba a menudo y con calor. Afirma la tradición que, para avivar la curiosidad que despertaba esta preferencia inexplicable y exclusiva, tenía el desconocido ciertas peculiaridades de persona y de atavío, llamativas y desagradables, aunque no dice cuáles fuesen; pero estas, unidas a los hábitos retraídos de sir Robert y a su extraordinaria racha de suerte —que se suponía fruto de las sugerencias y del consejo inmediato del desconocido—, bastaron para que la voz pública sentenciara que allí había algo *raro* y conjeturase que sir Robert jugaba una partida terrible y azarosa, y que, en suma, su extraño compañero era poco menos que el diablo en persona.
 
-Pasaron los años, con todo, sin ruido, y nada nuevo sobrevino en el orden de Castle Ardagh, salvo que sir Robert se separó de su singular compañero; mas, como nadie sabía de dónde había venido, nadie supo decir tampoco adónde había ido. No por ello cambiaron los hábitos de sir Robert: siguió acudiendo con regularidad a las carreras, sin mezclarse en absoluto en los festejos de los hidalgos, y recayendo inmediatamente después en la retraída monotonía de su vida ordinaria.
+Pasaron los años, con todo, sin ruido, y nada nuevo sobrevino en el orden de Castle Ardagh, salvo que sir Robert se separó de su singular compañero; mas, como nadie sabía de dónde había venido, nadie supo decir tampoco adónde había ido. No por ello cambiaron los hábitos de sir Robert: siguió acudiendo con regularidad a las carreras, sin mezclarse en absoluto en los festejos de los hidalgos, y recaía inmediatamente después en la retraída monotonía de su vida ordinaria.
 
 Se decía que había acumulado enormes sumas de dinero; y, como sus apuestas eran siempre afortunadas y siempre cuantiosas, así tuvo que ser. No dejó, sin embargo, que la riqueza influyera en su hospitalidad ni en el gobierno de su casa: ni compró tierras ni aumentó la servidumbre; y su manera de gozar del dinero hubo de ser enteramente la del avaro, y consistir tan solo en el placer de tocar y contar el oro y en la conciencia de ser rico.
 
@@ -45,7 +45,7 @@ Al llegar a la estancia que daba paso a la cámara de roble, se sorprendió de v
 
 —En el nombre de Dios, ¿qué eres?
 
-—Señor —dijo el criado—, un caballero desconocido quiere verlo abajo.
+—Señor —dijo el criado—, abajo hay un caballero desconocido que quiere verlo.
 
 Al oír este aviso, sir Robert se puso en pie de un salto, alzó los brazos con ademán enloquecido y lanzó un alarido de terror tan espantoso y desesperado que era casi demasiado para que lo sufriera un ser humano; y mucho después de haber cesado el sonido, aún le parecía a la imaginación aterrada del viejo criado que rodaba por los corredores desiertos en estallidos de risa antinatural. Pasados unos momentos, dijo sir Robert:
 
@@ -83,7 +83,7 @@ El aspecto de aquel hombre era, por no decir más, sumamente extraño; era bajo 
 
 Hacia este hombre había concebido lady Ardagh, desde el primer momento, una antipatía que llegaba al horror, una mezcla de asco y de miedo tan poderosa que pidió a sir Robert, con particular encarecimiento, que lo despidiera, y se ofreció ella misma a dotarlo con largueza de aquellos bienes que las capitulaciones matrimoniales habían dejado a su libre disposición, con tal de verse aliviada de la continua zozobra y del malestar que le causaba el temor de encontrárselo.
 
-Sir Robert, sin embargo, no quiso oír hablar de ello; pareció al principio que la petición lo agitaba y lo afligía; pero, como ella insistiera aún, a pesar de su terminante negativa, estalló en un violento arrebato de furia; habló oscuramente de grandes sacrificios que había hecho, y amenazó con que, si aquella petición volvía a repetirse alguna vez, las dejaría para siempre a ella y a la tierra en que vivían. Fue este, con todo, un caso aislado de violencia; su conducta ordinaria con lady Ardagh, aunque nunca de marido rendido, era sin duda amable y respetuosa, y ella se la pagaba con creces con el ferviente cariño que le profesaba.
+Sir Robert, sin embargo, no quiso oír hablar de ello; pareció al principio que la petición lo agitaba y lo afligía; pero, como ella insistiera aún, a pesar de su terminante negativa, estalló en un violento arrebato de furia; habló oscuramente de grandes sacrificios que había hecho, y amenazó con que, si aquella petición volvía a repetirse alguna vez, la abandonaría para siempre a ella, y con ella el país. Fue este, con todo, un caso aislado de violencia; su conducta ordinaria con lady Ardagh, aunque nunca de marido rendido, era sin duda amable y respetuosa, y ella se la pagaba con creces con el ferviente cariño que le profesaba.
 
 Poco tiempo después de esta extraña conversación entre sir Robert y lady Ardagh, una noche en que la familia se había retirado ya a dormir y todo llevaba un rato en calma, sonó súbita y violentamente la campanilla del gabinete de sir Robert; se repitió el campanillazo una y otra vez, a intervalos cada vez más breves y con creciente violencia, como si a quien tiraba de ella lo agitase la presencia de algún peligro aterrador e inminente. Un criado llamado Donovan fue el primero en acudir; se echó encima la ropa y corrió al aposento.
 

@@ -2,6 +2,8 @@
 
 -->*Nathaniel Hawthorne, «Young Goodman Brown» (1835)*
 
+@lamina laminas/07_baldung_las-brujas.jpg | Hans Baldung Grien, *Las brujas* (xilografía a claroscuro, 1510)
+
 > *Apareció sin firma en* The New-England Magazine*, en abril de 1835, y Nathaniel Hawthorne (1804-1864) lo recogió once años después en* Musgos de una vieja rectoría*. El autor había nacido en Salem y descendía de John Hathorne, uno de los magistrados que interrogaron a las acusadas de 1692. Aquí se remonta a la aldea de sus antepasados, a finales del siglo XVII: un joven puritano, recién casado, se despide de su mujer al ponerse el sol porque tiene una cita en el bosque, y no quiere decir con quién.*
 
 El joven Goodman Brown salió a la calle, en la aldea de Salem, a la puesta del sol; pero, cruzado ya el umbral, volvió a meter la cabeza para cambiar un beso de despedida con su joven esposa. Y Faith, que así se llamaba ella, Fe, y con mucha razón, asomó a la calle la linda cabeza y dejó que el viento jugara con las cintas rosas de la cofia mientras llamaba a Goodman Brown.

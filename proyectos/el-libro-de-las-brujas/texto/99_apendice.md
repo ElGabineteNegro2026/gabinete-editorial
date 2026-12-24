@@ -1,6 +1,6 @@
 **I. LOS PROCESOS**
 
-*Logroño, 1610*. Salieron al auto cincuenta y tres condenados, cuarenta y ocho en persona y cinco en estatua, porque habían muerto en la cárcel. Treinta y uno estaban acusados de brujería; dieciocho de ellos fueron reconciliados. De los once relajados, seis fueron quemados vivos y cinco en efigie, con sus huesos. Fueron personas reales, casi todas gentes del campo, y lo que se lee en la relación como confesión suya es lo que declararon ante el tribunal, presas y bajo su poder. El inquisidor Alonso de Salazar y Frías recorrió el distrito durante ocho meses, en 1611, y despachó 1802 causas, 1384 de ellas de niños. En agosto de 1614 la Suprema dio nuevas instrucciones para los casos de brujería, que recogían en buena parte sus ideas.
+*Logroño, 1610*. Salieron al auto cincuenta y tres condenados, cuarenta y ocho en persona y cinco en estatua, porque habían muerto en la cárcel. Treinta y uno estaban acusados de brujería; dieciocho de ellos fueron reconciliados. De los once relajados, seis fueron quemados en persona y cinco en efigie, con sus huesos. Fueron personas reales, casi todas gentes del campo, y lo que se lee en la relación como confesión suya es lo que declararon ante el tribunal, presas y bajo su poder. El inquisidor Alonso de Salazar y Frías recorrió el distrito durante ocho meses, en 1611, y despachó 1802 causas, 1384 de ellas de niños. En agosto de 1614 la Suprema dio nuevas instrucciones para los casos de brujería, que recogían en buena parte sus ideas.
 
 La relación se imprimió en Logroño, en el taller de Juan de Mongastón, con licencia del 7 de enero de 1611. Moratín la reeditó con sus notas en 1811, bajo el nombre del bachiller Ginés de Posadilla; la *Gazeta de Madrid* la anunciaba el 21 de octubre, a cuatro reales. El «gran caudillo» de la última nota es Napoleón, que había abolido la Inquisición en Chamartín el 4 de diciembre de 1808.
 
@@ -24,7 +24,7 @@ La relación se imprimió en Logroño, en el taller de Juan de Mongastón, con l
 
 *«La niña de la puerta»*. John Proctor fue ahorcado el 19 de agosto de 1692. Su mujer, Elizabeth, condenada también, se salvó porque estaba encinta. Un contemporáneo, Robert Calef, contó que el *sheriff* se llevó de la casa los bienes, las provisiones y el ganado, y hasta vació una olla de caldo para llevarse la olla, sin dejar nada para sustento de los hijos. De esas líneas pudo nacer el relato. Hubo una Abigail Proctor, pero lo que aquí se cuenta de ella es invención de la autora.
 
-*«La Noche de Gavon»*. Benson lo recogió en *The Room in the Tower* (1912), donde está también su cuento de vampiros más conocido. Brora, el pueblo del cementerio, existe, en la costa de Sutherland.
+*«La Noche de Gavon»*. Benson lo recogió en *The Room in the Tower* (1912), su primer libro de cuentos de fantasmas. Brora, el pueblo del cementerio, existe, en la costa de Sutherland.
 
 **III. SOBRE ESTA EDICIÓN**
 

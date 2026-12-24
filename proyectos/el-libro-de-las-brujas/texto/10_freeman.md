@@ -2,6 +2,8 @@
 
 -->*Mary E. Wilkins Freeman, «The Little Maid at the Door» (1892)*
 
+@lamina laminas/10_pyle_la-nina-de-la-puerta.jpg | Howard Pyle, *No veo más que a una niña en la puerta* (ilustración para *Harper’s New Monthly Magazine*, 1892)
+
 > *Mary E. Wilkins Freeman (1852-1930), gran cronista de la vida callada de Nueva Inglaterra, publicó este relato en el* Harper’s New Monthly Magazine *de febrero de 1892, con ilustración de Howard Pyle, y lo recogió en 1898 en* Silence, and Other Stories*. Los Proctor, los Putnam y Cotton Mather existieron: en la primavera de 1692, John y Elizabeth Proctor fueron encarcelados por brujería. La autora imagina lo que pudo ocurrir entretanto en la casa vacía, junto al camino de Boston, adonde nadie se atrevía a acercarse.*
 
 Joseph Bayley y su mujer, Ann, venían a caballo de la aldea de Salem. Habían salido de su casa de Newbury el día anterior y pasado la noche en la aldea, con un pariente, el sargento Thomas Putnam; iban a Boston, a las elecciones. El camino serpenteaba por los bosques entre Salem y Lynn, y hacía ya un buen rato que no pasaban ante una casa.
@@ -77,6 +79,8 @@ Siguieron adelante, y el bosque se fue espesando; los cascos del caballo apenas 
 De repente Joseph dio un violento respingo y clavó la mirada en el bosque, a la izquierda, y Ann también. Un largo desfiladero de oscuros árboles de hoja perenne subía por la colina, con misteriosas honduras de sombra negra y azul entre los troncos; el aire tenía una humedad de tierra.
 
 Joseph sacudió con furia las riendas sobre el lomo del caballo y le gritó en voz alta.
+
+![Howard Pyle, cabecera del relato en *Harper’s New Monthly Magazine* (1892)](laminas/10b_pyle_dos-brujas.jpg){9cm}
 
 —¿Lo visteis? —jadeó Ann cuando salieron a un lugar más claro—. ¿No era un hombre negro?
 

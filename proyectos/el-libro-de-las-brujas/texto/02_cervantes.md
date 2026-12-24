@@ -2,6 +2,8 @@
 
 -->*Miguel de Cervantes, episodio de «El coloquio de los perros» (1613)*
 
+@lamina laminas/02_goya_linda-maestra.jpg | Francisco de Goya, *¡Linda maestra!* (*Caprichos*, 68; aguafuerte y aguatinta, 1799)
+
 > *Procede de la última de las* Novelas ejemplares*. Una noche, en el hospital de la Resurrección de Valladolid, dos perros guardianes, Cipión y Berganza, descubren que pueden hablar, y Berganza aprovecha para contar su vida. Ha servido ya a muchos amos cuando llega a Montilla, en Córdoba, con un tamborilero que lo exhibe como «perro sabio». Allí tuvo fama de hechicera la Camacha, personaje real, a la que castigó la Inquisición en 1572. Y allí lo está esperando una vieja hospitalera.*
 
 BERGANZA.—Llegamos, pues, por nuestras jornadas contadas a Montilla, villa del famoso y gran cristiano marqués de Priego, señor de la casa de Aguilar y de Montilla. Alojaron a mi amo, porque él lo procuró, en un hospital; echó luego el ordinario bando, y, como ya la fama se había adelantado a llevar las nuevas de las habilidades y gracias del perro sabio, en menos de una hora se llenó el patio de gente. Alegrose mi amo viendo que la cosecha iba de guilla, y mostrose aquel día chocarrero en demasía.
