@@ -26,7 +26,7 @@ Les respondió Teófilo con gran sencillez:
 
 Dijo el arzobispo:
 
-—Quiero que lo habléis. Quiero que aceptéis esta elección.
+—Quiero que habléis. Quiero que aceptéis esta elección.
 
 Y le dijo don Teófilo:
 
@@ -38,7 +38,7 @@ En casa del obispo ya no tenía la privanza que solía tener con el difunto. Se 
 
 Vivía en aquel obispado de Teófilo, en la judería, un judío que sabía cosas malas y toda alevosía, porque con la hueste antigua tenía hermandad. Era un embaucador falso, lleno de malos vicios; sabía encantamientos y otros artificios; trazaba el malvado cercos y hacía otras brujerías, y Belcebú lo guiaba en todos sus oficios.
 
-En dar consejos malos era muy entendido: muchas almas mataba el falso traidor. Como era vasallo de tan mal señor, si este le mandaba un mal, él lo hacía peor. Creía la gente que era el juicio lo que lo hacía acertar; no entendían que Satanás lo guiaba en todo, y cuando por casualidad en algo daba en el clavo, por poco no lo adoraba aquella gente loca.
+En dar consejos malos era muy entendido: muchas almas mataba el falso traidor. Como era vasallo de muy mal señor, si este le mandaba un mal, él lo hacía peor. Creía la gente que era el juicio lo que lo hacía acertar; no entendían que Satanás lo guiaba en todo, y cuando por casualidad en algo daba en el clavo, por poco no lo adoraba aquella gente loca.
 
 Lo había puesto el diablo en muy alto lugar: todos acudían a pedirle consejo, y él se las arreglaba para que saliera cierto lo que les decía, que de mala manera sabía engañar a los hombres. Lo tenían por profeta todos, chicos y grandes; todos corrían a él como puercos a bellotas; a los enfermos se los llevaban en andas, y decían todos: «Haremos cualquier cosa que tú nos mandes».
 
@@ -52,7 +52,7 @@ Le respondió Teófilo como hechizado:
 
 —A eso he venido a ti: a seguir tu mandado.
 
-—Vete tranquilo —le dijo el judío—; haz cuenta de que tu asunto está ya arreglado. Ve a descansar a tu lecho, vuelve a tu posada; y mañana, al primer sueño, con la gente ya acostada, escúrrete de tus hombres y de toda tu casa, ven a llamar a mi puerta y no hagas más nada.
+—Vete tranquilo —le dijo el judío—; haz cuenta de que tu asunto está ya arreglado. Ve a descansar a tu lecho, vuelve a tu posada; y mañana, al primer sueño, con la gente ya acostada, escúrrete de tus hombres y de toda tu casa, ven a llamar a mi puerta y no hagas nada más.
 
 Con esto quedó Teófilo alegre y satisfecho, y dio su negocio por bien encaminado. Volvió a su posada, engañado de medio a medio; más le habría valido quedarse quieto. A la noche siguiente, con la gente ya acostada, se escurrió de sus hombres, salió de su posada y fue a llamar a la puerta, que ya sabía la entrada. El embaucador estaba alerta: le abrió sin cobrarle nada.
 
@@ -60,7 +60,7 @@ Lo tomó de la mano, ya bien mediada la noche, lo sacó de la villa hasta una en
 
 —No te santigües ni tengas miedo de nada, que mañana toda tu suerte habrá mejorado.
 
-Vio venir al poco rato un gentío muy grande, con ciriales en las manos y con cirios ardientes, y a su rey en medio: gente fea, y no por falta de luces. Ya querría don Teófilo estar con sus parientes.
+Vio venir al poco rato un gentío muy grande, con ciriales en las manos y con cirios ardientes, y a su rey en medio: gente fea, y nada luciente. Ya querría don Teófilo estar con sus parientes.
 
 Lo tomó de la mano el embaucador traidor y lo llevó hasta la tienda donde estaba el señor. Lo recibió el rey con mucho honor, y lo mismo los príncipes que lo rodeaban. Y enseguida le dijo el rey al judío:
 
@@ -70,7 +70,7 @@ Lo tomó de la mano el embaucador traidor y lo llevó hasta la tienda donde esta
 
 Le dijo el diablo:
 
-—No sería de buen derecho que yo le buscara tal provecho a un vasallo ajeno. Pero que reniegue de Cristo, que tanto nos aborrece, y yo haré que vuelva a su antigua prosperidad. Que reniegue de su Cristo y de Santa María, que me haga una carta firme, a mi gusto, y que al final le ponga su sello, y volverá a su puesto con gran mejoría.
+—No sería de buen derecho que yo le buscara tal provecho a un vasallo ajeno. Pero que reniegue de Cristo, que tantos disgustos nos da, y yo haré que vuelva a su antigua prosperidad. Que reniegue de su Cristo y de Santa María, que me haga una carta firme, a mi gusto, y que al final le ponga su sello, y volverá a su puesto con gran mejoría.
 
 Teófilo, con las ganas de subir muy alto, hubo de consentir en lo que placía al diablo. Hizo con él su carta y la mandó guarnecer con su propio sello, que no podría desmentir.
 
@@ -98,7 +98,7 @@ Respiró un poco, volvió en su sentido, meditó sobre lo suyo y se vio mal heri
 
 »Estoy perdido con Dios y con Santa María, y perdido con los santos por mi alevosía. Corté todas las ramas en que ponía los pies; si no hubiera nacido, cuánto mejor me iría. El día del juicio, falso traidor, ¿con qué cara iré ante nuestro Señor? De mí hablarán todos, desdichado pecador; no vendrá a aquella junta ninguno peor.
 
-»En mala hora puse los ojos en aquella vicaría. Escuché a un diablo, me busqué mi negro día. Me mató el embaucador, el de la judería, que a otros muchos mató con su mala maestría. Yo no pasaba necesidad ni andaba mendigando; todos me honraban y se complacían conmigo; pero fui a pedir pan mejor que el de trigo: yo mismo busqué mi cuchillo, yo fui mi enemigo. Tenía qué vestir, tenía qué calzar, tenía para mí y tenía para dar, y me fui al mercado a comprar un día negro. Con mis propias manos me debería matar.
+»En mala hora puse los ojos en aquella vicaría. Escuché a un diablo, me busqué mi negro día. Me mató el embaucador, el de la judería, que a otros muchos mató con su mala maestría. Yo no pasaba necesidad ni andaba mendigando; todos me honraban y se complacían conmigo; pero quise pan mejor que el de trigo: yo mismo busqué mi cuchillo, yo fui mi enemigo. Tenía qué vestir, tenía qué calzar, tenía para mí y tenía para dar, y me fui al mercado a comprar un día negro. Con mis propias manos debería matarme.
 
 »Bien sé que de esta fiebre no podré sanar; no hay médico ni físico que me pueda ayudar, si no es Santa María, estrella de la mar. Pero ¿quién será el osado que se lo vaya a rogar? Yo, desdichado y hediondo, que huelo peor que un perro, y perro que está podrido, no del que come pan; no me querrá oír, eso lo sé de cierto, porque he sido con ella torpe y muy villano.
 
@@ -106,29 +106,29 @@ Respiró un poco, volvió en su sentido, meditó sobre lo suyo y se vio mal heri
 
 »Allí guardaré ayunos, haré mortificaciones, lloraré de los ojos, rezaré oraciones y martirizaré las carnes, cebo de gusanos, que en algún momento se fijará ella en mí. Aunque renegué de ella, como loco y necio, porque me engañó un judío falso, firmemente lo creo y en su merced confío: que de ella nació Cristo, que fue Salvador mío.
 
-»Pero si voy a su templo mañana, de buena mañana, me pasará lo que le pasó a la Egipciaca, que sufrió gran afrenta, como mala villana, hasta que la Gloriosa medió en su favor. Y aunque Dios, por su piedad, me consienta entrar a ver a la Majestad, vendrá rayo o fuego u otra tempestad, y hará daño a muchos por mi maldad. Y aunque todo esto me quiera Dios sufrir, y me deje en paz mi cuita decir, no alcanzo por dónde podría empezar, ni imagino cómo pueda la boca abrir».
+»Pero si voy a su templo mañana, de buena mañana, me pasará lo que le pasó a la Egipciaca, que sufrió gran afrenta, como mala villana, hasta que la Gloriosa medió en su favor. Y aunque Dios, por su piedad, me consienta entrar a ver su santa imagen, vendrá rayo o fuego u otra tempestad, y hará daño a muchos por mi maldad. Y aunque todo esto me lo quiera sufrir Dios y me deje contar en paz mi cuita, no alcanzo por dónde podría empezar, ni imagino cómo voy a abrir la boca».
 
 Desamparó su casa y todo cuanto tenía; no le dijo a nadie lo que se proponía; se fue a la iglesia del lugar donde vivía, llorando de los ojos cuanto más podía. Se echó a los pies de la santa Reina, que es de pecadores consejo y madrina.
 
-—Señora —dijo—, válele a esta alma desdichada, que a tu merced vengo a buscarle medicina.
+—Señora —dijo—, ayuda a esta alma desdichada, que a tu merced vengo a buscarle medicina.
 
 »Señora, estoy perdido y estoy desamparado. Hice mala escritura, me han engañado mal; di, no sé de qué modo, el alma al pecado, y ahora comprendo que hice mal mercado. Señora bendita, reina coronada, que siempre haces plegarias por la gente descarriada, que no salga yo rechazado de tu posada; si no, dirán algunos que ya no puedes nada.
 
-»Señora, tú que eres puerta del paraíso, en quien el Rey de la gloria tantas bondades quiso poner, vuelve hacia mí, Señora, tu precioso rostro, que estoy del mercado arrepentido sobremanera. Vuelve hacia mí, Madre, tu cara preciosa, aunque estás en tu derecho si conmigo estás sañuda. Que no vaya esto a peor de lo que ya ha ido; vuélvete hacia Teófilo, Reina gloriosa.
+»Señora, tú que eres puerta del paraíso, en quien el Rey de la gloria tantas bondades quiso poner, vuelve hacia mí, Señora, tu precioso rostro, que estoy arrepentidísimo de aquel mercado. Vuelve hacia mí, Madre, tu cara preciosa, aunque estás en tu derecho si conmigo estás sañuda. Que no vaya esto a peor de lo que ya ha ido; vuélvete hacia Teófilo, Reina gloriosa.
 
 Cuarenta días estuvo en esta porfía; sufría día y noche fiera tribulación. No se acordaba de nada, salvo de esto solo: de clamar a la Gloriosa de todo corazón.
 
-Al cabo de cuarenta días, estando Teófilo en esta tozudez, le plugo al Rey del cielo que se le apareciera de noche Santa Virgen María, y le dijo palabras fuertes, como quien está enojada.
+Al cabo de cuarenta días, estando Teófilo en esta tozudez, quiso el Rey del cielo que se le apareciera de noche la santa Virgen María. Y le dijo palabras fuertes, como quien está enojada.
 
 —¿En qué andas —le dijo—, hombre de mala ventura? Escribes sobre hielo, porfías en la locura. Harta estoy de tu pleito, me das gran amargura. Eres muy porfiado, fastidias sin mesura.
 
 »Haces peticiones locas y sin fundamento. De nosotros has renegado, te buscaste otro señor. Don renegado malo, mucho peor que Judas, no sé quién va a querer rogar por ti al Criador. Vergüenza me daría a mí rogarle a mi Hijo; no me atrevería ni a empezar a hablar. Aquel de quien renegaste, y a quien diste pesar, ni a mí me querrá oír ni a ti perdonar.
 
-—Madre —dijo Teófilo—, por Dios y por caridad, no mires a mi mérito, mira a tu bondad. En todo cuanto dices dices la verdad, que soy sucio y falso y lleno de maldad. Arrepentido estoy, Señora; válgame la penitencia. Ella salva las almas, tal es nuestra creencia; ella salvó a Pedro, que cometió tan gran falta, y a Longinos lo lavó de una muy gran violencia.
+—Madre —dijo Teófilo—, por Dios y por caridad, no mires a mi mérito, mira a tu bondad. En todo cuanto dices dices la verdad, que soy sucio y falso y lleno de maldad. Arrepentido estoy, Señora; que me valga la penitencia. Ella salva las almas, tal es nuestra creencia; ella salvó a Pedro, que cometió tan gran falta, y a Longinos lo lavó de una muy gran violencia.
 
 »La santa Magdalena, hermana de Lázaro, pecadora sin medida, pues fue mujer liviana, y lo mismo te digo de la Egipciaca: a las dos las sanó la que todo mal sana. David de una sola vez cometió tres pecados mortales, los tres feos y sucios, y los tres capitales; hizo su penitencia con gemidos cordiales, y le perdonó el Padre de los penitentes. Las gentes de Nínive, que estaban condenadas, hicieron penitencia, lloraron sus pecados, y todas las faltas les fueron perdonadas; muchos que iban a ser destruidos quedaron librados.
 
-»A ti te toca ver esta razón, Señora: si, haciendo penitencia, me debe valer. Madre, si tú quisieras y fuera tu placer, no debería yo en este juicio perecer.
+»A ti te toca ver esta razón, Señora: si, haciendo penitencia, me debe valer. Madre, si tú quisieras y fuera tu placer, no debería yo perecer en este juicio.
 
 Calló él con esto, y habló Santa María:
 
@@ -136,9 +136,9 @@ Calló él con esto, y habló Santa María:
 
 »Aunque me negaste e hiciste sucia cosa, quiero darte un consejo, y consejo derecho. Vuélvete hacia mi Hijo, que está de ti despechado, porque se tiene por muy maltratado. Ruégale con firmeza y con mucha vehemencia, reniega del diablo, confirma tu creencia. Es muy piadoso y de gran entendimiento; él mata, él vivifica: tal es su potencia.
 
-—Madre —dijo Teófilo—, siempre seas loada; Pascua fue y gran día cuando tú naciste. Mucho queda mi alma con esto confortada; trae tu palabra medicina probada. A tu Hijo yo no me atrevería a rogarle; por mi mala ventura le busqué gran pesar. Pero confío en él como debo confiar, y mi creencia a ti te la quiero mostrar.
+—Madre —dijo Teófilo—, loada seas siempre; Pascua fue y gran día cuando tú naciste. Mucho queda mi alma con esto confortada; trae tu palabra medicina probada. A tu Hijo yo no me atrevería a rogarle; por mi mala ventura le busqué gran pesar. Pero confío en él como debo confiar, y a ti te quiero mostrar mi creencia.
 
-»Creo que hay un Dios, y que es Trinidad; Trinidad en personas, una la deidad. No hay en las personas ninguna diversidad: Padre, Hijo y Espíritu uno son de verdad. Creo en la encarnación de Jesucristo, que nació de ti, Madre, por nuestra redención; predicó el Evangelio, sufrió luego pasión y al tercer día hizo su resurrección. Creo muy firmemente en su ascensión, y que envió la gracia de la consolación; creo en la última regeneración, cuando buenos y malos reciban el galardón.
+»Creo que hay un Dios, y que es Trinidad; Trinidad en las personas y una sola deidad. No hay entre las personas ninguna diversidad: Padre, Hijo y Espíritu son uno de verdad. Creo en la encarnación de Jesucristo, que nació de ti, Madre, por nuestra redención; predicó el Evangelio, sufrió luego pasión y al tercer día hizo su resurrección. Creo muy firmemente en su ascensión, y que envió la gracia de la consolación; creo en la última regeneración, cuando buenos y malos reciban el galardón.
 
 »Madre, todo lo creo y estoy bien seguro de cuanto manda Cristo creer al cristiano; pero tengo gran vergüenza y un miedo soberano, porque fui con él, Señora, muy villano. A un hombre malo y sucio y de tan mala fama no me querrá oír, que no sería cosa justa. Madre, tanto lo temo: me iría rechazado, y quedaría nuestro pleito mucho más empeorado.
 
@@ -148,9 +148,9 @@ Calló él con esto, y habló Santa María:
 
 Dijo Santa María:
 
-—¡Don sucio, don maldito! La carta que tú hiciste con tu mal caudillo, y que luego sellaste con tu propio sello, está en el infierno, en un rinconcillo. No querría mi Hijo, por este pleito tuyo, bajar al infierno, hacer tal romería, que es lugar hediondo, hedionda cofradía; solo el proponérselo sería gran osadía.
+—¡Don sucio, don maldito! La carta que tú hiciste con tu mal caudillo, y que luego sellaste con tu propio sello, está en el infierno, en un rinconcillo. No querría mi Hijo, por este pleito tuyo, bajar al infierno ni hacer tal romería, que es lugar hediondo, hedionda cofradía; solo el proponérselo sería gran osadía.
 
-—Señora, bendita entre todas las mujeres, bien querrá tu Hijo lo que tú bien quisieres; te dará todo aquello que tú bien le pidieres: a mí vendrá la carta, si en ello gusto tuvieres. Dondequiera que el diablo la tenga metida, con que él lo quiera, al punto será devuelta. Señora, que de todos eres salud y vida, no puedo rogarte más, ni sé qué más te pida.
+—Señora, bendita entre todas las mujeres, bien querrá tu Hijo lo que tú bien quieras; te dará todo aquello que le pidas: la carta vendrá a mí si tú tienes gusto en ello. Dondequiera que el diablo la tenga metida, con que él lo quiera, al punto será devuelta. Señora, que de todos eres salud y vida, no puedo rogarte más, ni sé qué más te pida.
 
 Le dijo Santa María, buen consuelo probado:
 
@@ -158,13 +158,13 @@ Le dijo Santa María, buen consuelo probado:
 
 La Madre bendita, dicha esta razón, se le quitó de delante, y él no pudo ver nada; pero tenía la voluntad confortada, porque el consuelo que da ella es medicina probada.
 
-Si antes había tenido Teófilo gran devoción, mucho mayor fue después su compunción: tres días y tres noches estuvo en oración, y ni comió, ni bebió, ni salió de su rezo. Sus ojos parecían dos fuentes perennes; se daba con la cabeza en las duras piedras; tales golpes se daba en el pecho con los puños, y decía: «¡Válgame, Madre, como a otros les vales! ¡Válgame, Madre santa, oye mis clamores, tú que haces cosas como esta y otras mucho mayores! Tú sabes mi cuita, entiendes mis dolores. ¡No me olvides, Madre, consuelo de pecadores!».
+Si antes había tenido Teófilo gran devoción, mucho mayor fue después su compunción: tres días y tres noches estuvo en oración, y ni comió, ni bebió, ni salió de su rezo. Sus ojos parecían dos fuentes perennes; se daba con la cabeza en las duras piedras; tales golpes se daba en el pecho con los puños, y decía: «¡Ayúdame, Madre, como ayudas a otros! ¡Ayúdame, Madre santa, oye mis clamores, tú que haces cosas como esta y otras mucho mayores! Tú sabes mi cuita, entiendes mis dolores. ¡No me olvides, Madre, consuelo de pecadores!».
 
 Mucho penó Teófilo en aquellos tres días, tendido en la tierra, orando sin parar. Nunca en tantos días penó tanto un cristiano; pero al final no cayó en vano su pena. La Reina de la gloria, Madre Santa María, lo visitó de nuevo al tercer día, y le trajo saludos y nuevas de alegría, como los querría todo el que está en la enfermería.
 
 —Has de saber, Teófilo —le dijo—, que tus oraciones, tus grandes gemidos y tus aflicciones han subido al cielo en grandes procesiones; las llevaron los ángeles, cantando dulces sones. Con lo que has hecho está mi Hijo pagado; el tuerto que hiciste, bien lo has enmendado. Si perseveras bien como has empezado, tu pleito está bien puesto y muy bien despachado. Yo hablé de tu pleito de muy buena voluntad; hinqué las rodillas ante la Majestad. Dios te ha perdonado, te ha hecho gran caridad; conviene que tú seas firme en tu bondad.
 
-—Madre de Dios, nuestro Señor —dijo Teófilo—, por ti me viene esto, bien lo sé yo: libras de mal juicio a un alma pecadora que en el infierno estaría con Judas, el traidor. Pero, con todo esto que tú has alcanzado, aún no me siento seguro ni me doy por pagado, hasta que vea la carta y recobre el escrito, el que hice cuando tuve a tu Hijo negado.
+—Madre de Dios, nuestro Señor —dijo Teófilo—, por ti me viene esto, bien lo sé yo: libras de mal juicio a un alma pecadora que estaría en el infierno con Judas, el traidor. Pero, con todo esto que tú has alcanzado, aún no me siento seguro ni me doy por pagado, hasta que vea la carta y recobre el escrito, el que hice cuando negué a tu Hijo.
 
 »Madre, si yo tuviera esa cartita recobrada, y dentro de un fuego la viera quemada, aunque muriera luego, no me importaría nada; que está mal mi alma, Señora, enredada. Madre, bien sé que de este pleito estás enojada, pero, si tú me faltas, no me queda nada. Señora, tú que tienes la cosa empezada, haz que me den la carta, y estará rematada.
 
@@ -172,11 +172,11 @@ Mucho penó Teófilo en aquellos tres días, tendido en la tierra, orando sin pa
 
 Se le quitó de delante la Reina preciosa y se fue a buscar la carta muy presurosa.
 
-Se alegró Teófilo, que yacía quebrantado, y no era maravilla, según estaba de cansado. Volvió a su devoción, la que tenía por costumbre; nunca hubo en este mundo confesor más penado. Volvió a su devoción, a hacer su penitencia, a tener en comer y en beber gran abstinencia. Tenía en la Gloriosa puesta toda su creencia: que por ella le daría Dios su benevolencia.
+Se alegró Teófilo, que yacía quebrantado, y no era maravilla, según estaba de cansado. Volvió a su devoción, la que tenía por costumbre; nunca hubo en este mundo confesor más penado. Volvió, digo, a su devoción, a hacer su penitencia, a tener en comer y en beber gran abstinencia. Tenía en la Gloriosa puesta toda su creencia: que por ella le devolvería Dios su bienquerencia.
 
-A la tercera noche estaba él dormido, que sufría gran martirio y le quedaba poco sentido. Vino la Gloriosa con el recado cumplido, con su carta en la mano, callada y sin ruido. La esposa de Cristo, doncella y parida, se la echó por encima y le dio una sacudida. Despertó don Teófilo, volvió de muerte a vida, y encontró en su regazo la carta malnacida.
+A la tercera noche estaba él dormido, que sufría gran martirio y le quedaba poco sentido. Vino la Gloriosa con el recado cumplido, con su carta en la mano, callada y sin ruido. La esposa de Cristo, virgen y madre, se la echó por encima y le dio una sacudida. Despertó don Teófilo, volvió de muerte a vida, y encontró en su regazo aquella mala carta.
 
-Con esto quedó Teófilo alegre y lozano, al ver la cartita de vuelta en su mano; entonces se tuvo por sano de su fiebre. Apretó bien la carta y terminó sus tres días. Tuvo el confesor Teófilo muy grande alegría cuando tuvo la carta en su poder; dio gracias a Cristo y a Santa María, porque ella había compuesto todo aquel pleito.
+Con esto quedó Teófilo alegre y lozano, al ver la cartita de vuelta en su mano; entonces se tuvo por sano de su fiebre. Apretó bien la carta y terminó sus tres días. El confesor Teófilo sintió una alegría muy grande cuando se vio con la carta en su poder; dio gracias a Cristo y a Santa María, porque ella había compuesto todo aquel pleito.
 
 —Señora buena —decía—, siempre seas loada; siempre seas bendita, siempre glorificada. Para los pecadores eres buena probada, que nunca nació otra tan dulce ni que tanto ayudara. Siempre seas bendita, y tu fruto alabado; santo es tu nombre, y el suyo más ensalzado. Tú me sacaste, Madre, del pozo endiablado, donde por siempre, *sine fine*, estaría ahogado. Señora bendita, Madre Santa María, cuánto te lo agradezco decirlo no podría. Madre, dame tú juicio, saber y sabiduría para poder loarte, que mucho lo querría.
 
@@ -184,9 +184,9 @@ Con esto quedó Teófilo alegre y lozano, al ver la cartita de vuelta en su mano
 
 Al otro día por la mañana de suceder esta cosa, de haber traído la carta la Madre gloriosa, era domingo, una fiesta sabrosa, en que toda la gente cristiana anda gozosa. Vino el pueblo entero a oír la misa, a tomar el pan bendito y a recibir el agua. La quería decir el obispo de la villa, que era hombre bueno y quería cumplir con su oficio.
 
-El confesor Teófilo, un cristiano penado, se fue para la iglesia con su carta en la mano, se postró a los pies del buen misacantano y le confesó su historia de cabo a rabo. Hizo una confesión pura y verdadera: cómo había sido su vida desde la edad primera, y cómo después, un día, lo sacó de la carrera la envidia, que lo hizo cegar de extraña manera.
+El confesor Teófilo, un cristiano penado, se fue para la iglesia con su carta en la mano, se postró a los pies del buen misacantano y le confesó su historia de cabo a rabo. Hizo una confesión pura y verdadera: cómo había sido su vida desde la edad primera, y cómo después, un día, se salió del camino y vino a cegar de extraña manera.
 
-Cómo fue al judío, un embaucador renegado, y cómo este le dio un consejo sucio y desatinado; cómo con el diablo había dejado el trato cerrado, y cómo por una carta quedó el trato confirmado. Cómo, por la Gloriosa, recobró aquel escrito que él con su sello había sellado. No dejó de decir ni lo menudo ni lo granado, hasta contarlo todo, todo por lo que había pasado.
+Cómo fue al judío, un embaucador renegado, y cómo este le dio un consejo sucio y desatinado; cómo había cerrado trato con el diablo, y cómo por una carta quedó el trato confirmado. Cómo, por la Gloriosa, recobró aquel escrito que él con su sello había sellado. No dejó de decir ni lo menudo ni lo granado, hasta contarlo todo, todo por lo que había pasado.
 
 Le mostró la carta, que tenía en el puño, y en la que estaba toda la fuerza del mal trato. Se santiguó el obispo al ver cosa semejante: era algo tan grande que apenas lo creía.
 
@@ -196,28 +196,28 @@ Dicho el *Ite, missa est*, la misa acabada, estaba toda la gente deseando marcha
 
 »Bien supo engañarlo el falso traidor. Le dijo que negara a Cristo, su señor, y a Santa María, que fue tan buena hermana, y que él lo repondría luego en todo su honor. Se lo otorgó este desdichado pecador, y con él hizo su carta, que esto fue lo peor. Con su propio sello confirmó esa labor. ¡De semejante amigo nos guarde Dios, nuestro Señor!
 
-»Dios, que siempre desea la salud de los pecadores, que por salvarnos a nosotros sufrió grandes dolores, no quiso que granasen semejantes labores, porque las habían barbechado malos labradores. Si la Virgen gloriosa no le hubiera valido, estaba el desventurado fieramente torcido; pero su santa gracia ya lo ha socorrido: ha recobrado la carta; si no, estaría perdido. Yo la tengo en el puño, la podéis ver; en esto no cabe duda, lo debéis creer. Por eso debemos todos a Dios gracias dar, y a la santa Virgen, que se dignó ayudarlo.
+»Dios, que siempre desea la salud de los pecadores, que por salvarnos a nosotros sufrió grandes dolores, no quiso que granasen semejantes labores, porque las habían barbechado malos labradores. Si la Virgen gloriosa no le hubiera valido, estaba el desventurado fieramente torcido; pero su santa gracia ya lo ha socorrido: ha recobrado la carta; si no, estaría perdido. Yo la tengo en el puño, la podéis ver; en esto no cabe duda, lo debéis creer. Por eso debemos todos dar gracias a Dios, y a la santa Virgen, que se dignó ayudarlo.
 
 Dieron todos gracias, mujeres y varones; hicieron grandes loas y grandes procesiones, llorando de los ojos y diciendo oraciones a la Madre gloriosa, buena en todas las sazones. El *Te Deum laudamus* fue en voz alta cantado, el *Tibi laus, tibi gloria* fue muy reiterado; decían la *Salve Regina*, la cantaban de buen grado, y otros cantos dulces de son y de dictado.
 
 Mandó luego el obispo hacer una gran hoguera, y, viéndolo todo el pueblo que en la iglesia estaba, echó aquella carta en medio de las llamas. Ardieron y se hicieron ceniza el pergamino y la cera. Cuando el pueblo hubo acabado de rezar, y la carta fue quemada, gracias al Criador, recibió el *Corpus Domini* el santo confesor, viéndolo toda la gente que había alrededor.
 
-En cuanto Teófilo, un cuerpo martirizado, recibió el *Corpus Domini* y quedó bien confesado, a ojos de todo el pueblo se vio de claridad cercado, con un resplandor tan fiero que no puede ser imaginado. Tuvo el pueblo por cierto que era un hombre santo, y de gran mérito aquel por quien Dios hacía tanto; que Dios lo cubría con tan precioso manto, y que el diablo recibía en ello gran quebranto.
+En cuanto Teófilo, un cuerpo martirizado, recibió el *Corpus Domini* y quedó bien confesado, a ojos de todo el pueblo se vio cercado de claridad, con un resplandor tan fiero que no cabe imaginarlo. Tuvo el pueblo por cierto que era un hombre santo, y de gran mérito aquel por quien Dios hacía tanto; que Dios lo cubría con tan precioso manto, y que el diablo recibía en ello gran quebranto.
 
-Le relucía la cara, y tales rayos echaba como la de Moisés cuando la ley llevaba, o como san Andrés cuando en la cruz estaba. No era poca la honra que el Criador le daba. Cuando esto vieron los pueblos y las gentes, que le salían de la cara rayos tan lucientes, cantaron otras loas, otros cantos recientes; en alabar a la Gloriosa todos estaban ardientes.
+Le relucía la cara, y tales rayos echaba como la de Moisés cuando la ley llevaba, o como san Andrés cuando en la cruz estaba. No era poca la honra que el Criador le daba. Cuando esto vieron los pueblos y las gentes, que le salían de la cara rayos tan lucientes, cantaron otras loas, otros cantos nuevos; en alabar a la Gloriosa todos estaban ardientes.
 
 Perseveró Teófilo en su contemplación; no lo movió vanagloria ni le entró presunción. Volvió a la iglesia donde había tenido la visión; nunca fue más devoto en ninguna ocasión.
 
-Entendió el buen hombre, pues Dios se lo hizo saber, que tenía ya muy cerca su día postrero. Repartió cuanto tenía, no le quedó dinero; todo lo dio a los pobres, que fue sembrar en buena tierra. Pidió perdón a todos los de la vecindad, y todos le perdonaron de buena voluntad. Le besó la mano al obispo, con mucha honestidad, y murió al tercer día: tuvo Dios de él piedad. Tres días nada más vivió tras haber comulgado, desde que el pergamino en ceniza fue tornado. Murió en la misma iglesia donde fue visitado, y en aquel mismo lugar quedó su cuerpo enterrado.
+Entendió el buen hombre, pues Dios se lo hizo saber, que tenía ya muy cerca su día postrero. Repartió cuanto tenía, no le quedó dinero; todo lo dio a los pobres, que fue sembrar en buena tierra. Pidió perdón a todos los de la vecindad, y todos le perdonaron de buena voluntad. Le besó la mano al obispo, con mucha honestidad, y murió al tercer día: Dios tuvo piedad de él. Tres días nada más vivió después de comulgar y de que el pergamino se volviera ceniza. Murió en la misma iglesia donde había sido visitado, y en aquel mismo lugar quedó enterrado su cuerpo.
 
-Así acabó Teófilo, el bienaventurado. El yerro que cometió, y sea Dios por ello alabado, bien lo enmendó del todo y dejó a Dios pagado, con ayuda de la Gloriosa, a quien le sea bien agradado.
+Así acabó Teófilo, el bienaventurado. El yerro que cometió, y sea Dios por ello alabado, bien lo enmendó del todo y dejó a Dios pagado, con ayuda de la Gloriosa, a quien se le agradezca.
 
 Señores, un milagro como el que hemos oído no debemos por nada echarlo en olvido; si no, seremos todos hombres de mal sentido, que no tienen juicio natural ni cumplido. Así lo dice san Pablo, el buen predicador, que fue leal vasallo de Dios, nuestro Señor: que todas las escrituras que son del Criador predican la salvación del hombre pecador.
 
-Podemos entender en esto y ponderar cuánto vale la penitencia al que la sabe guardar; si no fuera por ella, bien lo podéis jurar, don Teófilo habría ido a muy mal lugar. Si la Madre gloriosa, que se dignó ayudarlo, no lo hubiera atendido, nadie lo habría valido. Pero el que a mí me quiera escuchar y creer, viva en penitencia, y salvo podrá ser.
+En esto podemos ver y ponderar cuánto vale la penitencia al que la sabe guardar; si no fuera por ella, podéis jurarlo, don Teófilo habría ido a muy mal lugar. Si la Madre gloriosa, que se dignó ayudarlo, no lo hubiera atendido, de nada le habría servido. Pero el que me quiera escuchar y creer, que viva en penitencia, y podrá salvarse.
 
-Amigos, si queréis vuestras almas salvar, si este consejo mío lo queréis tomar, haced confesión sincera, no queráis tardar, y cumplid la penitencia, pensadla bien guardar. Quiéralo Jesucristo, y la Virgen gloriosa, sin la cual no se hace ninguna buena cosa: que así llevemos esta vida penosa, que ganemos la otra, duradera y luminosa. Amén.
+Amigos, si queréis salvar vuestras almas y tomar este consejo mío, haced confesión sincera, no tardéis, y tomad penitencia, y cuidad de guardarla. Quieran Jesucristo y la Virgen gloriosa, sin la cual no se hace ninguna cosa buena, que llevemos de tal modo esta vida penosa que ganemos la otra, duradera y luminosa. Amén.
 
-La Madre gloriosa, de los cielos reina, la que fue para Teófilo tan buena medicina, nos guarde y nos ampare en esta luz mezquina, para que caer no podamos en la mala ruina. Amén.
+La Madre gloriosa, reina de los cielos, la que fue para Teófilo tan buena medicina, nos guarde en esta luz mezquina, para que no podamos caer en la mala ruina. Amén.
 
-Madre, de tu Gonzalo acuérdate, por favor, que de tus milagros fue el versificador. Haz por él, Señora, plegarias al Criador, pues es privilegio tuyo valer al pecador. Gánale tú la gracia de Dios, nuestro Señor. Amén.
+Madre, acuérdate de tu Gonzalo, que fue quien puso en verso tus milagros. Haz por él, Señora, plegarias al Criador, que es privilegio tuyo socorrer al pecador. Gánale tú la gracia de Dios, nuestro Señor. Amén.

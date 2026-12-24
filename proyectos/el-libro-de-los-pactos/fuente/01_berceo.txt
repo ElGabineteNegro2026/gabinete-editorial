@@ -5,7 +5,7 @@ de 1932, milagro XXIV), según el escaneo de Internet Archive, id. berceobe00ber
 sin las notas del editor; contrastado en pasajes dudosos con F. Janer, Poetas castellanos anteriores al siglo XV
 (BAE 57, 1864; Internet Archive, id. poetascastellan02janegoog). Pueden quedar erratas menores de reconocimiento.
 
-
+703
 Del pleito de Teófilo vos querría fablar,
 Tan precioso miraclo non es de oblidar,
 Ca en esso podremos entender e asmar.
@@ -912,7 +912,7 @@ Cantaron otras laudes, otros cantos rezientes:
 En laudar la Gloriosa todos eran ardientes.
 
 854
-"'Aturó bien Teófilo en su contemplacion,
+Aturó bien Teófilo en su contemplacion,
 Nol movió vana gloria nin cogió elación,
 Tornó a la eglesia do vio la visión,
 Nunqua fue más devoto en ninguna sazón.
