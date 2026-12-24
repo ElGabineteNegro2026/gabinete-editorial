@@ -34,3 +34,9 @@ Abierto el 23-12-2026. Cada traductor añade al final (con `cat >>`) lo que afec
 ## Añadido por 06 (Gógol), 24-12-2026
 - Nombres del relato, si se citan en prólogo, cabeceras o apéndice: **Jomá Brut, Jaliava** (no «Jalava»)**, Tiberi Gorobéts, Yavtuj, Dorosh, Spirid**; **el Viy** (título: EL VIY; en la línea de autor, «Viy»).
 - «Malorrusos / малороссияне» → «las gentes de la Pequeña Rusia». La aldea y la iglesia del sótnik no tienen nombre en el texto.
+
+## Añadido el 24-12-2026 (textos 04, 09, 10 y 11)
+- «Goodman» + apellido (Salem) → **el compadre** (el compadre Proctor), pareja de «la comadre»; la excepción sigue siendo Goodman Brown. «goodman» como vocativo entre esposos → «marido».
+- Salem (10): *vos* entre adultos, *tú* a niños y a demonios. «constable» → **alguacil**; «marshal» → **alguacil mayor**; «poppet» → **muñeca** (también como prueba de brujería).
+- «the magistrates» → **los magistrados**. Nombres comunes a 03, 07 y 10 sin traducir: Cotton Mather, John Hathorne, Jonathan Corwin, Parris, Noyes, Mercy Lewis, Ann Putnam, Mary Warren.
+- Escocia (04, 09, 11): «bogle» → **espectro** (09) o **duende** (04, por metro); «manse» → **la rectoría**; «uncanny / no canny» → siniestro, de mal agüero, «no es cosa buena».

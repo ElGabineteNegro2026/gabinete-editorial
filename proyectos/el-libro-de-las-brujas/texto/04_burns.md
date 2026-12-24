@@ -2,6 +2,10 @@
 
 -->*Robert Burns, «Tam o’ Shanter» (1791)*
 
+> *Francis Grose, anticuario y dibujante, preparaba sus* Antiquities of Scotland *cuando Robert Burns (1759-1796) le pidió que incluyera la iglesia en ruinas de Alloway, junto al Doon, la tierra natal del poeta. Grose aceptó, a condición de recibir un texto que acompañase el grabado. Burns, que conocía varias historias de brujas sobre aquellos muros, le entregó este cuento en verso, compuesto en 1790 y publicado al año siguiente: la noche de mercado en que un labrador bebió más de la cuenta y emprendió, a caballo, la vuelta a casa.*
+
+->Cuento<-
+
 ->*De duendes y de fantasmas está este libro lleno.*<-
 
 ->Gawin Douglas<-
@@ -48,7 +52,7 @@
 | que atronabais la parroquia;
 | y que en casa del Señor,
 | en domingo, ¡qué fervor!,
-| con Jean Kirton empinabas
+| con Jean de Kirton tragabas
 | hasta que el lunes rayaba.
 | Profetizó que algún día
 | en el Doon te ahogarías,
@@ -285,7 +289,7 @@
 | los ojos. ¡Hasta Satán
 | se relame, y sin parar
 | se menea, sopla y suda!
-| Da un brinco; da otro; y, en suma,
+| Nannie da un brinco, otro; en suma,
 | Tam pierde juicio y cordura
 | y ruge: «¡Camisa Corta,
 | bravo!»… Y todo se hizo sombra.
@@ -312,7 +316,7 @@
 | ¡Meg, echa el resto! ¡Del puente
 | gana la clave, si puedes!
 | Hazles allí con el rabo
-| la burla: que un río, andando,
+| la burla: que un cauce raudo
 | no osan cruzarlo jamás.
 | Pero ¡ay!, antes de llegar
 | a la clave, ¡ni una cerda
