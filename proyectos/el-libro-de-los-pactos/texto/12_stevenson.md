@@ -270,7 +270,7 @@ Y dio el nombre de un hombre, que también será mejor que no repita. Así fuero
 
 «No hay duda de que estoy sobre la pista —pensó Keawe—. Estas ropas y estos carruajes nuevos son todos regalos del diablillo, y estas caras alegres son las caras de hombres que han sacado su provecho y se han librado sin daño de la cosa maldita. Cuando vea mejillas pálidas y oiga suspiros, sabré que estoy cerca de la botella».
 
-Al fin sucedió que le recomendaron a un *haole* de la calle Beritania. Cuando llegó a la puerta, hacia la hora de cenar, estaban las señales de costumbre: la casa nueva, y el jardín recién plantado, y la luz eléctrica que brillaba en las ventanas; pero, cuando salió el dueño, a Keawe lo recorrió una sacudida de esperanza y de miedo; porque tenía delante a un hombre joven, blanco como un cadáver y con los ojos rodeados de negro, al que se le caía el pelo de la cabeza, y con el semblante que puede tener un hombre cuando espera la horca.
+Al fin sucedió que lo encaminaron a un *haole* de la calle Beritania. Cuando llegó a la puerta, hacia la hora de cenar, estaban las señales de costumbre: la casa nueva, y el jardín recién plantado, y la luz eléctrica que brillaba en las ventanas; pero, cuando salió el dueño, a Keawe lo recorrió una sacudida de esperanza y de miedo; porque tenía delante a un hombre joven, blanco como un cadáver y con los ojos rodeados de negro, al que se le caía el pelo de la cabeza, y con el semblante que puede tener un hombre cuando espera la horca.
 
 «Aquí está, no hay duda», pensó Keawe; y con aquel hombre no disimuló en modo alguno lo que lo traía.
 
@@ -446,7 +446,7 @@ Entonces Keawe se encolerizó más que nunca. Con ella, porque creía que estaba
 
 Volvió a salir furioso y anduvo todo el día por la ciudad. Encontró a unos amigos y bebió con ellos; alquilaron un coche y salieron al campo, y allí volvieron a beber. Y Keawe estaba todo el tiempo a disgusto, porque se divertía mientras su mujer estaba triste, y porque sabía en el fondo del corazón que ella tenía más razón que él; y el saberlo le hacía beber más.
 
-Bebía con él un *haole* viejo y brutal, uno que había sido contramaestre de un ballenero, desertor, buscador en las minas de oro y presidiario. Tenía el ánimo bajo y la boca sucia; le gustaba beber y ver borrachos a los demás; y le ponía a Keawe el vaso en la mano. Pronto no quedó dinero en la compañía.
+Bebía con él un *haole* viejo y brutal, uno que había sido contramaestre de un ballenero, desertor, buscador en las minas de oro y presidiario. Tenía el alma ruin y la boca sucia; le gustaba beber y ver borrachos a los demás; y le ponía a Keawe el vaso en la mano. Pronto no quedó dinero en la compañía.
 
 —¡Eh, tú! —dice el contramaestre—. Tú eres rico, no has parado de decirlo. Tienes una botella o no sé qué tontería.
 
@@ -468,7 +468,7 @@ Largo rato estuvo Keawe mirando desde el umbral. Al principio se quedó como ato
 
 Cerró, pues, la puerta, volvió a doblar la esquina con sigilo y entró luego con mucho ruido, como si llegara en ese momento. Y, ¡oh, sorpresa!, cuando abrió la puerta principal no había botella alguna a la vista; y Kokua estaba en una silla, y se levantó sobresaltada, como quien despierta de un sueño.
 
-—Me he pasado el día bebiendo y divirtiéndome —dijo Keawe—. He estado con buenos compañeros, y ahora solo vengo a por dinero, para volver a beber y a correrla con ellos.
+—Me he pasado el día bebiendo y divirtiéndome —dijo Keawe—. He estado con buenos compañeros, y ahora solo vengo por dinero, para volver a beber y a correrla con ellos.
 
 Tenía la cara y la voz tan severas como el Juicio, pero Kokua estaba demasiado turbada para notarlo.
 
@@ -532,7 +532,7 @@ Luego apareció el hombre en persona, a tropezones, a la luz del farol. Llevaba 
 
 —Te digo —dijo Keawe— que el que tenga esa botella irá al infierno.
 
-—Calculo que voy a ir de todas maneras —replicó el marinero—; y para el viaje no he encontrado todavía cosa mejor que esta botella. ¡No, señor! —gritó otra vez—. La botella ahora es mía, y tú puedes ir a pescar otra.
+—Me figuro que voy a ir de todas maneras —replicó el marinero—; y para el viaje no he encontrado todavía cosa mejor que esta botella. ¡No, señor! —gritó otra vez—. La botella ahora es mía, y tú puedes ir a pescar otra.
 
 —¿Puede ser verdad? —exclamó Keawe—. ¡Por tu propio bien, te lo suplico, véndemela!
 

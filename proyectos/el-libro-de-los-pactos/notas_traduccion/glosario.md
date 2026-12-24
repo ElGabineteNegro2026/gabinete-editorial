@@ -36,3 +36,8 @@ Fuera: Irving, «The Devil and Tom Walker» (ya en *La leyenda de Sleepy Hollow*
 - Melmoth: nombre completo **John Melmoth**; el que ocupa su lugar, «su sucesor». En 08 se le llama «hijo del reverendo Maturin» (guiño al texto 05).
 - Título de Balzac: **Melmoth reconciliado**; el de Baudelaire se publicó también en 1866 como «Le Diable».
 - Calles de París: «calle» + nombre en francés (calle Saint-Lazare); *Grand-livre* de la deuda → Gran Libro.
+
+## Añadido desde 01, 02 y 04 (textos españoles)
+- *hacer / trazar cercos* (círculos mágicos) → **trazar cercos**. El documento del pacto: en Berceo, **carta** (con sello, sin sangre); en Calderón, **cédula** (con sangre).
+- El diablo de don Juan Manuel se hace llamar **don Martín**; en Calderón, el personaje es **el Demonio**, con mayúscula.
+- Prólogo y apéndice: la firma con sangre aparece en Calderón, no en Berceo ni en don Juan Manuel. En Berceo el intermediario es un judío (antijudaísmo medieval; conviene advertirlo).

@@ -36,7 +36,7 @@ Los canónigos, les gustara o no, tuvieron que hacer otra elección, y el obispo
 
 En casa del obispo ya no tenía la privanza que solía tener con el difunto. Se le revolvió fieramente la voluntad, y la envidia lo sacó de su asiento. Se tenía por maltratado y ofendido; por grandes y por chicos se veía desdeñado. Lo cegó el gran despecho, perdió por completo el norte, y discurrió una locura fiera, un yerro desaforado.
 
-Vivía en aquel obispado de Teófilo, en la judería, un judío que sabía cosas malas y toda alevosía, porque con la hueste antigua tenía hermandad. Era un embaucador falso, lleno de malos vicios; sabía encantamientos y otros artificios; trazaba el malvado cercos y hacía otras brujerías, y Belcebú lo guiaba en todos sus oficios.
+Vivía en aquel obispado de Teófilo, en la judería, un judío que sabía cosas malas y toda alevosía, porque tenía hermandad con la hueste antigua^[Los demonios. (*N. del T.*)]. Era un embaucador falso, lleno de malos vicios; sabía encantamientos y otros artificios; trazaba el malvado cercos y hacía otras brujerías, y Belcebú lo guiaba en todos sus oficios.
 
 En dar consejos malos era muy entendido: muchas almas mataba el falso traidor. Como era vasallo de muy mal señor, si este le mandaba un mal, él lo hacía peor. Creía la gente que era el juicio lo que lo hacía acertar; no entendían que Satanás lo guiaba en todo, y cuando por casualidad en algo daba en el clavo, por poco no lo adoraba aquella gente loca.
 
@@ -90,7 +90,7 @@ El Señor, que no quiere la muerte de los pecadores, sino que salven las almas y
 
 Respiró un poco, volvió en su sentido, meditó sobre lo suyo y se vio mal herido; meditó más adentro en lo que había prometido, y allí cayó Teófilo en tierra, amortecido.
 
-«¡Desdichado de mí, malhadado! —dijo para sí—. Del otero al que subí, ¿quién me ha derribado? El alma la he perdido; el cuerpo, despreciado; el bien que he perdido no lo veré recobrado. Desdichado pecador, no veo adónde arribar; no hallaré quien por mí quiera a Dios rogar. Moriré como quien está en medio de la mar, que no ve tierra por la que pueda escapar.
+«¡Desdichado de mí, malhadado! —dijo para sí—. Del otero al que subí, ¿quién me ha derribado? El alma la he perdido; el cuerpo, despreciado; el bien que he perdido no lo veré recobrado. Desdichado pecador, no veo adónde arribar; no hallaré quien quiera rogar a Dios por mí. Moriré como quien está en medio de la mar, que no ve tierra por la que pueda escapar.
 
 »¡Desdichado, ay de mí! En hora mala nací. Me maté con mis manos, me mató mi locura. Dios me había asentado en una buena medianía; ahora he perdido toda buena ventura.
 
@@ -100,13 +100,13 @@ Respiró un poco, volvió en su sentido, meditó sobre lo suyo y se vio mal heri
 
 »En mala hora puse los ojos en aquella vicaría. Escuché a un diablo, me busqué mi negro día. Me mató el embaucador, el de la judería, que a otros muchos mató con su mala maestría. Yo no pasaba necesidad ni andaba mendigando; todos me honraban y se complacían conmigo; pero quise pan mejor que el de trigo: yo mismo busqué mi cuchillo, yo fui mi enemigo. Tenía qué vestir, tenía qué calzar, tenía para mí y tenía para dar, y me fui al mercado a comprar un día negro. Con mis propias manos debería matarme.
 
-»Bien sé que de esta fiebre no podré sanar; no hay médico ni físico que me pueda ayudar, si no es Santa María, estrella de la mar. Pero ¿quién será el osado que se lo vaya a rogar? Yo, desdichado y hediondo, que huelo peor que un perro, y perro que está podrido, no del que come pan; no me querrá oír, eso lo sé de cierto, porque he sido con ella torpe y muy villano.
+»Bien sé que de esta fiebre no podré sanar; no hay médico ni sanador que me pueda ayudar, si no es Santa María, estrella de la mar. Pero ¿quién será el osado que se lo vaya a rogar? Yo, desdichado y hediondo, que huelo peor que un perro, y perro que está podrido, no del que come pan; no me querrá oír, eso lo sé de cierto, porque he sido con ella torpe y muy villano.
 
 »Y aunque quisiera poner a los santos por rogadores, como todos están al tanto de mi mal pleito, sañudos están conmigo los mártires, sañudos los confesores, y mucho más los apóstoles, que son mucho mayores. No quiero, por los pies, dejar la cabeza: a la Madre gloriosa me quiero arrimar; caeré a sus pies delante de su altar, y allí, esperando su gracia, quiero acabar.
 
 »Allí guardaré ayunos, haré mortificaciones, lloraré de los ojos, rezaré oraciones y martirizaré las carnes, cebo de gusanos, que en algún momento se fijará ella en mí. Aunque renegué de ella, como loco y necio, porque me engañó un judío falso, firmemente lo creo y en su merced confío: que de ella nació Cristo, que fue Salvador mío.
 
-»Pero si voy a su templo mañana, de buena mañana, me pasará lo que le pasó a la Egipciaca, que sufrió gran afrenta, como mala villana, hasta que la Gloriosa medió en su favor. Y aunque Dios, por su piedad, me consienta entrar a ver su santa imagen, vendrá rayo o fuego u otra tempestad, y hará daño a muchos por mi maldad. Y aunque todo esto me lo quiera sufrir Dios y me deje contar en paz mi cuita, no alcanzo por dónde podría empezar, ni imagino cómo voy a abrir la boca».
+»Pero si voy a su templo mañana, de buena mañana, me pasará lo que le pasó a la Egipciaca^[Santa María Egipciaca. Cuenta su leyenda que una fuerza invisible le impidió entrar en la iglesia de Jerusalén hasta que invocó a la Virgen. (*N. del T.*)], que sufrió gran afrenta, como mala villana, hasta que la Gloriosa medió en su favor. Y aunque Dios, por su piedad, me consienta entrar a ver su santa imagen, vendrá rayo o fuego u otra tempestad, y hará daño a muchos por mi maldad. Y aunque todo esto me lo quiera sufrir Dios y me deje contar en paz mi cuita, no alcanzo por dónde podría empezar, ni imagino cómo voy a abrir la boca».
 
 Desamparó su casa y todo cuanto tenía; no le dijo a nadie lo que se proponía; se fue a la iglesia del lugar donde vivía, llorando de los ojos cuanto más podía. Se echó a los pies de la santa Reina, que es de pecadores consejo y madrina.
 
@@ -182,7 +182,7 @@ Con esto quedó Teófilo alegre y lozano, al ver la cartita de vuelta en su mano
 
 »Reina poderosa de los hechos honrados, que siempre te afanas en salvar a los descarriados, gáname tú, Señora, el perdón de los pecados, para que alabe dignamente tus bienes colmados. Madre del Rey de la gloria, por tu piedad, límpiame los labios y la voluntad, para que alabe dignamente tu bondad, que has tenido conmigo sobrada caridad.
 
-Al otro día por la mañana de suceder esta cosa, de haber traído la carta la Madre gloriosa, era domingo, una fiesta sabrosa, en que toda la gente cristiana anda gozosa. Vino el pueblo entero a oír la misa, a tomar el pan bendito y a recibir el agua. La quería decir el obispo de la villa, que era hombre bueno y quería cumplir con su oficio.
+El día siguiente al de suceder esta cosa, al de traer la carta la Madre gloriosa, era domingo, una fiesta sabrosa, en que toda la gente cristiana anda gozosa. Vino el pueblo entero a oír la misa, a tomar el pan bendito y a recibir el agua. La quería decir el obispo de la villa, que era hombre bueno y quería cumplir con su oficio.
 
 El confesor Teófilo, un cristiano penado, se fue para la iglesia con su carta en la mano, se postró a los pies del buen misacantano y le confesó su historia de cabo a rabo. Hizo una confesión pura y verdadera: cómo había sido su vida desde la edad primera, y cómo después, un día, se salió del camino y vino a cegar de extraña manera.
 
