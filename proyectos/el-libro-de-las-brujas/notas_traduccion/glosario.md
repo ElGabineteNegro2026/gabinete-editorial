@@ -40,3 +40,11 @@ Abierto el 23-12-2026. Cada traductor añade al final (con `cat >>`) lo que afec
 - Salem (10): *vos* entre adultos, *tú* a niños y a demonios. «constable» → **alguacil**; «marshal» → **alguacil mayor**; «poppet» → **muñeca** (también como prueba de brujería).
 - «the magistrates» → **los magistrados**. Nombres comunes a 03, 07 y 10 sin traducir: Cotton Mather, John Hathorne, Jonathan Corwin, Parris, Noyes, Mercy Lewis, Ann Putnam, Mary Warren.
 - Escocia (04, 09, 11): «bogle» → **espectro** (09) o **duende** (04, por metro); «manse» → **la rectoría**; «uncanny / no canny» → siniestro, de mal agüero, «no es cosa buena».
+
+## Añadidos de los textos 02, 03, 05, 07 y 08 (24-12-2026)
+- **Faith** (07): se deja sin traducir; se glosa una sola vez en el texto («Faith, que así se llamaba ella, Fe»). «My Faith is gone!» → «¡He perdido a mi Faith! ¡He perdido la fe!». Citar así en apéndice, prólogo y cubierta.
+- **Nombres de Salem**: Bridget Bishop, Martha Carrier, la comadre Cory (en la historia, Corey), la comadre Cloyse (en la historia, Cloyce), el diácono Gookin; el magistrado John Hathorne (sin w).
+- «Court of Oyer and Terminer» → **Tribunal de Oyer y Terminer**; «teat» en Mather → pezón preternatural; «over-looked» → aojado; «poppets» → muñecos; «the prisoner» → la acusada; *The Wonders of the Invisible World* → *Las maravillas del mundo invisible*.
+- «powwow» (hechicero indio) → *powwow*, en cursiva; «lecture day» → día de sermón; «selectmen» → regidores; «King Philip’s War» → la guerra del rey Felipe.
+- Tratamientos: al diablo, las brujas de Nueva Inglaterra le dicen «vuesa merced»; en Mérimée, «Votre Seigneurie» → Su Señoría.
+- Mal de ojo, no «mal de ojos» (la nota de Mérimée cita la forma plural como suya). Murviedro = Sagunto.
