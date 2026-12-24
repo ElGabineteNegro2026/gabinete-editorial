@@ -2,6 +2,8 @@
 
 -->*Anónimo,* Historia von D. Johann Fausten *(1587)*
 
+@lamina laminas/03_rembrandt_fausto.jpg | Rembrandt van Rijn, *Fausto* (aguafuerte, h. 1652)
+
 > *El librero Johann Spies publicó en Fráncfort del Meno, en 1587, la primera historia impresa del doctor Fausto, sin nombre de autor. Es un libro popular, escrito con intención piadosa y de éxito inmediato: de él desciende el* Doctor Fausto *de Marlowe, y con él empieza la larga vida literaria del personaje. Se dan aquí, enteros y con sus epígrafes, los capítulos de los estudios, el conjuro y el pacto, y los del último mes. Dos siglos antes que Goethe, este Fausto no tiene quien lo disculpe.*
 
 -->*Historia del doctor Johann Faust, el muy afamado mago y nigromante*
@@ -101,6 +103,8 @@ A cambio, el espíritu le señalaría a Fausto cierto número de años, pasados 
 Después de haber hecho esta promesa, el doctor Fausto llamó al espíritu al otro día, muy de mañana, y le impuso que, cuantas veces lo llamara, se le apareciera en figura y hábito de fraile franciscano, con una campanilla, y que antes le diera algunas señales, para que él, por el tañido, supiera cuándo llegaba. Le preguntó luego cuál era su nombre y cómo lo llamaban. Respondió el espíritu que se llamaba Mefistófeles. En aquella misma hora este hombre impío se aparta de su Dios y Creador, que lo había formado, y se hace miembro del maldito diablo; y esta apostasía no es otra cosa que su altivo orgullo, su desesperación, su temeridad y su osadía, como les pasó a los gigantes de quienes fingen los poetas que amontonaron las montañas y quisieron guerrear contra Dios, y como al ángel malo que se alzó contra Dios, por lo cual, a causa de su orgullo y su soberbia, fue expulsado por él. Que quien quiere subir muy alto cae también desde muy alto.
 
 Después de esto, el doctor Fausto, en su gran temeridad y osadía, extiende al espíritu maligno su instrumento, su reconocimiento, su escritura y su confesión. Fue obra abominable y espantosa, y esta obligación se halló en su casa después de su triste partida. Quiero referirla para advertencia y ejemplo de todos los cristianos piadosos, a fin de que no den lugar al diablo ni se menoscaben en cuerpo y alma, como poco después sedujo también el doctor Fausto con esta obra diabólica a su pobre *famulus* y criado. Cuando las dos partes se hubieron obligado entre sí, tomó el doctor Fausto un cuchillo afilado y se abrió una vena de la mano izquierda, y se dice con verdad que en aquella mano se vio grabada una inscripción de sangre: *O homo, fuge*, es decir: «Oh, hombre, huye de él y obra con rectitud», etcétera.
+
+![Eugène Delacroix, *Mefistófeles visita a Fausto* (litografía para *Fausto*, 1828)](laminas/03b_delacroix_mefistofeles-visita-a-fausto.jpg){9cm}
 
 **El doctor Fausto se saca la sangre, la recoge en un crisol, la pone sobre brasas calientes y escribe lo que aquí sigue**
 

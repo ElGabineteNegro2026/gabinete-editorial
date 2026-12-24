@@ -2,6 +2,8 @@
 
 -->*Robert Louis Stevenson, «The Bottle Imp» (1891)*
 
+@lamina laminas/12_hatherell_bajo-los-plataneros.jpg | William Hatherell, Keawe bajo los plataneros (ilustración para *Island Nights’ Entertainments*, 1893)
+
 > *Robert Louis Stevenson (1850-1894) pasó cinco meses en Hawái en 1889, y de aquellas islas trajo el escenario de este cuento. La idea venía de más lejos: del* spiritus familiaris *de las leyendas alemanas, que el teatro londinense había llevado a escena en 1828. Se publicó en 1891, en inglés y en samoano, y pasó luego al volumen* Island Nights’ Entertainments *(1893). Un marinero hawaiano compra una botella que concede cuanto se le pide, y que solo puede venderse por menos de lo que costó.*
 
 NOTA. — Cualquier estudioso de ese producto tan poco literario que es el teatro inglés de principios de siglo reconocerá aquí el título y la idea de partida de una pieza que en su día hizo popular el temible O. Smith. La idea de partida está ahí, y es idéntica, y aun así espero haber hecho de ella una cosa nueva. Y el hecho de que el cuento se concibiera y escribiera para un público polinesio acaso le preste, más cerca de casa, algún interés añadido. — R. L. S.
@@ -35,6 +37,8 @@ El hombre echó una cuenta.
 Y abrió un mueble cerrado con llave y sacó una botella panzuda, de cuello largo; el vidrio era blanco como la leche, con cambiantes colores de arcoíris en la veta. Dentro se movía algo oscuramente, como una sombra y un fuego.
 
 —Esta es la botella —dijo el hombre; y, como Keawe se riera, añadió—: ¿No me cree? Pruebe usted mismo. A ver si consigue romperla.
+
+![William Hatherell, «Esta es la botella» (ilustración para *Island Nights’ Entertainments*, 1893)](laminas/12b_hatherell_la-botella.jpg){9cm}
 
 Keawe tomó la botella y la estrelló contra el suelo hasta que se cansó; pero botaba como la pelota de un niño y no sufría daño alguno.
 
@@ -196,6 +200,8 @@ Pero el día siguiente amaneció muy claro, y la casa nueva era tan deliciosa de
 
 Así pasó el tiempo, hasta que un día Keawe fue hasta Kailua a visitar a unos amigos. Allí lo agasajaron bien; y a la mañana siguiente salió en cuanto pudo y cabalgó a buen paso, impaciente por ver su hermosa casa; y además la noche que se acercaba era la noche en que los muertos de los días antiguos andan sueltos por los costados de Kona; y, habiendo tenido ya tratos con el diablo, ponía más cuidado aún en no toparse con los muertos. Un poco más allá de Honaunau, mirando muy a lo lejos, vio a una mujer que se bañaba a la orilla del mar; le pareció una moza bien crecida, pero no pensó más en ello. Luego vio aletear la camisa blanca cuando se la ponía, y luego el *holoku* rojo; y, cuando llegó a su altura, ella había terminado de arreglarse, había subido del mar y estaba de pie al borde del camino con el *holoku* rojo, fresca toda del baño, y los ojos le brillaban y eran bondadosos. Y no bien la vio Keawe, tiró de la rienda.
 
+![William Hatherell, el encuentro con Kokua (ilustración para *Island Nights’ Entertainments*, 1893)](laminas/12c_hatherell_kokua.jpg){8.5cm}
+
 —Creía conocer a todo el mundo en esta tierra —dijo—. ¿Cómo es que a ti no te conozco?
 
 —Soy Kokua, hija de Kiano —dijo la muchacha—, y acabo de volver de Oahu. ¿Tú quién eres?
@@ -303,6 +309,8 @@ El joven estaba blanco como una sábana.
 Las palabras murieron en la lengua de Keawe; el que la comprase no podría volver a venderla nunca; la botella y el diablillo de la botella se quedarían con él hasta que muriera y, cuando muriera, habían de llevárselo al rojo fondo del infierno.
 
 El joven de la calle Beritania cayó de rodillas.
+
+![William Hatherell, el joven de la calle Beritania (ilustración para *Island Nights’ Entertainments*, 1893)](laminas/12d_hatherell_compradla.jpg){10cm}
 
 —¡Por el amor de Dios, cómprela! —exclamó—. Puede quedarse, además, con toda mi fortuna. Estaba loco cuando la compré a ese precio. Había robado dinero en el almacén donde trabajaba; de otro modo estaba perdido; habría ido a la cárcel.
 

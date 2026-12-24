@@ -2,6 +2,8 @@
 
 -->*Nathaniel Hawthorne, «Ethan Brand» (1850)*
 
+@lamina laminas/10_earlom_la-fragua.jpg | Richard Earlom, según Joseph Wright of Derby, *La fragua* (mezzotinta, 1771)
+
 > *Nathaniel Hawthorne (1804-1864) visitó en el verano de 1838 las montañas del oeste de Massachusetts y vio arder de noche un horno de cal. De aquel recuerdo nació este relato, publicado en 1850 en un semanario de Boston y recogido en* The Snow-Image, and Other Twice-Told Tales *(1852). El subtítulo lo da por resto de una novela malograda, y de ahí sus alusiones a episodios que el lector no encontrará. Un antiguo calero regresa, tras dieciocho años, de buscar el único pecado que no tiene perdón.*
 
 *Capítulo de una novela malograda*

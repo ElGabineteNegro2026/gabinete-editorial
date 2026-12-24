@@ -2,6 +2,8 @@
 
 -->*Honoré de Balzac, «Melmoth réconcilié» (1835)*
 
+@lamina laminas/08_delacroix_mefistofeles-en-los-aires.jpg | Eugène Delacroix, *Mefistófeles en los aires* (litografía para *Fausto*, 1828)
+
 > *Honoré de Balzac (1799-1850) escribió esta continuación burlesca de* Melmoth el errabundo, *la novela de Charles Robert Maturin, a comienzos de 1835, recién acabado* Papá Goriot, *y la publicó en junio de aquel año en* Le Livre des conteurs; *más tarde la incluyó entre los «Estudios filosóficos» de* La comedia humana. *El errabundo llega al París de la Restauración con un pacto del que solo puede librarse si alguien ocupa su lugar. En la ciudad de los banqueros, las letras de cambio y las quiebras elegantes, Balzac se pregunta a cuánto se cotiza un alma.*
 
 *Al señor general barón de Pommereul,*

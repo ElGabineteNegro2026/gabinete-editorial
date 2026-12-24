@@ -2,6 +2,8 @@
 
 -->*Charles Nodier, «L’Amour et le Grimoire» (1832)*
 
+@lamina laminas/07_delacroix_fausto-wagner-y-el-perro.jpg | Eugène Delacroix, *Fausto, Wagner y el perro* (litografía para *Fausto*, 1828)
+
 > *Apareció en la* Revue de Paris *en octubre de 1832, con un subtítulo que lo dice casi todo: «o Cómo me di al diablo, cuento fantástico». Charles Nodier (1780-1844), bibliotecario del Arsenal y maestro de los jóvenes románticos en materia de duendes, se burla aquí con cariño de su propia afición. Un estudiante de provincias, calavera de principios muy estrictos y enamorado sin esperanza, descubre entre los libros de su padre un viejo manuscrito de conjuros. Es de noche, está solo y nada le impide leerlo en voz alta.*
 
 No os asustéis, almas benignas y piadosas, del título incendiario de esta historieta. Os certifico que no me creo condenado, y que se trata, a lo sumo, de un caso de conciencia que el menor *absolvo* del cura de vuestro pueblo resolvería amistosamente; pero, en fin, envejezco deprisa, muy deprisa, puesto que el mundo ya no me divierte, y no me disgustaría salir de dudas respecto al último de mis escrúpulos.

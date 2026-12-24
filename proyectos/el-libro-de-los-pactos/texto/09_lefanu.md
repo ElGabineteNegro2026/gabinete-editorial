@@ -2,6 +2,8 @@
 
 -->*Joseph Sheridan Le Fanu, «The Fortunes of Sir Robert Ardagh» (1838)*
 
+@lamina laminas/09_holst_mefistofeles-a-caballo.jpg | Theodor von Holst, *Mefistófeles a caballo* (aguada, 1827-1833)
+
 > *Apareció en el* Dublin University Magazine *en marzo de 1838, y figura entre los primeros relatos de Joseph Sheridan Le Fanu (1814-1873), el gran maestro irlandés de lo sobrenatural. Se presenta como extracto de los papeles de un sacerdote católico, el padre Purcell, y con ese marco pasó a* The Purcell Papers *(1880), recopilación póstuma. El cura anticuario hace aquí algo singular: cuenta dos veces la misma historia, primero como la repite la tradición y después como la refiere una testigo. El lector dirá cuál de las dos inquieta más.*
 
 *Segundo extracto de los papeles del difunto padre Purcell*

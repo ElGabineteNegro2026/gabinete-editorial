@@ -2,6 +2,8 @@
 
 -->*Pedro Calderón de la Barca, «El mágico prodigioso» (1637)*
 
+@lamina laminas/04_delacroix_en-las-montanas.jpg | Eugène Delacroix, *Fausto y Mefistófeles en las montañas* (litografía para *Fausto*, 1828)
+
 > *Pedro Calderón de la Barca (1600-1681) escribió esta comedia para las fiestas del Corpus de 1637 en Yepes, cerca de Toledo; la versión impresa, que aquí se sigue, apareció en 1663. Su asunto es la leyenda de los santos Cipriano y Justina de Antioquía, una de las historias de pacto más antiguas de la cristiandad. Se ofrecen, completas, las escenas en que el estudiante Cipriano trata con el diablo; unas líneas en cursiva resumen lo que falta.*
 
 *Jornada primera. En un bosque cercano a Antioquía, mientras la ciudad consagra un templo a Júpiter, el estudiante Cipriano ha despedido a sus criados, Clarín y Moscón, para quedarse a solas con sus libros.*

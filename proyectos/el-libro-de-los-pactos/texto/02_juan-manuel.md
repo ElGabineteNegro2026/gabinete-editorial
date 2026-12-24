@@ -2,6 +2,8 @@
 
 -->*Don Juan Manuel, «El conde Lucanor», ejemplo XLV (1335)*
 
+@lamina laminas/02_guazzo_el-trono.jpg | Xilografía del *Compendium maleficarum*, de Francesco Maria Guazzo (Milán, 1608)
+
 > *Don Juan Manuel (1282-1348), nieto de Fernando III y sobrino de Alfonso X, fue uno de los señores más poderosos y más inquietos de Castilla, y también el primer prosista castellano preocupado por la suerte de su obra. En* El conde Lucanor*, acabado en 1335, un noble joven consulta sus apuros a Patronio, su consejero, que le responde siempre con un cuento. Este es el cuadragésimo quinto. El conde pregunta por los agüeros; Patronio le habla de un hombre arruinado que se encontró en el monte con quien no debía.*
 
 Hablaba una vez el conde Lucanor con Patronio, su consejero, de esta manera:

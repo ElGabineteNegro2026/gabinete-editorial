@@ -2,6 +2,8 @@
 
 -->*Nikolái Gógol, «Вечер накануне Ивана Купала» (1830-1831)*
 
+@lamina laminas/06_delacroix_la-cabalgada.jpg | Eugène Delacroix, *Fausto y Mefistófeles a caballo la noche del aquelarre* (litografía para *Fausto*, 1828)
+
 > *Fue uno de los primeros relatos de Nikolái Gógol (1809-1852): apareció en 1830, sin firma, en la revista* Otéchestvennye Zapiski*, y volvió, muy cambiado, en* Veladas en un caserío de Dikanka *(1831), que es el texto que aquí se traduce. Lo cuenta Fomá Grigórievich, sacristán de aldea, tal como se lo oyó a su abuelo. Según la creencia popular, el helecho florece una sola noche al año, la de San Juan, y quien coge la flor encuentra los tesoros enterrados. Un mozo pobre y enamorado recibe en la taberna una oferta.*
 
 *Sucedido que contó el sacristán de la iglesia de N.*

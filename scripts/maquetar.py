@@ -320,7 +320,10 @@ def hace_docx(dir_proy, slug, meta, col, datos):
                 p = d.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.LEFT; p.paragraph_format.left_indent = Cm(1.5)
                 for k, linea in enumerate(b["verso"]):
                     if k: p.add_run().add_break()
-                    for t, st in linea:
+                    for r_ in linea:
+                        t, st = r_[0], r_[1]
+                        if st == "fn":   # nota al pie dentro de un verso (25-12-2026)
+                            notas.append(r_[2]); r = p.add_run(str(len(notas))); r.font.superscript = True; continue
                         r = p.add_run(t); r.italic = "i" in st; r.bold = "b" in st
             elif "centrado" in b: p_runs(b["centrado"], WD_ALIGN_PARAGRAPH.CENTER)
             elif "derecha" in b: p_runs(b["derecha"], WD_ALIGN_PARAGRAPH.RIGHT)

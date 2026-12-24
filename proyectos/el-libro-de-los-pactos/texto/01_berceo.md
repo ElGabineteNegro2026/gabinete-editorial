@@ -2,6 +2,8 @@
 
 -->*Gonzalo de Berceo, «El milagro de Teófilo», de los «Milagros de Nuestra Señora» (siglo XIII)*
 
+@lamina laminas/01_guazzo_la-marca.jpg | Xilografía del *Compendium maleficarum*, de Francesco Maria Guazzo (Milán, 1608)
+
 > *Gonzalo de Berceo, clérigo riojano del siglo XIII, es el primer poeta en castellano de nombre conocido. En los* Milagros de Nuestra Señora *puso en verso, para quien no sabía latín, historias que corrían por toda la cristiandad. La de Teófilo, el vicario que quiso recobrar su cargo a cualquier precio, venía de un relato griego muy anterior, y es la más larga y la más célebre del libro. Berceo la cuenta en cuadernas, estrofas de cuatro versos con una sola rima; aquí se ofrece íntegra, en prosa de hoy.*
 
 Del asunto de Teófilo os querría hablar. Un milagro tan precioso no es para echarlo en olvido, porque en él podremos entender y calibrar cuánto vale la Gloriosa para quien le sabe rogar. No quiero, si puedo evitarlo, alargar el relato: a vosotros os daría tedio, y yo podría pecar. Con la oración breve se suele dar Dios por pagado; que esa nos deje usar a nosotros el Criador.

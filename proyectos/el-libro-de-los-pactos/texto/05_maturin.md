@@ -2,6 +2,8 @@
 
 -->*Charles Robert Maturin,* Melmoth the Wanderer *(1820)*
 
+@lamina laminas/05_hogarth_bedlam.jpg | William Hogarth, el manicomio de Bedlam (*A Rake’s Progress*, 8; aguafuerte y buril, 1735)
+
 > *Es el capítulo III de* Melmoth el errabundo *(1820), la gran novela gótica de Charles Robert Maturin (1780-1824), clérigo irlandés. John Melmoth, estudiante de Dublín, ha heredado de su tío una casa a orillas del mar, el retrato de un antepasado y el encargo de quemarlo. En un gabinete cerrado encuentra también un manuscrito maltrecho, el que lee en estas páginas: lo escribió en el siglo XVII un viajero inglés llamado Stanton. Los puntos espaciados señalan las lagunas que el propio autor fingió en el texto.*
 
 -->*Apparebat eidolon* senex.^[«Se aparecía el fantasma de un anciano» (*Cartas*, VII, 27). (*N. del T.*)]
