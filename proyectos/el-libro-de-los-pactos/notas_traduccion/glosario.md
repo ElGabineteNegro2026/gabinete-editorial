@@ -24,3 +24,9 @@ Abierto el 25-12-2026 (producción nocturna). Cada traductor añade al final (co
 11 `11_baudelaire.md` EL JUGADOR GENEROSO (1864) · 12 `12_stevenson.md` EL DIABLILLO DE LA BOTELLA (1891)
 
 Fuera: Irving, «The Devil and Tom Walker» (ya en *La leyenda de Sleepy Hollow*); Hawthorne, «Young Goodman Brown» (en *El libro de las brujas*).
+
+## Añadidos de 09, 10 y 12 (Le Fanu, Hawthorne, Stevenson)
+- Tratamientos ingleses en minúscula en el cuerpo del texto: sir Robert, lady D——. Nombres velados con raya doble (F——d), no con puntos ni asteriscos.
+- Énfasis en versales del original (DARK, FACTS…) → cursiva.
+- the Unpardonable Sin → **el Pecado Imperdonable** (Hawthorne). Lo distinguen las mayúsculas; si otro texto alude al pecado sin perdón en sentido teológico, minúscula.
+- Fórmulas del diablo comerciante (Stevenson): to sell at a loss → vender con pérdida; cent → centavo; centime → céntimo.

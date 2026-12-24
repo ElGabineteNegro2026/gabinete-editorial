@@ -377,7 +377,7 @@ atribuirla a un artista.
 
 ## El libro de las brujas · Archivo Arcano IX (envío a KDP: semana del 24 al 30 de enero de 2027)
 
-- **Formato**: tapa dura (244 págs., 24,95 €) y ebook (5,99 €), con 20 imágenes de época. Cubierta **pendiente de aprobación; no publicar todavía**.
+- **Formato**: tapa dura (244 págs., 24,95 €) y ebook (5,99 €), con 19 imágenes de época. Cubierta **pendiente de aprobación; no publicar todavía**.
 - **Sinopsis breve**: Los campesinos de Zugarramurdi ante la Inquisición, un estudiante que vela a una muerta durante tres noches, un joven puritano
   con una cita en el bosque y una niña sola en una casa vacía de Salem. Once textos sobre brujas, de 1611 a 1906, con láminas de Goya y Durero.
 - **Ganchos para redes:**
