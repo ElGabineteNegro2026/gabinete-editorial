@@ -30,3 +30,9 @@ Fuera: Irving, «The Devil and Tom Walker» (ya en *La leyenda de Sleepy Hollow*
 - Énfasis en versales del original (DARK, FACTS…) → cursiva.
 - the Unpardonable Sin → **el Pecado Imperdonable** (Hawthorne). Lo distinguen las mayúsculas; si otro texto alude al pecado sin perdón en sentido teológico, minúscula.
 - Fórmulas del diablo comerciante (Stevenson): to sell at a loss → vender con pérdida; cent → centavo; centime → céntimo.
+
+## Añadido por el traductor del francés (07, 08, 11)
+- Grimoire → **grimorio**. *Clavícula del rey Salomón*; *Enchiridion del papa León*; dom Calmet; Agripa; Tritemio.
+- Melmoth: nombre completo **John Melmoth**; el que ocupa su lugar, «su sucesor». En 08 se le llama «hijo del reverendo Maturin» (guiño al texto 05).
+- Título de Balzac: **Melmoth reconciliado**; el de Baudelaire se publicó también en 1866 como «Le Diable».
+- Calles de París: «calle» + nombre en francés (calle Saint-Lazare); *Grand-livre* de la deuda → Gran Libro.
