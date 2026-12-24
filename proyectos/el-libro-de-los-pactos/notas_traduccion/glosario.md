@@ -41,3 +41,9 @@ Fuera: Irving, «The Devil and Tom Walker» (ya en *La leyenda de Sleepy Hollow*
 - *hacer / trazar cercos* (círculos mágicos) → **trazar cercos**. El documento del pacto: en Berceo, **carta** (con sello, sin sangre); en Calderón, **cédula** (con sangre).
 - El diablo de don Juan Manuel se hace llamar **don Martín**; en Calderón, el personaje es **el Demonio**, con mayúscula.
 - Prólogo y apéndice: la firma con sangre aparece en Calderón, no en Berceo ni en don Juan Manuel. En Berceo el intermediario es un judío (antijudaísmo medieval; conviene advertirlo).
+
+## Añadido desde 03, 05 y 06 (Fausto, Maturin, Gógol)
+- **Mefistófeles** en 03 (*Mephostophiles* en 1587, con nota). Documento del pacto: en 03, «carta», «escritura» u «obligación», **con sangre**, por veinticuatro años; en 05 y 06 no hay documento (en 06, un apretón de manos).
+- 05: el inglés, el errabundo, es **John Melmoth**, y también se llama John Melmoth el descendiente que lee el manuscrito («el joven Melmoth»). Stanton **rechaza** el trato, cuya condición queda ilegible: tenerlo en cuenta en 08 y en el apéndice.
+- Lagunas de manuscrito (05): «· · · · ·», nunca asteriscos.
+- лукавый (06) → **el Maligno**.
