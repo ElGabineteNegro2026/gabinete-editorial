@@ -19,3 +19,5 @@
 1. Escrito en Bóldino en otoño de 1830; publicado en 1832 en el almanaque *Altsiona* (Wikisource).
 2. Reelabora un fragmento de *The City of the Plague*, de John Wilson (1785-1854); las dos canciones son añadido de Pushkin (Wikisource).
 3. La acotación final, el presidente «sumido en profunda meditación», también es de Pushkin, según el comentario de la misma fuente.
+
+**Nota (26-12-2026).** La quinta estrofa del himno se rehízo en la corrección: ver `revision_04-05-06-08-10.md`.

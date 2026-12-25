@@ -65,7 +65,7 @@ de Gordon Grant para *The Scarlet Plague* (m. 1962, con derechos).
 |---|---|
 | ISBN | En trámite |
 | Tinta y papel | Blanco y negro, **papel crema** · 6 × 9 in, sin sangrado · acabado mate |
-| Manuscrito | `interior/el-libro-de-las-plagas_interior_6x9.pdf` (**@@ páginas**) |
+| Manuscrito | `interior/el-libro-de-las-plagas_interior_6x9.pdf` (**270 páginas**) |
 | Cubierta | `cubierta/el-libro-de-las-plagas_cubierta_tapa_dura.pdf`, **lomo provisional** |
 | Precio (Amazon.es) | **24,95 €** tapa dura · **5,99 €** ebook (propuesta, como *Brujas* y *Pactos*). Otros mercados: pendientes |
 

@@ -2,6 +2,8 @@
 
 -->*Aleksandr Pushkin, «Пир во время чумы» (1830)*
 
+@lamina laminas/04_ward_el-carro-de-los-apestados.jpg | Edward Matthew Ward, *El carro de los apestados* (tiza y aguada, 1848)
+
 > *Aleksandr Pushkin (1799-1837) escribió esta «pequeña tragedia» en el otoño de 1830, en su hacienda de Bóldino, donde lo habían dejado encerrado las cuarentenas del cólera. Se publicó en 1832. Parte de una escena de un drama inglés de John Wilson,* The City of the Plague*, ambientado en la peste de Londres; pero las dos canciones, la de Mary y el himno del presidente, son del propio Pushkin. Se traduce en endecasílabos sin rima, equivalentes al verso blanco del original, y las canciones, en verso corto con rima, casi siempre asonante.*
 
 -->*(De la tragedia de Wilson «The City of the Plague».)*
@@ -206,7 +208,7 @@
 | y en el aliento de la Peste.
 
 | Todo, todo cuanto amenaza
-| con perdernos, oculta y guarda
+| con perdernos oculta y guarda
 | al mortal placeres sin nombre:
 | ¡prenda, quizá, de vida eterna!
 | Feliz quien, entre embates, logre

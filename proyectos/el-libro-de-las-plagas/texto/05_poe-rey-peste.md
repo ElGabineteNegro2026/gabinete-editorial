@@ -2,6 +2,8 @@
 
 -->*Edgar Allan Poe, «King Pest» (1835)*
 
+@lamina laminas/05_clarke_el-rey-peste.jpg | Harry Clarke, ilustración para «El rey Peste»
+
 > *Es una de las piezas burlescas de juventud de Edgar Allan Poe (1809-1849). Se publicó en septiembre de 1835, en el* Southern Literary Messenger *de Richmond, con el título de «King Pest the First. A Tale containing an Allegory», y desde entonces el autor la retocó y abrevió su título. Transcurre en Londres, en el reinado de Eduardo III, el de la peste negra. Los epidémicos nombres de la corte que allí celebra su consejo son juegos de palabras, y el lector verá que a cada personaje le corresponde, además, una sola facción del rostro.*
 
 ->Cuento que contiene una alegoría<-

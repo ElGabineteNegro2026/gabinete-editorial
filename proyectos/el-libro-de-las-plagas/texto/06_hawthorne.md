@@ -2,6 +2,8 @@
 
 -->*Nathaniel Hawthorne, «Lady Eleanore’s Mantle» (1838)*
 
+@lamina laminas/06_holbein_la-duquesa.jpg | Hans Holbein el Joven, *La duquesa*, de la *Danza de la Muerte* (xilografía, h. 1526)
+
 > *Es la tercera de las cuatro «Leyendas de la Province House» que Nathaniel Hawthorne (1804-1864) incluyó en sus* Twice-Told Tales*. La Province House, antigua residencia en Boston de los gobernadores que enviaba el rey de Inglaterra, es en tiempos del autor una taberna; allí, entre copa y copa, un parroquiano, el señor Tiffany, le va contando las historias de la casa. Esta se remonta al mandato del coronel Samuel Shute, gobernador de Massachusetts entre 1716 y 1723.*
 
 Mi excelente amigo el patrón de la Province House tuvo a bien la otra noche convidarnos al señor Tiffany y a mí a una cena de ostras. Esta leve muestra de respeto y de gratitud, según observó con gentileza, quedaba muy por debajo de lo que el ingenioso narrador, y yo, humilde amanuense de sus relatos, nos habíamos ganado en justicia con la notoriedad que nuestras comunes lucubraciones habían procurado a su establecimiento. Muchos cigarros se habían fumado en sus salas, muchos vasos de vino o de más potente *aqua vitæ* se habían apurado, muchas comidas se habían consumido, por obra de forasteros curiosos que, de no haber sido por la feliz conjunción del señor Tiffany y de mí, jamás se habrían aventurado por el lóbrego pasaje que da acceso al histórico recinto de la Province House. En suma, si hay que dar algún crédito a las corteses palabras del señor Thomas Waite, habíamos puesto su olvidada mansión tan a la vista del público, o poco menos, como si hubiéramos echado abajo la vulgar hilera de zapaterías y tiendas de paños que oculta a Washington Street su aristocrática fachada. Acaso no convenga, sin embargo, hablar demasiado alto del aumento de la parroquia de la casa, no sea que el señor Waite encuentre difícil renovar el arriendo en condiciones tan favorables como hasta ahora.
@@ -110,7 +112,7 @@ Dejó paso a Jervase Helwyse, que empezó al punto a subir la escalera, pero en 
 
 —¡Dejad que la mire! —replicó el pobre loco, con más desvarío—. ¡Dejad que la contemple en su tremenda hermosura, vestida con las galas reales de la peste! La Muerte y ella se sientan juntas en un trono; ¡dejad que me arrodille ante ellas!
 
-—¡Pobre muchacho! —dijo el doctor Clarke; y, movido por un hondo sentimiento de la flaqueza humana, una sonrisa de humor cáustico le frunció aun entonces los labios—. ¿Todavía quieres adorar a la que destruye, y rodear su imagen de fantasías tanto más magníficas cuanto mayor es el mal que ha causado? Así hace siempre el hombre con sus tiranos. Acércate, pues. La locura, según he observado, tiene la buena virtud de que te guardará del contagio, y acaso en esa alcoba encuentre su propio remedio.
+—¡Pobre muchacho! —dijo el doctor Clarke; y el hondo sentimiento de la flaqueza humana le frunció, aun entonces, los labios en una sonrisa de humor cáustico—. ¿Todavía quieres adorar a la que destruye, y rodear su imagen de fantasías tanto más magníficas cuanto mayor es el mal que ha causado? Así hace siempre el hombre con sus tiranos. Acércate, pues. La locura, según he observado, tiene la buena virtud de que te guardará del contagio, y acaso en esa alcoba encuentre su propio remedio.
 
 Subió otro tramo de escalera, abrió de par en par una puerta e hizo a Jervase Helwyse seña de que entrase.
 

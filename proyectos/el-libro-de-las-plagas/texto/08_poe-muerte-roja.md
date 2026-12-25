@@ -2,6 +2,8 @@
 
 -->*Edgar Allan Poe, «The Masque of the Red Death» (1842)*
 
+@lamina laminas/08_clarke_la-mascara-de-la-muerte-roja.jpg | Harry Clarke, ilustración para «La máscara de la Muerte Roja»
+
 > *Edgar Allan Poe (1809-1849) publicó este cuento en mayo de 1842, en la revista* Graham’s Magazine*, con el título de «The Mask of the Red Death. A Fantasy». Lo revisó para el* Broadway Journal *del 19 de julio de 1845, donde «Mask», la máscara, se convirtió en «Masque», que es también la mascarada; es la versión que aquí se traduce. La enfermedad no figura en ningún tratado de medicina: la inventó Poe, con sus síntomas y su media hora justa.*
 
 La «Muerte Roja» llevaba mucho tiempo devastando el país. Jamás hubo peste tan mortífera ni tan horrenda. La sangre era su avatar y su sello: el rojo y el horror de la sangre. Venían unos dolores agudos, y un vértigo repentino, y luego un sangrar copioso por todos los poros, y el fin. Las manchas escarlatas en el cuerpo, y sobre todo en el rostro de la víctima, eran el bando de la peste, que la dejaba sin el auxilio y sin la compasión de sus semejantes. Y el ataque, el avance y el desenlace del mal eran, todos juntos, cosa de media hora.

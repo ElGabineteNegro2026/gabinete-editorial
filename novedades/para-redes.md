@@ -400,3 +400,17 @@ atribuirla a un artista.
   3. «La más hermosa de las astucias del diablo» es de Baudelaire, y en su texto la cuenta el propio diablo.
 - **Portada** (propuesta): `proyectos/el-libro-de-los-pactos/cubierta/el-libro-de-los-pactos_portada_ebook.jpg`. Láminas (dominio público) en
   `proyectos/el-libro-de-los-pactos/laminas/`.
+
+
+## El libro de las plagas · Archivo Arcano XVI, propuesto (envío a KDP: semana del 7 al 13 de febrero de 2027)
+
+- **Formato**: tapa dura (270 págs.) y ebook, con 19 imágenes de época. Precio, volumen y cubierta **pendientes de aprobación; no publicar todavía**.
+- **Sinopsis breve**: Un príncipe da un baile mientras la peste devasta su reino, un carro recoge en Londres a un gaitero dormido y un viejo profesor cuenta a sus nietos
+  salvajes cómo se acabó el mundo en 2013. Once textos sobre epidemias, de Boccaccio a Jack London, con láminas de Harry Clarke, Goya y Doré.
+- **Ganchos para redes:**
+  1. Jack London imaginó en 1912 una epidemia que acababa con el mundo en 2013. Se equivocó de peste, no de cifra: calculó ocho mil millones de habitantes.
+  2. Madrid, julio de 1834: corre la voz de que los frailes han envenenado las fuentes. Galdós contó lo que pasó después.
+  3. Pushkin escribió «Un festín en tiempo de peste» encerrado en su casa por una cuarentena.
+- **Fechas**: 17 de julio (matanza de frailes de Madrid, 1834), 19 de enero (nacimiento de Poe), 12 de enero (nacimiento de Jack London).
+- **Portada** (propuesta): `proyectos/el-libro-de-las-plagas/cubierta/el-libro-de-las-plagas_portada_ebook.jpg`. Láminas (dominio público) en
+  `proyectos/el-libro-de-las-plagas/laminas/`.
