@@ -2,6 +2,8 @@
 
 -->*Jack London,* The Scarlet Plague *(1912)*
 
+@lamina laminas/11_dore_el-neozelandes.jpg | Gustave Doré, *El neozelandés*: un viajero del futuro dibuja las ruinas de Londres (grabado en madera, *London: A Pilgrimage*, 1872)
+
 > *Jack London (1876-1916) publicó en 1912, en la revista* The London Magazine, *esta novela corta; el libro apareció en Nueva York, con el sello de Macmillan, en 1915. La acción transcurre en 2073, en la costa de San Francisco, sesenta años después de una epidemia. Un anciano que fue profesor de literatura inglesa cuenta a sus nietos, pequeños pastores vestidos de pieles, cómo se acabó el mundo que él conoció. Se traduce íntegra.*
 
 ->**I**<-

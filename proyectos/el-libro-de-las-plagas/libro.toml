@@ -6,7 +6,18 @@ subtitulo = "La peste, la fiebre y la Muerte Roja"
 autor = "Edgar Allan Poe · Jack London · Daniel Defoe y otros"
 volumen = "XVI"
 isbn = "En trámite"
-creditos_obra = []
+creditos_obra = [
+  "Giovanni Boccaccio: «Decameron» (h. 1353), introducción de la primera jornada",
+  "Daniel Defoe: «A Journal of the Plague Year» (1722), selección",
+  "Mary Shelley: «The Last Man» (1826), selección",
+  "Aleksandr Pushkin: «Пир во время чумы» (1830)",
+  "Edgar Allan Poe: «King Pest» (1835) y «The Masque of the Red Death» (1842)",
+  "Nathaniel Hawthorne: «Lady Eleanore’s Mantle» (1838)",
+  "Alessandro Manzoni: «I promessi sposi» (1840), capítulos XXXIII-XXXV, selección",
+  "Eugène Sue: «Le Juif errant» (1844-1845), selección",
+  "«Copiosa relación de lo sucedido en el tiempo que duró la epidemia…» (1649); Ramón de Mesonero Romanos: «Memorias de un setentón» (1880); Benito Pérez Galdós: «Un faccioso más y algunos frailes menos» (1879); Santiago Ramón y Cajal: «Recuerdos de mi vida» (1917); pasajes",
+  "Jack London: «The Scarlet Plague» (1912)",
+]
 traduccion = "Traducción: El Gabinete Negro"
 capitulos_en_impar = false
 
@@ -14,12 +25,13 @@ capitulos_en_impar = false
 papel = "crema"
 
 [cubierta_maestra]
-paginas = 300
+paginas = 270
 volumen = "XVI"
 autores = "Poe · London · Defoe|Mary Shelley · Boccaccio · Manzoni"
 titulo = "El libro de|las plagas"
 subtitulo = "La peste, la fiebre y la Muerte Roja"
 lomo = "El libro de las plagas"
 ilustracion = "cubierta/ilustracion_portada.png"
-gancho = "Nadie la ha invitado"
-sinopsis = "x"
+gancho = "Un invitado de más"
+aire_subtitulo = 0.14
+sinopsis = "Un príncipe se encierra con mil cortesanos mientras la peste devasta su reino, y a medianoche aparece entre ellos una máscara que nadie conoce. En Londres, un carro recoge a los muertos y también a un gaitero dormido. En una playa de San Francisco, un viejo profesor cuenta a sus nietos salvajes cómo se acabó el mundo en 2013.\n\nOnce textos sobre epidemias, de Boccaccio a Jack London, con cuatro testimonios españoles y láminas de Harry Clarke, Cruikshank, Goya y Doré."

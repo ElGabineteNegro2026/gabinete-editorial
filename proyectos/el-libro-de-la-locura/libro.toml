@@ -1,0 +1,36 @@
+# Archivo Arcano XVII (propuesto) · tapa dura + ebook. Título aprobado el 21-12-2026. Envío: 14-20 feb. 2027.
+# Todos los autores, fallecidos antes de 1946. Fuentes: fuente/. Traducciones propias.
+coleccion = "archivo-arcano"
+titulo = "El libro de la locura"
+subtitulo = "Diarios, manicomios y mentes que se quiebran"
+autor = "Antón Chéjov · Edgar Allan Poe · Nikolái Gógol y otros"
+volumen = "XVII"
+isbn = "En trámite"
+creditos_obra = [
+  "Philippe Pinel: «Traité médico-philosophique sur l’aliénation mentale» (1801), y Étienne Esquirol: «Des établissements des aliénés en France» (1819), pasajes",
+  "Nikolái Gógol: «Записки сумасшедшего» (1835)",
+  "Charles Dickens: «A Madman’s Manuscript» (1836)",
+  "Edgar Allan Poe: «The System of Doctor Tarr and Professor Fether» (1845)",
+  "Gérard de Nerval: «Aurélia ou le Rêve et la Vie» (1855), primera parte",
+  "Vsévolod Garshin: «Красный цветок» (1883)",
+  "Guy de Maupassant: «Un fou ?» (1884) y «Lettre d’un fou» (1885)",
+  "Antón Chéjov: «Палата № 6» (1892)",
+  "Leonid Andréiev: «Мысль» (1902)",
+]
+traduccion = "Traducción: El Gabinete Negro"
+capitulos_en_impar = false
+
+[cubierta]
+papel = "crema"
+
+[cubierta_maestra]
+paginas = 290
+volumen = "XVII"
+autores = "Chéjov · Poe · Gógol|Dickens · Nerval · Maupassant"
+titulo = "El libro de|la locura"
+subtitulo = "Diarios, manicomios y mentes que se quiebran"
+aire_subtitulo = 0.14
+lomo = "El libro de la locura"
+ilustracion = "cubierta/ilustracion_portada.png"
+gancho = "Yo no estoy loco"
+sinopsis = "Un oficinista de San Petersburgo descubre, por la correspondencia de dos perritas, que es el rey de España. Un viajero visita en Francia un manicomio donde se come muy bien y nadie quiere hablar del método antiguo. Un médico de provincias encuentra por fin a alguien con quien conversar, y es el loco del pabellón número 6.\n\nDe Gógol a Andréiev, la locura contada por quienes la padecieron, la fingieron o la vigilaban. Con láminas de Goya, Redon y Munch."

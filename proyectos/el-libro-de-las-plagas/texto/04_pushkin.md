@@ -2,7 +2,7 @@
 
 -->*Aleksandr Pushkin, «Пир во время чумы» (1830)*
 
-> *Aleksandr Pushkin (1799-1837) escribió esta «pequeña tragedia» en el otoño de 1830, en su hacienda de Bóldino, donde lo habían dejado encerrado las cuarentenas del cólera. Se publicó en 1832. Parte de una escena de un drama inglés de John Wilson,* The City of the Plague*, ambientado en la peste de Londres; pero las dos canciones, la de Mary y el himno del presidente, son del propio Pushkin. Se traduce en endecasílabos sin rima, que es el verso del original, y las canciones, en verso corto con rima, casi siempre asonante.*
+> *Aleksandr Pushkin (1799-1837) escribió esta «pequeña tragedia» en el otoño de 1830, en su hacienda de Bóldino, donde lo habían dejado encerrado las cuarentenas del cólera. Se publicó en 1832. Parte de una escena de un drama inglés de John Wilson,* The City of the Plague*, ambientado en la peste de Londres; pero las dos canciones, la de Mary y el himno del presidente, son del propio Pushkin. Se traduce en endecasílabos sin rima, equivalentes al verso blanco del original, y las canciones, en verso corto con rima, casi siempre asonante.*
 
 -->*(De la tragedia de Wilson «The City of the Plague».)*
 
@@ -26,7 +26,7 @@
 | ya a las frías moradas bajo tierra…
 | Y aunque lengua jamás tan elocuente
 | calló en el polvo de la sepultura,
-| aún somos muchos los que estamos vivos
+| somos muchos aún los que vivimos
 | y no hay razón para afligirse. Así,
 | propongo que bebamos en su nombre
 | con alegre chocar de copas, vítores,
@@ -135,9 +135,9 @@
 
 *(Pasa un carro lleno de cadáveres. Lo guía un negro.)*
 
-| ¡Ajá! Louisa cae. Yo creía
-| de hombre su corazón, por esa lengua.
-| Así es: más débil que el tierno es el cruel,
+| ¡Ajá! Louisa se desmaya. En ella
+| creí ver, por su lengua, un pecho de hombre.
+| Así es: más que el cruel resiste el tierno,
 | y el miedo habita el alma apasionada.
 | Mary, échale agua al rostro. Está mejor.
 
@@ -168,12 +168,12 @@
 | EL PRESIDENTE.—No conozco ninguna; mas un himno
 | os cantaré a la peste; lo escribí
 | anoche, en cuanto nos hubimos ido.
-| ¡Me vino un raro antojo de hacer rimas
-| por vez primera en mi vida! Escuchadme;
+| ¡Me vino un raro antojo de hacer rimas,
+| primero de mi vida! Oídme, pues;
 | mi ronca voz conviene a la canción.
 
-| VARIAS VOCES.—¡Un himno en honor de la peste! ¡Oigamos!
-| ¡Un himno a la peste! ¡Bien! ¡Bravo! ¡Bravo!
+| VARIAS VOCES.—¡Un himno en honra de la peste! ¡Oigamos!
+| ¡Un himno de la peste! ¡Bravo! ¡Bravo!
 
 | EL PRESIDENTE.—*(Canta.)*
 
@@ -194,7 +194,7 @@
 | Cual del Invierno y sus diabluras,
 | cerrémonos de ella en clausura.
 | ¡Luz en las salas, vino en copas!
-| Ahoguemos alegres la mente
+| Anegue el gozo nuestra mente
 | y, entre festines, baile y ronda,
 | ¡gloria al imperio de la Peste!
 
@@ -206,13 +206,13 @@
 | y en el aliento de la Peste.
 
 | Todo, todo cuanto amenaza
-| con la ruina, oculta y guarda
-| un placer que nombrar no sabe
-| el mortal: ¿de inmortal la prenda?
-| Feliz quien, entre embates, halle
-| ese deleite y lo posea.
+| con perdernos, oculta y guarda
+| al mortal placeres sin nombre:
+| ¡prenda, quizá, de vida eterna!
+| Feliz quien, entre embates, logre
+| encontrarlos y los posea.
 
-| ¡Salve, pues, Peste! No acobarda
+| ¡Salve, Peste! No nos espanta
 | la noche de la tumba helada,
 | ni tu llamada nos conmueve.
 | Juntos las copas espumamos,
@@ -232,16 +232,16 @@
 | y hace temblar la tierra de los muertos.
 | Si no hubieran los ruegos de mujeres
 | y ancianos consagrado la gran fosa
-| común, podría creer que los demonios
+| común, creyera yo que los demonios
 | atormentan el alma de un ateo
 | y entre risas la arrastran a lo oscuro.
 
-| VARIAS VOCES.—¡Con qué maestría habla del infierno!
+| VARIAS VOCES.—¡Con arte de maestro habla de infiernos!
 | ¡Anda, viejo! ¡Prosigue tu camino!
 
 | EL SACERDOTE.—Por la sangre santísima os conjuro
 | de Aquel que por nosotros murió en cruz:
-| interrumpid el monstruoso festín
+| interrumpid este festín monstruoso
 | si en el Cielo queréis hallar de nuevo
 | las almas adoradas que perdisteis.
 | ¡Volved a vuestras casas!
@@ -250,10 +250,10 @@
 | hay tristeza, y el joven ama el gozo.
 
 | EL SACERDOTE.—¿Eres tú, Walsingham? ¿Eres el mismo
-| que hace ahora tres semanas, de rodillas,
+| que tres semanas hace, de rodillas,
 | abrazaba el cadáver de su madre
 | y sollozaba, y se arrojaba a gritos
-| sobre su sepultura? ¿O crees tú que ahora
+| sobre su tumba? ¿O piensas tú que ahora
 | no llora amargamente, allá en el Cielo,
 | al ver a su hijo en el festín perverso,
 | al escuchar tu voz, que desatada
@@ -269,7 +269,7 @@
 | que encuentro entre los muros de mi casa,
 | la novedad de estos placeres locos,
 | el veneno bendito de esta copa
-| y las caricias (¡perdóname, Dios!)
+| y las caricias (¡Dios me lo perdone!)
 | de un ser perdido, pero tan amado…
 | La sombra de mi madre no ha de hacerme
 | salir de aquí; ya es tarde; oigo tu voz
@@ -290,7 +290,7 @@
 | me creyó puro, altivo, libre; y supo
 | lo que es el paraíso entre mis brazos…
 | ¿Dónde estoy? ¡Santa niña de la luz!
-| Te veo allí donde mi alma caída
+| Te veo donde mi alma, en su caída,
 | no puede ya llegar…
 
 | UNA VOZ DE MUJER.—¡Está demente!
@@ -300,6 +300,6 @@
 
 | EL PRESIDENTE.—¡Por Dios, déjame, padre!
 
-| EL SACERDOTE.—¡El Señor te salve! Hijo mío, adiós.
+| EL SACERDOTE.—¡Que Dios te salve el alma! Hijo, adiós.
 
 *(Se va. El festín continúa. El presidente se queda sumido en profunda meditación.)*

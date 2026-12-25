@@ -2,6 +2,8 @@
 
 -->*Daniel Defoe,* A Journal of the Plague Year *(1722)*
 
+@lamina laminas/02_cruikshank_la-fosa-de-aldgate.jpg | La gran fosa de Aldgate. Grabado de S. Davenport según George Cruikshank, para la obra de Defoe (Londres, 1835)
+
 > *Daniel Defoe (h. 1660-1731) publicó en 1722 este libro sobre la peste que asoló Londres en 1665. Lo presentó como las memorias, nunca antes hechas públicas, de «un ciudadano que permaneció todo ese tiempo en Londres»: un guarnicionero soltero del arrabal de Aldgate que firma con las iniciales H. F. El narrador es fingido: Defoe era un niño de pocos años cuando la enfermedad entró en la ciudad. Se ofrece aquí una selección; las líneas en cursiva resumen lo omitido.*
 
 Fue hacia comienzos de septiembre de 1664 cuando oí decir, entre los demás vecinos y en la conversación corriente, que la peste había vuelto a Holanda; pues allí había sido muy violenta, sobre todo en Ámsterdam y en Róterdam, el año de 1663, adonde la llevaron, según unos, desde Italia, y según otros, desde Levante, entre ciertas mercancías que trajo su flota de Turquía; otros decían que había venido de Candía, y otros, que de Chipre. Poco importaba de dónde viniese; pero todos coincidían en que estaba otra vez en Holanda.
@@ -107,6 +109,8 @@ El guarda, según parece, había llamado a la puerta al oír aquel ruido y aquel
 
 Esto fue, parece, hacia la una. Poco después, según contaba el hombre, detuvo el carro de los muertos y volvió a llamar, pero nadie contestó. Siguió llamando, y el de la campana gritó varias veces: «¡Sacad a vuestros muertos!»; pero nadie respondió, hasta que el carretero, al que llamaban de otras casas, no quiso esperar más y se marchó.
 
+![El carro de los muertos (Cruikshank, 1835)](laminas/02b_cruikshank_el-carro-de-los-muertos.jpg)
+
 No sabía el guarda qué pensar de todo aquello, y los dejó en paz hasta que vino a relevarlo el hombre de la mañana, o guarda de día, como lo llamaban. Le dio cuenta de los pormenores, y ambos estuvieron llamando a la puerta un buen rato, pero nadie contestó; y observaron que la ventana a la que se había asomado la persona que contestó antes seguía abierta, en el segundo piso.
 
 Entonces los dos hombres, para satisfacer su curiosidad, trajeron una escalera larga, y uno de ellos subió hasta la ventana y miró dentro del aposento, donde vio a una mujer que yacía muerta en el suelo de una manera lastimosa, sin más ropa que la camisa. Pero, aunque dio voces y, metiendo su largo bastón, golpeó con fuerza el suelo, nadie se movió ni respondió, ni pudo oír ruido alguno en la casa.
@@ -177,6 +181,8 @@ Sé que, según se cuenta, se puso a tocar la gaita en el carro y asustó tanto 
 
 Al paso que crecía la desolación en aquellos tiempos terribles, crecía también el espanto de la gente, que en la violencia de su miedo hacía mil cosas inexplicables, como otros las hacían en las agonías de la enfermedad; y esto era muy conmovedor. Unos iban por la calle rugiendo, llorando y retorciéndose las manos; otros iban rezando, con las manos levantadas al cielo, pidiendo a Dios misericordia. No puedo asegurar, es cierto, que esto no fuera en su extravío; pero, aun siéndolo, era señal de un ánimo más grave cuando estaban en su juicio, y era, con todo, mucho mejor que los alaridos y los llantos espantosos que cada día, y sobre todo al anochecer, se oían en algunas calles. Supongo que el mundo ha oído hablar del famoso Solomon Eagle, un iluminado. Este, aunque no estaba infectado en absoluto, si no era de la cabeza, andaba anunciando de un modo pavoroso el juicio que caía sobre la ciudad, a veces completamente desnudo y con un brasero de carbones encendidos en la cabeza. Lo que decía, o pretendía, la verdad es que no pude saberlo.
 
+![Solomon Eagle (Cruikshank, 1835)](laminas/02c_cruikshank_solomon-eagle.jpg)
+
 *En septiembre la muerte reina en cada rincón de Aldgate. El narrador se encierra en casa dos semanas, hasta que no lo soporta más y vuelve a salir.*
 
 Por aquel mismo tiempo salí a pasear por los campos, hacia Bow, pues tenía grandes deseos de ver cómo se gobernaban las cosas en el río y entre los barcos; y, como yo tenía algún interés en el tráfico marítimo, se me había metido en la cabeza que una de las mejores maneras de ponerse a salvo de la infección habría sido retirarse a un navío; y, cavilando cómo satisfacer mi curiosidad en ese punto, torcí por los campos, de Bow a Bromley, y bajé hasta Blackwall, a las escaleras que hay allí para embarcar y desembarcar.
@@ -206,6 +212,8 @@ Y, al decirlo, observé que alzaba los ojos al cielo con un semblante que me dec
 —Bien, buen hombre —digo—, gran merced es esa, tal como andan hoy las cosas para los pobres. Pero ¿de qué vivís, entonces, y cómo os guardáis de la terrible calamidad que ha caído sobre todos nosotros?
 
 —Pues, señor —dice—, soy barquero, y ahí está mi barca, y la barca me sirve de casa. En ella trabajo de día, y en ella duermo de noche; y lo que gano lo dejo sobre aquella piedra —dice, mostrándome una piedra ancha al otro lado de la calle, a buen trecho de su casa—; y entonces —dice— doy voces y los llamo hasta que me oyen, y ellos vienen a recogerlo.
+
+![La mujer del barquero (Cruikshank, 1835)](laminas/02d_cruikshank_la-mujer-del-barquero.jpg)
 
 —Pero, amigo —digo yo—, ¿cómo podéis ganar dinero de barquero? ¿Hay quien vaya por el agua en estos tiempos?
 
