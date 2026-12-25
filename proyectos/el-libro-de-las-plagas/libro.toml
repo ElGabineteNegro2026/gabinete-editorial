@@ -1,0 +1,25 @@
+# Archivo Arcano XVI (propuesto) · tapa dura + ebook. Título aprobado el 21-12-2026. Envío: 7-13 feb. 2027.
+# Todos los autores, fallecidos antes de 1946. Fuentes: fuente/. Traducciones propias.
+coleccion = "archivo-arcano"
+titulo = "El libro de las plagas"
+subtitulo = "La peste, la fiebre y la Muerte Roja"
+autor = "Edgar Allan Poe · Jack London · Daniel Defoe y otros"
+volumen = "XVI"
+isbn = "En trámite"
+creditos_obra = []
+traduccion = "Traducción: El Gabinete Negro"
+capitulos_en_impar = false
+
+[cubierta]
+papel = "crema"
+
+[cubierta_maestra]
+paginas = 300
+volumen = "XVI"
+autores = "Poe · London · Defoe|Mary Shelley · Boccaccio · Manzoni"
+titulo = "El libro de|las plagas"
+subtitulo = "La peste, la fiebre y la Muerte Roja"
+lomo = "El libro de las plagas"
+ilustracion = "cubierta/ilustracion_portada.png"
+gancho = "Nadie la ha invitado"
+sinopsis = "x"

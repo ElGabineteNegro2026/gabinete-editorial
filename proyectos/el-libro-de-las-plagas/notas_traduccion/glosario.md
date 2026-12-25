@@ -27,3 +27,13 @@ Abierto el 25-12-2026 (producción nocturna). Cada traductor añade al final (co
 03 `03_shelley.md` EL ÚLTIMO HOMBRE (1826; selección, ≈ 8.000) · 04 `04_pushkin.md` UN FESTÍN EN TIEMPO DE PESTE (1830) · 05 `05_poe-rey-peste.md` EL REY PESTE (1835) ·
 06 `06_hawthorne.md` EL MANTO DE LADY ELEANORE (1838) · 07 `07_manzoni.md` LOS APESTADOS DE MILÁN (*I promessi sposi*, ed. de 1840; caps. XXXI-XXXV, selección, ≈ 9.000) · 08 `08_poe-muerte-roja.md` LA MÁSCARA DE LA MUERTE ROJA (1842) ·
 09 `09_sue.md` EL CÓLERA EN PARÍS (*Le Juif errant*, 1844-1845; selección, ≈ 6.000) · 10 `10_cronicas.md` DOCUMENTOS DEL ARCHIVO: CRÓNICAS ESPAÑOLAS DE LA PESTE Y EL CÓLERA (textos de época, ≈ 4.000) · 11 `11_london.md` LA PESTE ESCARLATA (1912, íntegra)
+
+## Adiciones · 11 London
+- La peste escarlata / la Muerte Escarlata (el viejo y Edwin); en boca de Labio de Liebre, «la Muerte Roja», igual que en Poe: es deliberado, no unificar.
+- Dead-cart (*death-cart*, cólera) → el carro de los muertos, como en Defoe. *Charnel house* → osario.
+- Los párrafos que empiezan por » son la continuación del parlamento del viejo (comilla de seguir), no una errata.
+
+## Adiciones de los traductores · 02 Defoe y 03 Shelley
+- Spotted-fever → **tabardillo**; Lord Mayor y Lord Protector → en inglés; churchwardens → mayordomos de la parroquia; quack → charlatán, medicastro; bellman → el de la campana.
+- Bill of mortality → **boletín (semanal) de mortalidad**; «Bring out your dead!» → **«¡Sacad a vuestros muertos!»**.
+- En Shelley, «la Peste» lleva mayúscula solo donde la autora la personifica. El narrador cita a Defoe en la choza del apestado: el nombre se escribe **Defoe** en todo el libro.
