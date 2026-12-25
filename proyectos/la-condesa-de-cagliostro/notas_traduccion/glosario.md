@@ -55,3 +55,13 @@ Tramo A: caps. I-IV · Tramo B: V-VII · Tramo C: VIII-X · Tramo D: XI-XIV y ep
 - le château → **el castillo**; le domaine → la finca; le verger → **el huerto** (de frutales); boudoir → gabinete; le coupé → **el cupé**; bureau à cylindre → escritorio de persiana; hobereau → hidalgo rural / hidalgüelo; les fermiers → los arrendatarios; le personnel → la servidumbre; guillemots → araos; galet (el de la barca) → **el canto**; la porte d’Aval → la puerta de Aval; l’Aiguille → la Aguja; le Havre → El Havre; Quatre-Chemins, sin traducir.
 - Conjurados: el marqués de Rolleville, Mathieu de la Vaupalière (el barón: «La Vaupalière»), d’Auppegard, d’Ormont, Roux d’Estiers, el conde de Brie (ausente). «d’» en minúscula salvo a comienzo de frase; el barón d’Étigues, el príncipe d’Arcole (con «d’»).
 - Pensamientos («se dit Raoul», «pensa-t-il»), aunque el original ponga raya: entre « ».
+
+## Fijado por el tramo A (al acabar el cap. IV)
+- **Joséphine Balsamo**: usted a todos y usted con Beaumagnan; él la trata de usted y pasa al **tú** solo en los accesos de rabia (como el original). **Raoul y Joséphine: usted** en I-IV.
+- **El barón y los nobles vecinos** (d’Ormont, Rolleville, Roux d’Estiers) se tutean en privado: plural, **vosotros**. En la sesión solemne y con Beaumagnan, **ustedes**.
+- **Los cuatro enigmas** (texto fijo): *In robore fortuna* · La losa de los reyes de Bohemia · La fortuna de los reyes de Francia · El candelabro de siete brazos.
+- El signo de la miniatura: *signe noir* → **«la marca negra»**; *grain de beauté* → **«un lunar»**, en el pecho, a la derecha.
+- La dedicatoria de la foto (cap. IV): **«Que mi salvador reciba mi gratitud, pero que no intente volver a verme»**. El cap. VI la cita con otras palabras («Ne cherchez pas à me revoir»): traducir allí lo que dice, «No intente volver a verme».
+- la grange → **el granero** (con «el desván» para *grenier*); la civière / le brancard → **las parihuelas**; le galet → el canto; l’anneau de fer → **la anilla** de hierro (no «anillo»); godailler → «cinglar»; la falaise → el acantilado; l’aiguille de Belval → la aguja de Belval; maison de fous → casa de locos; cachets → sellos; le carnet (de Saint-Hébert) → el cuaderno; réquisitoire → alegato; ensorceleuse → hechicera; sorcière → bruja.
+- Víctimas: Denis Saint-Hébert y Georges d’Isneauval. «La Joconde» → la *Gioconda*; Léonard de Vinci → Leonardo da Vinci (no confundir con Léonard, el cómplice); emperatriz Eugenia, Napoleón I y III, Luis XVI, zar Alejandro I, en español; Joseph Balsamo, Alexandre Dumas, Joséphine de Beauharnais, en francés.
+- **Corrección del glosario**: el título del cap. II lleva puntos suspensivos en el original: «JOSÉPHINE BALSAMO, NACIDA EN 1788…».

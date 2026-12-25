@@ -38,3 +38,8 @@ Fuera: «El corazón delator» (puede estar en *Narraciones del abismo*); Bierce
 - Transcripción: Mavra, Medji, Fidèle, Sophie, Teplov, Trésor (02); Nikolái Nikoláich, Tarás, Gritsko (06); Antón Ignátievich Kérzhentsev, Alekséi Konstantínovich Savélov, Tatiana Nikoláievna, Masha, María Vasílievna, Drzhembitski (10).
 - фельдшер → practicante; надзиратель → celador; сторож → guardián; сиделка → enfermera; начальник отделения → jefe de sección; горячечная / сумасшедшая рубаха → camisa de fuerza. хохол → ucraniano.
 - эксперты → señores peritos; следователь → juez (instructor); испытание → observación.
+
+## Adiciones (03, 04 y 11)
+- 11 definitivo: `11_hoyos.md` UNA NOCHE BAJO «EL TERROR», de Antonio de Hoyos y Vinent (fechado en 1914; *Los cascabeles de Madama Locura*, h. 1916).
+- Poe: «soothing system» → «sistema de la dulzura». El juego Tarr / Fether (brea y plumas) se explica solo en la nota del final del cuento: no destriparlo en prólogo, cubierta ni láminas.
+- «Raving madness» → locura furiosa; «mania» → manía.
