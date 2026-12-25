@@ -28,3 +28,13 @@ Abierto el 25-12-2026 (producción nocturna). Cada traductor añade al final (co
 09 `09_chejov.md` EL PABELLÓN NÚMERO 6 (1892) · 10 `10_andreiev.md` EL PENSAMIENTO («Мысль», 1902) · 11 `11_hoyos.md` relato de Antonio de Hoyos y Vinent (1884-1940), si se halla uno que encaje
 
 Fuera: «El corazón delator» (puede estar en *Narraciones del abismo*); Bierce, «The Boarded Window» (no trata de la locura); *El Horla* y *El papel amarillo* (ya publicados por la casa).
+
+## Adiciones de 09 Chéjov
+- фельдшер → **practicante**; смотритель (del hospital) → **administrador**; сиделка → **enfermera**; халат → **bata**; колпак → **gorro de dormir**; умалишенные → **alienados**; мания преследования → **manía persecutoria**; бромистый калий → **bromuro potásico**.
+- мещанин → **menestral**; земство → *zemstvo* (nota en 09); верста → **versta**; копейка → **kopek**; ваше высокоблагородие → **señoría**.
+- En 09 «pabellón» es el edificio (флигель) y también el título (палата № 6); la habitación es «la sala».
+
+## Adiciones de 02, 06 y 10 (rusos)
+- Transcripción: Mavra, Medji, Fidèle, Sophie, Teplov, Trésor (02); Nikolái Nikoláich, Tarás, Gritsko (06); Antón Ignátievich Kérzhentsev, Alekséi Konstantínovich Savélov, Tatiana Nikoláievna, Masha, María Vasílievna, Drzhembitski (10).
+- фельдшер → practicante; надзиратель → celador; сторож → guardián; сиделка → enfermera; начальник отделения → jefe de sección; горячечная / сумасшедшая рубаха → camisa de fuerza. хохол → ucraniano.
+- эксперты → señores peritos; следователь → juez (instructor); испытание → observación.

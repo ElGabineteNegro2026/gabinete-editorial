@@ -1,0 +1,49 @@
+# Glosario común · *La condesa de Cagliostro* (Maurice Leblanc, 1923-1924) · Archivo Lupin, Dossier VII (propuesto)
+
+Abierto el 25-12-2026 (producción nocturna). Fuente: `fuente/NN.txt` (fr.wikisource, folletín de *Le Journal*). Cada traductor añade al final (con `cat >>`) lo que fije y afecte a otros capítulos.
+
+## Normas generales
+- Español de España, ágil, irónico, con ritmo de folletín; Lupin es brillante, teatral, guasón. Traducción **propia, hecha sobre el francés**, sin
+  seguir versiones publicadas. Íntegra: no se omite, no se resume, no se explica.
+- **Evitar calcos del francés**: nada de «él hizo», gerundios encadenados, «es… que», posesivos sobrantes, «un cierto», «después de lo cual», adverbios
+  en *-mente* en cadena. Sin leísmo de cosa. Pretérito indefinido para el relato.
+- **Nombres de pila en francés, nunca hispanizados**: Arsène Lupin, Gabriel, Yvonne, Jeanne, Louise, Édith, Angélique, Victoire…
+- «Monsieur X» → **«el señor X»**, «Madame» → «la señora», «Mademoiselle» → «la señorita»; vocativo «señor», «señora», «señorita». «Maître Valandier»
+  (notario) → «el notario Valandier» / «maese» solo si hay sorna; «le père X» / «la mère X» (popular) → «el tío X» / «la tía X»; «maître Goussot» (granjero) → «maese Goussot».
+- Títulos nobiliarios en minúscula: el conde d’Origny, el duque de Sarzeau-Vendôme, la condesa…; «d’» y «de» franceses se conservan en apellidos.
+- Ganimard, **inspector jefe** («inspecteur principal»); Dudouis, **jefe de la Sûreté** (*Sûreté*, con mayúscula y sin cursiva); «juge d’instruction» → «juez de instrucción»;
+  «commissaire» → «comisario»; «brigadier» → «cabo»; «gendarmes» → «gendarmes»; «préfecture» → «la Prefectura»; «parquet» → «la fiscalía».
+- **Ganimard y Lupin**: Lupin tutea a Ganimard cuando el original dice «tu»; respetar siempre tú/usted del original.
+- Narrador en tercera persona, omnisciente y algo burlón.
+- Calles en español con nombre francés: la calle de la Pompe, el bulevar Haussmann, la avenida…, la plaza…; «hôtel (particulier)» → «el palacete»; «concierge» →
+  «el portero / la portera»; «cabinet de travail» → «el despacho»; «rez-de-chaussée» → «la planta baja»; «premier étage» → «el primer piso»; «sou» → «cinco céntimos» o «perra» según contexto;
+  francos, luises. «automobile / auto» → «el automóvil / el auto». «pneumatique» → «carta neumática». «téléphone» → «teléfono».
+- Herlock Sholmès (grafía de la serie). *813*, *La aguja hueca*, *El tapón de cristal*: títulos de la casa.
+- Diálogo con raya pegada, una intervención por párrafo; lo que en francés va entre « » dentro del diálogo del narrador pasa a raya si es diálogo, o a « » si es
+  cita o pensamiento. Punto **tras** la comilla de cierre («…».). Cartas y documentos: bloque `> `; firma `-->*Arsène Lupin*`. Versos: líneas que empiezan por `| `.
+  Separador `***`. Puntos suspensivos «…». Cursiva solo para títulos, extranjerismos y énfasis del original.
+- Notas del autor: las llamadas [1]-[7] del original se resuelven como nota al pie, `palabra^[texto. (*N. del A.*)]`, en la misma línea y sin corchetes dentro; texto de las notas en `fuente/00_liminar_y_notas.txt`.
+  Notas de la casa, mínimas, «(*N. del T.*)».
+
+## Personajes y nombres (en francés, sin hispanizar)
+- **Raoul d’Andrésy** (veinte años; el nombre de Arsène Lupin lo calla y se avergüenza de él al principio); **Clarisse d’Étigues**; el barón **Godefroy d’Étigues**; su primo **de Bennetot**; **Beaumagnan**; el príncipe d’Arcole;
+  **Joséphine Balsamo**, condesa de Cagliostro (Josine; «la Cagliostro» cuando el original dice «la Cagliostro»); **Léonard**; **Brigitte Rousselin**; Dominique; la señora de Belmonte; la Pellegrini. Cagliostro, Joséphine de Beauharnais, María Antonieta (reina de Francia: forma española, como personaje histórico).
+- Étretat, Bénouville, la Haie d’Étigues, Caux (el país de Caux), Jumièges, Fécamp, Saint-Wandrille, Le Mesnil-sous-Jumièges, Lillebonne, Gueures, Doudeville, Mantes: topónimos en francés; el Sena, Normandía, Ruan, París, en español.
+
+## Trato
+- Raoul y Clarisse: usted o tú **según el original** (ojo: cambia de una escena a otra). Raoul y Joséphine Balsamo: ídem. Los conjurados entre sí, de usted. Beaumagnan a Joséphine, según el original.
+
+## Términos
+- la bande → la banda; les associés / les conjurés → los asociados / los conjurados; le chandelier à sept branches → **el candelabro de siete brazos**; une des sept branches → **uno de los siete brazos**; anneau → anillo; coffret → cofrecillo;
+  la borne → **el mojón**; la roche → la roca; le coffre-fort → **la caja fuerte**; les Congrégations → las Congregaciones; le trésor des moines → el tesoro de los monjes; *Ad lapidem currebat olim regina* → en latín, en cursiva;
+  la péniche → **la gabarra**; la barque → la barca; la falaise → el acantilado; l’escalier du curé → la escalera del Cura; le phare → el faro; berline → la berlina.
+- «l’infernale créature» → **«la criatura infernal»**; «ma chérie» → «amor mío», «querida»; «mordious», «crebleu» y juramentos: vivos, no literales.
+
+## Títulos y ficheros (`## …` como encabezado de cada fichero)
+00b liminar: va al principio de `01_cap01.md`, tras el título, en cursiva y separado por `***`.
+01 `01_cap01.md` I. ARSÈNE LUPIN TIENE VEINTE AÑOS · 02 II. JOSÉPHINE BALSAMO, NACIDA EN 1788 · 03 III. UN TRIBUNAL DE INQUISICIÓN · 04 IV. LA BARCA QUE SE HUNDE · 05 V. UNO DE LOS SIETE BRAZOS ·
+06 VI. POLICÍAS Y GENDARMES · 07 VII. LAS DELICIAS DE CAPUA · 08 VIII. DOS VOLUNTADES · 09 IX. LA ROCA TARPEYA · 10 X. LA MANO MUTILADA · 11 XI. EL VIEJO FARO · 12 XII. DEMENCIA Y GENIO ·
+13 XIII. LA CAJA FUERTE DE LOS MONJES · 14 XIV. «LA CRIATURA INFERNAL» · 15 `15_epilogo.md` EPÍLOGO
+
+## Reparto
+Tramo A: caps. I-IV · Tramo B: V-VII · Tramo C: VIII-X · Tramo D: XI-XIV y epílogo. Notas en `notas_traduccion/tramo_<letra>.md`.

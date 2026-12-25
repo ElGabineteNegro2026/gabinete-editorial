@@ -1,0 +1,19 @@
+# Archivo Lupin, Dossier VII (propuesto) · tapa blanda + ebook. Título aprobado el 16-12-2026. Envío a KDP propuesto: 7-13 feb. 2027.
+# Maurice Leblanc, †6-11-1941: dominio público. Texto: fr.wikisource (Le Journal, 1923-1924).
+coleccion = "archivo-lupin"
+titulo = "La condesa de Cagliostro"
+autor = "Maurice Leblanc"
+volumen = "VII"
+isbn = "En trámite"
+creditos_obra = ["Título original: La Comtesse de Cagliostro", "Maurice Leblanc, 1923-1924 (folletín en Le Journal, del 10 de diciembre de 1923 al 30 de enero de 1924; libro, Pierre Lafitte, París, 1924)"]
+traduccion = "Traducción: El Gabinete Negro"
+capitulos_en_impar = false
+
+[cubierta]
+ilustracion = ""
+grabado = false
+dossier = "VII"
+paginas = 260
+titulo_portada = "LA CONDESA|DE CAGLIOSTRO"
+papel = "crema"
+sinopsis = ""

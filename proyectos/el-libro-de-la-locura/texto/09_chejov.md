@@ -2,13 +2,13 @@
 
 -->*Antón Chéjov, «Палата № 6» (1892)*
 
-> *Antón Chéjov (1860-1904), médico desde 1884, había viajado en 1890 a la isla penal de Sajalín para estudiar la vida de los deportados.* El pabellón número 6 *apareció en noviembre de 1892 en la revista* Rússkaya Mysl *(El pensamiento ruso) y dio título al año siguiente a un libro. En un hospital de provincias, a doscientas verstas del ferrocarril, cinco locos viven encerrados bajo la vigilancia de un viejo soldado. Un día, el médico que los tenía olvidados entra en el pabellón y se sienta a conversar con uno de ellos.*
+> *Antón Chéjov (1860-1904), médico desde 1884, había viajado en 1890 a la isla penal de Sajalín para estudiar la vida de los deportados.* El pabellón número 6 *apareció en noviembre de 1892 en la revista* Rússkaya Mysl *(El pensamiento ruso) y dio título al año siguiente a un libro. En un hospital de provincias, a doscientas verstas del ferrocarril, cinco locos viven bajo la vigilancia de un viejo soldado. Un día, el médico que los tenía olvidados entra en el pabellón y se sienta a conversar con uno de ellos.*
 
 ->**I**<-
 
 En el patio del hospital hay un pabellón pequeño, rodeado de un verdadero bosque de lampazos, ortigas y cáñamo silvestre. El tejado está herrumbroso, la chimenea medio derruida, los peldaños de la entrada se han podrido y los ha invadido la hierba, y del revoque no quedan más que huellas. La fachada delantera mira al hospital; la trasera, al campo, del que lo separa la valla gris del hospital, erizada de clavos. Esos clavos con las puntas hacia arriba, la valla y el pabellón mismo tienen ese aire peculiar, triste y maldito, que entre nosotros solo se ve en los edificios de los hospitales y de las cárceles.
 
-Si no temen ustedes las ortigas, vengan conmigo por el estrecho sendero que lleva al pabellón y veamos qué pasa dentro. Abrimos la primera puerta y entramos en el zaguán. Aquí, junto a las paredes y la estufa, se amontonan montañas enteras de trastos del hospital. Colchones, batas viejas hechas jirones, calzones, camisas de rayas azules, calzado inservible de puro gastado: todos esos harapos, tirados en montones, arrugados y revueltos, se pudren y despiden un olor asfixiante.
+Si no temen ustedes las ortigas, vengan conmigo por el estrecho sendero que lleva al pabellón y veamos qué pasa dentro. Abrimos la primera puerta y entramos en el zaguán. Aquí, junto a las paredes y la estufa, se alzan montañas enteras de trastos del hospital. Colchones, batas viejas hechas jirones, calzones, camisas de rayas azules, calzado inservible de puro gastado: todos esos harapos, tirados en montones, arrugados y revueltos, se pudren y despiden un olor asfixiante.
 
 Sobre los trastos, siempre con la pipa entre los dientes, está tumbado el guardián Nikita, un viejo soldado retirado, de galones ya descoloridos. Tiene el rostro severo y consumido por la bebida, unas cejas colgantes que le dan expresión de mastín de la estepa y la nariz roja; es bajo, enjuto y nervudo a la vista, pero su porte impone y sus puños son enormes. Pertenece a esa clase de gente simple, segura, cumplidora y obtusa que ama el orden por encima de todas las cosas y que, por lo mismo, está convencida de que a *ellos* hay que pegarles. Pega en la cara, en el pecho, en la espalda, donde caiga, y tiene la certeza de que sin eso no habría aquí orden.
 
@@ -18,7 +18,7 @@ En la habitación hay camas atornilladas al suelo. En ellas, sentados o tendidos
 
 En total son cinco. Solo uno es de origen noble; los demás son todos menestrales. El primero desde la puerta, un menestral alto y flaco, de bigote rojizo y brillante y ojos llorosos, está sentado con la cabeza apoyada en la mano y la vista clavada en un punto. Día y noche está triste, menea la cabeza, suspira y sonríe con amargura; rara vez toma parte en las conversaciones y no suele responder a las preguntas. Come y bebe maquinalmente, cuando le dan. A juzgar por la tos, dolorosa y violenta, por la delgadez y por el rubor de las mejillas, se le está declarando una tisis.
 
-Le sigue un viejecito menudo, vivaracho, muy inquieto, de barbita en punta y pelo azabache, rizado como el de un negro. De día se pasea por la sala de ventana en ventana, o se sienta en la cama con las piernas cruzadas a la turca y, sin parar un momento, como un pinzón, silba, canturrea y suelta risitas. Esa alegría infantil y ese genio vivo los muestra también de noche, cuando se levanta para rezar a Dios, es decir, para darse golpes en el pecho con los puños y hurgar en la puerta con el dedo. Es el judío Moiseika, un pobre simple que perdió el juicio hará unos veinte años, cuando se le quemó el taller de gorros.
+Le sigue un viejecito menudo, vivaracho, muy inquieto, de barbita en punta y pelo azabache, rizado como el de un negro. De día se pasea por la sala de ventana en ventana, o se sienta en la cama con las piernas cruzadas a la turca y, sin parar un momento, como un camachuelo, silba, canturrea y suelta risitas. Esa alegría infantil y ese genio vivo los muestra también de noche, cuando se levanta para rezar a Dios, es decir, para darse golpes en el pecho con los puños y hurgar en la puerta con el dedo. Es el judío Moiseika, un pobre simple que perdió el juicio hará unos veinte años, cuando se le quemó el taller de gorros.
 
 De todos los habitantes del pabellón número 6, es el único al que se le permite salir del edificio e incluso del patio del hospital a la calle. Goza de ese privilegio desde hace mucho, probablemente por ser veterano del hospital y un simple tranquilo e inofensivo, un bufón al que la ciudad se acostumbró hace tiempo a ver por las calles rodeado de chiquillos y de perros. Con su mísera bata, su gorro ridículo y sus zapatillas, a veces descalzo y hasta sin calzones, va por las calles, se detiene ante los portales y las tiendas y pide un kopek. En un sitio le dan *kvas*; en otro, pan; en un tercero, un kopek, de modo que suele volver al pabellón harto y rico. Todo lo que trae consigo se lo quita Nikita, que se lo queda. El soldado lo hace con rudeza, enfadado, volviéndole los bolsillos del revés y poniendo a Dios por testigo de que nunca más dejará salir al judío a la calle y de que para él no hay en el mundo nada peor que el desorden.
 
@@ -46,7 +46,7 @@ Leía muchísimo. Se pasaba el tiempo sentado en el casino, dándose tironcitos 
 
 Una mañana de otoño, con el cuello del abrigo levantado y chapoteando en el barro, Iván Dmítrich se dirigía por callejones y corrales a casa de cierto menestral para cobrar una deuda por mandamiento judicial. Iba de un humor sombrío, como todas las mañanas. En uno de los callejones se cruzó con dos presos encadenados y, con ellos, cuatro soldados de escolta con fusiles. Antes Iván Dmítrich se había encontrado muy a menudo con presos, y siempre habían despertado en él compasión e incomodidad; esta vez, en cambio, el encuentro le produjo una impresión especial, extraña. De pronto le pareció, sin saber por qué, que también a él podían cargarlo de cadenas y llevarlo del mismo modo, por el barro, a la cárcel. Cuando, después de visitar al menestral, volvía a su casa, se encontró junto a la estafeta con un inspector de policía conocido suyo, que lo saludó y dio unos pasos con él por la calle, y aquello, sin saber por qué, le pareció sospechoso. En casa, en todo el día, no se le fueron de la cabeza los presos y los soldados con fusiles, y una inquietud incomprensible le impedía leer y concentrarse. Al anochecer no encendió la luz, y por la noche no durmió y estuvo pensando en que podían detenerlo, encadenarlo y meterlo en la cárcel. No se sabía culpable de nada y podía garantizar que tampoco en el futuro mataría, incendiaría ni robaría; pero ¿acaso es difícil cometer un delito por azar, sin querer? ¿Y acaso no son posibles la calumnia y, en fin, el error judicial? Por algo enseña la experiencia secular del pueblo que nadie está a salvo de la alforja ni de la cárcel. Y un error judicial, tal como se administra hoy la justicia, es muy posible y no tiene nada de particular. Quienes por su cargo, por su oficio, tratan con el sufrimiento ajeno, por ejemplo los jueces, los policías, los médicos, con el tiempo, a fuerza de costumbre, se endurecen hasta tal punto que, aunque quisieran, no podrían tratar a sus clientes sino de un modo formal; en este aspecto no se diferencian en nada del campesino que degüella carneros y terneros en el corral y no repara en la sangre. Y con esa actitud formal, sin alma, hacia la persona, para privar a un inocente de todos sus derechos y condenarlo a trabajos forzados el juez no necesita más que una cosa: tiempo. Solo tiempo para cumplir ciertas formalidades, que para eso le pagan el sueldo, y después, se acabó. ¡Ve luego a buscar justicia y amparo en este poblacho sucio, a doscientas verstas del ferrocarril! ¿Y no es ridículo pensar siquiera en la justicia cuando la sociedad acoge toda violencia como una necesidad razonable y oportuna, y todo acto de clemencia, por ejemplo una sentencia absolutoria, provoca una verdadera explosión de rencor insatisfecho?
 
-Por la mañana Iván Dmítrich se levantó de la cama aterrado, con la frente bañada en sudor frío, convencido ya del todo de que podían detenerlo en cualquier momento. Si los penosos pensamientos de la víspera tardan tanto en dejarme, pensaba, es que hay en ellos una parte de verdad. No iban a venírsele a la cabeza sin ningún motivo.
+Por la mañana Iván Dmítrich se levantó de la cama aterrado, con la frente bañada en sudor frío, convencido ya del todo de que podían detenerlo en cualquier momento. Si los penosos pensamientos de la víspera tardan tanto en dejarme, pensaba, es que hay en ellos una parte de verdad. No iban a venírseme a la cabeza sin ningún motivo.
 
 Un guardia pasó despacio por delante de las ventanas: por algo será. Dos hombres se han parado junto a la casa y callan. ¿Por qué callan?
 
@@ -56,7 +56,7 @@ Empezó a aislarse y a rehuir a la gente. El empleo ya antes le repugnaba; ahora
 
 En primavera, cuando se fue la nieve, encontraron en el barranco, cerca del cementerio, dos cadáveres medio descompuestos, el de una vieja y el de un niño, con señales de muerte violenta. En la ciudad no se hablaba más que de los cadáveres y de los asesinos desconocidos. Iván Dmítrich, para que no pensaran que los había matado él, iba por las calles sonriendo, y al encontrarse con conocidos palidecía, enrojecía y se ponía a asegurar que no hay crimen más vil que el asesinato de los débiles e indefensos. Pero aquella mentira no tardó en cansarlo y, tras cierta reflexión, decidió que en su situación lo mejor era esconderse en la bodega de la patrona. En la bodega pasó un día, luego la noche y otro día; se quedó helado y, en cuanto oscureció, se deslizó a su cuarto a hurtadillas, como un ladrón. Hasta el amanecer estuvo de pie en medio de la habitación, sin moverse y escuchando. Muy de mañana, antes de que saliera el sol, llegaron a casa de la patrona unos fumistas. Iván Dmítrich sabía muy bien que venían a rehacer la estufa de la cocina, pero el miedo le susurró que eran policías disfrazados de fumistas. Salió sin ruido de la casa y, presa del terror, sin gorro ni levita, echó a correr por la calle. Lo perseguían los perros, ladrando; detrás, en alguna parte, gritaba un hombre; el aire le silbaba en los oídos, y a Iván Dmítrich le parecía que la violencia del mundo entero se había juntado a su espalda y corría tras él.
 
-Lo detuvieron, lo llevaron a casa y mandaron a la patrona por el médico. El doctor Andréi Yefímych, de quien se hablará más adelante, le recetó compresas frías en la cabeza y gotas de laurel cerezo, meneó tristemente la cabeza y se marchó, después de decir a la patrona que ya no volvería, porque no hay que impedir a la gente que se vuelva loca. Como en casa no tenía de qué vivir ni con qué curarse, pronto enviaron a Iván Dmítrich al hospital y lo instalaron en la sala de los enfermos venéreos. No dormía por las noches, tenía caprichos y molestaba a los enfermos, y al poco, por orden de Andréi Yefímych, lo trasladaron al pabellón número 6.
+Lo detuvieron, lo llevaron a casa y mandaron a la patrona por el médico. El doctor Andréi Yefímych, de quien se hablará más adelante, le recetó compresas frías en la cabeza y gotas de laurel cerezo, meneó la cabeza con tristeza y se marchó, después de decir a la patrona que ya no volvería, porque no hay que impedir a la gente que se vuelva loca. Como en casa no tenía de qué vivir ni con qué curarse, pronto enviaron a Iván Dmítrich al hospital y lo instalaron en la sala de los enfermos venéreos. No dormía por las noches, tenía caprichos y molestaba a los enfermos, y al poco, por orden de Andréi Yefímych, lo trasladaron al pabellón número 6.
 
 Al cabo de un año, la ciudad había olvidado ya por completo a Iván Dmítrich, y sus libros, que la patrona había amontonado en un trineo bajo el cobertizo, se los fueron llevando los chiquillos.
 
@@ -118,7 +118,7 @@ Los enfermos son muchos y el tiempo es poco, así que todo se reduce a un breve 
 
 —Enfermamos y pasamos necesidad —dice— porque le rezamos mal a Dios misericordioso. ¡Sí!
 
-En la consulta Andréi Yefímych no hace ninguna operación; hace mucho que perdió la costumbre, y ver sangre lo altera desagradablemente. Cuando tiene que abrirle la boca a un niño para mirarle la garganta, y el niño chilla y se defiende con las manitas, el ruido en los oídos lo marea y se le saltan las lágrimas. Se apresura a recetar algo y hace señas con las manos para que la mujer se lleve cuanto antes al niño.
+En la consulta Andréi Yefímych no hace ninguna operación; hace mucho que perdió la costumbre, y ver sangre le produce una agitación desagradable. Cuando tiene que abrirle la boca a un niño para mirarle la garganta, y el niño chilla y se defiende con las manitas, el ruido en los oídos lo marea y se le saltan las lágrimas. Se apresura a recetar algo y hace señas con las manos para que la mujer se lleve cuanto antes al niño.
 
 En la consulta no tardan en hastiarlo la timidez de los enfermos y sus explicaciones confusas, la proximidad del solemne Serguéi Serguéich, los retratos de las paredes y sus propias preguntas, que viene haciendo, siempre las mismas, desde hace más de veinte años. Y se marcha después de ver a cinco o seis enfermos. A los demás los atiende sin él el practicante.
 
@@ -146,11 +146,11 @@ Los amigos se sientan en el diván del despacho y fuman un rato en silencio.
 
 La primera botella se la beben también callados: el doctor, pensativo; Mijaíl Averiánych, con aire alegre y animado, como quien tiene algo muy interesante que contar. La conversación la empieza siempre el doctor.
 
-—¡Qué lástima —dice despacio y en voz baja, meneando la cabeza y sin mirar a los ojos a su interlocutor (nunca mira a los ojos)—, qué profunda lástima, estimado Mijaíl Averiánych, que en nuestra ciudad no haya absolutamente nadie que sepa y quiera mantener una conversación inteligente e interesante! Es para nosotros una privación enorme. Ni siquiera la gente instruida se eleva por encima de la vulgaridad; su nivel de desarrollo, se lo aseguro, no es en nada superior al de la clase más baja.
+—¡Qué lástima —dice despacio y en voz baja, meneando la cabeza y sin mirar a los ojos a su interlocutor (nunca mira a los ojos)—, qué profunda lástima, estimado Mijaíl Averiánych, que en nuestra ciudad no haya absolutamente nadie que sepa y guste de mantener una conversación inteligente e interesante! Es para nosotros una privación enorme. Ni siquiera la gente instruida se eleva por encima de la vulgaridad; su nivel de desarrollo, se lo aseguro, no es en nada superior al de la clase más baja.
 
 —Completamente cierto. De acuerdo.
 
-—Usted mismo sabe —continúa el doctor en voz baja y haciendo pausas— que en este mundo todo es insignificante y carece de interés, salvo las supremas manifestaciones espirituales de la inteligencia humana. La inteligencia traza una frontera tajante entre el animal y el hombre, insinúa la divinidad de este último y, en cierta medida, hasta le hace las veces de la inmortalidad, que no existe. De ahí que la inteligencia sea la única fuente posible de placer. Pero nosotros no vemos ni oímos inteligencia a nuestro alrededor; luego estamos privados de placer. Cierto que tenemos los libros, pero eso no es en absoluto lo mismo que la conversación viva y el trato. Si me permite una comparación no del todo afortunada, los libros son la partitura, y la conversación, el canto.
+—Usted mismo sabe —continúa el doctor en voz baja y haciendo pausas— que en este mundo todo es insignificante y carece de interés, salvo las supremas manifestaciones espirituales de la inteligencia humana. La inteligencia traza una frontera tajante entre el animal y el hombre, insinúa la divinidad de este último y, en cierta medida, hasta hace las veces de la inmortalidad, que no existe. De ahí que la inteligencia sea la única fuente posible de placer. Pero nosotros no vemos ni oímos inteligencia a nuestro alrededor; luego estamos privados de placer. Cierto que tenemos los libros, pero eso no es en absoluto lo mismo que la conversación viva y el trato. Si me permite una comparación no del todo afortunada, los libros son la partitura, y la conversación, el canto.
 
 —Completamente cierto.
 
@@ -196,7 +196,7 @@ Por otra parte, sabe muy bien que en los últimos veinticinco años se ha produc
 
 Pero la pena y un sentimiento parecido a la envidia no lo dejan permanecer indiferente. Debe de ser el cansancio. La cabeza, pesada, se le inclina sobre el libro; se pone las manos bajo la cara, para estar más blando, y piensa:
 
-«Sirvo a una causa dañina y cobro un sueldo de personas a las que engaño; no soy honrado. Pero yo por mí mismo no soy nada, no soy más que una partícula de un mal social necesario: todos los funcionarios del distrito son dañinos y cobran sin hacer nada… Luego de mi falta de honradez no tengo la culpa yo, sino la época… Si hubiera nacido doscientos años más tarde, sería otro».
+«Sirvo a una causa dañina y cobro un sueldo de personas a las que engaño; no soy honrado. Pero yo por mí mismo no soy nada, no soy más que una partícula de un mal social necesario: todos los funcionarios del distrito son dañinos y cobran sin hacer nada… Así que de mi falta de honradez no tengo la culpa yo, sino la época… Si hubiera nacido doscientos años más tarde, sería otro».
 
 Cuando dan las tres, apaga la lámpara y se va al dormitorio. No tiene sueño.
 
@@ -282,7 +282,7 @@ Iván Dmítrich, con los ojos brillantes, se puso de pie y, tendiendo los brazos
 
 —Usted no cree; pues bien, yo sí. No sé quién dice, en Dostoievski o en Voltaire, que, si no hubiera Dios, lo inventarían los hombres. Y yo creo profundamente que, si no hay inmortalidad, tarde o temprano la inventará la gran inteligencia humana.
 
-—Bien dicho —observó Andréi Yefímych, sonriendo de placer—. Está bien que crea usted. Con una fe así se puede vivir a las mil maravillas hasta emparedado en un muro. ¿Ha recibido usted estudios en alguna parte?
+—Bien dicho —observó Andréi Yefímych, sonriendo de placer—. Está bien que crea usted. Con una fe así se puede vivir a las mil maravillas hasta emparedado en un muro. ¿Ha cursado usted estudios en alguna parte?
 
 —Sí, estuve en la universidad, pero no terminé.
 
@@ -340,9 +340,9 @@ Iván Dmítrich estaba tendido en la misma postura que la víspera, agarrándose
 
 —¡Sí, eso me lo voy a creer yo! —dijo Iván Dmítrich, incorporándose y mirando al doctor con burla y con inquietud; tenía los ojos rojos—. Puede ir a espiar y a sonsacar a otra parte; aquí no tiene nada que hacer. Ya ayer comprendí a qué venía.
 
-—¡Extraña ocurrencia! —sonrió el doctor—. ¿Supone usted, entonces, que soy un espía?
+—¡Extraña ocurrencia! —dijo el doctor con una sonrisa—. ¿Supone usted, entonces, que soy un espía?
 
-—Sí, lo supongo… Un espía o un médico al que han encargado que me ponga a prueba: da lo mismo.
+—Sí, lo supongo… Un espía o un médico a cuyo cargo me han puesto en observación: da lo mismo.
 
 —¡Ay, qué hombre, de verdad… perdone… qué raro es usted!
 
@@ -438,7 +438,7 @@ Al día siguiente Jóbotov fue al pabellón con el practicante. Los dos se queda
 
 A partir de entonces, Andréi Yefímych empezó a notar a su alrededor cierto misterio. Los mozos, las enfermeras y los enfermos, al cruzarse con él, lo miraban con aire interrogante y luego cuchicheaban. La pequeña Masha, la hija del administrador, a la que a él le gustaba encontrarse en el jardín del hospital, ahora, cuando él se le acercaba sonriendo para acariciarle la cabeza, salía corriendo, no se sabía por qué. El jefe de Correos, Mijaíl Averiánych, al escucharlo, ya no decía: «Completamente cierto», sino que balbuceaba con una turbación incomprensible: «Sí, sí, sí…», y lo miraba pensativo y triste; sin que se supiera por qué, había empezado a aconsejar a su amigo que dejara el vodka y la cerveza, pero, como hombre delicado, no se lo decía a las claras, sino con insinuaciones, hablándole unas veces de un comandante de batallón, persona excelente, y otras del capellán de un regimiento, un buen hombre, que bebían y enfermaron, pero que, en cuanto dejaron la bebida, se restablecieron del todo. Dos o tres veces fue a ver a Andréi Yefímych su colega Jóbotov; también él le aconsejó que dejara las bebidas alcohólicas y, sin motivo aparente, le recomendó tomar bromuro potásico.
 
-En agosto Andréi Yefímych recibió una carta del alcalde en la que le rogaba que pasara por allí para un asunto muy importante. Cuando se presentó en el ayuntamiento a la hora fijada, Andréi Yefímych encontró allí al comandante militar, al inspector de la escuela del distrito, a un miembro del concejo, a Jóbotov y a un señor grueso y rubio que le presentaron como médico. Aquel médico, de apellido polaco, difícil de pronunciar, vivía a treinta verstas de la ciudad, en una yeguada, y estaba ahora en la ciudad de paso.
+En agosto Andréi Yefímych recibió una carta del alcalde en la que le rogaba que acudiera para un asunto muy importante. Cuando se presentó en el ayuntamiento a la hora fijada, Andréi Yefímych encontró allí al comandante militar, al inspector de la escuela del distrito, a un miembro del concejo, a Jóbotov y a un señor grueso y rubio que le presentaron como médico. Aquel médico, de apellido polaco, difícil de pronunciar, vivía a treinta verstas de la ciudad, en una yeguada, y se hallaba allí de paso.
 
 —Hay aquí una solicitudcilla que le toca a usted, señor —se dirigió a Andréi Yefímych el miembro del concejo, después de que todos se saludaran y tomaran asiento a la mesa—. Dice el señor Yevgueni Fiódorych que la farmacia está algo estrecha en el edificio principal y que habría que trasladarla a uno de los pabellones. Eso, claro, no es nada, trasladar se puede; pero el quid está en que el pabellón pedirá reformas.
 
@@ -460,7 +460,7 @@ Andréi Yefímych dirigió al médico rubio una mirada lánguida, apagada, y dij
 
 —Hay que ser justos.
 
-Volvieron a callar. Sirvieron té. El comandante militar, muy turbado, no se sabía por qué, tocó a través de la mesa la mano de Andréi Yefímych y dijo:
+Volvieron a callar. Sirvieron té. El comandante militar, muy turbado, no se sabía por qué, tocó por encima de la mesa la mano de Andréi Yefímych y dijo:
 
 —Nos tiene usted olvidados del todo, doctor. Claro que usted es un monje: no juega a las cartas, no le gustan las mujeres. Se aburre con gente como nosotros.
 
@@ -506,7 +506,7 @@ En el tren viajaron, por economía, en tercera, en un vagón de no fumadores. La
 
 «¿Cuál de los dos es el loco? —pensaba con fastidio—. ¿Yo, que procuro no molestar en nada a los viajeros, o este egoísta, que se cree aquí más inteligente y más interesante que nadie y por eso no deja a nadie en paz?».
 
-En Moscú, Mijaíl Averiánych se puso una levita militar sin hombreras y unos pantalones con franja roja. Por la calle iba con gorra de militar y capote, y los soldados le hacían el saludo. A Andréi Yefímych le parecía ahora un hombre que, de todo lo señorial que había tenido en otro tiempo, hubiera dilapidado lo bueno y se hubiera quedado solo con lo malo. Le gustaba que lo sirvieran, incluso cuando no hacía ninguna falta. Tenía las cerillas delante, en la mesa, y las veía, pero gritaba al criado que se las diera; no le importaba andar en ropa interior delante de la doncella; a los camareros los tuteaba a todos sin distinción, aunque fueran viejos, y, cuando se enfadaba, los trataba de zoquetes y de imbéciles. Aquello, según le parecía a Andréi Yefímych, era señorial, pero repugnante.
+En Moscú, Mijaíl Averiánych se puso una levita militar sin hombreras y unos pantalones con vivos rojos. Por la calle iba con gorra de militar y capote, y los soldados le hacían el saludo. A Andréi Yefímych le parecía ahora un hombre que, de todo lo señorial que había tenido en otro tiempo, hubiera dilapidado lo bueno y se hubiera quedado solo con lo malo. Le gustaba que lo sirvieran, incluso cuando no hacía ninguna falta. Tenía las cerillas delante, en la mesa, y las veía, pero gritaba al criado que se las diera; no le importaba andar en ropa interior delante de la doncella; a los camareros los tuteaba a todos sin distinción, aunque fueran viejos, y, cuando se enfadaba, los trataba de zoquetes y de imbéciles. Aquello, según le parecía a Andréi Yefímych, era señorial, pero repugnante.
 
 Lo primero que hizo Mijaíl Averiánych fue llevar a su amigo a la Virgen de Iberia^[Icono muy venerado en Moscú, que tenía su capilla a la entrada de la Plaza Roja. (*N. del T.*)]. Rezó con fervor, con lágrimas, postrándose hasta el suelo, y al terminar suspiró profundamente y dijo:
 
@@ -514,7 +514,7 @@ Lo primero que hizo Mijaíl Averiánych fue llevar a su amigo a la Virgen de Ibe
 
 Andréi Yefímych se azoró y besó la imagen, mientras Mijaíl Averiánych alargaba los labios y, meneando la cabeza, rezaba en un susurro, y otra vez se le llenaron los ojos de lágrimas. Luego fueron al Kremlin y vieron allí el Cañón del Zar y la Campana del Zar, y hasta los tocaron con los dedos; admiraron la vista del otro lado del Moscova y visitaron la catedral del Salvador y el museo Rumiántsev.
 
-Comieron en Téstov. Mijaíl Averiánych estuvo mucho rato mirando la carta, alisándose las patillas, y dijo con el tono del *gourmet* acostumbrado a sentirse en los restaurantes como en su casa:
+Comieron en el Téstov. Mijaíl Averiánych estuvo mucho rato mirando la carta, alisándose las patillas, y dijo con el tono del *gourmet* acostumbrado a sentirse en los restaurantes como en su casa:
 
 —¡Veamos con qué nos da usted de comer hoy, ángel mío!
 
@@ -546,7 +546,7 @@ Después de dar unos pasos más, se agarró la cabeza y pronunció con voz trág
 
 —¡Sí, el honor ante todo! ¡Maldito sea el momento en que se me ocurrió venir a esta Babilonia! Querido mío —se dirigió al doctor—, desprécieme: ¡lo he perdido todo en el juego! ¡Deme quinientos rublos!
 
-Andréi Yefímych contó quinientos rublos y, en silencio, se los dio a su amigo. Este, congestionado todavía de vergüenza y de ira, soltó de manera incoherente un juramento innecesario, se puso la gorra y salió. Volvió al cabo de unas dos horas, se desplomó en un sillón, suspiró ruidosamente y dijo:
+Andréi Yefímych contó quinientos rublos y, en silencio, se los dio a su amigo. Este, congestionado todavía de vergüenza y de ira, pronunció un juramento incoherente e innecesario, se puso la gorra y salió. Volvió al cabo de unas dos horas, se desplomó en un sillón, suspiró ruidosamente y dijo:
 
 —¡El honor está a salvo! ¡Vámonos, amigo mío! No quiero quedarme ni un minuto más en esta maldita ciudad. ¡Timadores! ¡Espías austriacos!
 
@@ -604,7 +604,7 @@ Un día Mijaíl Averiánych llegó después de comer, cuando Andréi Yefímych e
 
 —Cien quizá no, pero para otros veinte sí que hay —lo consolaba Jóbotov—. No es nada, colega, no es nada, no se desanime… Deje ya de marear la perdiz.
 
-—¡Todavía daremos que hablar! —soltó una carcajada Mijaíl Averiánych, y le dio a su amigo unas palmadas en la rodilla—. ¡Todavía daremos que hablar! El verano que viene, Dios mediante, nos plantamos en el Cáucaso y lo recorremos entero a caballo: ¡hop, hop, hop! Y a la vuelta del Cáucaso, quién sabe, a lo mejor estamos de boda. —Mijaíl Averiánych guiñó un ojo con malicia—. Lo casaremos, amiguito del alma… lo casaremos…
+—¡Todavía daremos que hablar! —dijo entre carcajadas Mijaíl Averiánych, y le dio a su amigo unas palmadas en la rodilla—. ¡Todavía daremos que hablar! El verano que viene, Dios mediante, nos plantamos en el Cáucaso y lo recorremos entero a caballo: ¡hop, hop, hop! Y a la vuelta del Cáucaso, quién sabe, a lo mejor estamos de boda. —Mijaíl Averiánych guiñó un ojo con malicia—. Lo casaremos, amiguito del alma… lo casaremos…
 
 Andréi Yefímych sintió de pronto que el sarro le llegaba a la garganta; el corazón se le puso a latir con una fuerza terrible.
 
@@ -654,11 +654,11 @@ A Andréi Yefímych lo conmovieron el interés sincero y las lágrimas que brill
 
 Entretanto, ante la reja se agolpaba el público. Andréi Yefímych, para no estorbar, se levantó y empezó a despedirse. Mijaíl Averiánych le hizo dar otra vez su palabra de honor y lo acompañó hasta la puerta de la calle.
 
-Aquel mismo día, antes del anochecer, se presentó de improviso en casa de Andréi Yefímych Jóbotov, con su pelliza corta y sus botas altas, y dijo, en un tono como si la víspera no hubiera pasado nada:
+Aquel mismo día, antes del anochecer, Jóbotov se presentó de improviso en casa de Andréi Yefímych, con su pelliza corta y sus botas altas, y dijo, como si la víspera no hubiera pasado nada:
 
-—Vengo a verlo por un asunto, colega. Vengo a invitarlo: ¿no querría acompañarme a una consulta, eh?
+—Vengo a verlo por un asunto, colega. Vengo a invitarlo: ¿no querría acompañarme a una consulta de médicos, eh?
 
-Pensando que Jóbotov quería distraerlo con un paseo o, en efecto, hacerle ganar algún dinero, Andréi Yefímych se vistió y salió con él a la calle. Se alegraba de la ocasión de reparar su falta de la víspera y hacer las paces, y en el fondo le agradecía a Jóbotov que no hubiera mencionado siquiera lo del día anterior y que, por lo visto, tuviera consideración con él. De aquel hombre sin cultura era difícil esperar tanta delicadeza.
+Pensando que Jóbotov quería distraerlo con un paseo o hacerle ganar de verdad algún dinero, Andréi Yefímych se vistió y salió con él a la calle. Se alegraba de la ocasión de reparar su falta de la víspera y hacer las paces, y en el fondo le agradecía a Jóbotov que no hubiera mencionado siquiera lo del día anterior y que, por lo visto, tuviera consideración con él. De aquel hombre sin cultura era difícil esperar tanta delicadeza.
 
 —¿Y dónde está su enfermo? —preguntó Andréi Yefímych.
 
@@ -672,13 +672,13 @@ Y salió.
 
 ->**XVII**<-
 
-Oscurecía ya. Iván Dmítrich estaba tendido en su cama, con la cara hundida en la almohada; el paralítico, sentado e inmóvil, lloraba bajito y movía los labios. El campesino gordo y el antiguo clasificador dormían. Había silencio.
+Oscurecía ya. Iván Dmítrich estaba tendido en su cama, con la cara hundida en la almohada; el paralítico, sentado e inmóvil, lloraba bajito y movía los labios. El campesino gordo y el antiguo clasificador dormían. Todo estaba en silencio.
 
 Andréi Yefímych, sentado en la cama de Iván Dmítrich, esperaba. Pero pasó una media hora y, en lugar de Jóbotov, entró en la sala Nikita, que traía en brazos una bata, ropa interior de alguien y unas zapatillas.
 
 —Tenga la bondad de vestirse, señoría —dijo en voz baja—. Esta es su camita, venga usted por aquí —añadió, señalando una cama vacía, sin duda traída hacía poco—. No es nada; Dios mediante, se curará.
 
-Andréi Yefímych lo comprendió todo. Sin decir una palabra, se trasladó a la cama que le había señalado Nikita y se sentó; al ver que Nikita seguía de pie, esperando, se desnudó por completo, y le dio vergüenza. Luego se puso la ropa del hospital; los calzoncillos eran muy cortos; la camisa, larga, y la bata olía a pescado ahumado.
+Andréi Yefímych lo comprendió todo. Sin decir una palabra, pasó a la cama que le había señalado Nikita y se sentó; al ver que Nikita seguía de pie, esperando, se desnudó por completo, y le dio vergüenza. Luego se puso la ropa del hospital; los calzoncillos eran muy cortos; la camisa, larga, y la bata olía a pescado ahumado.
 
 —Se curará usted, Dios mediante —repitió Nikita.
 
@@ -688,7 +688,7 @@ Recogió en brazos la ropa de Andréi Yefímych, salió y cerró la puerta tras 
 
 Pero ¿y el reloj? ¿Y la libreta que estaba en el bolsillo del costado? ¿Y los cigarrillos? ¿Adónde se ha llevado Nikita la ropa? Ahora, quizá hasta la misma muerte, no volverá a ponerse los pantalones, el chaleco y las botas. Todo eso resulta un poco extraño y hasta incomprensible al principio. También ahora estaba convencido Andréi Yefímych de que entre la casa de la Belova y el pabellón número 6 no hay ninguna diferencia, y de que en este mundo todo es disparate y vanidad de vanidades; y, sin embargo, le temblaban las manos, se le enfriaban los pies y lo angustiaba la idea de que Iván Dmítrich fuera a levantarse pronto y lo viera en bata. Se puso de pie, dio unos pasos y volvió a sentarse.
 
-Ha pasado ya sentado media hora, una hora, y está harto hasta la angustia; ¿es posible vivir aquí un día, una semana y hasta años, como esta gente? Bien, ha estado sentado, ha dado unos pasos y ha vuelto a sentarse; puede ir a mirar por la ventana, y otra vez pasear de un rincón a otro. ¿Y después, qué? ¿Estarse así todo el tiempo, sentado como un ídolo, pensando? No, eso apenas es posible.
+Ha pasado ya sentado media hora, una hora, y está harto hasta la angustia; ¿es posible vivir aquí un día, una semana y hasta años, como esta gente? Bien, ha estado sentado, ha dado unos pasos y ha vuelto a sentarse; puede ir a mirar por la ventana, y otra vez pasear de un rincón a otro. ¿Y después, qué? ¿Estarse así todo el tiempo, sentado como un ídolo, pensando? No, no parece posible.
 
 Andréi Yefímych se tendió, pero al momento se levantó, se secó con la manga el sudor frío de la frente y notó que toda la cara le olía a pescado ahumado. Dio otra vez unos pasos.
 
@@ -724,13 +724,13 @@ Después, para no tener tanto miedo, fue hasta la cama de Iván Dmítrich y se s
 
 —Pues filosofe usted un poco —dijo con burla Iván Dmítrich.
 
-—Dios mío, Dios mío… Sí, sí… Dijo usted una vez que en Rusia no hay filosofía, pero que filosofa todo el mundo, hasta la morralla. Pero a nadie le hace daño que la morralla filosofe —dijo Andréi Yefímych, en un tono como si quisiera echarse a llorar y mover a lástima—. ¿A qué viene, entonces, querido mío, esa risa malévola? ¿Y cómo no va a filosofar esa morralla, si no está satisfecha? Un hombre inteligente, instruido, orgulloso, amante de la libertad, hecho a semejanza de Dios, no tiene otra salida que ir de medicucho a un poblacho sucio y estúpido, y toda la vida ventosas, sanguijuelas y sinapismos. ¡Charlatanería, estrechez, vulgaridad! ¡Oh, Dios mío!
+—Dios mío, Dios mío… Sí, sí… Dijo usted una vez que en Rusia no hay filosofía, pero que filosofa todo el mundo, hasta la morralla. Pero a nadie le hace daño que la morralla filosofe —dijo Andréi Yefímych, con el tono de quien quiere echarse a llorar y mover a lástima—. ¿A qué viene, entonces, querido mío, esa risa malévola? ¿Y cómo no va a filosofar esa morralla, si no está satisfecha? Un hombre inteligente, instruido, orgulloso, amante de la libertad, hecho a semejanza de Dios, no tiene otra salida que ir de medicucho a un poblacho sucio y estúpido, y toda la vida ventosas, sanguijuelas y sinapismos. ¡Charlatanería, estrechez, vulgaridad! ¡Oh, Dios mío!
 
 —Dice usted tonterías. Si le repugnaba ser medicucho, haberse hecho ministro.
 
 —A ninguna parte, no se puede ir a ninguna parte. Somos débiles, querido… Yo era indiferente, razonaba con ánimo y buen juicio, y bastó que la vida me tocara con rudeza para que me hundiera… La postración… Somos débiles, no valemos nada… Y usted también, querido mío. Usted es inteligente, noble, con la leche materna mamó los impulsos generosos, pero apenas entró en la vida se fatigó y cayó enfermo… ¡Débiles, débiles!
 
-Había algo más, algo obstinado, aparte del miedo y del sentimiento de ofensa, que atormentaba a Andréi Yefímych desde que cayó la tarde. Por fin cayó en la cuenta de que tenía ganas de cerveza y de fumar.
+Había algo más, algo obstinado, aparte del miedo y del sentimiento de ofensa, que atormentaba a Andréi Yefímych desde que cayó la tarde. Por fin comprendió que tenía ganas de cerveza y de fumar.
 
 —Voy a salir de aquí, querido mío —dijo—. Diré que nos traigan una luz… No puedo así… No soy capaz…
 
@@ -762,13 +762,13 @@ Nikita cerró de un portazo y apoyó la espalda en la puerta.
 
 —Mañana vendrá el señor sin que lo llamen.
 
-—¡No nos soltarán nunca! —seguía entretanto Iván Dmítrich—. ¡Nos pudriremos aquí! Oh, Señor, ¿será verdad que en el otro mundo no hay infierno y que estos canallas serán perdonados? ¿Dónde está la justicia? ¡Abre, canalla, que me ahogo! —gritó con voz ronca, y se lanzó contra la puerta—. ¡Me voy a romper la cabeza! ¡Asesinos!
+—¡No nos soltarán nunca! —seguía entretanto Iván Dmítrich—. ¡Nos van a pudrir aquí! Oh, Señor, ¿será verdad que en el otro mundo no hay infierno y que estos canallas serán perdonados? ¿Dónde está la justicia? ¡Abre, canalla, que me ahogo! —gritó con voz ronca, y cargó contra la puerta—. ¡Me voy a romper la cabeza! ¡Asesinos!
 
-Nikita abrió la puerta de golpe, apartó a Andréi Yefímych con rudeza, con las dos manos y con la rodilla, luego tomó impulso y le dio un puñetazo en la cara. A Andréi Yefímych le pareció que una enorme ola salada lo cubría por entero y lo arrastraba hacia la cama; tenía, en efecto, un gusto salado en la boca: probablemente le sangraban los dientes. Agitó los brazos, como si quisiera salir a flote, y se agarró a una cama, no supo de quién, y en ese momento sintió que Nikita le daba dos golpes en la espalda.
+Nikita abrió la puerta de golpe, empujó a Andréi Yefímych con rudeza, con las dos manos y con la rodilla, luego tomó impulso y le dio un puñetazo en la cara. A Andréi Yefímych le pareció que una enorme ola salada lo cubría por entero y lo arrastraba hacia la cama; tenía, en efecto, un gusto salado en la boca: probablemente le sangraban los dientes. Agitó los brazos, como si quisiera salir a flote, y se agarró a una cama, no supo de quién, y en ese momento sintió que Nikita le daba dos golpes en la espalda.
 
 Iván Dmítrich lanzó un grito. Debían de estar pegándole también a él.
 
-Luego se hizo el silencio. La luz pálida de la luna entraba por las rejas, y en el suelo había una sombra parecida a una red. Daba miedo. Andréi Yefímych se tendió y contuvo la respiración; esperaba con terror que volvieran a golpearlo. Era como si alguien hubiera cogido una hoz, se la hubiera clavado y la hubiera revuelto varias veces en el pecho y en las tripas. De dolor mordió la almohada y apretó los dientes, y de pronto, en medio del caos, le cruzó la cabeza con toda claridad un pensamiento terrible, insoportable: que ese mismo dolor, exactamente ese, tenían que haberlo sufrido durante años, un día tras otro, aquellos hombres que ahora, a la luz de la luna, parecían sombras negras. ¿Cómo había podido ocurrir que en más de veinte años él no lo supiera ni quisiera saberlo? No lo sabía, no tenía idea del dolor; luego no era culpable. Pero la conciencia, tan intratable y tan ruda como Nikita, lo dejó helado de la nuca a los talones. Se levantó de un salto, quiso gritar con todas sus fuerzas y correr a matar a Nikita, luego a Jóbotov, al administrador y al practicante, y luego a sí mismo; pero del pecho no le salió ni un sonido y las piernas no le obedecieron; ahogándose, se arrancó del pecho la bata y la camisa, las desgarró y cayó sin sentido en la cama.
+Luego se hizo el silencio. La luz pálida de la luna entraba por las rejas, y en el suelo había una sombra parecida a una red. Daba miedo. Andréi Yefímych se tendió y contuvo la respiración; esperaba con terror que volvieran a golpearlo. Era como si alguien hubiera cogido una hoz, se la hubiera clavado y la hubiera revuelto varias veces en el pecho y en las tripas. De dolor mordió la almohada y apretó los dientes, y de pronto, en medio del caos, le cruzó la cabeza con toda claridad un pensamiento terrible, insoportable: que ese mismo dolor, exactamente ese, habían tenido que sufrirlo durante años, un día tras otro, aquellos hombres que ahora, a la luz de la luna, parecían sombras negras. ¿Cómo había podido ocurrir que en más de veinte años él no lo supiera ni quisiera saberlo? No lo sabía, no tenía idea del dolor; luego no era culpable. Pero la conciencia, tan intratable y tan ruda como Nikita, lo dejó helado de la nuca a los talones. Se levantó de un salto, quiso gritar con todas sus fuerzas y correr a matar a Nikita, luego a Jóbotov, al administrador y al practicante, y luego a sí mismo; pero del pecho no le salió ni un sonido y las piernas no le obedecieron; ahogándose, se arrancó del pecho la bata y la camisa, las desgarró y cayó sin sentido en la cama.
 
 ->**XIX**<-
 
@@ -780,8 +780,8 @@ No comía, no bebía; estaba tendido, inmóvil, y callaba.
 
 Después de comer vino Mijaíl Averiánych y le trajo un cuarterón de té y una libra de dulces de fruta. También vino Dáriushka, y estuvo una hora entera de pie junto a la cama, con una expresión de pena obtusa en la cara. Lo visitó asimismo el doctor Jóbotov. Trajo un frasco de bromuro potásico y ordenó a Nikita que quemara algo en la sala para sahumarla.
 
-Al caer la tarde, Andréi Yefímych murió de un ataque de apoplejía. Primero sintió unos escalofríos violentos y náuseas; algo repugnante, que parecía penetrarle por todo el cuerpo, hasta los dedos, le subió del estómago a la cabeza y le inundó los ojos y los oídos. Se le puso la vista verde. Andréi Yefímych comprendió que le había llegado el fin, y recordó que Iván Dmítrich, Mijaíl Averiánych y millones de personas creen en la inmortalidad. ¿Y si existe? Pero no deseaba la inmortalidad, y pensó en ella solo un instante. Un rebaño de renos de extraordinaria belleza y gracia, sobre los que había leído la víspera, pasó corriendo a su lado; luego una mujer del pueblo le tendió la mano con una carta certificada… Mijaíl Averiánych dijo algo. Después todo desapareció, y Andréi Yefímych perdió la conciencia para siempre.
+Al caer la tarde, Andréi Yefímych murió de un ataque de apoplejía. Primero sintió unos escalofríos violentos y náuseas; algo repugnante, que parecía penetrarle por todo el cuerpo, hasta los dedos, le subió del estómago a la cabeza y le inundó los ojos y los oídos. Lo vio todo verde. Andréi Yefímych comprendió que le había llegado el fin, y recordó que Iván Dmítrich, Mijaíl Averiánych y millones de personas creen en la inmortalidad. ¿Y si existe? Pero no deseaba la inmortalidad, y pensó en ella solo un instante. Una manada de ciervos de extraordinaria belleza y gracia, sobre los que había leído la víspera, pasó corriendo a su lado; luego una mujer del pueblo le tendió la mano con una carta certificada… Mijaíl Averiánych dijo algo. Después todo desapareció, y Andréi Yefímych perdió la conciencia para siempre.
 
 Vinieron los mozos, lo cogieron por los brazos y por las piernas y se lo llevaron a la capilla. Allí yació sobre una mesa, con los ojos abiertos, y la luna lo alumbró por la noche. Por la mañana vino Serguéi Serguéich, rezó con devoción ante el crucifijo y le cerró los ojos a su antiguo jefe.
 
-Al otro día enterraron a Andréi Yefímych. En el entierro solo estuvieron Mijaíl Averiánych y Dáriushka.
+A los dos días enterraron a Andréi Yefímych. En el entierro solo estuvieron Mijaíl Averiánych y Dáriushka.

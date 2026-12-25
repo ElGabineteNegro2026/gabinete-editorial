@@ -2,7 +2,7 @@
 
 -->*Vsévolod Garshin, «Красный цветок» (1883)*
 
-> *CABECERA*
+> *Vsévolod Garshin (1855-1888) publicó «La flor roja» en 1883 y lo dedicó a la memoria de Turguénev, muerto ese mismo año. Sabía de qué hablaba: padeció accesos de enfermedad mental y murió a los treinta y tres años, después de arrojarse por el hueco de una escalera. El relato acompaña a un enfermo sin nombre desde que ingresa en el manicomio, atado y sin dormir, hasta que descubre en el jardín, junto a la escalinata, unas amapolas de un rojo extraordinario.*
 
 -->*A la memoria de Iván Serguéievich Turguénev*
 
@@ -114,7 +114,7 @@ Y bajó de la escalinata. Miró a su alrededor y, sin advertir al guardián que 
 
 —No se pueden coger —dijo el viejo ucraniano—. Y no te metas en el bancal. Aquí sois muchos, los locos: a flor por cabeza, me dejáis sin jardín —añadió con tono persuasivo, sin soltarle el hombro.
 
-El enfermo lo miró a la cara, se liberó en silencio de su mano y echó a andar, agitado, por el sendero. «¡Ah, desdichados! —pensaba—. No veis, estáis tan ciegos que la defendéis. Pero, cueste lo que cueste, acabaré con ella. Si no es hoy, mañana mediremos nuestras fuerzas. Y si perezco, ¿no da lo mismo?…»
+El enfermo lo miró a la cara, se liberó en silencio de su mano y echó a andar, agitado, por el sendero. «¡Ah, desdichados! —pensaba—. No veis, estáis tan ciegos que la defendéis. Pero, cueste lo que cueste, acabaré con ella. Si no es hoy, mañana mediremos nuestras fuerzas. Y si perezco, ¿no da lo mismo?…».
 
 Paseó por el jardín hasta el anochecer, trabando relaciones y sosteniendo extrañas conversaciones en las que cada interlocutor no oía más que respuestas a sus propias ideas dementes, expresadas con palabras absurdas y misteriosas. El enfermo iba ya con un compañero, ya con otro, y al final del día estaba aún más convencido de que «todo está dispuesto», como se dijo a sí mismo. Pronto, pronto caerán las rejas de hierro, todos estos cautivos saldrán de aquí y volarán a todos los confines de la tierra, y el mundo entero se estremecerá, se despojará de su vieja envoltura y aparecerá con una belleza nueva, prodigiosa. Casi se había olvidado de la flor, pero, al dejar el jardín y subir la escalinata, volvió a ver, en la hierba espesa y oscurecida que empezaba a cubrirse de rocío, algo así como dos brasas rojas. Entonces el enfermo se rezagó del grupo, se situó detrás del guardián y esperó el momento oportuno. Nadie vio cómo saltaba por encima del bancal, agarraba la flor y la escondía a toda prisa en el pecho, bajo la camisa. Cuando las hojas frescas y húmedas le tocaron el cuerpo, se puso pálido como un muerto y abrió de par en par los ojos, horrorizado. Un sudor frío le brotó en la frente.
 
@@ -138,7 +138,7 @@ Se sentó ante una de las escudillas y comió todavía una cantidad enorme de ga
 
 —Bueno, basta, basta —dijo por fin el celador cuando todos habían terminado y nuestro enfermo seguía sentado ante la escudilla, sacando gachas con una mano mientras con la otra se apretaba el pecho—. Va usted a empacharse.
 
-—¡Ah, si supiera usted cuántas fuerzas necesito, cuántas fuerzas! Adiós, Nikolái Nikolaich —dijo el enfermo levantándose de la mesa y apretándole con fuerza la mano—. Adiós.
+—¡Ah, si supiera usted cuántas fuerzas necesito, cuántas fuerzas! Adiós, Nikolái Nikoláich —dijo el enfermo levantándose de la mesa y apretándole con fuerza la mano—. Adiós.
 
 —Pero ¿adónde va? —preguntó con una sonrisa el celador.
 
@@ -148,7 +148,7 @@ Y otra vez le estrechó con fuerza la mano. La voz le temblaba; se le habían sa
 
 —Cálmese, amigo, cálmese —respondió el celador—. ¿A qué vienen esas ideas tan negras? Vaya, acuéstese y duerma bien. Lo que usted necesita es dormir más; si duerme bien, pronto se pondrá bueno.
 
-El enfermo sollozaba. El celador se volvió para mandar a los guardianes que recogieran cuanto antes las sobras de la cena. Media hora más tarde todo dormía ya en el hospital, menos un hombre que yacía vestido en su cama, en la habitación de la esquina. Tiritaba como si tuviera fiebre y se apretaba convulsivamente el pecho, impregnado todo él, según creía, de un veneno de una letalidad inaudita.
+El enfermo sollozaba. El celador se volvió para mandar a los guardianes que recogieran cuanto antes las sobras de la cena. Media hora más tarde todo dormía ya en el hospital, menos un hombre que yacía vestido en su cama, en la habitación de la esquina. Tiritaba como si tuviera fiebre y se apretaba convulsivamente el pecho, impregnado todo él, según creía, de un veneno mortal, inaudito.
 
 ->**V**<-
 
