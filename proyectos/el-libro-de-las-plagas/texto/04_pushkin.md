@@ -234,7 +234,7 @@
 | y ancianos consagrado la gran fosa
 | común, podría creer que los demonios
 | atormentan el alma de un ateo
-| y la arrastran riendo a las tinieblas.
+| y entre risas la arrastran a lo oscuro.
 
 | VARIAS VOCES.—¡Con qué maestría habla del infierno!
 | ¡Anda, viejo! ¡Prosigue tu camino!

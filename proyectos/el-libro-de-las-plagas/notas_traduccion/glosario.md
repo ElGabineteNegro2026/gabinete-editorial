@@ -42,3 +42,10 @@ Abierto el 25-12-2026 (producción nocturna). Cada traductor añade al final (co
 - *Becchini* (Boccaccio) → en cursiva, con nota. *Monatto* / *monatti*, siempre en cursiva; *apparitore*, con nota; *untorello* → untadorcillo; «dagli all’untore!» → «¡A él! ¡Al untador!»; *morìa* → la mortandad.
 - *Fléau* (Sue) → el azote; *cholérique* → colérico; *corbillard* → coche fúnebre; *fourgon des morts* → el furgón de los muertos; *empoisonneur* → envenenador.
 - En las notas del autor se añade al final «(*N. del A.*)» cuando en el mismo texto las hay también de la casa.
+
+## Adiciones 04, 05, 06, 08 y 10 (Pushkin, Poe, Hawthorne, crónicas)
+- «King Death» (Hawthorne) → el rey Muerte; *sympathy* → simpatía; «plague-stroke» → golpe de la plaga; red flag → bandera roja de la peste.
+- Poe: «under ban / Pest-ban» → entredicho de la peste; en «La Muerte Roja», «pest ban» → el bando de la peste. *Pest-spirits* → espíritus de la peste.
+- Pushkin: телега → carro / carreta de los muertos; Председатель → el presidente; Священник → el sacerdote.
+- Crónicas: «carnero» → se conserva, con nota (fosa común); «heridos» → se conserva, con nota (los apestados); «landre» y «carbunclo», sin nota.
+- Títulos de capítulo, como en el sumario.
