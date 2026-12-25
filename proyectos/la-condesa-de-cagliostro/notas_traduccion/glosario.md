@@ -47,3 +47,11 @@ Abierto el 25-12-2026 (producción nocturna). Fuente: `fuente/NN.txt` (fr.wikiso
 
 ## Reparto
 Tramo A: caps. I-IV · Tramo B: V-VII · Tramo C: VIII-X · Tramo D: XI-XIV y epílogo. Notas en `notas_traduccion/tramo_<letra>.md`.
+
+## Fijado por el tramo A (tras el cap. I)
+- **Raoul y Clarisse**: el original salta de *vous* a *tu* en la misma escena y se respeta réplica a réplica (en la noche y en los arrebatos, tú; en la charla, usted). *Mon chéri* (Clarisse) → **«mi amor»**; *ma chère bien-aimée* → «amor mío»; *ma bien-aimée* → «amada mía»; *mon Raoul* → «Raoul mío».
+- **El barón y su primo Oscar de Bennetot se tutean**. Los conjurados, de usted a Beaumagnan y al grupo.
+- «la créature infernale» → «la criatura infernal»; *Morte la bête, mort le venin* → **«Muerto el perro, se acabó la rabia»**.
+- le château → **el castillo**; le domaine → la finca; le verger → **el huerto** (de frutales); boudoir → gabinete; le coupé → **el cupé**; bureau à cylindre → escritorio de persiana; hobereau → hidalgo rural / hidalgüelo; les fermiers → los arrendatarios; le personnel → la servidumbre; guillemots → araos; galet (el de la barca) → **el canto**; la porte d’Aval → la puerta de Aval; l’Aiguille → la Aguja; le Havre → El Havre; Quatre-Chemins, sin traducir.
+- Conjurados: el marqués de Rolleville, Mathieu de la Vaupalière (el barón: «La Vaupalière»), d’Auppegard, d’Ormont, Roux d’Estiers, el conde de Brie (ausente). «d’» en minúscula salvo a comienzo de frase; el barón d’Étigues, el príncipe d’Arcole (con «d’»).
+- Pensamientos («se dit Raoul», «pensa-t-il»), aunque el original ponga raya: entre « ».

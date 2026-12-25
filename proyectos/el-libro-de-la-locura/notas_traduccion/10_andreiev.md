@@ -11,7 +11,6 @@
 - Se añade `***` antes de la escena del juicio, que en la fuente sigue sin separación.
 - «Chloralamid'y», en letra latina en el original → *chloralamid* la primera vez; luego, cloralamida.
 - Tres notas mínimas: Lasker, Heine, Nansen.
-- El original deja sin separar las réplicas de Tatiana y la voz del narrador; se mantiene la secuencia.
 
 ## Dudas
 - Los versos de Heine van traducidos del ruso de A. K. Tolstói, que Andréiev cita con inexactitud (comentario de la edición en az.lib.ru), no del alemán.

@@ -2,9 +2,9 @@
 
 -->*Guy de Maupassant, «Un fou ?» (1884)*
 
-> *Guy de Maupassant (1850-1893) publicó este relato en* Le Figaro *el 1 de septiembre de 1884, cuando el doctor Charcot llenaba de curiosos y de médicos el anfiteatro de la Salpêtrière con sus sesiones de hipnotismo. El magnetismo era entonces cosa de sabios y también de feria; aquí es la desgracia de un hombre que esconde las manos. No debe confundirse con otros dos cuentos suyos de título casi idéntico, «Fou ?» y «Un fou».*
+> *Guy de Maupassant (1850-1893) publicó este relato en* Le Figaro *el 1 de septiembre de 1884. Su protagonista invoca la autoridad del doctor Charcot, que por entonces enseñaba el hipnotismo a los médicos: el magnetismo parecía a punto de pasar de la feria a la ciencia, y aquí es la desgracia de un hombre que esconde las manos. No debe confundirse con otros dos cuentos suyos de título casi idéntico, «Fou ?» y «Un fou».*
 
-Cuando me dijeron: «¿Sabe usted que Jacques Parent ha muerto loco en una casa de salud?», un escalofrío doloroso, un escalofrío de miedo y de angustia me corrió por los huesos; y volví a verlo de pronto, a aquel hombretón extraño, loco quizá desde hacía mucho tiempo, maniático inquietante, espantoso incluso.
+Cuando me dijeron: «¿Sabe usted que Jacques Parent ha muerto loco en una casa de salud?», un escalofrío doloroso, un escalofrío de miedo y de angustia me corrió por los huesos; y volví a verlo de pronto, a aquel hombretón extraño, loco quizá desde hacía mucho tiempo, maníaco inquietante, espantoso incluso.
 
 Era un hombre de cuarenta años, alto, flaco, algo encorvado, con ojos de alucinado, unos ojos negros, tan negros que no se distinguía la pupila, ojos móviles, errabundos, enfermos, poseídos. ¡Qué ser tan singular, tan turbador! Traía consigo, esparcía a su alrededor un malestar, un vago malestar del alma y del cuerpo, una de esas crispaciones incomprensibles que hacen creer en influencias sobrenaturales.
 
