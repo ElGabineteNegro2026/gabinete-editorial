@@ -37,3 +37,8 @@ Abierto el 25-12-2026 (producción nocturna). Cada traductor añade al final (co
 - Spotted-fever → **tabardillo**; Lord Mayor y Lord Protector → en inglés; churchwardens → mayordomos de la parroquia; quack → charlatán, medicastro; bellman → el de la campana.
 - Bill of mortality → **boletín (semanal) de mortalidad**; «Bring out your dead!» → **«¡Sacad a vuestros muertos!»**.
 - En Shelley, «la Peste» lleva mayúscula solo donde la autora la personifica. El narrador cita a Defoe en la choza del apestado: el nombre se escribe **Defoe** en todo el libro.
+
+## Adiciones 01, 07 y 09 (Boccaccio, Manzoni, Sue)
+- *Becchini* (Boccaccio) → en cursiva, con nota. *Monatto* / *monatti*, siempre en cursiva; *apparitore*, con nota; *untorello* → untadorcillo; «dagli all’untore!» → «¡A él! ¡Al untador!»; *morìa* → la mortandad.
+- *Fléau* (Sue) → el azote; *cholérique* → colérico; *corbillard* → coche fúnebre; *fourgon des morts* → el furgón de los muertos; *empoisonneur* → envenenador.
+- En las notas del autor se añade al final «(*N. del A.*)» cuando en el mismo texto las hay también de la casa.

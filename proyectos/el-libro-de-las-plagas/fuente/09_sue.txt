@@ -1,4 +1,4 @@
-Eugène Sue, Le Juif errant (1844-1845), pasajes usados
+Eugène Sue, Le Juif errant (1844-1845), pasajes usados. [...] = corte.
 Fuente: https://www.gutenberg.org/ebooks/15296 (tome II)
 
 === I. Le voyageur ===
@@ -13,7 +13,7 @@ Au sommet le plus élevé de cette colline, un homme est debout. Sa grande ombre
 
 Mes frères à moi... l'artisan de Jérusalem, l'artisan maudit du Seigneur qui, dans ma personne, a maudit la race des travailleurs, race toujours souffrante, toujours déshéritée, toujours esclave, et qui, comme moi, marche, marche, sans trêve ni repos, sans récompense ni espoir, jusqu'à ce que les femmes, hommes, enfants, vieillards, meurent sous un joug de fer... joug homicide que d'autres reprennent à leur tour, et que les travailleurs portent ainsi d'âge en âge sur leur épaule docile et meurtrie. Et voici que, pour la troisième fois depuis cinq siècles, j'arrive au faîte d'une des collines qui dominent cette ville. Et peut-être j'apporte avec moi l'épouvante, la désolation, et la mort. Et cette ville, enivrée du bruit de ses joies, de ses fêtes nocturnes, ne sait pas... oh! ne sait pas que je suis à sa porte...
 
-=== [...] ===
+[...]
 
 En disant ces paroles, le voyageur tomba à genoux... il levait vers le ciel ses mains suppliantes.
 
@@ -41,8 +41,6 @@ Tout à coup le vent rugit avec plus de violence; ses sifflements aigus se chang
 
 === IV. Le parvis Notre-Dame ===
 
-Huit jours se sont écoulés depuis que Rodin a été atteint du choléra, dont les ravages vont toujours croissant.
-
 Terrible temps que celui-là! Un voile de deuil s'est étendu sur Paris, naguère si joyeux. Jamais, pourtant, le ciel n'a été d'un azur plus pur, plus constant; jamais le soleil n'a rayonné plus radieux. Cette inexorable sérénité de la nature durant les ravages du fléau mortel offrait un étrange et mystérieux contraste. L'insolente lumière d'un soleil éblouissant rendait plus visible encore l'altération des traits causée par les mille angoisses de la peur. Car chacun tremblait, celui-ci pour soi, celui-là pour les êtres aimés; les physionomies trahissaient quelque chose d'inquiet, d'étonné, de fébrile. Les pas étaient précipités comme si, en marchant plus vite, il avait chance d'échapper au péril; et puis aussi on se hâtait de rentrer chez soi. On laissait la vie, la santé, le bonheur dans sa maison; deux heures après, on y retrouvait souvent l'agonie, la mort, le désespoir. À chaque instant des choses nouvelles et sinistres frappaient votre vue: tantôt passaient par les rues des charrettes remplies de cercueils symétriquement empilés. Elles s'arrêtaient devant chaque demeure: des hommes vêtus de gris et de noir attendaient sous la porte; ils tendaient les bras, et à ceux-ci l'on jetait un cercueil, à ceux- là deux, souvent trois ou quatre, dans la même maison; si bien que, parfois, la provision étant vite épuisée, bien des morts de la rue n'étaient pas _servis_, et la charrette, arrivée pleine, s'en allait vide.
 
 Dans presque toutes les maisons, de bas en haut, de haut en bas, c'était un bruit de marteaux assourdissant: on clouait des bières; on en clouait tant et tant que, par intervalles, les cloueurs s'arrêtaient fatigués. Alors éclataient toutes sortes de cris de douleur, de gémissements plaintifs, d'imprécations désespérées. C'étaient ceux à qui les hommes gris et noirs avaient pris quelqu'un pour remplir les bières. On remplissait donc incessamment des bières, et on les clouait jour et nuit, plutôt le jour que la nuit; car, dès le crépuscule, à défaut des corbillards insuffisants, arrivait une lugubre file de voitures mortuaires improvisées: tombereaux, charrettes, tapissières, fiacres, haquets, venaient servir au funèbre transport; à l'encontre des autres qui, dans les rues, entraient pleines et sortaient vides, ces dernières entraient vides et bientôt sortaient pleines.
@@ -59,7 +57,7 @@ Dans les quartiers sombres, infects, où, au milieu d'une atmosphère morbide, v
 
 De tous les quartiers de Paris, celui qui, pendant la période croissante du choléra, offrit peut-être le spectacle le plus effrayant, fut le quartier de la Cité, et, dans la Cité, le parvis de Notre-Dame était presque chaque jour le théâtre de scènes terribles, la plupart des malades des rues voisines que l'on transportait à l'Hôtel-Dieu affluant sur cette place.
 
-Le choléra n'avait pas une physionomie... il en avait mille. Ainsi, huit jours après que Rodin avait été subitement atteint, plusieurs événements, où l'horrible le disputait à l'étrange, se passaient sur le parvis de Notre-Dame. Au lieu de la rue d'Arcole, qui conduit aujourd'hui directement sur cette place, on y arrivait alors d'un côté par une ruelle sordide comme toutes les rues de la Cité; une voûte sombre et écrasée la terminait. En entrant dans le parvis on avait à gauche le portail de l'immense cathédrale, et en face de soi les bâtiments de l'Hôtel-Dieu. Un peu plus loin, une échappée de vue permettait d'apercevoir le parapet du quai Notre- Dame.
+[...]
 
 Sur la muraille noirâtre et lézardée de l'arcade on pouvait lire un placard récemment appliqué; il portait ces mots tracés au moyen d'un poncis et de lettres de cuivre[20]:
 
@@ -73,13 +71,15 @@ Deux hommes enveloppés de manteaux et à demi cachés dans l'ombre de la voûte
 
 Bientôt ces cris: _Mort aux médecins! Vengeance! _arrivèrent jusqu'aux deux hommes embusqués sous l'arcade.
 
-=== [...] ===
+-- Les placards font leur effet, dit l'un; le feu est aux poudres... Une fois la populace en délire... on la lancera sur qui l'on voudra.
 
--- Ici près, viens... viens. Et les deux hommes disparurent précipitamment. Le soleil, commençant à décliner, jetait ses rayons dorés sur les noires sculptures du portail de Notre-Dame et sur la masse imposante de ses deux tours, qui se dressaient au milieu d'un ciel parfaitement bleu, car depuis plusieurs jours un vent de nord-est, sec et glacé, balayait les moindres nuages. Un rassemblement assez nombreux, encombrant, nous l'avons dit, les abords de l'Hôtel-Dieu, se pressait aux grilles dont le péristyle de l'hospice est entouré; derrière la grille on voyait rangé un piquet d'infanterie; car les cris de _Mort aux médecins!_ étaient devenus de plus en plus menaçants. Les gens qui vociféraient ainsi appartenaient à une populace oisive, vagabonde et corrompue... à la lie de Paris: aussi, chose effrayante, les malheureux que l'on transportait, traversant forcément ces groupes hideux, entraient à l'Hôtel-Dieu au milieu de clameurs sinistres et de cris de mort. À chaque instant, des civières, des brancards apportaient de nouvelles victimes; les civières, souvent garnies de rideaux de coutil, cachaient les malades; mais les brancards n'ayant aucune couverture, quelquefois les mouvements convulsifs d'un agonisant écartaient le drap, qui laissait voir une face cadavéreuse.
+[...]
+
+Le soleil, commençant à décliner, jetait ses rayons dorés sur les noires sculptures du portail de Notre-Dame et sur la masse imposante de ses deux tours, qui se dressaient au milieu d'un ciel parfaitement bleu, car depuis plusieurs jours un vent de nord-est, sec et glacé, balayait les moindres nuages. Un rassemblement assez nombreux, encombrant, nous l'avons dit, les abords de l'Hôtel-Dieu, se pressait aux grilles dont le péristyle de l'hospice est entouré; derrière la grille on voyait rangé un piquet d'infanterie; car les cris de _Mort aux médecins!_ étaient devenus de plus en plus menaçants. Les gens qui vociféraient ainsi appartenaient à une populace oisive, vagabonde et corrompue... à la lie de Paris: aussi, chose effrayante, les malheureux que l'on transportait, traversant forcément ces groupes hideux, entraient à l'Hôtel-Dieu au milieu de clameurs sinistres et de cris de mort. À chaque instant, des civières, des brancards apportaient de nouvelles victimes; les civières, souvent garnies de rideaux de coutil, cachaient les malades; mais les brancards n'ayant aucune couverture, quelquefois les mouvements convulsifs d'un agonisant écartaient le drap, qui laissait voir une face cadavéreuse.
 
 Au lieu d'épouvanter les misérables rassemblés devant l'hospice, de pareils spectacles devenaient pour eux le signal de plaisanteries de cannibales ou de prédictions atroces sur le sort de ces malheureux une fois au pouvoir des médecins.
 
-Le carrier et Ciboule, accompagnés d'un bon nombre de leurs acolytes, se trouvaient mêlés à la populace. Après le désastre de la fabrique de M. Hardy, le carrier, solennellement chassé du compagnonnage par les _Loups_, qui n'avaient voulu conserver aucune solidarité avec ce misérable, le carrier, disons-nous, se plongeant depuis lors dans la plus basse crapule et spéculant sur sa force herculéenne, s'était établi, moyennant salaire, le défenseur officieux de Ciboule et de ses pareilles.
+[...]
 
 Sauf quelques passants amenés par hasard sur le parvis Notre-Dame, la foule déguenillée dont il était couvert se composait donc du rebut de la population de Paris, misérables non moins à plaindre qu'à blâmer, car la misère, l'ignorance et le délaissement engendrent fatalement le vice et le crime. Pour ces sauvages de la civilisation, il n'y avait ni pitié, ni enseignement, ni terreur, dans les effrayants tableaux dont ils étaient entourés à chaque instant; insoucieux d'une vie qu'ils disputaient chaque jour à la faim ou aux tentations du crime, ils bravaient le fléau avec une audace infernale, ou ils succombaient le blasphème à la bouche. La haute stature du carrier dominait les groupes: l'oeil sanglant, les traits enflammés, il vociférait de toutes ses forces:
 
@@ -125,7 +125,7 @@ Ce bruit, non moins stupide que le bruit qui courait sur ces empoisonnements des
 
 -- Place aux cadavres! voilà comment on empoisonne le peuple!...
 
-Un nouveau mouvement fut imprimé à la foule par l'arrivée d'une berline de poste à quatre chevaux; n'ayant pu passer sur le quai Napoléon, alors en partie dépavé, cette voiture s'était aventurée à travers les rues tortueuses de la Cité, afin de gagner l'autre rive de la Seine par le parvis Notre-Dame. Ainsi que bien d'autres, ces émigrants fuyaient Paris pour échapper au fléau qui le décimait. Un domestique et une femme de chambre assis sur le siège de derrière échangèrent un coup d'oeil d'effroi en passant devant l'Hôtel-Dieu, tandis qu'un jeune homme, placé dans l'intérieur et sur le devant de la voiture, baissa la glace pour recommander aux postillons d'aller au pas, de crainte d'accident, la foule étant alors très compacte. Ce jeune homme était M. de Morinval: dans le fond de la voiture se trouvaient M. de Montbron et sa nièce, Mme de Morinval. La pâleur et l'altération des traits de la jeune femme disaient assez son épouvante; M. de Montbron, malgré sa fermeté d'esprit, semblait fort inquiet et aspirait de temps à autre, ainsi que sa nièce, un flacon rempli de camphre.
+[...]
 
 Pendant quelques minutes la voiture s'avança lentement; les postillons conduisaient leurs chevaux avec précaution. Soudain une rumeur, d'abord sourde et lointaine, circula dans les rassemblements, et bientôt se rapprocha; elle augmentait à mesure que devenait plus distinct ce son retentissant de chaînes et de _ferraille_, son bruyant généralement particulier aux fourgons d'artillerie; en effet, une de ces voitures, arrivant par le quai Notre-Dame en sens inverse de la berline, la croisa bientôt.
 
@@ -162,6 +162,8 @@ Chose étrange! la foule était compacte, la marche de ce fourgon rapide; pourta
 En effet, le fourgon se trouvait alors à peu de distance et absolument en face de la berline, qu'il croisait; un homme en blouse et en sabots conduisait les deux chevaux de volée, un soldat du train menait l'attelage de timon. Les cercueils étaient en si grand nombre dans ce fourgon, que son couvercle demi- circulaire ne fermait qu'à moitié; de sorte qu'à chaque soubresaut de la voiture, qui, lancée rapidement, cahotait rudement sur le pavé très inégal, on voyait les bières se heurter les unes contre les autres. Aux yeux ardents de l'homme en blouse, à son teint enflammé, on devinait qu'il était à moitié ivre; il excitait ses chevaux de la voix, des talons et du fouet, malgré les recommandations impuissantes du soldat du train, qui, contenant à peine ses chevaux, suivait malgré lui l'allure désordonnée que le charretier donnait à l'attelage. Aussi, l'ivrogne, ayant dévié de sa route, vint droit sur la berline, et l'accrocha. À ce choc, le couvercle du fourgon se renversa, et, lancé en dehors par cette violente secousse, un des cercueils, après avoir endommagé la portière de la berline, retomba sur le pavé avec un bruit sourd et mat. Cette chute disjoignit les planches de sapin clouées à la hâte, et au milieu des éclats du cercueil on vit rouler un cadavre bleuâtre, à demi enveloppé d'un suaire. À cet horrible spectacle, Mme de Morinval, qui avait machinalement avancé la tête à la portière, perdit connaissance en poussant un grand cri. La foule recula avec frayeur; les postillons de la berline, non moins effrayés, profitant de l'espace qui s'était formé devant eux par la brusque retraite de la multitude, lors du passage du fourgon, fouettèrent leurs chevaux, et la voiture se dirigea vers le quai.
 
 Au moment où la berline disparaissait derrière les derniers bâtiments de l'Hôtel-Dieu on entendit au loin les fanfares retentissantes d'une musique joyeuse, et ces cris répétés de proche en proche: _La mascarade du choléra!_
+
+Ces mots annonçaient un de ces épisodes moitié bouffons moitié terribles et à peines croyables, qui signalèrent la période croissante de ce fléau. En vérité, si les témoignages contemporains n'étaient pas complètement d'accord avec les relations des papiers publics au sujet de cette mascarade, on croirait qu'au lieu d'un fait réel il s'agit de l'élucubration de quelque cerveau délirant.
 
 === V. La mascarade du choléra ===
 
@@ -201,13 +203,11 @@ ENTERRÉ, LE CHOLÉRA! COURTE ET BONNE! IL FAUT RIRE... RIRE, ET TOUJOURS RIRE! 
 
 Il y avait réellement tant d'audacieuse gaieté dans cette mascarade, que le plus grand nombre des spectateurs, au moment où elle défila sur le parvis pour se rendre chez le restaurateur où le dîner l'attendait, applaudirent à plusieurs reprises; cette sorte d'admiration qu'inspire toujours le courage, si fou, si aveugle qu'il soit, parut à d'autres spectateurs (en petit nombre, il est vrai) une sorte de défi jeté au courroux céleste; aussi accueillirent-ils le cortège par des murmures irrités.
 
-Ce spectacle extraordinaire et les diverses impressions qu'il causait étaient trop en dehors des faits habituels pour pouvoir être justement appréciés: l'on ne sait en vérité si cette courageuse bravade mérite la louange ou le blâme. D'ailleurs, l'apparition de ces fléaux qui, de siècle en siècle, déciment les populations, a presque toujours été accompagnée d'une sorte de surexcitation morale à laquelle n'échappait aucun de ceux que la contagion épargnait; vertige fiévreux et étrange qui tantôt met en jeu les préjugés les plus stupides, les passions les plus féroces, tantôt inspire, au contraire, les dévouements les plus magnifiques, les actions les plus courageuses, exalte enfin chez les uns la peur de la mort jusqu'aux plus folles terreurs, tandis que chez d'autres le dédain de la vie se manifeste par les plus audacieuses bravades.
+=== VI-VII. Le combat singulier / Cognac à la rescousse! ===
 
-=== VI-VII ===
+[...]
 
--- Oui, oui, feu partout! répéta-t-on en choeur. La proposition de Nini-Moulin donnait un nouvel élan à la gaieté générale; les propos les plus fous se croisaient et se mêlaient au doux bruit des baisers surpris ou donnés sous le prétexte que l'on n'aurait peut-être pas de lendemain, qu'il fallait se résigner, etc., etc. Soudain, au milieu de l'un de ces moments de silence qui surviennent parfois parmi les plus grands tumultes, on entendit plusieurs coups sourds et mesurés retentir au-dessus de la salle du festin. Tout le monde se tut, et l'on prêta l'oreille.
-
-VII. Cognac à la rescousse!
+Soudain, au milieu de l'un de ces moments de silence qui surviennent parfois parmi les plus grands tumultes, on entendit plusieurs coups sourds et mesurés retentir au-dessus de la salle du festin. Tout le monde se tut, et l'on prêta l'oreille.
 
 Au bout de quelques secondes, le bruit singulier dont les convives avaient été si surpris retentit de nouveau, mais plus fort et plus continu.
 
@@ -249,23 +249,13 @@ Couche-tout-nu, au contraire, redoublait d'audace et d'entrain; redressant sa ta
 
 -- Eh bien, garçon! et ces bouteilles d'eau-de-vie, mordieu! et ce punch! Par le diable! est-ce donc aux morts à faire trembler les vivants?
 
--- Il a raison; arrière la tristesse; oui, oui, le punch! crièrent plusieurs convives qui sentaient le besoin de se rassurer.
-
--- En avant le punch!...
-
--- Nargue le chagrin!...
-
--- Vive la joie!
-
--- Messieurs, voilà le punch, dit un garçon en ouvrant la porte.
-
-À la vue du flamboyant breuvage qui devait ranimer les esprits affaiblis, des bravos frénétiques se firent entendre.
-
 === IX. L'empoisonneur ===
 
 Nous l'avons dit, les bruits les plus absurdes, les plus alarmants, circulaient dans Paris; non seulement on parlait de l'empoisonnement des malades et des fontaines publiques, mais on disait encore que des misérables avaient été surpris jetant de l'arsenic dans les brocs que les marchands de vin conservent ordinairement tout prêts et tout remplis sur leurs comptoirs.
 
-Goliath devait venir retrouver Morok après avoir rempli un message auprès du père d'Aigrigny, qui l'attendait dans une maison de la place de l'Archevêché. Goliath était entré chez un marchand de vin de la rue de la Calandre pour se rafraîchir: après avoir bu deux verres de vin, il les paya. Pendant que la cabaretière cherchait la monnaie qu'elle devait lui rendre, Goliath appuya machinalement et très innocemment sa main sur l'orifice d'un broc placé à sa portée.
+[...]
+
+Pendant que la cabaretière cherchait la monnaie qu'elle devait lui rendre, Goliath appuya machinalement et très innocemment sa main sur l'orifice d'un broc placé à sa portée.
 
 La grande taille de cet homme, sa figure repoussante, sa physionomie sauvage, avaient déjà inquiété la cabaretière, prévenue et alarmée par la rumeur publique au sujet des empoisonneurs; mais lorsqu'elle vit Goliath poser sa main sur l'orifice de l'un des brocs, effrayée, elle s'écria:
 
@@ -321,6 +311,14 @@ Cette sorte de résurrection produisit un effet si saisissant sur la foule, qu'u
 
 -- Casse-cou! Puis, d'un violent coup de pied dans le ventre, il renversa de nouveau la victime, dont la tête rebondit deux fois sur le pavé...
 
+[...]
+
+deux groupes se formèrent: l'un, conduit par Ciboule, acheva Goliath à coups de pieds, à coups de sabots: bientôt le corps ne fut plus qu'une chose horrible, mutilée, sans nom, sans forme, une masse inerte pétrie de boue et de chairs broyées. Ciboule donna son tartan, on le noua à l'un des pieds disloqués du cadavre, et on le traîna ainsi jusqu'au parapet du quai, et là, au milieu des cris d'une joie féroce, on précipita ces débris sanglants dans la rivière...
+
+Maintenant, ne frémit-on pas en songeant que, dans un temps d'émotion populaire, il suffit d'un mot, d'un seul mot dit imprudemment par un homme honnête, et même sans haine, pour provoquer un si effroyable meurtre!
+
+-- _C'est peut-être un empoisonneur!_... Voilà ce qu'avait dit le buveur du cabaret de la Calandre... rien de plus... et Goliath avait été impitoyablement massacré... 
+
 === NOTES ===
     [17] En 1346, la fameuse peste noire ravagea le globe;
 elle offrait les mêmes symptômes que le choléra, et le
@@ -347,7 +345,3 @@ aussi brillants et aussi fous que ceux du carnaval même;
 on n'avait pas vu depuis longtemps, à cette époque de
 l'année, autant de bals; le choléra lui-même a été le sujet
 d'une caricature ambulante. »
-    [23] Le fait est historique: un homme a été massacré
-parce qu'on a trouvé sur lui un flacon d'ammoniaque. Sur
-son refus de le boire, la populace, persuadée que le flacon
-était rempli de poison, déchira ce malheureux.
