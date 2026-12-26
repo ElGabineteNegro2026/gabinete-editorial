@@ -7,7 +7,7 @@ autor = "Jonas Lie"
 volumen = "XXIII"
 isbn = "En trámite"
 creditos_obra = [
-  "Jonas Lie: catorce relatos de «Trold» (1891 y 1892) y «Fortællinger og Skildringer fra Norge» (1872), y la novela corta «Den Fremsynte eller Billeder fra Nordland» (1870)",
+  "Jonas Lie: relatos de «Trold» (1891 y 1892) y «Fortællinger og Skildringer fra Norge» (1872), y la novela corta «Den Fremsynte eller Billeder fra Nordland» (1870)",
 ]
 traduccion = "Traducción del noruego: El Gabinete Negro"
 capitulos_en_impar = false
@@ -19,6 +19,6 @@ titulo_portada = "EL DRAUG"
 subtitulo_portada = "Cuentos de terror de los mares del Norte"
 papel = "crema"
 paginas = 0
-sinopsis = "En la costa del norte de Noruega, los pescadores saben que no están solos. Hay noches de temporal en que otra barca navega a su lado, con el mismo aparejo y el mismo rumbo. La gobierna un ahogado con un manojo de algas por cabeza, y a la barca le falta la mitad.\n\nUn muchacho compra viento a un brujo y paga por él. Doce cormoranes guardan un islote en el que nadie puede desembarcar. Un dependiente mete el dedo en una argolla de la roca, tira, y algo lo espera dentro de la montaña. Y un hombre que ve lo que va a ocurrir recuerda a la única mujer a la que quiso.\n\nJonas Lie, uno de los grandes de las letras noruegas junto a Ibsen, oyó estas historias de niño más allá del Círculo Polar. Catorce relatos y la novela corta *El vidente*, traducidos directamente del noruego."
+sinopsis = "En la costa del norte de Noruega, los pescadores saben que no están solos. Hay noches de temporal en que otra barca navega a su lado, con el mismo aparejo y el mismo rumbo. La gobierna un ahogado con un manojo de algas por cabeza, y a la barca le falta la mitad.\n\nUn muchacho compra viento a un brujo y paga por él. Doce cormoranes guardan un islote en el que nadie puede desembarcar. Un dependiente mete el dedo en una argolla de la roca, tira, y algo lo espera dentro de la montaña. Y un hombre que ve lo que va a ocurrir recuerda a la única mujer a la que quiso.\n\nJonas Lie, uno de los grandes de las letras noruegas junto a Ibsen, oyó estas historias de niño más allá del Círculo Polar. Trece relatos y la novela corta *El vidente*, traducidos directamente del noruego."
 cita = "«El que ve al draug en la mar es hombre perdido»."
 cita_autor = "Jonas Lie"

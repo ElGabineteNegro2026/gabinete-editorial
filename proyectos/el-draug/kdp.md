@@ -27,7 +27,7 @@ No se dice «inédito» ni «primera traducción»: no se ha podido comprobar en
 <p>En las islas Lofoten, los pescadores conocen al <b>draug</b>: un ahogado sin tierra cristiana, con un manojo de algas por cabeza, que gobierna media barca. Pero no es lo único que vive allí. Un muchacho compra viento a un brujo. Doce cormoranes guardan un islote en el que nadie puede desembarcar. Un dependiente abre los cajones de una tienda que está dentro de la montaña.</p>
 <h4>Este volumen incluye</h4>
 <ul>
-<li>Catorce relatos de <i>Trold</i> y otros libros: <i>Jo, el de Sjøholmene</i>, <i>Los cormoranes de Andvær</i>, <i>El trol del viento</i>, <i>La tierra tira</i>, <i>Sangre finesa</i>…</li>
+<li>Trece relatos de <i>Trold</i> y otros libros: <i>Jo, el de Sjøholmene</i>, <i>Los cormoranes de Andvær</i>, <i>El trol del viento</i>, <i>La tierra tira</i>, <i>Sangre finesa</i>…</li>
 <li>La novela corta <b><i>El vidente</i></b>, con la historia de Elias y el draug.</li>
 <li>Apéndice con las criaturas del norte y las fuentes de cada texto.</li>
 </ul>
