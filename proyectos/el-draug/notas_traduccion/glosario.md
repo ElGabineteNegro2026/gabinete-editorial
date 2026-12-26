@@ -7,7 +7,7 @@ R. Nisbet Bain (1893) puede consultarse para el sentido, nunca como base. Cada t
 - Español de España, sobrio y oral: habla alguien que lo oyó junto al fuego. Frases cortas, humor seco, espanto sin adjetivos. Nada de prosa «gótica» añadida.
 - Íntegro, párrafo por párrafo. Sin calcos (inversiones germánicas, «der var engang» → «Hubo una vez», «Vivía una vez…», variando), sin *-mente* en cadena ni posesivos sobrantes. Sin leísmo de cosa.
 - El dialecto del Nordland no se imita con vulgarismos: basta un castellano llano, de gente de mar.
-- Nombres de pila y topónimos, en su forma noruega, sin hispanizar (Jo, Isak, Elias, Susanna, Marit; Lofoten, Røst, Værøy…): grafía del original, salvo topónimos muy conocidos.
+- Nombres de pila y topónimos, en su forma noruega, sin hispanizar (Jo, Isak, Elias, Susanne, Marit; Lofoten, Røst, Værøy…): grafía del original, salvo topónimos muy conocidos.
 - Vocabulario náutico exacto pero legible: la acción debe seguirse sin diccionario.
 - Diálogo con raya pegada; « » y “ ” dentro; «…»; cursiva para títulos y para las voces noruegas que se conservan (la primera vez de cada texto). Versos: líneas que empiezan por `| `, estrofas separadas por línea en blanco. Separador `***`.
 - Fichero: `## TÍTULO`; `-->*«Título original» (año)*`; texto. Sin nota de cabecera (el aparato va en el apéndice). Notas al pie `palabra^[texto. (*N. del T.*)]`, mínimas: una sola vez por voz en todo el libro.
@@ -67,4 +67,4 @@ A: 01-05 · B: 06-13 y 15 · C: 14, primera mitad (hasta el final del cap. III, 
 
 ## Fijado por D (14, caps. IV-XI)
 - Manda todo lo de C (epígrafes, nombres, trato de tú, legua, la casa del pastor, la Sala Azul, la Dama de la Rosa).
-- Añadidos: Fogden → **el bailío**; Færingsbaad → barca de cuatro remos; Sekstring → de seis; Brokar → los cajones del muelle; Trosse → el calabrote; Hvælv → la quilla; Marbakke, Dragsug → como en 01-05; Hostie, Alters Sakramente → la hostia, el sacramento del altar; Salmebog → el salterio; Kor/Sundhedsbrønd → **fuente de salud**; Notabiliteterne → «las notabilidades»; Broncering/Messingring med Glasperle → el anillo de latón (así en VI; en XI, «Broncering») con la piedra de vidrio violeta.
+- Añadidos: Fogden → **el bailío**; Færingsbaad → barca de cuatro remos; Sekstring → de seis; Brokar → los cajones del muelle; Trosse → el calabrote; Hvælv → la quilla; Marbakke, Dragsug → como en 01-05; Hostie, Alters Sakramente → la hostia, el sacramento del altar; Salmebog → el salterio; Sundhedsbrønd → **fuente de salud**; Notabiliteterne → «las notabilidades»; Broncering/Messingring med Glasperle → el original dice latón en V y bronce en XI: se respeta.
