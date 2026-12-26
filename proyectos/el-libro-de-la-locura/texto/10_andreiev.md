@@ -2,6 +2,8 @@
 
 -->*Leonid Andréiev, «Мысль» (1902)*
 
+@lamina laminas/10_redon_un-loco.jpg | Odilon Redon, *Un loco en un paisaje lúgubre*, del *Homenaje a Goya* (litografía, 1885)
+
 > *Leonid Andréiev (1871-1919) publicó «El pensamiento» en julio de 1902, en la revista* Mir Bozhi*. Lo forman las ocho hojas que un médico acusado de asesinato escribe para los psiquiatras que han de dictaminar si está en su juicio. El autor confesaba no saber nada de psiquiatría, pero hubo psiquiatras que estudiaron a su personaje como un caso clínico, y corrió el rumor de que él mismo había estado internado; Andréiev tuvo que desmentirlo en la prensa. En 1913 lo convirtió en drama.*
 
 El 11 de diciembre de 1900, el doctor en medicina Antón Ignátievich Kérzhentsev cometió un asesinato. Tanto el conjunto de las circunstancias en que se produjo el crimen como ciertos hechos que lo precedieron daban motivo para sospechar que Kérzhentsev no estaba en su sano juicio.

@@ -2,6 +2,8 @@
 
 -->*Antón Chéjov, «Палата № 6» (1892)*
 
+@lamina laminas/09_munch_melancolia.jpg | Edvard Munch, *Atardecer. Melancolía I* (xilografía, 1896)
+
 > *Antón Chéjov (1860-1904), médico desde 1884, había viajado en 1890 a la isla penal de Sajalín para estudiar la vida de los deportados.* El pabellón número 6 *apareció en noviembre de 1892 en la revista* Rússkaya Mysl *(El pensamiento ruso) y dio título al año siguiente a un libro. En un hospital de provincias, a doscientas verstas del ferrocarril, cinco locos viven bajo la vigilancia de un viejo soldado. Un día, el médico que los tenía olvidados entra en el pabellón y se sienta a conversar con uno de ellos.*
 
 ->**I**<-

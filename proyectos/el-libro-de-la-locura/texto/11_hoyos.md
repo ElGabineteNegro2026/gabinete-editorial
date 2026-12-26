@@ -2,6 +2,8 @@
 
 -->*Antonio de Hoyos y Vinent (1914)*
 
+@lamina laminas/11_meryon_la-estrige.jpg | Charles Meryon, *La estrige* (aguafuerte, 1853)
+
 > *Antonio de Hoyos y Vinent (1884-1940), novelista del decadentismo español, reunió varios cuentos fantásticos y macabros en* Los cascabeles de Madama Locura *(Madrid, Biblioteca Hispania, hacia 1916). Este es el que lo abre, dentro de una sección titulada «El más allá», y va fechado en Burdeos en agosto de 1914, el primer mes de la Gran Guerra. Un neurasténico, camino de un sanatorio suizo, queda detenido en una vieja ciudad francesa y pasea de noche.*
 
 La ciudad tenía el encanto arcaico, un poco convencional, de esos grabados que se encuentran entre las páginas de los libros del siglo XVIII, viejas plazas o jardines trazados por Lenôtre, que atraviesa pomposa carroza arrastrada por seis briosos caballos empenachados de plumas y enjaezados de terciopelo recamado de oro. Había un jardín lleno de parterres y de umbrías, que eran Pafos y Citereas, en cuyas áureas verjas campaban en escudos azules, rematados por cerradas coronas, las regias lises doradas de los Borbones; había una plaza planeada por Mansard, que con sus columnas neoclásicas y sus frisos y montantes, llenos de vagas alegorías, recordaba la armónica severidad de la plaza Vendôme de París; había calles que tenían nombres llenos de candorosa poesía —calle de la Blanca Flor, del Bello Doncel, de las Dos Palomas y del Buen Amigo—; había…

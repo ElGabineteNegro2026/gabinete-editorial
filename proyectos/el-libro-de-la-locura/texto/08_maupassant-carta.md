@@ -2,6 +2,8 @@
 
 -->*Guy de Maupassant, «Lettre d’un fou» (1885)*
 
+@lamina laminas/08_redon_seres-embrionarios.jpg | Odilon Redon, *Hubo también seres embrionarios*, del *Homenaje a Goya* (litografía, 1885)
+
 > *Publicada en el* Gil Blas *el 17 de febrero de 1885 y firmada con uno de los seudónimos de Guy de Maupassant (1850-1893), Maufrigneuse, esta carta a un médico contiene ya el germen de* El Horla, *cuyas dos versiones son posteriores: la presencia que nadie ve, la espera, el armario de luna. Quien la escribe no delira ni grita; razona. Ha leído una frase de Montesquieu y la ha llevado, paso a paso, hasta sus últimas consecuencias.*
 
 Mi querido doctor, me pongo en sus manos. Haga de mí lo que le plazca.
@@ -100,7 +102,7 @@ Y una noche oí crujir el suelo a mi espalda. Crujió de un modo singular. Me es
 
 Pero al día siguiente, a la misma hora, se produjo el mismo ruido. Tuve tanto miedo que me levanté, seguro, seguro, seguro de que no estaba solo en la habitación. Y, sin embargo, no se veía nada. El aire era límpido, transparente en todas partes. Mis dos lámparas alumbraban todos los rincones.
 
-El ruido no se repitió, y me fui calmando poco a poco; pero seguía inquieto, me volvía a cada momento.
+El ruido no se repitió, y me fui calmando poco a poco; pero seguía inquieto y me volvía a menudo.
 
 Al día siguiente me encerré temprano, buscando el modo de llegar a ver al Invisible que me visitaba.
 
@@ -116,7 +118,7 @@ La víspera y la antevíspera, el ruido se había producido a las nueve y veinti
 
 Me puse en pie y me volví tan deprisa que estuve a punto de caer. Se veía como en pleno día, ¡y no me vi en el espejo! Estaba vacío, claro, lleno de luz. Yo no estaba dentro, y sin embargo estaba enfrente. Lo miraba con ojos enloquecidos. No me atrevía a ir hacia él, porque sentía muy bien que él, el Invisible, se hallaba entre los dos y me ocultaba.
 
-¡Oh, qué miedo tuve! Y entonces empecé a distinguirme en una bruma, al fondo del espejo, en una bruma, como a través del agua; y me parecía que aquel agua se deslizaba de izquierda a derecha, despacio, haciéndome más preciso de segundo en segundo. Era como el final de un eclipse. Lo que me ocultaba no tenía contornos, sino una especie de transparencia opaca que se aclaraba poco a poco.
+¡Oh, qué miedo tuve! Y entonces empecé a distinguirme en una bruma, al fondo del espejo, en una bruma, como a través del agua; y me parecía que aquella agua se deslizaba de izquierda a derecha, despacio, haciéndome más preciso de segundo en segundo. Era como el final de un eclipse. Lo que me ocultaba no tenía contornos, sino una especie de transparencia opaca que se aclaraba poco a poco.
 
 Y pude por fin distinguirme con nitidez, como cada día cuando me miro.
 

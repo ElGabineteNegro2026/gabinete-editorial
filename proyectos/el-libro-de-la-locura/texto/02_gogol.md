@@ -2,6 +2,8 @@
 
 -->*Nikolái Gógol, «Записки сумасшедшего» (1835)*
 
+@lamina laminas/02_goya_el-sueno-de-la-razon.jpg | Francisco de Goya, *El sueño de la razón produce monstruos*, de *Los caprichos* (aguafuerte y aguatinta, 1799)
+
 > *Nikolái Gógol (1809-1852) escribió en 1834 este relato, que apareció al año siguiente en la miscelánea* Arabescos*, encabezado como «Retazos de los apuntes de un loco». Es el diario de un consejero titular de San Petersburgo, grado modesto del escalafón del zar, que afila plumas en el despacho de su director y lo envidia y lo admira todo. Conviene fijarse en las fechas que pone a cada anotación.*
 
 ->*3 de octubre*<-

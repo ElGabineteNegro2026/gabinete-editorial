@@ -426,3 +426,16 @@ atribuirla a un artista.
   2. *Ad lapidem currebat olim regina*: cinco palabras en latín esconden un tesoro. Pista: mira las iniciales y luego el cielo.
   3. Leblanc vio en el mapa de Normandía que siete abadías dibujan una constelación. Hemos vuelto a trazarlo, y se reconoce. (No decir cuál: es el desenlace del enigma.)
 - **Portada** (propuesta): `proyectos/la-condesa-de-cagliostro/cubierta/la-condesa-de-cagliostro_portada_ebook.jpg`.
+
+
+## El libro de la locura · Archivo Arcano XVII, propuesto (envío a KDP: semana del 14 al 20 de febrero de 2027)
+
+- **Formato**: tapa dura (268 págs.) y ebook, con 12 imágenes de época. Precio, volumen, subtítulo y cubierta **pendientes de aprobación; no publicar todavía**.
+- **Sinopsis breve**: Un oficinista se descubre rey de España, un viajero cena en un manicomio donde nadie quiere hablar del sistema y un médico encuentra por fin a alguien con quien
+  conversar: el loco del pabellón número 6. Once textos, de Pinel a Hoyos y Vinent, con láminas de Goya, Redon y Munch.
+- **Ganchos para redes:**
+  1. «Año 2000, 43 de abril. ¡El de hoy es un día de grandísima solemnidad!» Gógol escribió el diario más cómico y más triste de Rusia.
+  2. Andréiev publicó «El pensamiento» y un psiquiatra lo declaró loco. Tuvo que desmentirlo en los periódicos.
+  3. El médico que pasó a la historia por liberar a los locos de sus cadenas dejó escrito que no fue él.
+- **Fechas**: 26 de enero (muerte de Nerval, 1855), 29 de enero (nacimiento de Chéjov, 1860), 10 de octubre (Día Mundial de la Salud Mental: con tacto).
+- **Portada** (propuesta): `proyectos/el-libro-de-la-locura/cubierta/el-libro-de-la-locura_portada_ebook.jpg`. Láminas en `proyectos/el-libro-de-la-locura/laminas/`.

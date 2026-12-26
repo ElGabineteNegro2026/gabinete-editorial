@@ -2,6 +2,8 @@
 
 -->*Charles Dickens, «A Madman’s Manuscript» (1836)*
 
+@lamina laminas/03_norris_encadenado.jpg | William Norris, encadenado en Bethlem, el manicomio de Londres (grabado según George Cruikshank, h. 1820)
+
 > *Charles Dickens (1812-1870) intercaló varios cuentos en su primera novela,* Los papeles póstumos del Club Pickwick *(publicada por entregas). Este apareció en julio de 1836 y ocupa parte del capítulo XI: el señor Pickwick, desvelado en una posada, saca del bolsillo un manuscrito que le ha dado un viejo clérigo, de letra extraña y papel manchado, y lo lee a la luz de una vela. Se reproduce entero, con la nota que otra mano ha puesto al pie.*
 
 ¡Sí! ¡De un loco! ¡Cómo me habría herido esa palabra en el corazón hace muchos años! ¡Cómo habría despertado el terror que a veces se apoderaba de mí, y que me lanzaba la sangre silbando y hormigueando por las venas, hasta que el rocío frío del miedo me cubría la piel de gruesas gotas y las rodillas se me entrechocaban de espanto! Ahora, en cambio, me gusta. Es un hermoso nombre. Mostradme al monarca cuyo ceño airado haya sido temido alguna vez como la mirada feroz de un loco; cuya soga y cuya hacha hayan sido la mitad de certeras que la garra de un loco. ¡Jo, jo! ¡Qué cosa tan grande es estar loco! ¡Que lo atisben a uno entre los barrotes de hierro como a un león salvaje; rechinar los dientes y aullar, a lo largo de la noche callada, al son alegre de una pesada cadena, y rodar y retorcerse entre la paja, arrebatado por música tan gallarda! ¡Viva la casa de locos! ¡Ah, es un sitio único!

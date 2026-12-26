@@ -7,7 +7,7 @@ autor = "Antón Chéjov · Edgar Allan Poe · Nikolái Gógol y otros"
 volumen = "XVII"
 isbn = "En trámite"
 creditos_obra = [
-  "Philippe Pinel: «Traité médico-philosophique sur l’aliénation mentale» (1801), y Étienne Esquirol: «Des établissements des aliénés en France» (1819), pasajes",
+  "Philippe Pinel: «Traité médico-philosophique sur l’aliénation mentale» (1801 y 1809), y Étienne Esquirol: «Des maladies mentales» (1838), pasajes",
   "Nikolái Gógol: «Записки сумасшедшего» (1835)",
   "Charles Dickens: «A Madman’s Manuscript» (1836)",
   "Edgar Allan Poe: «The System of Doctor Tarr and Professor Fether» (1845)",
@@ -25,7 +25,7 @@ capitulos_en_impar = false
 papel = "crema"
 
 [cubierta_maestra]
-paginas = 290
+paginas = 268
 volumen = "XVII"
 autores = "Chéjov · Poe · Gógol|Dickens · Nerval · Maupassant"
 titulo = "El libro de|la locura"
@@ -34,4 +34,4 @@ aire_subtitulo = 0.14
 lomo = "El libro de la locura"
 ilustracion = "cubierta/ilustracion_portada.png"
 gancho = "Yo no estoy loco"
-sinopsis = "Un oficinista de San Petersburgo descubre, por la correspondencia de dos perritas, que es el rey de España. Un viajero visita en Francia un manicomio donde se come muy bien y nadie quiere hablar del método antiguo. Un médico de provincias encuentra por fin a alguien con quien conversar, y es el loco del pabellón número 6.\n\nDe Gógol a Andréiev, la locura contada por quienes la padecieron, la fingieron o la vigilaban. Con láminas de Goya, Redon y Munch."
+sinopsis = "Un oficinista de San Petersburgo lee la correspondencia de dos perritas y, poco después, descubre que es el rey de España. Un viajero visita en Francia un manicomio donde se come muy bien y nadie quiere hablar del método antiguo. Un médico de provincias encuentra por fin a alguien con quien conversar, y es el loco del pabellón número 6.\n\nDe Gógol a Andréiev, la locura contada por quienes la padecieron, la fingieron o la vigilaban. Con láminas de Goya, Redon y Munch."

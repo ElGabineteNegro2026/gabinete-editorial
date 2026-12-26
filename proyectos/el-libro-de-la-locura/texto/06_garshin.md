@@ -2,6 +2,8 @@
 
 -->*Vsévolod Garshin, «Красный цветок» (1883)*
 
+@lamina laminas/06_redon_la-flor-del-pantano.jpg | Odilon Redon, *La flor del pantano*, del *Homenaje a Goya* (litografía, 1885)
+
 > *Vsévolod Garshin (1855-1888) publicó «La flor roja» en 1883 y lo dedicó a la memoria de Turguénev, muerto ese mismo año. Sabía de qué hablaba: padeció accesos de enfermedad mental y se quitó la vida a los treinta y tres años. El relato acompaña a un enfermo sin nombre desde que ingresa en el manicomio, atado y sin dormir, hasta que descubre en el jardín, junto a la escalinata, unas amapolas de un rojo extraordinario.*
 
 -->*A la memoria de Iván Serguéievich Turguénev*

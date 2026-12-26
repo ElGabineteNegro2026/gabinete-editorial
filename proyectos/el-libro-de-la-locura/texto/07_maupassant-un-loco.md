@@ -2,6 +2,8 @@
 
 -->*Guy de Maupassant, «Un fou ?» (1884)*
 
+@lamina laminas/07_redon_un-extrano-malabarista.jpg | Odilon Redon, *Un extraño malabarista*, del *Homenaje a Goya* (litografía, 1885)
+
 > *Guy de Maupassant (1850-1893) publicó este relato en* Le Figaro *el 1 de septiembre de 1884. Su protagonista invoca la autoridad del doctor Charcot, que por entonces enseñaba el hipnotismo a los médicos: el magnetismo parecía a punto de pasar de la feria a la ciencia, y aquí es la desgracia de un hombre que esconde las manos. No debe confundirse con otros dos cuentos suyos de título casi idéntico, «Fou ?» y «Un fou».*
 
 Cuando me dijeron: «¿Sabe usted que Jacques Parent ha muerto loco en una casa de salud?», un escalofrío doloroso, un escalofrío de miedo y de angustia me corrió por los huesos; y volví a verlo de pronto, a aquel hombretón extraño, loco quizá desde hacía mucho tiempo, maníaco inquietante, espantoso incluso.
@@ -10,7 +12,7 @@ Era un hombre de cuarenta años, alto, flaco, algo encorvado, con ojos de alucin
 
 Tenía un tic molesto: la manía de esconder las manos. Casi nunca las dejaba vagar, como hacemos todos, sobre los objetos, sobre las mesas. Nunca tocaba las cosas que andan por medio con ese gesto familiar que tienen casi todos los hombres. Nunca las dejaba al desnudo, aquellas manos largas, huesudas, finas, un poco febriles.
 
-Las hundía en los bolsillos, bajo las solapas de la ropa; las disimulaba en las axilas, cruzándose de brazos. Se diría que tenía miedo de que hicieran, a su pesar, alguna tarea prohibida, de que cometieran algún acto vergonzoso o ridículo si las dejaba libres y dueñas de sus movimientos.
+Las hundía en los bolsillos o en el hueco de las axilas, cruzándose de brazos. Se diría que tenía miedo de que hicieran, a su pesar, alguna tarea prohibida, de que cometieran algún acto vergonzoso o ridículo si las dejaba libres y dueñas de sus movimientos.
 
 Cuando no tenía más remedio que servirse de ellas para los usos corrientes de la vida, lo hacía a sacudidas bruscas, con rápidos impulsos del brazo, como si no quisiera darles tiempo a obrar por sí mismas, a negarse a su voluntad, a ejecutar otra cosa. En la mesa agarraba el vaso, el tenedor o el cuchillo tan deprisa que uno nunca llegaba a prever lo que quería hacer antes de que lo hubiera hecho.
 

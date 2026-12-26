@@ -57,7 +57,7 @@
 #show heading.where(level: 2): it => {
   set par(justify: false)
   block(above: 0pt, below: 1.4cm, width: 100%,
-    align(center, text(font: sans, size: 13pt, weight: "bold", it.body)))
+    align(center, text(font: sans, size: 13pt, weight: "bold", hyphenate: false, it.body)))
 }
 // Parte: Calibri negrita 14 pt, centrada, en página propia
 #show heading.where(level: 1): it => {

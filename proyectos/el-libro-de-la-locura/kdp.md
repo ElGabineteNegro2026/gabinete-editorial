@@ -24,7 +24,7 @@ ruso, el francés y el inglés, prólogo, apéndice y notas, de la casa. Lámina
 
 ```html
 <p><b>«Yo no estoy loco.» Casi todos empiezan igual.</b> Once textos clásicos sobre la locura, de Gógol a Chéjov, y sobre los lugares donde se la encerraba.</p>
-<p>Un oficinista de San Petersburgo descubre, por la correspondencia de dos perritas, que es <b>el rey de España</b>. Un viajero visita en Francia un manicomio donde se cena muy bien y nadie quiere hablar del sistema. Un médico de provincias encuentra por fin a alguien con quien conversar, y es <b>el loco del pabellón número 6</b>.</p>
+<p>Un oficinista de San Petersburgo lee la correspondencia de dos perritas y, poco después, descubre que es <b>el rey de España</b>. Un viajero visita en Francia un manicomio donde se cena muy bien y nadie quiere hablar del sistema. Un médico de provincias encuentra por fin a alguien con quien conversar, y es <b>el loco del pabellón número 6</b>.</p>
 <p>La locura contada por quienes la padecieron, la fingieron o la vigilaban. En traducciones nuevas del ruso, el francés y el inglés, con láminas de Goya, Odilon Redon y Munch.</p>
 <h4>Contenido</h4>
 <ul>
@@ -63,7 +63,7 @@ ruso, el francés y el inglés, prólogo, apéndice y notas, de la casa. Lámina
 |---|---|
 | ISBN | En trámite |
 | Tinta y papel | Blanco y negro, **papel crema** · 6 × 9 in, sin sangrado · acabado mate |
-| Manuscrito | `interior/el-libro-de-la-locura_interior_6x9.pdf` (**@@ páginas**) |
+| Manuscrito | `interior/el-libro-de-la-locura_interior_6x9.pdf` (**268 páginas**) |
 | Cubierta | `cubierta/el-libro-de-la-locura_cubierta_tapa_dura.pdf`, **lomo provisional** |
 | Precio (Amazon.es) | **24,95 €** tapa dura · **5,99 €** ebook (propuesta, como *Brujas* y *Pactos*). Otros mercados: pendientes |
 
