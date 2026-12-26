@@ -20,7 +20,7 @@ Y más abajo tronaba el salto con un estruendo hueco, como si bajo el suelo moli
 
 Pero en medio del remolino que bullía y hervía había como un ojo negro y hondo, extrañamente quieto.
 
-Entonces vio de repente que la peña hendida era un molino, plantado en mitad de la cascada, con la puerta abierta.
+Entonces vio de repente que la peña reluciente era un molino, plantado en mitad de la cascada, con la puerta abierta.
 
 De vez en cuando distinguía, entre el humo de la espuma, las piedras que giraban y el torbellino de las palas.
 
@@ -155,7 +155,7 @@ Entonces oyó llorar y gemir como un *lur*, lejos, por las laderas:
 
 | – Flores, las dulces,
 | de rojo y dorado,
-| Vianvang, Vianvang,
+| madreselva, madreselva,
 | noche de verano en su regazo –
 
 Y luego se lamentaba:

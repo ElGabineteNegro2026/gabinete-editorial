@@ -439,3 +439,15 @@ atribuirla a un artista.
   3. El médico que pasó a la historia por liberar a los locos de sus cadenas dejó escrito que no fue él.
 - **Fechas**: 26 de enero (muerte de Nerval, 1855), 29 de enero (nacimiento de Chéjov, 1860), 10 de octubre (Día Mundial de la Salud Mental: con tacto).
 - **Portada** (propuesta): `proyectos/el-libro-de-la-locura/cubierta/el-libro-de-la-locura_portada_ebook.jpg`. Láminas en `proyectos/el-libro-de-la-locura/laminas/`.
+
+
+## El draug · Límite Abisal XXIII, propuesto (envío a KDP: semana del 14 al 20 de febrero de 2027)
+
+- **Formato**: tapa blanda (216 págs.) y ebook. Precio, volumen, subtítulo y cubierta **pendientes de aprobación; no publicar todavía**. No decir «inédito» ni «primera traducción».
+- **Sinopsis breve**: En las Lofoten hay noches de temporal en que otra barca navega junto a la tuya. La gobierna un ahogado con un manojo de algas por cabeza, y le falta la mitad.
+  Relatos del mar y la montaña de Jonas Lie, traducidos del noruego, y la novela corta *El vidente*.
+- **Ganchos para redes:**
+  1. «El que ve al draug en la mar es hombre perdido.»
+  2. Ángel Ganivet leyó a Jonas Lie y avisó de que en España nos costaría entender a sus troles: aquí las figuras no se mantienen mucho tiempo a media luz.
+  3. ¿Por qué hierve el Maelstrom? Según Lie, por una pelea de matrimonio.
+- **Portada** (propuesta): `proyectos/el-draug/cubierta/el-draug_portada_ebook.jpg`.

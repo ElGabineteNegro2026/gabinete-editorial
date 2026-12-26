@@ -26,7 +26,7 @@ Pero entonces quería preguntar cuánto tenía que haber de una persona para que
 
 —Eso no te lo puedo decir a ciencia cierta —dijo el párroco—. No se rezan responsos por un diente, ni por un dedo, ni por el pelo cortado. En todo caso tiene que quedar lo bastante para que se vea que ahí ha estado el alma.
 
-»Y no es cosa de leer las sagradas palabras sobre los dedos del pie de una bota de mar.
+»Y no es cosa de leer las sagradas palabras sobre un dedo del pie metido en una bota de mar.
 
 Pero Isak se las arregló para meterla bajo tierra en el cementerio, a escondidas.
 
@@ -60,9 +60,9 @@ Y encima tenía unos sueños muy feos.
 
 En mitad de la noche se abría la puerta con un golpe de aire frío del mar, y le parecía que su hermano andaba cojeando por el cuarto y gritaba que le devolvieran el pie, porque los draugs lo zarandeaban y tiraban de él.
 
-Se pasaba largos ratos delante de la faena sin mover una mano, mirando fijo a la quinta pared.
+Se pasaba largos ratos delante de la faena sin mover una mano, mirando fijo a la nada.
 
-Al final notó que estaba perdiendo el juicio, por la gran responsabilidad que se había echado encima al enterrar el pie junto al cementerio.
+Al final notó que estaba perdiendo el juicio, por la gran responsabilidad que se había echado encima al enterrar el pie en tierra de cementerio.
 
 Volver a soltarlo en el mar, no quería; y allí donde estaba no podía seguir.
 

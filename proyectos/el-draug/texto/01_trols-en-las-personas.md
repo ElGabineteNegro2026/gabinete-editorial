@@ -4,7 +4,7 @@
 
 Que hay troles en las personas lo sabe cualquiera que tenga un poco de ojo para esas cosas.
 
-Están dentro de la personalidad y la atan, como la roca inamovible, el mar caprichoso y el tiempo que nadie gobierna; bestias grandes y pequeñas, desde ese trol solitario y descomunal, de la montaña o del mar, que es capaz de atravesarse con su voluntad en la corriente de la vida, hasta el *nøkk*, el elfo, el duende de la casa o el *nisse*, que se alborotan en la gente y le meten dentro sus antojos, sus jugarretas y sus cabriolas.
+Están dentro de la personalidad y la atan, como la roca inamovible, el mar caprichoso y el tiempo que nadie gobierna; bestias grandes y pequeñas, desde ese trol solitario y descomunal, de la montaña o del mar, que es capaz de atravesarse con su voluntad en la corriente de la vida, hasta el *nøkk*, el elfo, el duende de la casa o el *nisse*, que hacen de las suyas en la gente y le meten dentro sus antojos, sus jugarretas y sus cabriolas.
 
 Una vez que iba yo en trineo por un bosque, el caballo se espantó de una piedra grande y pavorosa que asomaba a la luz de la luna bajo un abedul de copa enmarañada, como de trol.
 
@@ -54,6 +54,4 @@ El mar, feo y negro, se adivina como una raya allá afuera, y a través de la no
 
 Retratar al draug debe de ser asunto oscuro y nebuloso, y en modo alguno lo mismo que dibujar troles.
 
-Los troles, las gigantas y las huldras, el *nøkk* y el *nisse* tienen formas más definidas, tanto en su verdadera figura como cuando se los pone en las fisonomías y las hechuras de la gente.
-
-Ahí nadie anda apurado por falta de modelos.
+Los troles, las gigantas y las huldras, el *nøkk* y el *nisse* tienen formas más definidas, tanto en su verdadera figura como cuando se los pone en las fisonomías y las hechuras de la gente. Ahí nadie anda apurado por falta de modelos.

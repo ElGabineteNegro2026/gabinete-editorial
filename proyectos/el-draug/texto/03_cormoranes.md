@@ -22,7 +22,7 @@ Tampoco es que hubiera visto mucho más en su vida. Porque quién era su padre, 
 
 Así vivieron hasta que la muchacha se hizo mujer.
 
-Y ocurrió que, en verano, cuando los jekts^[Velero de cabotaje de una sola vela cuadra y popa alta, con el que se llevaba el pescado seco del Nordland a Bergen. (*N. del T.*)] tenían que ir a la pesquería a recoger el pescado seco, los mozos empezaron a ofrecerse cada cual por menos que el otro con tal de hacer aquel viaje.
+Y ocurrió que, en verano, cuando los jekts^[Velero de cabotaje de una sola vela cuadra y popa alta, con el que se llevaba el pescado seco de Nordland a Bergen. (*N. del T.*)] tenían que ir a la pesquería a recoger el pescado seco, los mozos empezaron a ofrecerse cada cual por menos que el otro con tal de hacer aquel viaje.
 
 Los hubo que renunciaron a su parte y a su soldada, y en las aldeas de tierra adentro corrían las quejas por compromisos rotos.
 
@@ -32,7 +32,7 @@ Por desastrada y mal vestida que anduviera, tenía un no sé qué, y los que hab
 
 El primer invierno la pretendió un mozo que tenía casa y almacén en el puerto.
 
-—Si vuelves por el verano y me das el anillo de oro con el que quiero casarme —dijo ella—, bien puede ser.
+—Si vuelves por el verano y me das el anillo de oro, el bueno, con el que quiero prometerme —dijo ella—, bien puede ser.
 
 Y el mozo volvió por el verano.
 
@@ -52,7 +52,7 @@ Al invierno siguiente la pretendió el piloto de un jekt. Llevaba dos años pena
 
 Y recibió la misma respuesta.
 
-—Si vuelves por el verano y me das el anillo de oro con el que quiero casarme, bien puede ser.
+—Si vuelves por el verano y me das el anillo de oro, el bueno, con el que quiero prometerme, bien puede ser.
 
 Volvió a la pesquería por San Juan.
 
@@ -92,7 +92,7 @@ Le pareció que sin ella no podía vivir. Y el mismo día en que tenía que marc
 
 »Y ahora te esperaré, y te echaré de menos con espanto, hasta que llegue el verano.
 
-La víspera de San Juan llegó el mozo, solo en su barca.
+Por San Juan llegó el mozo, solo en su barca.
 
 Y ella le contó lo del anillo que tenía que ir a buscar al escollo.
 

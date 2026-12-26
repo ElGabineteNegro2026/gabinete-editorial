@@ -2,7 +2,7 @@
 # Jonas Lie, †5-7-1908: dominio público. Texto: Bokselskap (Samlede Digterverker). Traducción directa del danés-noruego.
 coleccion = "limite-abisal"
 titulo = "El draug"
-subtitulo = "Cuentos de terror del mar del Norte"
+subtitulo = "Cuentos de terror de los mares del Norte"   # propuesto; «mares» porque el de Lofoten es el mar de Noruega, no el mar del Norte
 autor = "Jonas Lie"
 volumen = "XXIII"
 isbn = "En trámite"
@@ -13,10 +13,12 @@ traduccion = "Traducción del noruego: El Gabinete Negro"
 capitulos_en_impar = false
 
 [cubierta]
-ilustracion = ""
+ilustracion = "cubierta/ilustracion_20261226_2217_1_x2.png"   # propuesta única (OpenAI, 26-12-2026; ampliada ×2)
 grabado = false
 titulo_portada = "EL DRAUG"
-subtitulo_portada = "Cuentos de terror del mar del Norte"
+subtitulo_portada = "Cuentos de terror de los mares del Norte"
 papel = "crema"
 paginas = 0
-sinopsis = ""
+sinopsis = "En la costa del norte de Noruega, los pescadores saben que no están solos. Hay noches de temporal en que otra barca navega a su lado, con el mismo aparejo y el mismo rumbo. La gobierna un ahogado con un manojo de algas por cabeza, y a la barca le falta la mitad.\n\nUn muchacho compra viento a un brujo y paga por él. Doce cormoranes guardan un islote en el que nadie puede desembarcar. Un dependiente mete el dedo en una argolla de la roca, tira, y algo lo espera dentro de la montaña. Y un hombre que ve lo que va a ocurrir recuerda a la única mujer a la que quiso.\n\nJonas Lie, uno de los grandes de las letras noruegas junto a Ibsen, oyó estas historias de niño más allá del Círculo Polar. Catorce relatos y la novela corta *El vidente*, traducidos directamente del noruego."
+cita = "«El que ve al draug en la mar es hombre perdido»."
+cita_autor = "Jonas Lie"

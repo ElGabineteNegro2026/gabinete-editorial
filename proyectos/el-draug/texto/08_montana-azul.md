@@ -212,13 +212,13 @@ Pero en la claridad del ventanuco volvió a haber una sombra, y la cargada de ho
 
 —Svend, Svend, ¿estás despierto?
 
-»Ormaug quiere ponerte en boca de todo el pueblo. Es mala y pincha. Pero la granja del oeste, la de la Montaña Azul, esa es mía, y cuando yo toco allí, se abren las puertas bajo el monte hasta donde están las fuerzas que no tienen nombre. Di solo que era yo, Randi, de quien ibas detrás, por lo bien que toca el *langeleik*.
+»Ormaug quiere ponerte en boca de todo el pueblo. Es mala y pincha. Pero la granja del oeste, la de la Montaña Azul, esa es mía, y cuando yo toco allí, se abren las puertas bajo el monte hasta donde están las fuerzas que no tienen nombre. Di solo que era yo, Randi, de quien ibas detrás, por lo bien que toco el *langeleik*.
 
 »Chist, chist, que el abuelo anda arrastrando los pies junto a la pared.
 
 Le hizo una seña y ya no estaba.
 
-Poco después se oscureció el ventanuco casi del todo, y por la voz conoció a la negra.
+Poco después se oscureció el ventanuco casi del todo, y por la voz conoció a la del pelo negro.
 
 —Svend, Svend —susurró.
 

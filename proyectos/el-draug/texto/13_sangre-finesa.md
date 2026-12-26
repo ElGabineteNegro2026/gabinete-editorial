@@ -4,7 +4,7 @@
 
 En Svartfjorden, en el norte, cerca de Senjen, vivía un muchacho que se llamaba Eilert. Los vecinos eran fineses del mar, y entre los hijos había una niña pequeña y pálida que llamaba la atención por la melena oscura y los ojos grandes. Vivían detrás del peñón, al otro lado de la punta, a la misma orilla del mar, y eran pescadores como los padres de Eilert; pero de ahí venía también que no hubiera mucha amistad entre ellos, porque el caladero más cercano era pequeño, y cada cual habría preferido faenar solo.
 
-Aunque a los padres no les gustaba nada, y se lo prohibían a menudo, Eilert se escapaba cada poco a casa del finés. Allí siempre contaban cuentos, y supo cosas extrañas de lo que había en el interior de la montaña, donde los fineses tienen su patria y donde vivían antaño los reyes fineses, sabedores de magia, y también de lo que había bajo el mar, donde tienen su reino el hombre del mar y los draugs.
+Aunque a los padres no les gustaba nada, y se lo prohibían a menudo, Eilert se escapaba cada poco a casa del finés. Allí siempre contaban cuentos, y supo cosas extrañas de lo que había montaña adentro, donde los fineses tienen su patria y donde vivían antaño los reyes fineses, sabedores de magia, y también de lo que había bajo el mar, donde tienen su reino el hombre del mar y los draugs.
 
 Cuando Eilert volvía a casa a toda prisa, al oscurecer, por el camino que rodeaba la punta, a lo largo de la playa y por encima de la lengua de algas, apenas se atrevía a mirar atrás, y más de una vez le corría el sudor por la frente.
 
@@ -16,11 +16,11 @@ Todo aquello le dolía mucho, porque no podía evitar querer a la gente de la ca
 
 Ella se quedaba a menudo sorprendida de lo raro que estaba, y entonces se echaba a reír y le hacía rabiar.
 
-Un día la encontró sentada en una piedra de la orilla. Tenía en el regazo una hembra de éider, abatida de un tiro; debía de haber muerto hacía nada, porque aún estaba caliente, y ella le lloraba encima con amargura. Era, dijo entre sollozos, la misma que todos los años hacía el nido en el cobertizo de su casa; la conocía bien, y le enseñó una pluma rojiza que tenía en el pecho blanco. Le había dado un solo perdigón, y no había salido más que una única gota roja de sangre; había querido llegar al nido, pero se había muerto por el camino, en la playa. Lloraba como si se le fuera a partir el corazón, y se secaba la cara con el pelo, con el ímpetu que tienen los fineses.
+Un día la encontró sentada en una piedra de la orilla. Tenía en el regazo un éider abatido de un tiro; debía de haber muerto hacía nada, porque aún estaba caliente, y ella lo lloraba con amargura. Era, dijo entre sollozos, el mismo que todos los años hacía el nido en el cobertizo de su casa; lo conocía bien, y le enseñó a Eilert una pluma rojiza que tenía en el pecho blanco. Le había dado un solo perdigón, y no había salido más que una única gota roja de sangre; había querido llegar al nido, pero se había muerto por el camino, en la playa. Lloraba como si se le fuera a partir el corazón, y se secaba la cara con el pelo, con el ímpetu que tienen los fineses.
 
 Eilert se rio de ella, como se ríen los chicos, pero estaba pálido y muy desmedido en todo lo que hacía. No se atrevió a contarle que aquel día, detrás del cabo, había disparado al tuntún la escopeta de su padre contra un ave que venía nadando desde bastante lejos hacia tierra.
 
-Un otoño, el padre de Eilert andaba desesperado. Día tras día, en el caladero, sus palangres colgaban casi vacíos de pescado, mientras tenía que ver cómo el finés sacaba una redada rica tras otra. En su casa reinaba ahora doble amargura contra ellos, y al final se dio por cosa cierta y probada que allí andaba de por medio la brujería finesa.
+Un otoño, el padre de Eilert andaba desesperado. Día tras día, en el caladero, sus palangres colgaban casi vacíos de pescado, mientras tenía que ver cómo el finés sacaba una buena captura tras otra. En su casa reinaba ahora doble amargura contra ellos, y al final se dio por cosa cierta y probada que allí andaba de por medio la brujería finesa.
 
 Contra eso no había más que un remedio, que era frotar los palangres con tierra de cementerio; pero no había que hacerlo, porque con ello se ofende a los muertos.
 
@@ -72,7 +72,7 @@ Al decirlo le vino a los ojos un destello salvaje, de rapiña, que desapareció 
 
 La verdad es que no era fácil aclararse con sus ojos. Por lo común eran de un negro insondable, pero con un brillo como de ola nocturna en la que juega la ardentía; y luego les venía a veces una claridad verde mar, como cuando el sol entra muy hondo en el agua.
 
-De vez en cuando pasaban junto a una barca medio enterrada en la arena, o junto a un barco por cuya puerta de camarote y ventanas entraban y salían nadando los peces.
+De vez en cuando pasaban junto a una barca medio enterrada en la arena, o junto a un barco por cuyas ventanas y puerta de la cámara entraban y salían nadando los peces.
 
 Alrededor de los restos vagaban figuras humanas que parecían hechas solo de humo azul. Su acompañante le explicó que eran las almas de los ahogados que no habían recibido sepultura cristiana.
 
@@ -102,7 +102,7 @@ Con un pie, que para el caso se le volvió de repente larguísimo, enganchó en 
 
 Se puso a hablar de una cosa y de otra. Pero cada vez que se reía, Eilert se sobrecogía, porque la boca se abría de un modo alarmante y enseñaba una fila de dientes verdosos y afilados, con tanto hueco entre uno y otro que parecían los toletes de una barca.
 
-—Mucho bregaste anteanoche, Eilert; pero no te habría ido tan mal si no hubieras frotado el sedal con tierra de muertos y no le hubieras negado a mi hija el lavado de igl…
+—Mucho bregaste anoche, Eilert; pero no te habría ido tan mal si no hubieras frotado el sedal con tierra de muertos y no le hubieras negado a mi hija el lavado de igl…
 
 Aquí se cortó de pronto, como si hubiera estado a punto de decir demasiado, y Eilert sorprendió al mismo tiempo una mirada dirigida a él, tan mortalmente cargada de odio que le dio un escalofrío por la espalda. Sentía el aliento de la risa del otro a su alrededor como una ráfaga fría.
 

@@ -66,6 +66,6 @@ Y se acordó de aquella agua tibia, rara, imposible de beber, que mana de los po
 
 De abismos y barrancos inmensos subía el calor como de un horno, y se le iba la cabeza con el estrépito de las cascadas humeantes, enormes, que tronaban y hacían temblar el suelo.
 
-De golpe sintió que el cuerpo, la carne, como que se le desataba, quedaba libre y se elevaba. Tuvo una sensación de alivio infinito, de una rara facultad de reposar en capas de aire más altas, de estar en equilibrio.
+De golpe sintió que el cuerpo, la carne, parecía desatársele, quedar libre y elevarse. Tuvo una sensación de alivio infinito, de una rara facultad de reposar en capas de aire más altas, de estar en equilibrio.
 
 Y, sin saber cómo, se encontró otra vez arriba, sobre la tierra.

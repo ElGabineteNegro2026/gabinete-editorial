@@ -60,7 +60,7 @@ La argolla, de todos modos, se la quedaba.
 
 Y volvió a casa remando y a nadie le contó lo ocurrido.
 
-Pero le había entrado un desasosiego. Cuando pesaba o medía en la tienda, se quedaba alelado, y le parecía estar en la factoría de la montaña, y que la mujer negra le reía junto al saco de harina.
+Pero le había entrado un desasosiego. Cuando pesaba o medía en la tienda, se quedaba alelado, y le parecía estar en la factoría de la montaña, y que la mujer oscura le reía junto al saco de harina.
 
 Tenía que atreverse a ir allá, aunque le costara la vida, y probar otra vez la argolla.
 
@@ -136,7 +136,7 @@ Tenía el ánimo ligero. La charla con los parroquianos corría alegre por encim
 
 Pero más de una vez asomó la cabeza por la tienda la hija del comerciante. Lo miraba y le sonreía, tímida y extrañada.
 
-Nunca había reparado él en la gracia que la acompañaba, ni en lo clara y limpia que era, ni en con qué soltura se quedaba en la puerta.
+Nunca había reparado él en la gracia que la acompañaba, ni en lo clara y limpia que era, ni en la soltura con que se quedaba en la puerta.
 
 Y desde que la hija del comerciante lo miró de aquella manera, no quiso pensar en otra cosa: en aquel modo suyo de llevar la cabeza, en lo derecha que andaba, y en los ojos azules, tan vivos y tan prontos que parecían lanzar estrellas de contento.
 

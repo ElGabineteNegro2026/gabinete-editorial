@@ -25,7 +25,8 @@ retoma la primera tarea no terminada de esta cola. Al terminar una tarea, se mar
 | 7b | Sumario y traducción (≈ 80.000 palabras) + láminas | *El libro de las plagas* (AA XVI propuesto) | 7-13 feb. | **hecha** (25/26-12): 11 textos, corrección, 19 imágenes de época, maqueta de 270 págs., prólogo (borrador), apéndice, cubierta (propuesta), `kdp.md`. **Falta** (responsable, EJ-60): sumario, prólogo y cubierta, volumen, precios, ISBN y plantilla |
 | 7c | Sumario y traducción (≈ 78.000 palabras, la mitad del ruso) + láminas | *El libro de la locura* (AA XVII propuesto) | 14-20 feb. | **hecha** (26-12): 11 textos, corrección, 12 imágenes de época, maqueta de 268 págs., prólogo (borrador), apéndice, cubierta (propuesta), `kdp.md`. **Falta** (responsable, EJ-61): sumario, subtítulo, prólogo y cubierta, volumen, precios, ISBN y plantilla |
 | 7d | Traducción (francés, ≈ 71.000 palabras), prólogo, apéndice, maqueta, cubierta | *La condesa de Cagliostro* (Lupin VII propuesto) | 7-13 feb. | **hecha** (26-12): traducción, corrección, maqueta de 266 págs., prólogo (borrador), apéndice, cubierta (propuesta), `kdp.md`. **Falta** (responsable, EJ-62): prólogo, apéndice y cubierta, número, precios, ISBN |
-| 7e | Traducción del noruego (≈ 58.000 palabras: 14 relatos y *El vidente*), prólogo, apéndice, maqueta, cubierta | *El draug* (Límite Abisal XXIII propuesto) | 14-20 feb. | **en curso** (26/27-12): sumario, glosario, ilustración de cubierta; traducción en marcha |
+| 7e | Traducción del noruego (≈ 58.000 palabras: 14 relatos y *El vidente*), prólogo, apéndice, maqueta, cubierta | *El draug* (Límite Abisal XXIII propuesto) | 14-20 feb. | **hecha** (26-12): traducción, corrección, maqueta de 216 págs., prólogo (borrador), apéndice, cubierta (propuesta), `kdp.md`. **Falta** (responsable, EJ-63): sumario, subtítulo, prólogo y cubierta, volumen, precios, ISBN |
+| 7f | Traducción del alemán, prólogo, apéndice, maqueta, cubierta | *La Praga de las tinieblas* (Leppin, Cámara Sellada) | 21-27 feb. | **siguiente** |
 | 8 | Siguientes, por el orden de `gabinete-coordinacion/calendario.md` (febrero-marzo) | — | — | — |
 
 ## Normas para cada noche
@@ -51,3 +52,7 @@ retoma la primera tarea no terminada de esta cola. Al terminar una tarea, se mar
   OpenAI (una por título). `maquetar.py` y `libro.typ`: notas al pie dentro de un verso, `@pagina` (salto de página manual en el PDF) y epígrafes en negrita que no
   se quedan solos al pie. Wikimedia sigue muy limitada (429); las láminas salen de Cleveland, The Met, Library of Congress e Internet Archive. *El ojo invisible* sigue a la
   espera de EJ-47. Siguiente tarea: ***El libro de las plagas*** (7-13 feb.) y después *El libro de la locura*.
+- 25/26-12-2026: ***El libro de las plagas*** (270 págs.), completo hasta la propuesta de cubierta; *El libro de la locura* y *La condesa de Cagliostro*, empezados.
+- 26-12-2026: ***El libro de la locura*** (268 págs.), ***La condesa de Cagliostro*** (266 págs.) y ***El draug*** (216 págs.), completos hasta la propuesta de cubierta; 1 imagen de OpenAI
+  (*El draug*). *El libro de los amantes muertos*: sin trabajo pendiente de producción (EJ-55). Aplicadas DC-18 y DC-19 en los `kdp.md`. `libro.typ`: los títulos de relato ya no se
+  parten con guion. La cubierta de tapa dura necesita `pip install scipy`. *El ojo invisible* sigue a la espera de EJ-47. Siguiente tarea: ***La Praga de las tinieblas*** (21-27 feb.).

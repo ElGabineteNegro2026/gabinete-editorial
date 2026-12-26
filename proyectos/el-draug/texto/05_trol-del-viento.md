@@ -4,7 +4,7 @@
 
 Había en Dyrevigen un patrón que se llamaba Bardun. Era tan temerario que no se podía con él. Lo que se le ponía entre ceja y ceja tenía que salir adelante, decía, aunque hubiera que atravesar todos los montes.
 
-Si prometía ir a un baile, las muchachas podían contar con él, así se cayera el cielo a soplos y granizara viejas troles.
+Si prometía ir a un baile, las muchachas podían contar con él, aunque se desatara el cielo y granizara viejas troles.
 
 Llegaba en medio de las rociadas y la ventisca, cabalgando en la barca de cuatro remos de su padre.
 
@@ -44,7 +44,7 @@ El aire tiraba del lado malo, y la cuerda se iba siempre hacia fuera.
 
 Allí estuvo él, probando y probando a agarrarla, hasta que el sol tocó el mar.
 
-Cuando volvió a saltar por la mañana y entró la brisa, oyó que desde arriba le decían sin parar:
+Cuando el sol volvió a saltar por la mañana y entró la brisa, oyó que desde arriba le decían sin parar:
 
 —Sopla para fuera. Sopla para fuera.
 
@@ -92,7 +92,7 @@ Los que se sometían a él y hacían su voluntad alcanzaban la holgura y los dí
 
 Pero a todos los que se le ponían delante les venían en la mar el naufragio y la ruina.
 
-Porque el trol del viento veía en su pensamiento.
+Porque el trol del viento le leía el pensamiento.
 
 Así iba la cosa, entre rociadas y ventiscas. El viento que para él era una bendición traía la perdición a cuantos en algo le llevaban la contraria.
 
@@ -220,7 +220,7 @@ Y no tardó mucho en llegar la noticia de que el barco en que iban se había hun
 
 Cogió entonces la caña que le había dado el trol de los temporales y la encajó en el timón del mayor de sus jekts.
 
-Ahora era Dios mismo, dijo, y podía hacerse el viento y mandar en el mundo donde quisiera.
+Ahora era Dios mismo, dijo, y podía gobernar el viento y mandar en el mundo donde quisiera.
 
 Y navegó hacia el sur con el viento en popa y la mar detrás, como colinas y lomas.
 
