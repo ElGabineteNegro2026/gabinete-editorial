@@ -65,3 +65,28 @@ Tramo A: caps. I-IV · Tramo B: V-VII · Tramo C: VIII-X · Tramo D: XI-XIV y ep
 - la grange → **el granero** (con «el desván» para *grenier*); la civière / le brancard → **las parihuelas**; le galet → el canto; l’anneau de fer → **la anilla** de hierro (no «anillo»); godailler → «cinglar»; la falaise → el acantilado; l’aiguille de Belval → la aguja de Belval; maison de fous → casa de locos; cachets → sellos; le carnet (de Saint-Hébert) → el cuaderno; réquisitoire → alegato; ensorceleuse → hechicera; sorcière → bruja.
 - Víctimas: Denis Saint-Hébert y Georges d’Isneauval. «La Joconde» → la *Gioconda*; Léonard de Vinci → Leonardo da Vinci (no confundir con Léonard, el cómplice); emperatriz Eugenia, Napoleón I y III, Luis XVI, zar Alejandro I, en español; Joseph Balsamo, Alexandre Dumas, Joséphine de Beauharnais, en francés.
 - **Corrección del glosario**: el título del cap. II lleva puntos suspensivos en el original: «JOSÉPHINE BALSAMO, NACIDA EN 1788…».
+
+## Fijado por el tramo D (XIII, XIV y epílogo; antes de traducir)
+- **Barcos, en francés y cursiva**: la *Nonchalante* (femenino, la gabarra), el *Ver-Luisant* (masculino). «les frères Corbut» → los hermanos Corbut; «la patronne» (Léonard, Dominique) → **la patrona**; «les associés / complices» → cómplices.
+- El viejo faro: *le clos* → **el cercado**; *la barrière* → **la cancela**; la berline → la berlina. *Le coffre-fort des moines* → la caja fuerte de los monjes; *la pierre de la Reine* → la piedra de la Reina; la borne → el mojón.
+- Agnès Sorel, sin traducir; *la Dame de Beauté* → la Dama de la Belleza. *La Grande Ourse* → la Osa Mayor; Alcor. Abadía y *manoir* de Jumièges / Le Mesnil → la abadía, **la casa solariega**. Le Mesnil-sous-Jumièges: «en Le Mesnil», «al Mesnil» NO → «a Le Mesnil».
+- *Le sieur X* → «el tal X» / «un tal X». La marca negra del pecho: igual que en el tramo A.
+- *La Vierge de Bernardino Luini* → la Virgen de Bernardino Luini. *Ma bonne Joséphine* (Raoul, guasón) → «mi buena Joséphine».
+- Léonard y la Cagliostro **se tutean**; Dominique la trata de usted y ella lo tutea a él.
+
+## Fijado por el traductor de X-XII (al empezar)
+- **Raoul y Joséphine: tú** en X, XI y XII (como en VII-IX). **Raoul y Clarisse: usted** en XII y en la carta del XI. **Joséphine a Clarisse: usted**, con paso al **tú** cuando se enfurece. **Beaumagnan y Joséphine, en XI: tú** los dos; ella vuelve al usted al final del capítulo. Beaumagnan a Raoul, en XI: tú. Léonard y Joséphine: ella de tú.
+- la Nonchalante → **la *Nonchalante*** (nombre en francés y cursiva, artículo en redonda). coffret → cofrecillo; *en bois des Îles* → **de madera de las Islas**; bague → **sortija**, anneau → anillo; le mot de l’énigme → **la palabra clave del enigma**; la borne → el mojón (de granito); les pierres précieuses → las piedras preciosas.
+- la grotte (des Corbut) → **la gruta**; le père Corbut → el tío Corbut; la veuve / la mère Rousselin → la viuda Rousselin / la tía Rousselin; four à chaux → **horno de cal**; le vieux phare → **el viejo faro**; les persiennes → las contraventanas; casse-tête (de Joséphine) → **la cachiporra**; stylet → estilete; camion (1870) → carro, camionneur → carretero.
+- *Ad lapidem currebat olim regina* → glosa: **«Hacia la piedra corría antaño la reina»**. *Alcor* («prueba»), estrella de la **Osa Mayor**. le manoir d’Agnès Sorel → **la casa solariega de Agnès Sorel**; el rey Carlos VII; Le Mesnil-sous-Jumièges.
+- «Pas un cheveu de votre tête» / «un seul de ses cheveux» → **«un solo cabello»** (promesa de Raoul, se repite).
+
+## Fijado por el tramo B2 (caps. VII-IX)
+- **Raoul y Joséphine: tú** en VII, VIII y IX (son amantes desde el final del VI). Excepción única: en la subasta (VII) ella dice «vous» delante de extraños → usted.
+- La gabarra: **la *Nonchalante*** (nombre en cursiva, artículo en redonda); los Delâtre, el matrimonio de barqueros; la trappe → la trampilla; «les délices de Capoue» → las delicias de Capua.
+- Brigitte Rousselin, **la vedette** de la revista («la commère»); su madre, **la viuda Rousselin**; Valentine, la doncella; le bandeau de pierreries → **la diadema de piedras**; cabochon → cabujón; les bagues / les sept anneaux → las sortijas / **los siete anillos**.
+- le coffret en bois des Îles → el cofrecillo **de madera de las Islas** (como en X-XII); la borne de granit → **el mojón de granito**; les (dix mille) pierres précieuses → las (diez mil) piedras preciosas; tirelire → hucha; le mot de la formule → la palabra de la fórmula; le mot de l’énigme → la palabra clave del enigma (como en X-XII).
+- **le milliard → «los mil millones»**; «le Milliard des Congrégations» (nota [4]) → «los mil millones de las Congregaciones».
+- le chevalier des Aubes → **el caballero des Aubes**; el cardenal de Bonnechose; **el hermano Nicolas**; Jaubert, el criado; la Compagnie / Société de Jésus → la Compañía de Jesús.
+- Abadías: Fécamp, Saint-Wandrille, Jumièges, Valmont, Cruchet-le-Valasse, Montivilliers, Saint-Georges-de-Boscherville. «La côte des Deux-Amants» → la cuesta de los Deux-Amants. la forêt de X → el bosque de X.
+- Fórmulas de Raoul: «J’ai dit» → «He dicho»; «Je réponds de tout» → «Respondo de todo».
