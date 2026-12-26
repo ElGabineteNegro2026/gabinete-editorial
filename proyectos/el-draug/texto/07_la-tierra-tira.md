@@ -4,7 +4,7 @@
 
 En la factoría de Sørvaag hubo una vez un dependiente joven.
 
-Era rubio y de pelo rizado, con ojos despiertos, y tan ágil, tan suelto y tan guapo que todas las muchachas de la comarca se inventaban recados y acudían a la tienda como a misa, solo por verlo. Y era, además, tan hábil en todo lo que hacía que el comerciante no quería desprenderse de él por nada del mundo.
+Era rubio y de pelo rizado, con ojos despiertos, y tan ágil, tan suelto y tan guapo que todas las muchachas de la comarca se inventaban recados y acudían a la tienda como a la iglesia, solo por verlo. Y era, además, tan hábil en todo lo que hacía que el comerciante no quería desprenderse de él por nada del mundo.
 
 Pues bien, una vez salió hacia la pesquería a un encargo del amo.
 
@@ -60,7 +60,7 @@ La argolla, de todos modos, se la quedaba.
 
 Y volvió a casa remando y a nadie le contó lo ocurrido.
 
-Pero le había entrado un desasosiego. Cuando pesaba o medía en la tienda, se quedaba en Babia, y le parecía estar en la factoría de la montaña, y que la mujer negra le reía junto al saco de harina.
+Pero le había entrado un desasosiego. Cuando pesaba o medía en la tienda, se quedaba alelado, y le parecía estar en la factoría de la montaña, y que la mujer negra le reía junto al saco de harina.
 
 Tenía que atreverse a ir allá, aunque le costara la vida, y probar otra vez la argolla.
 

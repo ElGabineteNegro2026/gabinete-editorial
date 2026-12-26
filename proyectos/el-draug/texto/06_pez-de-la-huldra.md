@@ -32,7 +32,7 @@ Iban a una velocidad tremenda, mientras el lago parecía menguar poco a poco y s
 
 Toda el agua corría, sin que nada pudiera contenerla, hacia donde tiraba el pez, hacia un agujero del fondo, como por un embudo.
 
-Y abajo que se fueron.
+Y allá abajo se fueron.
 
 Largo rato se deslizó la barca en una especie de penumbra, bajando por un río subterráneo, entre zumbidos y bramidos.
 
