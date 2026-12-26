@@ -23,7 +23,7 @@
 - Borrador de prólogo, apéndice, `kdp.md` y entrada en `novedades/para-redes.md`.
 
 ## Pendiente del responsable (EJ-54)
-- Aprobar el prólogo firmado (borrador), la cubierta y el formato (solo tapa dura); fijar volumen (XV propuesto) y precio.
+- Aprobar el prólogo firmado (borrador), la cubierta y el formato (solo tapa dura); fijar volumen (XV propuesto); precio ya aprobado (DC-19: 27,95 € · 29,99 $ · 24,99 £).
 - ISBN y plantilla de tapa dura de KDP (210 págs., crema): con ellos se regeneran interior y cubierta.
 
 ## Avisos

@@ -48,12 +48,15 @@ lo está por la traducción nueva y el aparato; no hace falta añadir nada al t�
 3. **Arte y fotografía › Dibujo, grabado e ilustración** (o «Libros en idiomas extranjeros › Ediciones bilingües»)
 
 ## 4. Palabras clave (7 × ≤ 50 caracteres)
-1. `el cuervo poe edición ilustrada gustave doré`
-2. `balada del viejo marinero coleridge bilingüe`
-3. `poesía bilingüe inglés español tapa dura`
-4. `edgar allan poe poemas libro de lujo`
-5. `grabados de gustave doré libro ilustrado`
-6. `poesía gótica romanticismo inglés terror`
+
+Aprobadas por el responsable el 23-12-2026 (DC-18).
+
+1. `poesía bilingüe inglés español tapa dura`
+2. `edgar allan poe poemas edición de lujo`
+3. `samuel taylor coleridge kubla khan christabel`
+4. `poesía gótica romanticismo inglés terror`
+5. `clásicos ilustrados siglo xix láminas`
+6. `nunca más lenore poema narrativo sobrenatural`
 7. `regalo para amantes de poe y la poesía`
 
 ## 5. Tapa dura
@@ -66,7 +69,7 @@ lo está por la traducción nueva y el aparato; no hace falta añadir nada al t�
 | Manuscrito | `interior/el-viejo-marinero-y-el-cuervo_interior_6x9.pdf` (**210 páginas**) |
 | Cubierta | `cubierta/el-viejo-marinero-y-el-cuervo_cubierta_tapa_dura.pdf`, **lomo provisional** (fórmula de la casa); comprobar con la plantilla de KDP de 210 págs. |
 | Territorios | Todos |
-| Precio | Pendiente (EJ-54) |
+| Precio (aprobado, DC-19, 23-12-2026) | **27,95 €** · Amazon.com **29,99 $** · Reino Unido **24,99 £** |
 
 ## 6. Contenido generado por IA (responder con verdad)
 

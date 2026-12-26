@@ -14,7 +14,7 @@ domingo 3. Antes del envío: cotejo con la edición Lafitte (1912), lectura de c
 |---|---|
 | Idioma | Español |
 | Título | `El tapón de cristal` |
-| Subtítulo | `Una aventura de Arsène Lupin, el caballero ladrón`. Si se prefiere que coincida al pie de la letra con la cubierta (que no lleva subtítulo), dejarlo vacío: la serie y las palabras clave ya llevan «Lupin». |
+| Subtítulo | **(vacío)**: DC-8, que lo proponía, rechazada el 3-12-2026. KDP lo bloquea al publicar |
 | Serie | `El Archivo Lupin`, n.º **5**, igual que *813* (n.º 4) y los Dossiers I-III, para que Amazon los muestre juntos |
 | Número de edición | (vacío) |
 | Autor principal | `Maurice` `Leblanc` (exactamente así, como en los otros cuatro Dossiers) |
@@ -68,7 +68,7 @@ Elegir en el selector las rutas más parecidas y las mismas que en *813*, en tap
 |---|---|---|
 | 1 | `novela policiaca clásica de misterio para adultos` | género |
 | 2 | `ladrón de guante blanco novelas de lupin` | el personaje y su apodo |
-| 3 | `novelas de arsene lupin en orden saga completa` | quien lee la serie entera |
+| 3 | `novelas de arsene lupin en orden serie` | quien lee la serie entera |
 | 4 | `misterio francés belle époque intriga aventuras` | época y ambiente |
 | 5 | `chantaje escándalo de panamá diputado daubrecq` | nombres propios de la obra |
 | 6 | `detective y ladrón caballero novela de enigmas` | género y personaje (sin marcas de terceros) |

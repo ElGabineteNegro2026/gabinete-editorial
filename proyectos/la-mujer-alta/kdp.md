@@ -75,15 +75,15 @@ Las mismas en tapa blanda y ebook.
 
 ## 4. Palabras clave (7 × ≤ 50 caracteres)
 
-| # | Palabra clave | Qué captura |
-|---|---|---|
-| 1 | `cuentos de terror clásicos para adultos` | género y formato |
-| 2 | `leyendas de becquer el miserere el gnomo` | autor más buscado y títulos |
-| 3 | `cuento fantástico español romanticismo` | tradición literaria |
-| 4 | `relatos de miedo de emilia pardo bazán` | autora con búsquedas propias |
-| 5 | `literatura gótica española leyendas de toledo` | subgénero y lugar |
-| 6 | `historias de miedo para leer de noche` | intención de lectura |
-| 7 | `regalo para amantes del terror clásico` | intención de regalo |
+Aprobadas por el responsable el 23-12-2026 (DC-18).
+
+1. `relatos de miedo clásicos para adultos`
+2. `leyendas de becquer el miserere el gnomo`
+3. `literatura fantástica del romanticismo`
+4. `relatos de emilia pardo bazán y galdós`
+5. `literatura gótica leyendas de toledo y madrid`
+6. `historias de miedo para leer de noche`
+7. `regalo para amantes de lo gótico y el misterio`
 
 ---
 

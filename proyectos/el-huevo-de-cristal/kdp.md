@@ -80,15 +80,15 @@ No se dice «primera traducción» ni «inédito»: varios relatos tienen traduc
 
 ## 4. Palabras clave (7 × ≤ 50 caracteres)
 
-| # | Palabra clave | Qué captura |
-|---|---|---|
-| 1 | `relatos de terror y ciencia ficción clásicos` | género |
-| 2 | `autor de la guerra de los mundos y la máquina` | lectores que llegan por sus novelas |
-| 3 | `cuentos de marcianos y otros mundos victorianos` | el relato titular |
-| 4 | `cuentos fantásticos weird fiction horror cósmico` | lector de *weird* |
-| 5 | `cuarta dimensión fantasmas posesión relatos raros` | temas |
-| 6 | `hormigas gigantes arañas orquídea carnívora` | relatos de naturaleza |
-| 7 | `regalo para amantes de la ciencia ficción` | intención de regalo |
+Aprobadas por el responsable el 23-12-2026 (DC-18).
+
+1. `terror y ciencia ficción clásica victoriana`
+2. `narrativa breve inglesa fantástica siglo xix`
+3. `marcianos y mundos paralelos época victoriana`
+4. `cuentos fantásticos weird fiction horror cósmico`
+5. `cuarta dimensión fantasmas posesión`
+6. `hormigas gigantes arañas orquídea carnívora`
+7. `regalo para amantes de la ciencia ficción`
 
 ---
 
