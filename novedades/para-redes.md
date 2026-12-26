@@ -414,3 +414,15 @@ atribuirla a un artista.
 - **Fechas**: 17 de julio (matanza de frailes de Madrid, 1834), 19 de enero (nacimiento de Poe), 12 de enero (nacimiento de Jack London).
 - **Portada** (propuesta): `proyectos/el-libro-de-las-plagas/cubierta/el-libro-de-las-plagas_portada_ebook.jpg`. Láminas (dominio público) en
   `proyectos/el-libro-de-las-plagas/laminas/`.
+
+
+## La condesa de Cagliostro · Archivo Lupin VII, propuesto (envío a KDP: semana del 7 al 13 de febrero de 2027)
+
+- **Formato**: tapa blanda (266 págs.) y ebook. Precio, número y cubierta **pendientes de aprobación; no publicar todavía**.
+- **Sinopsis breve**: Normandía, 1894. Arsène Lupin tiene veinte años, una bicicleta y un nombre que le da vergüenza confesar. Salva de la muerte a una mujer bellísima
+  a la que acusan de haber nacido en 1788, y ella le enseña el oficio.
+- **Ganchos para redes:**
+  1. La primera aventura de Arsène Lupin tardó casi veinte años en contarse, porque él no daba permiso.
+  2. *Ad lapidem currebat olim regina*: cinco palabras en latín esconden un tesoro. Pista: mira las iniciales y luego el cielo.
+  3. Leblanc vio en el mapa de Normandía que siete abadías dibujan una constelación. Hemos vuelto a trazarlo, y se reconoce. (No decir cuál: es el desenlace del enigma.)
+- **Portada** (propuesta): `proyectos/la-condesa-de-cagliostro/cubierta/la-condesa-de-cagliostro_portada_ebook.jpg`.

@@ -10,10 +10,10 @@ traduccion = "Traducción: El Gabinete Negro"
 capitulos_en_impar = false
 
 [cubierta]
-ilustracion = ""
+ilustracion = "cubierta/ilustracion_20261225_2235_1_x2.png"   # propuesta única (OpenAI, 25-12-2026; ampliada ×2)
 grabado = false
 dossier = "VII"
-paginas = 260
+paginas = 0
 titulo_portada = "LA CONDESA|DE CAGLIOSTRO"
 papel = "crema"
-sinopsis = ""
+sinopsis = "Normandía, 1894. Un muchacho sin un céntimo, con una bicicleta y un nombre verdadero que le da vergüenza confesar, se cuela en el castillo de la mujer a la que quiere. Esa misma tarde, escondido, asiste al juicio secreto de una desconocida bellísima. Sus acusadores dicen que ha matado, que es una bruja y que nació en 1788.\n\nEl muchacho la salva de la muerte. Es el peor error de su vida, y también el que lo hará célebre.\n\nJoséphine Balsamo, condesa de Cagliostro, le enseñará cuanto sabe: disfrazarse, mentir, robar y descifrar enigmas. Juntos buscarán el tesoro de los monjes. Después, uno de los dos tendrá que vencer al otro.\n\nLa primera aventura de Arsène Lupin, contada cuando él lo permitió, casi veinte años tarde."

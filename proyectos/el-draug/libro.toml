@@ -1,0 +1,22 @@
+# Límite Abisal XXIII (propuesto) · tapa blanda + ebook. Título aprobado el 16-12-2026. Envío a KDP propuesto: 14-20 feb. 2027.
+# Jonas Lie, †5-7-1908: dominio público. Texto: Bokselskap (Samlede Digterverker). Traducción directa del danés-noruego.
+coleccion = "limite-abisal"
+titulo = "El draug"
+subtitulo = "Cuentos de terror del mar del Norte"
+autor = "Jonas Lie"
+volumen = "XXIII"
+isbn = "En trámite"
+creditos_obra = [
+  "Jonas Lie: catorce relatos de «Trold» (1891 y 1892) y «Fortællinger og Skildringer fra Norge» (1872), y la novela corta «Den Fremsynte eller Billeder fra Nordland» (1870)",
+]
+traduccion = "Traducción del noruego: El Gabinete Negro"
+capitulos_en_impar = false
+
+[cubierta]
+ilustracion = ""
+grabado = false
+titulo_portada = "EL DRAUG"
+subtitulo_portada = "Cuentos de terror del mar del Norte"
+papel = "crema"
+paginas = 0
+sinopsis = ""

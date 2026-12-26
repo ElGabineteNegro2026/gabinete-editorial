@@ -88,5 +88,5 @@ Tramo A: caps. I-IV · Tramo B: V-VII · Tramo C: VIII-X · Tramo D: XI-XIV y ep
 - le coffret en bois des Îles → el cofrecillo **de madera de las Islas** (como en X-XII); la borne de granit → **el mojón de granito**; les (dix mille) pierres précieuses → las (diez mil) piedras preciosas; tirelire → hucha; le mot de la formule → la palabra de la fórmula; le mot de l’énigme → la palabra clave del enigma (como en X-XII).
 - **le milliard → «los mil millones»**; «le Milliard des Congrégations» (nota [4]) → «los mil millones de las Congregaciones».
 - le chevalier des Aubes → **el caballero des Aubes**; el cardenal de Bonnechose; **el hermano Nicolas**; Jaubert, el criado; la Compagnie / Société de Jésus → la Compañía de Jesús.
-- Abadías: Fécamp, Saint-Wandrille, Jumièges, Valmont, Cruchet-le-Valasse, Montivilliers, Saint-Georges-de-Boscherville. «La côte des Deux-Amants» → la cuesta de los Deux-Amants. la forêt de X → el bosque de X.
+- Abadías: Fécamp, Saint-Wandrille, Jumièges, Valmont, Gruchet-le-Valasse, Montivilliers, Saint-Georges-de-Boscherville. «La côte des Deux-Amants» → la cuesta de los Deux-Amants. la forêt de X → el bosque de X.
 - Fórmulas de Raoul: «J’ai dit» → «He dicho»; «Je réponds de tout» → «Respondo de todo».
