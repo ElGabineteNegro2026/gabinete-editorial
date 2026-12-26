@@ -34,3 +34,15 @@ R. Nisbet Bain (1893) puede consultarse para el sentido, nunca como base. Cada t
 
 ## Reparto
 A: 01-05 · B: 06-13 y 15 · C: 14, primera mitad (hasta el final del cap. III, «Drengestuen») · D: 14, segunda mitad (caps. IV-XI). C escribe `14a_el-vidente.md` y D `14b_el-vidente.md`; el Editor Jefe los une.
+
+## Fijado por A (01-05)
+- Notas al pie ya puestas (no repetir): *finés*/sami, *gan*, *joik*, *femboring* en 02; *jekt* en 03. El draug lo explica el propio Lie en 01.
+- Ganfluer → **las moscas del gan**; Gamme → **la choza** (de tepes); Pæsk, Mudd → **la pelliza**; jøike → **cantar / canturrear el *joik***; Finskud → **el tiro finés**; Hildring → espejismo.
+- Styrvol → **la caña** (del timón; no «timón», como Bain); tage en Klo, to, tre Klør → **tomar un rizo, dos, tres**; Hals, Halskar → la amura, **el hombre de la amura**; Rip(e) → la regala; Tofte → la bancada; Kjeip → el tolete; Dræg → el rezón; Ause, lænse → achicar; Kjølbord → **la tabla de quilla**.
+- Nøst → **el cobertizo** (de las barcas); Fjære → la orilla / la bajamar; Dragsug → **la resaca**; Braat → los rompientes; Rok → las rociadas / el temporal; Morild → **la ardentía**; Skodde → la niebla; Hjeld → **los secaderos**.
+- Skindhyre → **la zamarra de cuero**; Sjøstøvle → bota de mar; Færing → barca de cuatro remos; Sekstring → de seis; Galeas → barco de carga de dos palos (no «galeaza», que es otra cosa).
+- Fut (Foged) → **el bailío**; Befalingsmand → **el gobernador**; Øvrigheden → **la autoridad**; Thing → **el *thing***; Skjæppe → **celemín**; Mark (plata) → marco.
+- Haakjærring → **tiburón boreal**; Akker → calamar; Ær(fugl) → **éider**; Rype → **perdiz blanca**; Multebær → moras de los pantanos; Sankthans → San Juan.
+- Finmarken, Thjøttø, Brønø: grafía del original. Mitología en 01: Freya, Frey, Utgarda-Loki, Asgard, Utgard, Hel, *Naglfar* (formas usuales en español).
+- Parlamento de un mismo personaje en varios párrafos: el primero con raya, los siguientes con » de continuación.
+- Lofotvæggen → **el muro de Lofoten**; Nordhavet → el océano del Norte (no «mar del Norte»); han/hun ante nombre propio («han Jo», «hun Seimke») no se traduce.
