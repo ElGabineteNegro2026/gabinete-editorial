@@ -21,3 +21,4 @@ Título publicado (tapa blanda B0HG8BDYDV, ISBN 9798194441433; ebook B0H6X8XTR5)
 - 28-12-2026, 20:11: el responsable ha enviado tapa blanda y ebook; KDP los tiene **en revisión**. Durante la revisión KDP no deja ver los archivos:
   falta confirmar que son los de la reedición (198 págs.) y no los «corregidos» anteriores (255 págs.).
 - 28-12-2026, 20:13: el responsable confirma que **hay licencia**. Resuelta esa parte de la consulta; el nombre del traductor no consta.
+- 28-12-2026, 20:14: el responsable confirma que los archivos enviados son los de la **reedición (198 págs.)**. En revisión en KDP.
