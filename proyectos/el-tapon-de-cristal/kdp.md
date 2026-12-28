@@ -4,7 +4,9 @@ Preparada por el Editor Jefe el 3-12-2026, en el orden de las pantallas de KDP. 
 Archivo Lupin, **Dossier V**. Traducción propia del francés (Maurice Leblanc, *Le Bouchon de cristal*, 1912).
 Prólogo, apéndice, cubierta y precio aprobados por el responsable (2 y 3-12-2026).
 **Envío: semana de KDP del 27 de diciembre de 2026 al 2 de enero de 2027** (adelantado por el responsable el 28-12-2026).
-Cotejo y lectura de corrección hechos; falta el ISBN, que se obtiene al crear la ficha.
+Cotejo y lectura de corrección hechos. ISBN 9798158074868. Borradores de tapa blanda y ebook completos en KDP (28-12-2026).
+Categorías puestas en KDP. Tapa blanda (las de *813*): Ficción clásica; Acción y aventura › Misterio; Thrillers policíacos › Atracos y robos.
+Ebook: Ficción clásica; Misterio y crímenes internacionales; Novela negra y suspense › Crímenes. Falta añadirlo a la serie (n.º 5) al publicar.
 
 ---
 

@@ -114,4 +114,7 @@ Párrafos cotejados con la fuente en VII-XIII: coinciden (XI: dirección del tel
 - El responsable aprueba EJ-46: «villa Marie-Thérèse» (10 apariciones), frase del prólogo sobre los nombres y *La aguja hueca* en
   el apéndice. Aplicadas. Maqueta regenerada: **268 páginas** (la cubierta no cambia), DOCX y EPUB regenerados.
 - Envío a KDP **adelantado a la semana del 27-12-2026 al 2-1-2027**. Se crean borradores de tapa blanda y ebook; publicar, con su visto bueno.
-- Pendiente: ISBN de KDP → créditos → regenerar el interior.
+- ISBN de tapa blanda (KDP): **9798158074868**, en los créditos; interior regenerado (268 páginas).
+- **Borradores completos en KDP (28-12-2026)**: tapa blanda TV39BH0C4BT (14,95 € con IVA) y ebook A1GPUPLHXJZBY5 (2,99 €, KDP Select).
+  Vista previa de KDP sin errores. Falta el visto bueno del responsable para publicar.
+- **Serie**: falta añadirlo a «El Archivo Lupin» como n.º 5; KDP lo aplica a la serie ya publicada, así que se hace al publicar.
