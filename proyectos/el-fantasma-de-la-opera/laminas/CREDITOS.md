@@ -17,6 +17,22 @@ Resolución: ≈ 2300 × 3100 px (≥ 300 ppp en 10 × 16 cm).
 
 **22-12-2026 · maqueta.** Ubicación: 1 → cap. X (baile de máscaras); 2 → cap. II (el desmayo de Christine en la gala);
 3 → cap. XIII (la lira de Apolo); 4 → cap. XXI (la cabeza de fuego en los sótanos); 5 → cap. XXIII (Erik al piano).
-**Retoque**: en las láminas 2-5 se eliminaron los desgarros y la línea del pliegue central (franja de ≈ 60-180 px a media
-altura) rellenando por interpolación vertical con la textura del papel de una franja intacta vecina; el resto del dibujo no
-se ha tocado. Los escaneos originales sin retocar se pueden volver a descargar de Internet Archive.
+
+**28-12-2026 · láminas 2-5 recompuestas** (sustituye al retoque del 22-12, que estiraba la textura del papel sobre el pliegue).
+En el escaneo de Internet Archive, el pliegue ocultaba entre el 9 y el 18 % de la altura de cada lámina doble: en la 5, la cabeza de
+Christine. Cada lámina se ha montado con las dos mitades de ese escaneo (JP2 originales, imágenes 0089-0090, 0197-0198,
+0281-0282 y 0325-0326) y, solo en la franja que faltaba, con otra reproducción completa de la misma lámina, alineada, con el tono
+igualado y grano añadido. **No se ha dibujado nada ni se ha usado IA.** Copias completas, en Wikimedia Commons (dominio público):
+
+| Lámina | Archivo en Commons (`File:…`) | Tamaño usado |
+|---|---|---|
+| 2 | `André Castaigne - The Phantom of the Opera - She staggered swooning.jpg` | 1280 × 1923 px |
+| 3 | `André Castaigne Fantôme Opéra2.jpg` | 413 × 642 px |
+| 4 | `André Castaigne - The Phantom of the Opera - A head of fire came toward them.jpg` | 1280 × 1903 px |
+| 5 | `André Castaigne Fantôme Opéra3.jpg` | 378 × 562 px |
+
+- La franja de las láminas 3 y 5 viene de copias pequeñas (≈ 100 ppp a tamaño de página) y es algo más suave que el resto.
+- En la 5, la figura de pie está cortada por arriba **en el original**: la copia completa es igual.
+- En la 2 se ha quitado además una mancha del ejemplar escaneado (arriba, sobre las columnas), que no está en la otra copia.
+- En las láminas 2 y 4 se ha quitado la línea del pliegue de la propia copia completa, clonando el grano vecino.
+- Hay otra copia de la 5 algo mayor (687 × 1024 px) en Flickr (usuario 57440551@N03, foto 15372328605), que no se pudo descargar.

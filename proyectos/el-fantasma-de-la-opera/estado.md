@@ -85,3 +85,14 @@
 
 ## Enviado a KDP
 - ASIN de la tapa dura dado por el responsable: **B0HX8XWMMF**. Contenido A+ preparado el 23-12-2026 (`aplus/`).
+
+## 28-12-2026 · Láminas 2-5 corregidas (interior nuevo, pendiente de resubir a KDP)
+- Encargo de Benjamín (`gabinete-coordinacion/traspasos/web-a-editor.md`): Christine salía sin cabeza en la lámina 5 (pág. 280).
+- Localizadas copias completas de las cuatro láminas dobles y restituida la franja que ocultaba el pliegue (`laminas/CREDITOS.md`).
+  También faltaba dibujo en la 2, la 3 y la 4 (págs. 28, 150 y 242).
+- Apéndice, «Sobre esta edición»: corregida la frase sobre el pliegue.
+- **Interior: 348 páginas, sin cambios; la cubierta sigue valiendo.** Índice con los mismos números. Por la plantilla actual, los
+  títulos largos ya no se parten con guion y el apéndice reparte algo distinto las págs. 342-344.
+- Solo tapa dura: no hay DOCX ni EPUB que corregir. El contenido A+ no usa la lámina 5; las vistas de la 3 y la 4 se hicieron con
+  las láminas anteriores.
+- **CONSULTA**: la resubida a KDP la aprueba y la hace el responsable (actualización: no consume cupo semanal).
