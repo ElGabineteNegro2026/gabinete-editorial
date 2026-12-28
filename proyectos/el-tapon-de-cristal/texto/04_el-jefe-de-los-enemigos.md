@@ -22,7 +22,7 @@ Pero tampoco parecía que ese misterio fuera para ella un motivo para entretener
 
 ¡Ay! Lupin no ignoraba que eso era imposible de probar y que debía dirigir sus esfuerzos hacia otro punto. Pero ¿hacia cuál? ¿Había que renunciar a la pista del tapón de cristal?
 
-No pudo decidirse. Su única distracción fue ir a Enghien, donde vivían Grognard y Le Ballu, y comprobar que habían desaparecido desde el asesinato de la villa María Teresa. Por lo demás, no se ocupó, ni quiso ocuparse, más que de Daubrecq.
+No pudo decidirse. Su única distracción fue ir a Enghien, donde vivían Grognard y Le Ballu, y comprobar que habían desaparecido desde el asesinato de la villa Marie-Thérèse. Por lo demás, no se ocupó, ni quiso ocuparse, más que de Daubrecq.
 
 Se negó incluso a entregarse a la menor consideración sobre los enigmas que se le planteaban: sobre la traición de Grognard y Le Ballu, sobre su relación con la dama de los cabellos grises, sobre el espionaje del que era objeto él personalmente.
 

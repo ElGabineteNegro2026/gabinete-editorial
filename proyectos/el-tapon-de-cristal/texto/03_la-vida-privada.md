@@ -478,7 +478,7 @@ Ya en su casa de la calle Chateaubriand, Lupin, después de lavarse la cara ensa
 
 Maquinalmente, para distraerse, cogió el correo de la tarde y rasgó la faja de un periódico. Entre las últimas noticias leyó estas líneas:
 
-«Caso de la villa María Teresa. Se ha descubierto por fin la verdadera identidad de Vaucheray, uno de los presuntos asesinos del criado Léonard. Se trata de un bandido de la peor especie, reincidente, condenado ya dos veces en rebeldía, con otro nombre, por asesinato.
+«Caso de la villa Marie-Thérèse. Se ha descubierto por fin la verdadera identidad de Vaucheray, uno de los presuntos asesinos del criado Léonard. Se trata de un bandido de la peor especie, reincidente, condenado ya dos veces en rebeldía, con otro nombre, por asesinato.
 
 »No cabe duda de que se acabará descubriendo también el verdadero nombre de su cómplice Gilbert. En cualquier caso, el juez de instrucción está resuelto a remitir el caso cuanto antes a la sala de acusación.
 

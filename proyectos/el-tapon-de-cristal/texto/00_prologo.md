@@ -78,7 +78,7 @@ Y en que un chantajista podía ser más poderoso que un ministro.
 
 **ESTA EDICIÓN**
 
-Ofrecemos una traducción nueva, hecha para el Archivo Lupin a partir del texto francés de 1912. Conservamos, como en los volúmenes anteriores, la forma francesa del nombre de Arsène Lupin y la de los demás personajes, y hemos procurado mantener el ritmo de folletín de la prosa de Leblanc: sus diálogos entrecortados, sus puntos suspensivos, sus exclamaciones, su gusto por el giro inesperado al final de cada capítulo.
+Ofrecemos una traducción nueva, hecha para el Archivo Lupin a partir del texto francés de 1912. Conservamos la forma francesa de los nombres de Arsène Lupin y de los demás personajes, y hemos procurado mantener el ritmo de folletín de la prosa de Leblanc: sus diálogos entrecortados, sus puntos suspensivos, sus exclamaciones, su gusto por el giro inesperado al final de cada capítulo.
 
 **EL TAPÓN Y LA LLAVE**
 

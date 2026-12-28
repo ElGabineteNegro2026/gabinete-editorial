@@ -300,7 +300,7 @@ Prasville se había puesto en pie, con aire absolutamente atónito.
 
 —Sí —dijo ella.
 
-—¡Los asesinos de la villa María Teresa! ¡Los que tienen que morir mañana!
+—¡Los asesinos de la villa Marie-Thérèse! ¡Los que tienen que morir mañana!
 
 —Sí, esos mismos —dijo ella, alzando la voz—. Pido, exijo su indulto.
 

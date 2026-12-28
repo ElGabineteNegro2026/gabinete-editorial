@@ -22,7 +22,7 @@ Eran Gilbert y Vaucheray. Gilbert, un muchacho de veinte o veintidós años, de 
 
 —En ese caso, ¿tenemos libertad para actuar?
 
-—Completa. La villa María Teresa es nuestra.
+—Completa. La villa Marie-Thérèse es nuestra.
 
 Como el chófer seguía en su asiento, Lupin le dijo:
 
@@ -82,7 +82,7 @@ Guardó silencio un momento y prosiguió:
 
 —¿Es aquella villa que se ve allá, rodeada de un parque?
 
-—Sí, la villa María Teresa. Y como las otras dos, cuyos jardines la rodean, llevan una semana deshabitadas, tenemos todo el tiempo del mundo para llevarnos lo que nos apetezca. Y le juro, jefe, que vale la pena.
+—Sí, la villa Marie-Thérèse. Y como las otras dos, cuyos jardines la rodean, llevan una semana deshabitadas, tenemos todo el tiempo del mundo para llevarnos lo que nos apetezca. Y le juro, jefe, que vale la pena.
 
 Lupin rezongó:
 

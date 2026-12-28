@@ -3,8 +3,8 @@
 Preparada por el Editor Jefe el 3-12-2026, en el orden de las pantallas de KDP. Mercado principal: Amazon.es.
 Archivo Lupin, **Dossier V**. Traducción propia del francés (Maurice Leblanc, *Le Bouchon de cristal*, 1912).
 Prólogo, apéndice, cubierta y precio aprobados por el responsable (2 y 3-12-2026).
-**Envío: semana de KDP del 3 al 9 de enero de 2027** (ritmo de 2 novedades por semana). No crear el borrador antes del
-domingo 3. Antes del envío: cotejo con la edición Lafitte (1912), lectura de corrección e ISBN.
+**Envío: semana de KDP del 27 de diciembre de 2026 al 2 de enero de 2027** (adelantado por el responsable el 28-12-2026).
+Cotejo y lectura de corrección hechos; falta el ISBN, que se obtiene al crear la ficha.
 
 ---
 

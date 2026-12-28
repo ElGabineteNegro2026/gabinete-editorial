@@ -24,7 +24,7 @@ Traducción propia del francés para el Archivo Lupin (Dossier V), iniciada el 3
   como en el texto de 813 para Lupin y Sholmès. **CONSULTA**: los Dossiers anteriores hispanizan los nombres de
   pila (813: «Rodolfo Kesselbach»). Si el responsable prefiere hispanizar (Gilberto, Clarisa, Victoria, Alejo
   Daubrecq, Santiago…), es un reemplazo global.
-- Topónimos: villa María Teresa (villa Marie-Thérèse); calles y avenidas en español con nombre francés
+- Topónimos: «villa Marie-Thérèse», en francés (decisión del 28-12-2026); calles y avenidas en español con nombre francés
   (calle Matignon, avenida Victor-Hugo); *square* en cursiva; «la Sûreté» sin cursiva (como en el prólogo de 813);
   «la Santé», «el Palacio de Justicia», «el Elíseo», «la Cámara».
 - Tratamiento: Lupin tutea a sus hombres; ellos le hablan de usted y lo llaman «jefe» (*patron*). Plural
@@ -55,6 +55,6 @@ Traducción propia del francés para el Archivo Lupin (Dossier V), iniciada el 3
 - **VIII. La torre de los Dos Amantes** (cap08): completo. Original 4.884. **«Marie» se mantiene en francés** (no «María»): es el principio de «Maryland» (clave que se resuelve en el cap. XI). «chauffeurs» (bandidos que tostaban los pies a sus víctimas) en cursiva con breve glosa integrada.
 - **IX. En las tinieblas** (cap09): completo. Original 5.457. Presente narrativo inicial conservado. «pneumatique» → «carta neumática»; «inspecteur principal» → «inspector jefe»; «sleeping» → «coche cama». Las palabras recortadas de la carta de Clarisse se marcan con «———».
 - **X. ¿Extra-dry?** (cap10): completo. Original 4.560. *Extra-dry*, *tête-à-tête*, *maître*, *music-hall*, *maxixe* («matchiche») en cursiva; «Allons, enfants de la patrie» y «Laïtou» en francés. El diario de Jacob, entre comillas con »  de continuación y fechas en cursiva. «Nouméa» → Numea.
-- **XI. La cruz de Lorena** (cap11): completo. Original 6.272. «la Régie / Contributions Indirectes» → «el Estanco / Contribuciones Indirectas». La dirección del telegrama a Prasville (dos líneas en el original) va en una. Titular de prensa centrado en negrita. «Assassins de la villa Marie-Thérèse» → villa María Teresa (como en el cap. I).
+- **XI. La cruz de Lorena** (cap11): completo. Original 6.272. «la Régie / Contributions Indirectes» → «el Estanco / Contribuciones Indirectas». La dirección del telegrama a Prasville (dos líneas en el original) va en una. Titular de prensa centrado en negrita. «Assassins de la villa Marie-Thérèse» → villa Marie-Thérèse (como en el cap. I).
 - **XII. El cadalso** (cap12): completo. Original 4.387. «bois de justice» → «guillotina»; «brigadier» → «cabo»; separador ⁂ → `***`. Tarjeta final del señor Nicole centrada.
 - **XIII. La última batalla** (cap13): completo. Original 7.440. «Gare à la salamandre» (estufa) → «¡Ojo con la estufa!»; «oie blanche» → «colegiala». Se omiten la palabra «fin» y las dos notas finales del folletín. Primera persona del narrador conservada en el epílogo.

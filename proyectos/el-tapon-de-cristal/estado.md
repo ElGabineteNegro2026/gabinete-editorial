@@ -109,3 +109,9 @@ Párrafos cotejados con la fuente en VII-XIII: coinciden (XI: dirección del tel
 - CONSULTAS: (1) «villa María Teresa» → ¿«villa Marie-Thérèse»?; (2) frase del prólogo sobre la forma francesa de los
   nombres «como en los volúmenes anteriores» (inexacta respecto a *813*).
 - Pendiente: ISBN; `novedades/para-redes.md`; envío a KDP semana del 3-9 de enero de 2027.
+
+## Correcciones finales (28-12-2026)
+- El responsable aprueba EJ-46: «villa Marie-Thérèse» (10 apariciones), frase del prólogo sobre los nombres y *La aguja hueca* en
+  el apéndice. Aplicadas. Maqueta regenerada: **268 páginas** (la cubierta no cambia), DOCX y EPUB regenerados.
+- Envío a KDP **adelantado a la semana del 27-12-2026 al 2-1-2027**. Se crean borradores de tapa blanda y ebook; publicar, con su visto bueno.
+- Pendiente: ISBN de KDP → créditos → regenerar el interior.

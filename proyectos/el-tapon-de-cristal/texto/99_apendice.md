@@ -1,6 +1,6 @@
 Con *El tapón de cristal*, Maurice Leblanc devolvió a Arsène Lupin al combate después de la derrota de *813* y lo enfrentó a un adversario de una especie nueva: no un detective, sino un chantajista.
 
-La novela apareció por entregas en el diario parisino *Le Journal* entre el 25 de septiembre y el 9 de noviembre de 1912, y ese mismo año fue publicada en volumen por Pierre Lafitte, el editor de toda la serie. Es la quinta gran entrega de las aventuras del caballero ladrón, después de *Arsène Lupin, caballero ladrón* (1907), *Arsène Lupin contra Herlock Sholmès* (1908), *La Aguja Hueca* (1909) y *813* (1910).
+La novela apareció por entregas en el diario parisino *Le Journal* entre el 25 de septiembre y el 9 de noviembre de 1912, y ese mismo año fue publicada en volumen por Pierre Lafitte, el editor de toda la serie. Es la quinta gran entrega de las aventuras del caballero ladrón, después de *Arsène Lupin, caballero ladrón* (1907), *Arsène Lupin contra Herlock Sholmès* (1908), *La aguja hueca* (1909) y *813* (1910).
 
 **EL LADRÓN DESPUÉS DE LA DERROTA**
 

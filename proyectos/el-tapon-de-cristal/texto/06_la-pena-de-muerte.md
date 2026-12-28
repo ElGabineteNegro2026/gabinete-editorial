@@ -234,7 +234,7 @@ Lupin prosiguió, al cabo de un instante:
 
 Lupin sacó de un cuaderno un pliego doble de papel de oficio, que desdobló y tendió a Daubrecq diciendo:
 
-—Aquí tienes el inventario exacto y detallado, con números de orden, de los objetos que mis amigos y yo nos llevamos de tu villa María Teresa, sita a orillas del lago de Enghien. Hay, como ves, ciento trece números. De esos ciento trece objetos, sesenta y ocho, los que llevan los números marcados con una cruz roja, se han vendido y enviado a América. Los demás, cuarenta y cinco por tanto, siguen en mi poder hasta nueva orden. Por lo demás, son los más hermosos. Te los ofrezco a cambio de la entrega inmediata del niño.
+—Aquí tienes el inventario exacto y detallado, con números de orden, de los objetos que mis amigos y yo nos llevamos de tu villa Marie-Thérèse, sita a orillas del lago de Enghien. Hay, como ves, ciento trece números. De esos ciento trece objetos, sesenta y ocho, los que llevan los números marcados con una cruz roja, se han vendido y enviado a América. Los demás, cuarenta y cinco por tanto, siguen en mi poder hasta nueva orden. Por lo demás, son los más hermosos. Te los ofrezco a cambio de la entrega inmediata del niño.
 
 Daubrecq no pudo contener un gesto de sorpresa.
 
