@@ -132,7 +132,7 @@ podría entrar en KDP Select.
 
 | Campo | Valor |
 |---|---|
-| Detalles | Idénticos a la tapa blanda |
+| Detalles | Idénticos a la tapa blanda. Categorías Kindle elegidas (28-12-2026): Ciencia ficción, fantasía y terror › Ciencia ficción › Relatos cortos; … › Terror › Cósmico y espeluznante; Literatura y ficción › Cuentos |
 | ISBN | Ninguno (KDP asigna ASIN) |
 | Manuscrito | `ebook/la-niebla-del-26-de-octubre_kindle_create.docx` (→ KPF) o `ebook/la-niebla-del-26-de-octubre.epub` (regenerar con la portada nueva) |
 | Portada | `cubierta/la-niebla-del-26-de-octubre_portada_ebook.jpg` (1600 × 2560 px, la nueva) |
