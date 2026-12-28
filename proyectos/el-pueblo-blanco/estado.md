@@ -8,3 +8,12 @@ Título publicado (tapa blanda B0HG8BDYDV, ISBN 9798194441433; ebook B0H6X8XTR5)
 - El interior no se guarda en este repositorio público.
 - 28-12-2026: cubierta de tapa blanda y portada de ebook corregidas, subidas a KDP y guardadas **sin publicar**.
 - Pendiente (responsable): interior de tapa blanda, KPF del ebook, declaración de IA y publicar.
+
+## 28-12-2026 · Reedición (encargo del responsable)
+- Cubierta adaptada al estilo de la casa e interior reeditado: corregir lo que esté mal **sin entrar a fondo en la traducción** y plantilla de la casa.
+- Hecho: cubierta de Límite Abisal con la misma imagen (**provisional**, 196 págs., 12,740 in); texto pasado a la maqueta (de 255 a unas 196 págs.);
+  ortotipografía automática (rayas, «…», comillas, «solo», demostrativos, 31 párrafos cortados).
+- Los créditos decían «texto en dominio público»: Machen (†1947) no lo está en España hasta 2028; pasa a «publicada con la licencia correspondiente».
+- Falta: lectura de corrección completa; llamadas de nota sin nota («[2]», «[3]»…); apéndice (*Vinum Sabbati* **es** «El polvo blanco»; quitar «Próximo título»);
+  cubierta con las páginas finales; ficha KDP. Texto solo en `gabinete-coordinacion/privado/el-pueblo-blanco/`.
+- CONSULTA: origen y licencia de las traducciones, y crédito; origen de la imagen de cubierta (declaración de IA).

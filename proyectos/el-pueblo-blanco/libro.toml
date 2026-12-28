@@ -1,0 +1,31 @@
+# El pueblo blanco y otros relatos de lo innombrable · Límite Abisal XI (publicado: ISBN 9798194441433, ASIN B0HG8BDYDV).
+# Reedición (decisión del responsable, 28-12-2026): corrección del texto publicado sin rehacer la traducción, plantilla de la
+# casa y cubierta de Límite Abisal. El texto está solo en gabinete-coordinacion/privado/el-pueblo-blanco/texto/: se copia a
+# texto/ para maquetar y se borra después (no se sube a este repositorio público).
+coleccion = "limite-abisal"
+titulo = "El pueblo blanco"
+subtitulo = "y otros relatos de lo innombrable"
+autor = "Arthur Machen"
+volumen = "XI"
+isbn = "9798194441433"
+isbn_ebook = ""
+creditos_obra = [
+  "Títulos originales: «The White People» · «Out of the Earth» · «The Children of the Pool» · «The Red Hand» · «The Inmost Light» · «The Novel of the White Powder» · «The Shining Pyramid»",
+  "Arthur Machen (1863-1947). Edición publicada con la licencia correspondiente.",
+  "Edición revisada, 2026.",
+]
+nota_dp = "Textos publicados con la licencia correspondiente."
+capitulos_en_impar = false
+
+[cubierta]
+# Misma imagen de portada que la edición publicada, extraída de su PDF (995 × 1581 px) y ampliada.
+ilustracion = "cubierta/ilustracion_cubierta_anterior_x2.png"
+grabado = false
+encuadre = [0.5, 0.5]
+titulo_portada = "EL PUEBLO|BLANCO"
+subtitulo_portada = "y otros relatos de lo innombrable"
+papel = "crema"
+paginas = 0
+sinopsis = "Una niña anota en un libro verde los caminos que no aparecen en ningún mapa y los juegos que le enseñó su niñera. Quien lo lee después comprende lo que ella no llegó a comprender.\n\nUna mano roja dibujada con tiza en una calle de Londres. Un polvo blanco servido en una farmacia. Unas piedras que alguien ordena de noche, junto a una casa de campo. En las colinas de Gales sobrevive un pueblo más antiguo que el nuestro.\n\nSiete relatos de Arthur Machen, a quien Lovecraft contó entre los maestros modernos del horror sobrenatural."
+cita = "«La brujería y la santidad son las únicas realidades»."
+cita_autor = "Arthur Machen"
