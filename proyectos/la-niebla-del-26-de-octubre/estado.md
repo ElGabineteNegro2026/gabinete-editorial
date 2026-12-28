@@ -130,3 +130,9 @@ Propuesta **única** (instrucción del responsable del 3-12-2026: como máximo u
 - CONSULTA: aprobar la cubierta; aprobar el párrafo añadido al prólogo sobre «El viaje inmóvil» y la frase del apéndice sobre Jim.
 - `kdp.md` al día (286 págs.).
 - **3-12-2026: cubierta aprobada** por el responsable (definitiva, generada con la API). Revisión humana de la traducción confirmada (declaración de IA).
+
+## Ficha en KDP (28-12-2026)
+- Borrador de tapa blanda creado y guardado (id `0DJSFSWH76R`), **sin enviar a publicar**: falta el visto bueno del responsable.
+- ISBN gratuito de KDP: **9798158033667**, puesto en los créditos; interior, DOCX y EPUB regenerados (286 págs.).
+- Interior y cubierta subidos; vista previa de KDP aprobada sin errores señalados.
+- Sin serie (en KDP no existe «Límite Abisal»). Ebook: ficha pendiente de crear.

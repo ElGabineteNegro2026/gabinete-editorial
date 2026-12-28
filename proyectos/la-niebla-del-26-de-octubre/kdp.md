@@ -5,7 +5,7 @@ Límite Abisal, **vol. XXI**. Traducción propia del francés de once relatos de
 volumen (3-12-2026) y precio de la tapa blanda (16-12-2026, DC-14) aprobados por el responsable.
 **Envío: semana de KDP del 27 de diciembre de 2026 al 2 de enero de 2027.** No crear el borrador antes del domingo 27.
 
-**Pendiente antes de subir**: el ISBN. Cubierta aprobada el 3-12-2026; lectura de corrección hecha el 14-12-2026. Maqueta: 286 páginas, con «El viaje inmóvil».
+**Borrador creado en KDP el 28-12-2026** (id `0DJSFSWH76R`), ISBN de tapa blanda **9798158033667**; sin enviar a publicar. Cubierta aprobada el 3-12-2026; lectura de corrección hecha el 14-12-2026. Maqueta: 286 páginas, con «El viaje inmóvil».
 
 ---
 
@@ -16,7 +16,7 @@ volumen (3-12-2026) y precio de la tapa blanda (16-12-2026, DC-14) aprobados por
 | Idioma | Español |
 | Título | `La niebla del 26 de octubre` |
 | Subtítulo | `y otras historias singulares` (como en la portadilla y la cubierta). Las palabras de búsqueda (Renard, ciencia ficción, horror) van en la descripción y en las palabras clave. |
-| Serie | `Límite Abisal (El Gabinete Negro)`, n.º **21** (vol. XXI, aprobado el 3-12-2026) |
+| Serie | `Límite Abisal (El Gabinete Negro)`, n.º **21** (vol. XXI, aprobado el 3-12-2026). **No añadida (28-12-2026)**: esa serie no existe en KDP; crearla es decisión del responsable. |
 | Número de edición | (vacío) |
 | Autor principal | `Maurice` `Renard` (exactamente así, como en *El peligro azul*, para que Amazon una los dos libros en su página de autor) |
 | Colaboradores | Rol «Traductor»: `El Gabinete Negro` (opcional; el crédito ya figura en el libro). |
@@ -45,12 +45,12 @@ No se dice «primera traducción al español» ni «inédito»: no está confirm
 <li><i>La cantante</i></li>
 <li><i>El hombre de cuerpo sutil</i></li>
 <li><i>La gloria del Comacchio</i></li>
+<li><i>El viaje inmóvil</i></li>
 <li><i>La cita</i></li>
 <li><i>El singular destino de Bouvancourt</i></li>
 <li><i>La muerte y la caracola</i></li>
 <li><i>Castillo encantado</i></li>
 <li><i>El rumor en la montaña</i></li>
-<li><i>El viaje inmóvil</i></li>
 </ul>
 <h4>Una edición para leer y para conservar</h4>
 <ul>
@@ -63,7 +63,7 @@ No se dice «primera traducción al español» ni «inédito»: no está confirm
 <p><i>La niebla del 26 de octubre</i> es el volumen XXI de la colección <b>Límite Abisal</b> de El Gabinete Negro, dedicada al horror cósmico, metafísico y <i>weird</i>.</p>
 ```
 
-Unos 2.600 caracteres. Revisar la lista cuando esté fijado el título y el lugar de «El viaje inmóvil» en el índice.
+Unos 2.600 caracteres. Lista en el orden del índice.
 
 ---
 
@@ -73,7 +73,11 @@ Unos 2.600 caracteres. Revisar la lista cuando esté fijado el título y el luga
 2. **Ciencia ficción y fantasía › Ciencia ficción › Clásicos**
 3. **Literatura y ficción › Antologías y relatos cortos** (o «Relatos cortos (un solo autor)»)
 
-Alternativa: «Literatura y ficción › Terror › Ocultismo y sobrenatural». Las mismas en tapa blanda y ebook.
+**Elegidas en KDP (28-12-2026)**, porque los nombres anteriores no existen en Amazon.es: Fantasía y ciencia ficción › Ciencia
+ficción › Relatos breves; Literatura y ficción › Ficción por género › Terror › Cósmico y espeluznante; Literatura y ficción ›
+Historias cortas y antologías › Historias cortas.
+
+Alternativa: «Terror › Místico y sobrenatural». Las mismas en tapa blanda y ebook.
 
 ---
 
@@ -97,7 +101,7 @@ Aprobadas por el responsable el 23-12-2026 (DC-17).
 
 | Campo | Valor |
 |---|---|
-| ISBN | ISBN gratuito de KDP. Pasárselo al Editor Jefe para ponerlo en los créditos (`isbn`; `isbn_ebook = ""`) y regenerar el interior antes de subirlo. |
+| ISBN | **9798158033667** (gratuito de KDP, 28-12-2026), ya en los créditos. |
 | Tinta y papel | Blanco y negro, **papel crema** |
 | Tamaño | 6 × 9 in, **sin sangrado** |
 | Acabado | **Mate**, como el resto de la colección |
@@ -105,6 +109,7 @@ Aprobadas por el responsable el 23-12-2026 (DC-17).
 | Cubierta | `cubierta/la-niebla-del-26-de-octubre_cubierta_kdp.pdf` (generada con la API de OpenAI, aprobada el 3-12-2026): KDP debe pedir **12,965 × 9,250 in** (lomo 0,715 in, 286 págs. en crema). Si pide otra medida, no subirla y avisar al Editor Jefe. |
 | Territorios | Todos |
 | Precio (aprobado el 16-12-2026, DC-14) | **14,95 €** (Amazon.es, IVA incluido; el mismo PVP en la tienda web, por la ley del precio fijo) · Amazon.com **14,99 $** · Reino Unido **12,99 £** · resto de mercados en euros: **14,95 €** |
+| Precio de lista en KDP (sin IVA, 28-12-2026) | ES e IT 14,37 € (queda en 14,94 €; con 14,38 € pasa a 14,96 €) · BE 14,10 € · DE 13,97 € · FR 14,17 € · IE 14,95 € · NL 13,72 € (14,95 € con IVA) · resto, conversión automática |
 | Distribución ampliada | No |
 
 ---
