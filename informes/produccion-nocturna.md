@@ -56,3 +56,5 @@ retoma la primera tarea no terminada de esta cola. Al terminar una tarea, se mar
 - 26-12-2026: ***El libro de la locura*** (268 págs.), ***La condesa de Cagliostro*** (266 págs.) y ***El draug*** (216 págs.), completos hasta la propuesta de cubierta; 1 imagen de OpenAI
   (*El draug*). *El libro de los amantes muertos*: sin trabajo pendiente de producción (EJ-55). Aplicadas DC-18 y DC-19 en los `kdp.md`. `libro.typ`: los títulos de relato ya no se
   parten con guion. La cubierta de tapa dura necesita `pip install scipy`. *El ojo invisible* sigue a la espera de EJ-47. Siguiente tarea: ***La Praga de las tinieblas*** (21-27 feb.).
+- 28-12-2026 (revisión semanal, de día): sin commits de producción nocturna desde el 26-12. La cola va siete semanas por delante de los envíos (hechos hasta el
+  14-20 feb.). Sigue siendo la siguiente tarea ***La Praga de las tinieblas***; *El ojo invisible*, a la espera de EJ-47, es el único título de enero sin terminar.

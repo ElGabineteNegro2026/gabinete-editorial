@@ -1,12 +1,12 @@
-# Catálogo publicado (tienda, 21-12-2026)
+# Catálogo publicado (tienda, 28-12-2026)
 
 Se actualiza en cada revisión semanal desde la API de la tienda.
-Fuente: `https://elgabinetenegro.com/wp-json/wc/store/v1/products?per_page=100` (52 productos, 50 libros).
-Comprobado el 21-12-2026 (frente al 14-12): **altas** de *La guerra de los mundos* (27,95 €) y *El huésped de Drácula* (12,99 €);
-**cambios de precio**: *Carmilla* 10,95 € (antes 8,99 €), *El gran dios Pan* 10,49 € (antes 7,99 €) y *Narraciones del abismo*
-10,39 € (antes 0,00 €); **bajas** en la tienda: los productos no editoriales salvo el cuaderno *Archivo 13* y el curso (antes 10, ahora 2).
+Fuente: `https://elgabinetenegro.com/wp-json/wc/store/v1/products?per_page=100` (54 productos, 52 libros).
+Comprobado el 28-12-2026 (frente al 21-12): **altas** de *El fantasma de la Ópera* (27,95 €) y *Bajo la luz roja* (14,95 €); sin cambios de
+precio ni bajas.
 
-## Colección Archivo Arcano (7)
+## Colección Archivo Arcano (8)
+- El fantasma de la Ópera: Con las ilustraciones originales de André Castaigne — 27,95 € (alta 12-2026)
 - La guerra de los mundos: Con las ilustraciones originales de Warwick Goble — 27,95 € (alta 12-2026)
 - El libro de las momias: Relatos de momias y maldiciones del antiguo Egipto, de Poe a Lovecraft — 24,95 €
 - El libro de los licántropos: Historias de hombres lobo, de Petronio a Saki — 24,95 €
@@ -21,7 +21,8 @@ Comprobado el 21-12-2026 (frente al 14-12): **altas** de *La guerra de los mundo
 - Arsène Lupin contra Herlock Sholmès (El Archivo Lupin nº 2) — 13,95 €
 - Arsène Lupin, caballero ladrón (El Archivo Lupin) — 13,95 €
 
-## Colección Cámara Sellada (18)
+## Colección Cámara Sellada (19)
+- Bajo la luz roja. Cuentos crueles — 14,95 € (alta 12-2026)
 - El huésped de Drácula y otros relatos sobrenaturales — 12,99 € (alta 12-2026)
 - Noche de difuntos: Antología esencial del relato gótico y de fantasmas — 19,95 €
 - Belfegor, el fantasma del Louvre — 15,49 €
@@ -68,12 +69,11 @@ Comprobado el 21-12-2026 (frente al 14-12): **altas** de *La guerra de los mundo
 - Cómo escribir relatos de horror cósmico (Cursos)
 - Archivo 13: Cuaderno de Investigación Paranormal (Cuadernos, Objetos del Gabinete)
 
-## Anunciados y próximos envíos a KDP (21-12-2026)
-- En Amazon, aún no en la tienda web: *Terror from the Deep* y *Older Than the Church* (BCC 1 y 2), tapas duras ilustradas de
-  *Noche de difuntos*, *Lo que yace eternamente* y *El gran dios Pan* (edición especial), *Carmilla y los casos del doctor
-  Hesselius* (Bibliotheca Arcana I).
-- 20-26 dic.: *The Witch's Mark* (BCC 3) y *Bajo la luz roja* (Cámara Sellada XVIII), listos salvo ISBN.
-- 27 dic.-2 ene.: *La niebla del 26 de octubre* (Límite Abisal XXI) y *El fantasma de la Ópera* (Archivo Arcano VIII, tapa dura).
+## Anunciados y próximos envíos a KDP (28-12-2026)
+- En Amazon, aún no como producto propio en la tienda web: la línea en inglés (BCC 1, 2 y 3) y la tapa dura de *El gran dios Pan y La luz
+  interior*. Las tapas duras ilustradas de *Noche de difuntos* y *Lo que yace eternamente* se mencionan en las fichas de sus tapas blandas.
+- 27 dic.-2 ene.: *La niebla del 26 de octubre* (Límite Abisal XXI), a falta de ISBN.
+- 3-9 ene.: *El tapón de cristal* (Archivo Lupin V), a falta de ISBN y EJ-46.
 - Enero y siguientes: ver `gabinete-coordinacion/calendario.md`.
 
 ## Derechos
