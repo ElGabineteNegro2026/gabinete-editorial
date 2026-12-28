@@ -137,3 +137,4 @@ Propuesta **única** (instrucción del responsable del 3-12-2026: como máximo u
 - Interior y cubierta subidos; vista previa de KDP aprobada sin errores señalados.
 - Sin serie (en KDP no existe «Límite Abisal»). Ebook: borrador creado y guardado el 28-12 (id `A1PMOT18SECS4P`): EPUB, DRM, KDP Select, 70 %,
   2,99 € · 2,99 $ · 2,49 £; vista previa revisada (once relatos en el índice). Sin enviar a publicar.
+- **Publicada el 28-12-2026** por el responsable: tapa blanda B0HY3MGWKY y ebook B0HY3JX36K, en línea.
