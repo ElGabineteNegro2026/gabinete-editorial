@@ -95,4 +95,5 @@
   títulos largos ya no se parten con guion y el apéndice reparte algo distinto las págs. 342-344.
 - Solo tapa dura: no hay DOCX ni EPUB que corregir. El contenido A+ no usa la lámina 5; las vistas de la 3 y la 4 se hicieron con
   las láminas anteriores.
-- **CONSULTA**: la resubida a KDP la aprueba y la hace el responsable (actualización: no consume cupo semanal).
+- **Interior corregido publicado en KDP**, confirmado por el responsable el 29-12-2026. Nada pendiente. En la próxima revisión, cerrar el
+  traspaso del 28-12 en `gabinete-coordinacion/traspasos/web-a-editor.md`, que aún dice «falta la resubida».
