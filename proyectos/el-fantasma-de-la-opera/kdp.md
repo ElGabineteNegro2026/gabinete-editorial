@@ -98,7 +98,7 @@ Revisión: a los 30 y a los 90 días.
 | Pregunta | Respuesta |
 |---|---|
 | Texto | **Sí: «algunas secciones, con edición extensa»**. El prólogo y el apéndice los redactó el Editor Jefe (Claude, IA de Anthropic). |
-| Imágenes | **Sí**: la ilustración de la cubierta se generó con la API de OpenAI (17-12-2026; detalles en rojo añadidos el 21-12-2026). Las 5 láminas interiores son de André Castaigne, de dominio público (`laminas/CREDITOS.md`); el pliegue central de cuatro de ellas se retocó digitalmente. |
+| Imágenes | **Sí**: la ilustración de la cubierta se generó con la API de OpenAI (17-12-2026; detalles en rojo añadidos el 21-12-2026). Las 5 láminas interiores son de André Castaigne, de dominio público (`laminas/CREDITOS.md`); en cuatro de ellas, la franja central que ocultaba el pliegue se completó con otra reproducción de la misma lámina (28-12-2026), sin IA. |
 | Traducción | **Sí, con edición extensa**: traducción hecha por Claude (IA de Anthropic). La declaración la completa el responsable. |
 
 ---
