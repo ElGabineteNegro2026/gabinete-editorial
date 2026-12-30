@@ -59,3 +59,7 @@
   La cubierta publicada mide 14,753 in: comprobar con la plantilla de KDP de 396 págs. antes de subirla. Pendiente de
   aprobación; la resubida de cubierta no consume cupo.
 - 16-12-2026: **cubierta nueva aprobada** por el responsable. Es ahora `cubierta/el-libro-de-las-casas-encantadas_cubierta_tapa_dura.pdf` (y la portada de ebook); la anterior queda como `…_anterior`.
+
+## 30-12-2026 · Cubierta con el título grande
+- **Aprobada** por el responsable: título en tres líneas, legible en miniatura. Archivos `cubierta/…_titulo_grande.*`; `libro.toml` ya la genera.
+- **NO cargar en KDP hasta que el responsable lo indique.** Hasta entonces no sustituye a la cubierta sin sufijo.

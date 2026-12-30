@@ -44,11 +44,18 @@ apendice_imagenes = [
 ]
 
 [cubierta_maestra]
+margen_titulo = 0.95
+cuerpo_menor = 26
+cuerpos_titulo = [62, 56]
+aire_lineas = 0.13
+ancla_ilustracion = 0.1
+escala_ilustracion = 0.88
+fundido_arriba = 0.10
 # Edición publicada: 14,579 × 10,417 in, lomo 1,004 in, 326 págs. (cubierta guardada como …_326pags.pdf).
 paginas = 308            # reedición (16-12-2026): lomo PROVISIONAL hasta tener la plantilla de KDP de 308 págs.
 volumen = "III"
 autores = "Jacobs · Stevenson · Poe · Gautier · Mérimée|M. R. James · Crawford · Conan Doyle · Wells"
-titulo = "~El libro de los|Objetos malditos"
+titulo = "~El libro de los|Objetos|malditos"
 lomo = "El libro de los|objetos malditos"
 ilustracion = "cubierta/ilustracion_20261215_1042_1.png"   # API de OpenAI (gpt-image-2), 15-12-2026 (1 imagen)
 gancho = "Hay objetos que nunca deberían haber llegado a nuestras manos"

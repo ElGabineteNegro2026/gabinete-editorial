@@ -8,6 +8,7 @@ Usa la misma sección [cubierta_maestra] de libro.toml que scripts/cubierta_arch
   aire_subtitulo      espacio entre título y subtítulo, en pulgadas (0.05; con títulos de una sola línea, 0.20)
   margen_titulo, cuerpo_menor, cuerpos_titulo, aire_lineas   título grande, legible en miniatura (30-12-2026; ver Cultos
                       prohibidos): margen lateral total (1.5 in), cuerpo de la línea «~» (24 pt), cuerpos de las demás, aire (0.04 in)
+  escala_ilustracion, fundido_arriba   ilustración más estrecha para que se vea más alta (1.0; 0.22)
   ilustracion_contra  imagen para el eco de la contracubierta (por defecto, el pie de `ilustracion`)
 Diseño: marco dorado de filigrana (colecciones/recursos/archivo-arcano/marco_dracula_ia.png, generado con la API de OpenAI)
 recompuesto por tramos para cada tamaño; fondo de bucarán; autores en oro, título en marfil con desgaste suave, subtítulo en
@@ -165,8 +166,9 @@ def main():
     iw = fw - 0.30
     tit_fin = fy + Y_TIT + th / P                                   # fin del bloque de título (in)
     v0 = tit_fin - 0.25; v1 = fy + fh - 0.72; ih_top = v1 - v0      # la ilustración ocupa todo lo que queda
-    lienzo = aclarar(lienzo, ilustracion_fundida(ilu, round(iw * P), round(ih_top * P), arriba=0.22, lados=0.08, abajo=0.08, ancla=float(cfg.get("ancla_ilustracion", 0.15))),
-                     round((fx_p + 0.15) * P), round(v0 * P))
+    ip = iw * float(cfg.get("escala_ilustracion", 1.0))             # < 1: ventana más estrecha, se ve más alto de la ilustración
+    lienzo = aclarar(lienzo, ilustracion_fundida(ilu, round(ip * P), round(ih_top * P), arriba=float(cfg.get("fundido_arriba", 0.22)), lados=0.08, abajo=0.08, ancla=float(cfg.get("ancla_ilustracion", 0.15))),
+                     round((fx_p + 0.15 + (iw - ip) / 2) * P), round(v0 * P))
     y_pie_c = min(fy + fh - 0.66, 0.709 + 9 - 0.25 - 1.2 - 0.30)   # «EL GABINETE NEGRO», por encima del código de barras
     ch = 2.6                                                        # contracubierta: eco de la ilustración al pie
     lienzo = aclarar(lienzo, ilustracion_fundida(dir_proy / cfg.get("ilustracion_contra", cfg["ilustracion"]), round(iw * P), round(ch * P), arriba=0.50, lados=0.15, abajo=0.12, opacidad=0.8),

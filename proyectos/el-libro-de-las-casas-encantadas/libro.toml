@@ -19,12 +19,19 @@ capitulos_en_impar = false
 papel = "crema"
 
 [cubierta_maestra]
+margen_titulo = 0.95
+cuerpo_menor = 26
+cuerpos_titulo = [70, 45]
+aire_lineas = 0.13
+ancla_ilustracion = 0.1
+escala_ilustracion = 0.88
+fundido_arriba = 0.10
 # Nueva imagen de Archivo Arcano (EJ-31; encargo del responsable, 16-12-2026): se aprovecha la ilustración de la cubierta
 # anterior (la mansión victoriana), recortada de la cubierta publicada a 300 ppp. Sin imágenes nuevas.
 paginas = 396            # reedición publicada el 4-12-2026 (cubierta actual: 14,754 in)
 volumen = "I"
 autores = "Poe · Le Fanu · M. R. James · Lovecraft|Blackwood · Maupassant · Stoker · Wharton"
-titulo = "~El libro de las|Casas encantadas"
+titulo = "~El libro de las|Casas|encantadas"
 lomo = "El libro de las|casas encantadas"
 ilustracion = "cubierta/ilustracion_cubierta_anterior.png"
 gancho = "Hay casas que nunca olvidan"
