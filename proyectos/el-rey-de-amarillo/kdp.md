@@ -6,7 +6,7 @@ Sustituye a la edición publicada (tapa blanda ISBN 9798197063243, 318 págs.; e
 - **Tapa blanda: libro nuevo.** ISBN nuevo; consume una plaza del cupo semanal. Al estar la nueva a la venta, se retira la antigua (ISBN 9798197063243).
 - **Ebook: actualización** sobre B0H263VD1V.
 - Con el ISBN nuevo: ponerlo en `libro.toml` (`isbn_ebook = ""`) y regenerar el interior antes de enviar (ahora dice «En trámite»).
-- Pendiente antes de enviar: visto bueno de subtítulo, prólogo, apéndice y cubierta, y procedencia de la ilustración.
+- Subtítulo, prólogo, apéndice y cubierta aprobados por el responsable (30-12-2026). Borrador, desde el domingo 3-1-2027 (cupo lleno hasta entonces).
 
 ## 1. Detalles
 | Campo | Valor |
@@ -21,7 +21,7 @@ Sustituye a la edición publicada (tapa blanda ISBN 9798197063243, 318 págs.; e
 | Categorías y palabras clave | las de la edición publicada, salvo que se revisen |
 | IA · texto | Prólogo y apéndice con partes escritas por IA: «Sí» |
 | IA · traducción | **«Sí»**: los relatos 6-10 los ha traducido Claude (IA de Anthropic) y los relatos 1-5 llevan correcciones suyas |
-| IA · imágenes | la responde el responsable: procedencia de la ilustración por confirmar |
+| IA · imágenes | **«Sí»**: la ilustración de la cubierta se hizo con IA (responsable, 30-12-2026) |
 
 Descripción (HTML):
 
