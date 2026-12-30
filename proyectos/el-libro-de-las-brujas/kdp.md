@@ -2,7 +2,7 @@
 
 Preparada por el Editor Jefe el 25-12-2026 (producción nocturna). Mercado principal: Amazon.es. **Formatos: tapa dura y ebook**
 (Archivo Arcano IX). **Envío: semana de KDP del 27 de diciembre al 2 de enero** (adelantado el 30-12-2026). Título, volumen, formato y precio, aprobados el 2-12-2026.
-Prólogo, cubierta y autor principal, aprobados el 30-12-2026. Precios de otros mercados y palabras clave, aprobados el 30-12-2026. **Pendiente del responsable**: ISBN y plantilla de KDP.
+Prólogo, cubierta y autor principal, aprobados el 30-12-2026. Precios de otros mercados y palabras clave, aprobados el 30-12-2026. ISBN y cubierta, resueltos el 30-12-2026.
 
 **Derechos.** Todos los autores murieron antes de 1946 (el último, E. F. Benson, en 1940): dominio público. Traducciones del ruso, el
 inglés, el escocés y el francés, prólogo, apéndice y notas, de la casa. Láminas: `laminas/CREDITOS.md`.
@@ -62,10 +62,10 @@ inglés, el escocés y el francés, prólogo, apéndice y notas, de la casa. Lá
 
 | Campo | Valor |
 |---|---|
-| ISBN | En trámite |
+| ISBN | 9798158924729 (gratuito de KDP) |
 | Tinta y papel | Blanco y negro, **papel crema** · 6 × 9 in, sin sangrado · acabado mate |
 | Manuscrito | `interior/el-libro-de-las-brujas_interior_6x9.pdf` (**246 páginas**) |
-| Cubierta | `cubierta/el-libro-de-las-brujas_cubierta_tapa_dura.pdf`, **lomo provisional** |
+| Cubierta | `cubierta/el-libro-de-las-brujas_cubierta_tapa_dura.pdf`, lomo 0,804 in, comprobado en KDP |
 | Precio (Amazon.es) | **24,95 €** tapa dura · **5,99 €** ebook (aprobados el 2-12-2026). Otros mercados, tapa dura (aprobados el 30-12-2026): **26,99 $ · 21,99 £ · 24,95 €** en el resto de la zona euro |
 
 ## 6. Contenido generado por IA (responder con verdad)

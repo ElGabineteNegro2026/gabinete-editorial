@@ -1,6 +1,6 @@
 # El libro de las brujas. De Zugarramurdi a Salem · Archivo Arcano VII (tapa dura ilustrada, con láminas)
 
-**Fase:** aprobado para KDP (30-12-2026), a falta de ISBN y plantilla de cubierta. **Envío: semana del 27 dic.-2 ene.** Texto, láminas y maqueta hechos. Antes: aprobado (2-12-2026)
+**Fase:** **tapa dura en borrador completo en KDP** (30-12-2026), a falta del «publica» del responsable. **Envío: semana del 27 dic.-2 ene.** Texto, láminas y maqueta hechos. Antes: aprobado (2-12-2026)
 
 ## Decisiones del responsable
 - 2-12-2026: aprueba el título (ficha `candidatos/2026-12-02_el-libro-de-las-brujas.md`) como novedad de enero. Envío a KDP: semana del 24-30 de enero de 2027.
@@ -31,8 +31,17 @@
 - **Prólogo firmado y cubierta aprobados**; **autor principal en KDP: Gógol**; **envío adelantado a la semana del 27 dic. al 2 ene.** (antes, 24-30 ene.).
 - **Precios de otros mercados** (tapa dura): 26,99 $ · 21,99 £ · 24,95 € en el resto de la zona euro. **Palabras clave** nuevas, en `kdp.md`.
 
-## Pendiente del responsable (EJ-58)
-- ISBN y plantilla de tapa dura de KDP (246 págs., crema).
+## 30-12-2026 · Tapa dura en KDP (borrador)
+- Título de KDP `TX17N7NCTBD`, **ISBN 9798158924729** (gratuito de KDP), ya en los créditos; interior de 246 págs. sin otros cambios.
+- Interior y cubierta aceptados en el previsualizador, sin errores: el lomo calculado (0,804 in; ancho 14,379 in) es el bueno.
+- Precios (sin IVA en KDP): 23,99 € = 24,95 € en ES e IT; 24,95 € con IVA en BE, DE, FR, IE y NL; 26,99 $ (también Canadá) y 21,99 £; PL y SE, convertidos.
+- Categorías: Terror › Recopilaciones y antologías; Terror › Místico y sobrenatural; Ficción clásica.
+- Sin serie: «Archivo Arcano» no existe como serie en KDP.
+- Declaración de IA puesta como «edición mínima o nula» (textos, traducciones, imagen), a confirmar por el responsable.
+
+## Pendiente
+- «Publica» del responsable y nivel de edición humana para la declaración de IA.
+- Ebook (5,99 €): desde el 3-1-2027. El cupo de 2 ebooks de esta semana lo ocupan *La niebla* y *El tapón de cristal*.
 
 ## Avisos
 - El auto de fe recoge acusaciones atroces (niños, sexo con el demonio) arrancadas en un proceso inquisitorial. Se edita como documento; el apéndice lo dice.

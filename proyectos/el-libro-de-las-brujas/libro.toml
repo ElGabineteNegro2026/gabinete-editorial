@@ -27,7 +27,7 @@ capitulos_en_impar = false
 papel = "crema"
 
 [cubierta_maestra]
-paginas = 246            # maqueta del 25-12-2026; lomo PROVISIONAL hasta tener la plantilla de KDP
+paginas = 246            # lomo 0,804 in, comprobado en el previsualizador de KDP (30-12-2026)
 volumen = "IX"
 autores = "Gógol · Hawthorne · Stevenson|Cervantes · Bécquer · Mérimée"
 titulo = "El libro de|las brujas"
