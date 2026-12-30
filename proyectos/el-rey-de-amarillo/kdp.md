@@ -2,14 +2,11 @@
 
 Sustituye a la edición publicada (tapa blanda ISBN 9798197063243, 318 págs.; ebook B0H263VD1V).
 
-## CONSULTA: vía de publicación
-La edición completa pasa de 318 a 242 páginas (−24 %) y cambia el contenido. La ayuda de KDP pide edición nueva si las páginas cambian más de un
-10 % (https://kdp.amazon.com/en_US/help/topic/G202176900).
-- **Propuesta**: tapa blanda como **libro nuevo** (ISBN nuevo, consume cupo semanal) y retirar la antigua al salir la nueva; el **ebook se actualiza**
-  sobre el actual, si KDP lo admite.
-- Alternativa: actualizar también la tapa blanda, como se hizo con *El pueblo blanco* (255 → 198 págs., aceptada). Conserva la página de Amazon,
-  pero KDP puede rechazarla, y el subtítulo publicado podría no poder cambiarse.
-- Con ISBN nuevo: ponerlo en `libro.toml` y regenerar el interior antes de enviar (ahora dice «En trámite»).
+## Vía de publicación (decidida por el responsable, 30-12-2026)
+- **Tapa blanda: libro nuevo.** ISBN nuevo; consume una plaza del cupo semanal. Al estar la nueva a la venta, se retira la antigua (ISBN 9798197063243).
+- **Ebook: actualización** sobre B0H263VD1V.
+- Con el ISBN nuevo: ponerlo en `libro.toml` (`isbn_ebook = ""`) y regenerar el interior antes de enviar (ahora dice «En trámite»).
+- Pendiente antes de enviar: visto bueno de subtítulo, prólogo, apéndice y cubierta, y procedencia de la ilustración.
 
 ## 1. Detalles
 | Campo | Valor |

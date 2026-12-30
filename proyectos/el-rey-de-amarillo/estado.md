@@ -8,6 +8,7 @@ Fase: **edición completa lista, a la espera del visto bueno del responsable**. 
 - Revisión de la traducción: «La calle de Nuestra Señora de los Campos» cotejada entera con el inglés; los otros cuatro, control de extensión, nombres y
   signos, y relectura de «La calle de la Primera Granada». Sin lectura humana.
 - Interior de 242 págs., DOCX, EPUB y cubierta de 12,855 × 9,250 in. Texto, interior y ebook solo en `gabinete-coordinacion/privado/el-rey-de-amarillo/`.
-- CONSULTA: subtítulo, prólogo y apéndice, cubierta, y vía de publicación en KDP (ver `kdp.md`).
+- Vía KDP decidida por el responsable (30-12-2026): tapa blanda como libro nuevo y ebook actualizado (ver `kdp.md`).
+- CONSULTA: subtítulo, prólogo y apéndice, cubierta y procedencia de la ilustración.
 - La reedición de 264 págs. del mismo día queda superada: no subirla.
 - Después de publicar: actualizar la ficha de la web.
