@@ -6,6 +6,8 @@ Uso:  python3 scripts/cubierta_archivo_arcano_dracula.py proyectos/<slug> [--sal
 Usa la misma sección [cubierta_maestra] de libro.toml que scripts/cubierta_archivo_arcano.py, más (opcional):
   autor_lomo   autor en el lomo («BRAM|STOKER»; «|» = salto de línea). Por defecto, nada.
   aire_subtitulo      espacio entre título y subtítulo, en pulgadas (0.05; con títulos de una sola línea, 0.20)
+  margen_titulo, cuerpo_menor, cuerpos_titulo, aire_lineas   título grande, legible en miniatura (30-12-2026; ver Cultos
+                      prohibidos): margen lateral total (1.5 in), cuerpo de la línea «~» (24 pt), cuerpos de las demás, aire (0.04 in)
   ilustracion_contra  imagen para el eco de la contracubierta (por defecto, el pie de `ilustracion`)
 Diseño: marco dorado de filigrana (colecciones/recursos/archivo-arcano/marco_dracula_ia.png, generado con la API de OpenAI)
 recompuesto por tramos para cada tamaño; fondo de bucarán; autores en oro, título en marfil con desgaste suave, subtítulo en
@@ -114,7 +116,7 @@ def main():
     lienzo.paste(piel(round(l1 * P) - round(l0 * P), HP, oscuro=0.85, semilla=11), (round(l0 * P), 0))
 
     # ---------- bloque de título de portada (aparte, con desgaste suave del marfil) ----------
-    bw = fw - 1.5
+    bw = fw - float(cfg.get("margen_titulo", 1.5))
     tam_aut = min(14.0, bw * 72 / (0.82 * max(len(x) for x in cfg["autores"].split("|"))))
     aut = " \\ ".join(esc(x.upper()) for x in cfg["autores"].split("|"))
     tit = []
@@ -122,13 +124,13 @@ def main():
     tam_tit = min(54.0, min(bw * 72 / (0.68 * len(l)) for l in grandes))   # todas las líneas al mismo cuerpo
     for linea in cfg["titulo"].split("|"):
         if linea.startswith("~"):
-            tit.append(f'block(below: 0.06in, text(font: "Cinzel", weight: "bold", size: 24pt, fill: rgb("{MARFIL}"), tracking: 0.03em)[{esc(linea[1:].upper())}])')
+            tit.append(f'block(below: {float(cfg.get("aire_lineas", 0.04)) + 0.02:.2f}in, text(font: "Cinzel", weight: "bold", size: {float(cfg.get("cuerpo_menor", 24))}pt, fill: rgb("{MARFIL}"), tracking: 0.03em)[{esc(linea[1:].upper())}])')
         else:
-            t = linea.upper(); tam = tam_tit
+            t = linea.upper(); tam = (cfg["cuerpos_titulo"][grandes.index(t)] if cfg.get("cuerpos_titulo") else tam_tit)
             # Con el interlineado justo, la línea anterior tapaba la tilde de las mayúsculas (ÓPERA, 17-12-2026):
             # en las líneas con mayúscula acentuada, el borde superior se mide por el contorno real del glifo.
             borde = ', top-edge: "bounds"' if any(c in t for c in "ÁÉÍÓÚÜÑ") and linea != cfg["titulo"].split("|")[0] else ""
-            tit.append(f'block(above: 0pt, below: 0.04in, text(font: "Cinzel", weight: "bold", size: {tam:.1f}pt, fill: rgb("{MARFIL}"){borde})[{esc(t)}])')
+            tit.append(f'block(above: 0pt, below: {float(cfg.get("aire_lineas", 0.04)):.2f}in, text(font: "Cinzel", weight: "bold", size: {tam:.1f}pt, fill: rgb("{MARFIL}"){borde})[{esc(t)}])')
     sub = " \\ ".join(esc(x.upper()) for x in cfg.get("subtitulo", "").split("|")) if cfg.get("subtitulo") else ""
     lineas_sub = cfg.get("subtitulo", "x").split("|")
     tam_sub = min(14.0, bw * 72 / (0.74 * max(len(x) for x in lineas_sub)))   # cada línea del subtítulo cabe entera

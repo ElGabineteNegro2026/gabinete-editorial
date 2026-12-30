@@ -40,12 +40,17 @@ apendice_imagenes = [
 papel = "crema"
 
 [cubierta_maestra]
+margen_titulo = 0.95
+cuerpo_menor = 26
+cuerpos_titulo = [70, 48]
+aire_lineas = 0.13
 # Nueva imagen de Archivo Arcano (EJ-31; encargo del responsable, 16-12-2026): se aprovecha la ilustración de la cubierta
 # anterior (obelisco y altar en el bosque), recortada de la cubierta publicada a 300 ppp. Sin imágenes nuevas.
+ancla_ilustracion = 0.75
 paginas = 450            # reedición; plantilla de KDP de 448 págs. confirmó la fórmula (14,884 in): 450 → 14,889 in
 volumen = "II"
 autores = "Chambers · Machen · M. R. James · Blackwood|Benson · Lovecraft · Howard · Hodgson · Merritt"
-titulo = "~El libro de los|Cultos prohibidos"
+titulo = "~El libro de los|Cultos|prohibidos"
 lomo = "El libro de los|cultos prohibidos"
 ilustracion = "cubierta/ilustracion_cubierta_anterior.png"
 gancho = "Hay secretos que no deben despertar"
