@@ -1,6 +1,6 @@
 # El libro de las brujas. De Zugarramurdi a Salem · Archivo Arcano VII (tapa dura ilustrada, con láminas)
 
-**Fase:** revisión (25-12-2026): texto, láminas, maqueta y propuesta de cubierta hechos. Antes: aprobado (2-12-2026)
+**Fase:** aprobado para KDP (30-12-2026), a falta de ISBN y plantilla de cubierta. **Envío: semana del 27 dic.-2 ene.** Texto, láminas y maqueta hechos. Antes: aprobado (2-12-2026)
 
 ## Decisiones del responsable
 - 2-12-2026: aprueba el título (ficha `candidatos/2026-12-02_el-libro-de-las-brujas.md`) como novedad de enero. Envío a KDP: semana del 24-30 de enero de 2027.
@@ -27,8 +27,11 @@
 - **Maqueta: 246 páginas** (`interior/`), DOCX para Kindle Create y EPUB (`ebook/`).
 - **Cubierta** (1 imagen de OpenAI), lomo **provisional** (246 págs.). Borrador de prólogo, apéndice y `kdp.md`.
 
+## Decisiones del responsable (30-12-2026)
+- **Prólogo firmado y cubierta aprobados**; **autor principal en KDP: Gógol**; **envío adelantado a la semana del 27 dic. al 2 ene.** (antes, 24-30 ene.).
+
 ## Pendiente del responsable (EJ-58)
-- Aprobar el prólogo firmado (borrador) y la cubierta; autor principal en KDP (propuesta: Gógol); precios de otros mercados.
+- Precios de otros mercados (propuesta, los de *Licántropos* y *Momias*: 26,99 $ · 21,99 £ · 24,95 € en el resto de la zona euro).
 - ISBN y plantilla de tapa dura de KDP (246 págs., crema).
 
 ## Avisos
