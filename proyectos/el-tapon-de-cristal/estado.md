@@ -118,4 +118,4 @@ Párrafos cotejados con la fuente en VII-XIII: coinciden (XI: dirección del tel
 - **Borradores completos en KDP (28-12-2026)**: tapa blanda TV39BH0C4BT (14,95 € con IVA) y ebook A1GPUPLHXJZBY5 (2,99 €, KDP Select).
   Vista previa de KDP sin errores. Falta el visto bueno del responsable para publicar.
 - **Serie**: falta añadirlo a «El Archivo Lupin» como n.º 5; KDP lo aplica a la serie ya publicada, así que se hace al publicar.
-- **Enviado por el responsable el 28-12-2026**: ebook en línea (B0HY4FPF5M, a 3,99 € en KDP) y tapa blanda publicándose (B0HY44WH9L). Ya figura en la serie «El Archivo Lupin».
+- **Enviado por el responsable el 28-12-2026**: ebook en línea (B0HY4FPF5M, a 3,99 € en KDP) y tapa blanda (B0HY44WH9L), en línea el 30-12-2026. Ya figura en la serie «El Archivo Lupin».

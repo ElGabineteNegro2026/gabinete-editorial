@@ -22,3 +22,6 @@ Título publicado (tapa blanda B0HG8BDYDV, ISBN 9798194441433; ebook B0H6X8XTR5)
   falta confirmar que son los de la reedición (198 págs.) y no los «corregidos» anteriores (255 págs.).
 - 28-12-2026, 20:13: el responsable confirma que **hay licencia**. Resuelta esa parte de la consulta; el nombre del traductor no consta.
 - 28-12-2026, 20:14: el responsable confirma que los archivos enviados son los de la **reedición (198 págs.)**. En revisión en KDP.
+- 30-12-2026: **reedición aceptada por KDP**. Tapa blanda (198 págs.) y ebook «En línea», sin avisos ni cambios pendientes, y ninguna notificación de calidad abierta.
+  La ayuda de KDP (G202176900) pide edición nueva si las páginas cambian más de un 10 % (aquí, un 22 %): esta vez ha pasado, pero no hay que darlo por hecho en otras reediciones.
+  Audiolibro y una traducción de Kindle Translate: «cambios sin publicar».
