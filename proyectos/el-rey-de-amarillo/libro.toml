@@ -1,0 +1,32 @@
+# El Rey de Amarillo · Límite Abisal VI (publicado: ISBN 9798197063243, ebook B0H263VD1V).
+# Reedición (encargo del responsable, 30-12-2026): corrección del texto publicado sin rehacer la traducción, plantilla de la
+# casa y cubierta de Límite Abisal. El texto está solo en gabinete-coordinacion/privado/el-rey-de-amarillo/texto/: se copia a
+# texto/ para maquetar y se borra después (no se sube a este repositorio público).
+coleccion = "limite-abisal"
+titulo = "El Rey de Amarillo"
+subtitulo = "y otros relatos de lo extraño"
+autor = "Robert W. Chambers"
+volumen = "VI"
+isbn = "9798197063243"
+isbn_ebook = ""
+traduccion = "Traducción: Merel Funke"
+creditos_obra = [
+  "Títulos originales: «The Yellow Sign» · «The Repairer of Reputations» · «The Demoiselle d’Ys» · «The Mask» · «In the Court of the Dragon» (The King in Yellow, 1895); «The Maker of Moons» · «A Pleasant Evening» (The Maker of Moons, 1896); «The Messenger» · «The Key to Grief» (The Mystery of Choice, 1897)",
+  "Robert W. Chambers (1865-1933). Traducción publicada con la licencia correspondiente.",
+  "Edición revisada, 2026.",
+]
+nota_dp = "La obra original está en dominio público; la traducción se publica con licencia."
+capitulos_en_impar = false
+
+[cubierta]
+# Misma imagen de portada que la edición publicada, extraída de su PDF (1105 × 1565 px) y ampliada.
+ilustracion = "cubierta/ilustracion_cubierta_anterior_x2.png"
+grabado = false
+encuadre = [0.5, 0.5]
+titulo_portada = "EL REY|DE AMARILLO"
+subtitulo_portada = "y otros relatos de lo extraño"
+papel = "crema"
+paginas = 0
+sinopsis = "Hay una obra de teatro que nadie debería leer. El primer acto parece inofensivo. Quien llega al segundo ya no vuelve a ser el mismo.\n\nUn pintor y su modelo, perseguidos por un vigilante de rostro blando. Un hombre que se cree heredero de un imperio. Un organista que mira con odio desde lo alto de una iglesia. Sobre todos ellos se alza Carcosa, donde brillan estrellas negras.\n\nNueve relatos de Robert W. Chambers: los cinco cuentos fantásticos de *El Rey de Amarillo*, el libro de 1895 que admiró Lovecraft, y otros cuatro de los años siguientes, entre ellos «El hacedor de lunas» y «El mensajero»."
+cita = "«Pero más extraña todavía es la perdida Carcosa»."
+cita_autor = "Canto de Cassilda"
