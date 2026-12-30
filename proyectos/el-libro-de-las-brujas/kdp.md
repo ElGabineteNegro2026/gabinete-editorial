@@ -2,7 +2,7 @@
 
 Preparada por el Editor Jefe el 25-12-2026 (producción nocturna). Mercado principal: Amazon.es. **Formatos: tapa dura y ebook**
 (Archivo Arcano IX). **Envío: semana de KDP del 27 de diciembre al 2 de enero** (adelantado el 30-12-2026). Título, volumen, formato y precio, aprobados el 2-12-2026.
-Prólogo, cubierta y autor principal, aprobados el 30-12-2026. **Pendiente del responsable** (EJ-58): precios de otros mercados, ISBN y plantilla de KDP.
+Prólogo, cubierta y autor principal, aprobados el 30-12-2026. Precios de otros mercados y palabras clave, aprobados el 30-12-2026. **Pendiente del responsable**: ISBN y plantilla de KDP.
 
 **Derechos.** Todos los autores murieron antes de 1946 (el último, E. F. Benson, en 1940): dominio público. Traducciones del ruso, el
 inglés, el escocés y el francés, prólogo, apéndice y notas, de la casa. Láminas: `laminas/CREDITOS.md`.
@@ -49,17 +49,7 @@ inglés, el escocés y el francés, prólogo, apéndice y notas, de la casa. Lá
 2. **Literatura y ficción › Terror › Ocultismo** (o «› Sobrenatural»)
 3. **Literatura y ficción › Clásicos** (o «Historia › Europa › Inquisición», si KDP la ofrece)
 
-## 4. Palabras clave (7 × ≤ 50 caracteres)
-1. `brujas de zugarramurdi inquisición logroño 1610`
-2. `brujas de salem relatos clásicos antología`
-3. `libro de brujas ilustrado tapa dura`
-4. `cuentos de brujas para adultos terror clásico`
-5. `el viy gogol relato de terror ruso`
-6. `brujería y aquelarres historia y literatura`
-7. `regalo libro gótico brujas goya caprichos`
-
-**Propuesta de cambio (30-12-2026, pendiente del responsable)**: las siete de arriba repiten palabras del título y usan «libro», que KDP no acepta
-(criterio de DC-13 y DC-18). Sustitutas:
+## 4. Palabras clave (7 × ≤ 50 caracteres; aprobadas el 30-12-2026)
 1. `relatos de miedo clásicos para adultos`
 2. `inquisición española procesos brujería siglo xvii`
 3. `aquelarre demonio hechicería leyendas`
@@ -76,7 +66,7 @@ inglés, el escocés y el francés, prólogo, apéndice y notas, de la casa. Lá
 | Tinta y papel | Blanco y negro, **papel crema** · 6 × 9 in, sin sangrado · acabado mate |
 | Manuscrito | `interior/el-libro-de-las-brujas_interior_6x9.pdf` (**246 páginas**) |
 | Cubierta | `cubierta/el-libro-de-las-brujas_cubierta_tapa_dura.pdf`, **lomo provisional** |
-| Precio (Amazon.es) | **24,95 €** tapa dura · **5,99 €** ebook (aprobados el 2-12-2026). Otros mercados, **propuesta** (como *Licántropos* y *Momias*): 26,99 $ · 21,99 £ · 24,95 € en el resto de la zona euro |
+| Precio (Amazon.es) | **24,95 €** tapa dura · **5,99 €** ebook (aprobados el 2-12-2026). Otros mercados, tapa dura (aprobados el 30-12-2026): **26,99 $ · 21,99 £ · 24,95 €** en el resto de la zona euro |
 
 ## 6. Contenido generado por IA (responder con verdad)
 

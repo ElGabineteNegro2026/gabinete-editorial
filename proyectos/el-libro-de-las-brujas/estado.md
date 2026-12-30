@@ -29,9 +29,9 @@
 
 ## Decisiones del responsable (30-12-2026)
 - **Prólogo firmado y cubierta aprobados**; **autor principal en KDP: Gógol**; **envío adelantado a la semana del 27 dic. al 2 ene.** (antes, 24-30 ene.).
+- **Precios de otros mercados** (tapa dura): 26,99 $ · 21,99 £ · 24,95 € en el resto de la zona euro. **Palabras clave** nuevas, en `kdp.md`.
 
 ## Pendiente del responsable (EJ-58)
-- Precios de otros mercados (propuesta, los de *Licántropos* y *Momias*: 26,99 $ · 21,99 £ · 24,95 € en el resto de la zona euro).
 - ISBN y plantilla de tapa dura de KDP (246 págs., crema).
 
 ## Avisos
