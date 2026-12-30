@@ -1,6 +1,6 @@
 # El libro de las brujas. De Zugarramurdi a Salem · Archivo Arcano VII (tapa dura ilustrada, con láminas)
 
-**Fase:** **tapa dura en borrador completo en KDP** (30-12-2026), a falta del «publica» del responsable. **Envío: semana del 27 dic.-2 ene.** Texto, láminas y maqueta hechos. Antes: aprobado (2-12-2026)
+**Fase:** **tapa dura enviada a KDP** por el responsable el 30-12-2026 (en revisión; falta el ASIN). **Envío: semana del 27 dic.-2 ene.** Texto, láminas y maqueta hechos. Antes: aprobado (2-12-2026)
 
 ## Decisiones del responsable
 - 2-12-2026: aprueba el título (ficha `candidatos/2026-12-02_el-libro-de-las-brujas.md`) como novedad de enero. Envío a KDP: semana del 24-30 de enero de 2027.
@@ -37,10 +37,10 @@
 - Precios (sin IVA en KDP): 23,99 € = 24,95 € en ES e IT; 24,95 € con IVA en BE, DE, FR, IE y NL; 26,99 $ (también Canadá) y 21,99 £; PL y SE, convertidos.
 - Categorías: Terror › Recopilaciones y antologías; Terror › Místico y sobrenatural; Ficción clásica.
 - Sin serie: «Archivo Arcano» no existe como serie en KDP.
-- Declaración de IA puesta como «edición mínima o nula» (textos, traducciones, imagen), a confirmar por el responsable.
+- Declaración de IA puesta como «edición mínima o nula» (textos, traducciones, imagen); el responsable envió el libro él mismo (no consta si la cambió).
 
 ## Pendiente
-- «Publica» del responsable y nivel de edición humana para la declaración de IA.
+- ASIN de la tapa dura, cuando esté en línea; después, ficha web y contenido A+.
 - Ebook (5,99 €): desde el 3-1-2027. El cupo de 2 ebooks de esta semana lo ocupan *La niebla* y *El tapón de cristal*.
 
 ## Avisos
