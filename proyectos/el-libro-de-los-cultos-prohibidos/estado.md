@@ -131,3 +131,4 @@ ISBN 9798163698226 (el mismo de la edición publicada).
   «La máscara» y «En la corte del Dragón» son otras traducciones y no se han tocado.
 - El interior sigue en **450 págs.**: la cubierta aprobada vale. En las págs. 111-112 y 174-178 solo cambia el reparto de líneas.
 - Reedición **lista, sin subir a KDP**. Archivos en el repositorio privado.
+- 30-12-2026: interior corregido y cubierta nueva **cargados en KDP** (tapa dura, B0HNMF5QZP) y guardados como «cambios sin publicar». Vista previa y lomo de 450 págs. comprobados. Falta el «publica» del responsable.
