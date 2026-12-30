@@ -124,3 +124,10 @@ ISBN 9798163698226 (el mismo de la edición publicada).
   14,889 × 10,417 in, lomo 1,314 in (450 págs.; la fórmula coincidió con la plantilla de 448). Pendiente de aprobación;
   después, subir interior y cubierta juntos (no consume cupo). La cubierta anterior se conserva sin el sufijo `_nueva`.
 - 16-12-2026: **cubierta nueva aprobada** por el responsable. Es ahora `cubierta/el-libro-de-los-cultos-prohibidos_cubierta_tapa_dura.pdf` (y la portada de ebook); la anterior queda como `…_anterior`.
+
+## 30-12-2026 · «El reparador de reputaciones»
+- El responsable confirma la licencia de los relatos de Chambers y aprueba corregir el relato en la reedición.
+- Recuperada la última línea (la nota final del editor), la numeración de las partes II y III y corregidas las erratas, con el texto revisado de *El Rey de Amarillo*.
+  «La máscara» y «En la corte del Dragón» son otras traducciones y no se han tocado.
+- El interior sigue en **450 págs.**: la cubierta aprobada vale. En las págs. 111-112 y 174-178 solo cambia el reparto de líneas.
+- Reedición **lista, sin subir a KDP**. Archivos en el repositorio privado.
