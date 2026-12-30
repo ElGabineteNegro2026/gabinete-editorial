@@ -1,11 +1,12 @@
-# Archivo Arcano IX · tapa dura + ebook. Aprobado el 2-12-2026 (título, volumen, formato y precio). Envío: 24-30 ene. 2027.
+# Archivo Arcano IX · tapa dura + ebook. Aprobado el 2-12-2026 (título, volumen, formato y precio). Envío: 27 dic.-2 ene.
 # Todos los autores, fallecidos antes de 1946. Fuentes: fuente/FUENTES.md. Traducciones propias.
 coleccion = "archivo-arcano"
 titulo = "El libro de las brujas"
 subtitulo = "De Zugarramurdi a Salem"
 autor = "Gógol · Hawthorne · Stevenson y otros"
 volumen = "IX"
-isbn = "En trámite"
+isbn = "9798158924729"            # ISBN de KDP, tapa dura (30-12-2026)
+isbn_ebook = ""
 creditos_obra = [
   "«Auto de fe celebrado en la ciudad de Logroño» (1610), con notas de Leandro Fernández de Moratín (edición de 1820)",
   "Miguel de Cervantes: «El coloquio de los perros», episodio de la Cañizares (1613)",
