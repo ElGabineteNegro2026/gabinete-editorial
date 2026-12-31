@@ -412,7 +412,7 @@ atribuirla a un artista.
   `proyectos/el-libro-de-las-brujas/laminas/`.
 
 
-## El libro de los pactos con el diablo · Archivo Arcano X (envío a KDP: semana del 31 de enero al 6 de febrero de 2027)
+## El libro de los pactos con el diablo · Archivo Arcano X (envío a KDP: semana del 10 al 16 de enero de 2027)
 
 - **Formato**: tapa dura (318 págs., 24,95 €) y ebook (5,99 €), con 16 imágenes de época. Subtítulo y cubierta **pendientes de aprobación; no publicar todavía**.
 - **Sinopsis breve**: Un vicario quiere recobrar su cargo, un cajero ha robado medio millón y un marinero de Hawái compra una botella que solo se puede

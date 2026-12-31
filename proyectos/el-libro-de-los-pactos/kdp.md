@@ -1,7 +1,7 @@
 # Ficha KDP — *El libro de los pactos con el diablo*
 
 Preparada por el Editor Jefe el 25-12-2026 (producción nocturna). Mercado principal: Amazon.es. **Formatos: tapa dura y ebook**
-(Archivo Arcano X). **Envío: semana de KDP del 31 de enero al 6 de febrero de 2027.** Título, volumen, formato y precio, aprobados el 2-12-2026.
+(Archivo Arcano X). **Envío: semana de KDP del 10 al 16 de enero de 2027.** Título, volumen, formato y precio, aprobados el 2-12-2026.
 **Pendiente del responsable** (EJ-59): subtítulo, prólogo firmado, cubierta, autor principal, ISBN y plantilla de KDP.
 
 **Derechos.** Todos los autores murieron antes de 1946 (el último, Stevenson, en 1894): dominio público. Traducciones del alemán, el
@@ -58,6 +58,15 @@ inglés, el ruso y el francés, versiones de los textos medievales, prólogo, ap
 5. `cuentos del diablo libro ilustrado tapa dura`
 6. `terror clásico siglo xix demonios y almas`
 7. `regalo libro gótico lucifer grabados delacroix`
+
+**Propuesta de cambio (31-12-2026, EJ-59)**: las de arriba repiten palabras del título y usan «libro», que KDP no acepta. Sustitutas:
+1. `relatos de miedo clásicos para adultos`
+2. `fausto mefistófeles alma vendida leyenda alemana`
+3. `melmoth el errabundo balzac maturin`
+4. `cuentos góticos de gógol hawthorne y stevenson`
+5. `demonios infierno y magia negra siglo xix`
+6. `edición ilustrada con láminas de delacroix`
+7. `regalo para amantes de lo gótico y el misterio`
 
 ## 5. Impresión
 

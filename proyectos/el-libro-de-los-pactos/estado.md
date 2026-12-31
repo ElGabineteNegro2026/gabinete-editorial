@@ -33,3 +33,6 @@
 ## Avisos
 - Tópicos antijudíos de época en Berceo y Hawthorne: se traducen como están y el apéndice lo dice.
 - Sin fuente segura: la atribución a Gavarni del frontispicio de *Le Diable à Paris* (el pie del libro no lo atribuye); «currucas», en Gógol, es aproximado.
+
+## 31-12-2026 · Calendario
+- El responsable adelanta el envío a KDP a la semana del **10-16 ene. 2027** (antes, 31 ene.-6 feb.).
