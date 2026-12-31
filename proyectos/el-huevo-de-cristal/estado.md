@@ -2,7 +2,8 @@
 
 **Fase:** texto traducido completo (trece relatos, borrador), **maquetado** (218 págs.) y **cubierta** propuesta
 (7-12-2026). Pendientes: aprobaciones (prólogo, volumen, cubierta), lectura de corrección, ISBN.
-Envío a KDP: **semana del 10 al 16 de enero de 2027**.
+Prólogo, volumen XXII, cubierta y sumario aprobados (EJ-18, 30-12-2026): quedan la lectura de corrección y el ISBN.
+Envío a KDP: **semana del 3 al 9 de enero de 2027** (adelantado por el responsable el 31-12-2026).
 
 **Derechos:** H. G. Wells murió el 13-8-1946 → **dominio público en España desde el 1-1-2027**. No publicar antes.
 

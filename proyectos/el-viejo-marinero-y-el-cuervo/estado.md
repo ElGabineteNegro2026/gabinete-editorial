@@ -8,7 +8,7 @@
 - 21-12-2026: **título aprobado**: *El albatros y el cuervo*, subtítulo *La balada del viejo marinero y El cuervo, con los grabados de Gustave Doré*.
 
 ## Propuesta de calendario (Editor Jefe, 21-12-2026)
-- Envío a KDP: semana del **10-16 ene. 2027** (primer hueco libre de tapa dura; `gabinete-coordinacion/calendario.md`).
+- **31-12-2026: envío adelantado por el responsable al 3-9 ene. 2027.** Antes: semana del 10-16 ene. (primer hueco libre de tapa dura; `gabinete-coordinacion/calendario.md`).
 - Formato: solo tapa dura (propuesta). Volumen XIV-XVII y precio según la escala DC-2: CONSULTA al maquetar.
 
 ## 22-12-2026 · Producción nocturna

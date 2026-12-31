@@ -13,6 +13,9 @@
 - **Maqueta: 220 páginas**, DOCX y EPUB. **Cubierta** de tapa blanda (12,800 × 9,250 in, lomo 0,550 in) y portada de ebook (1 imagen de OpenAI).
 - Borradores de prólogo y apéndice; `kdp.md`.
 
+## Decisiones del responsable (31-12-2026)
+- Envío a KDP adelantado a la semana del **10-16 ene. 2027** (antes, 24-30 ene.).
+
 ## Pendiente del responsable (EJ-57)
 - Aprobar prólogo, apéndice y cubierta. ISBN de KDP.
 

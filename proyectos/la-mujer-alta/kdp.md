@@ -4,7 +4,7 @@ Preparada por el Editor Jefe el 7-12-2026, en el orden de las pantallas de KDP. 
 Cámara Sellada, **vol. XIX (provisional, CONSULTA)**. Antología de doce cuentos originales en español (Alarcón, Bécquer,
 Pardo Bazán, Galdós y Clarín), con selección, prólogo, apéndice y ortografía actualizada propios. Precio aprobado por el
 responsable (2-12-2026).
-**Envío: semana de KDP del 10 al 16 de enero de 2027.** No crear el borrador antes del domingo 10.
+**Envío: semana de KDP del 3 al 9 de enero de 2027.** No crear el borrador antes del domingo 3.
 
 **Pendiente antes de subir**: aprobación del prólogo, del volumen y de la cubierta (propuesta única con la API de OpenAI,
 7-12-2026); ISBN; decisión sobre derechos del ebook (§ 6).

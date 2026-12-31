@@ -1,7 +1,7 @@
 # Ficha KDP — *El albatros y el cuervo* (edición bilingüe ilustrada)
 
 Preparada por el Editor Jefe el 22-12-2026 (producción nocturna), en el orden de las pantallas de KDP. Mercado principal: Amazon.es.
-**Formato: solo tapa dura** (propuesta; Archivo Arcano, vol. XV propuesto). **Envío: semana de KDP del 10 al 16 de enero de 2027.**
+**Formato: solo tapa dura** (propuesta; Archivo Arcano, vol. XV propuesto). **Envío: semana de KDP del 3 al 9 de enero de 2027.**
 **Pendiente del responsable** (consulta EJ-54): prólogo firmado, cubierta, volumen, precio, ISBN y plantilla de KDP.
 
 **Derechos.** Coleridge murió en 1834, Poe en 1849 y Doré en 1883: dominio público en todos los mercados. Traducción, prólogo y

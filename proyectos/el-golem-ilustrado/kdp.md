@@ -1,7 +1,7 @@
 # Ficha KDP — *El Golem* (edición ilustrada)
 
 Preparada por el Editor Jefe el 23-12-2026 (producción nocturna). Mercado principal: Amazon.es. **Formatos: tapa dura y ebook**
-(Archivo Arcano, vol. XIV propuesto). **Envío propuesto: semana de KDP del 17 al 23 de enero de 2027.**
+(Archivo Arcano, vol. XIV propuesto). **Envío: semana de KDP del 10 al 16 de enero de 2027** (tapa dura; el ebook, del 17 al 23).
 **Pendiente del responsable** (consulta EJ-56): prólogo firmado, cubierta, volumen, precios, ISBN y plantilla de KDP.
 
 **Derechos.** Meyrink murió el 4-12-1932 y Steiner-Prag, el 10-9-1945: dominio público en España. Traducción propia del alemán, prólogo y

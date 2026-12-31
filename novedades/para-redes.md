@@ -331,9 +331,9 @@ atribuirla a un artista.
   público) en `proyectos/el-fantasma-de-la-opera/laminas/`.
 
 
-## La mujer alta — *Cuentos de terror españoles del siglo XIX* · Cámara Sellada XIX provisional (envío a KDP: semana del 10 al 16 de enero de 2027)
+## La mujer alta — *Cuentos de terror españoles del siglo XIX* · Cámara Sellada XIX provisional (envío a KDP: semana del 3 al 9 de enero de 2027)
 
-- **Precio:** 14,95 € tapa blanda (186 páginas) · 2,99 € ebook. Portada y volumen **pendientes de aprobación (EJ-17); no publicar todavía**.
+- **Precio:** 14,95 € tapa blanda (186 páginas) · 2,99 € ebook. Portada y volumen **aprobados (30-12-2026)**.
 - **Sinopsis breve:** una madrugada, en una calle desierta de Madrid, un joven ingeniero se cruza con una vieja altísima que le sonríe
   como si lo conociera de siempre. La primera vez que la ve, muere su padre. La segunda, su novia. Doce cuentos de miedo de Alarcón,
   Bécquer, Pardo Bazán, Galdós y Clarín.
@@ -343,9 +343,9 @@ atribuirla a un artista.
   3. «Si era criatura humana, ya debe de haber muerto, y si no lo era…» — Pedro Antonio de Alarcón.
 - **Portada** (propuesta): `proyectos/la-mujer-alta/cubierta/la-mujer-alta_portada_ebook.jpg`
 
-## El huevo de cristal — *y otros relatos de lo extraño*, H. G. Wells · Límite Abisal XXII provisional (envío a KDP: semana del 10 al 16 de enero de 2027)
+## El huevo de cristal — *y otros relatos de lo extraño*, H. G. Wells · Límite Abisal XXII provisional (envío a KDP: semana del 3 al 9 de enero de 2027)
 
-- **Precio:** 14,95 € tapa blanda (218 páginas) · 3,99 € ebook. Portada y volumen **pendientes de aprobación (EJ-18); no publicar todavía**.
+- **Precio:** 14,95 € tapa blanda (218 páginas) · 3,99 € ebook. Portada y volumen **aprobados (30-12-2026)**.
 - **Sinopsis breve:** un viejo anticuario descubre que un huevo de cristal, mirado a oscuras y en el ángulo justo, muestra un valle de
   acantilados rojos y criaturas aladas. Y que, desde el otro lado, algo lo está mirando a él. Trece relatos en traducción nueva.
 - **Ganchos para redes:**
@@ -354,7 +354,7 @@ atribuirla a un artista.
   3. H. G. Wells entra en dominio público en España el 1 de enero de 2027.
 - **Portada** (propuesta): `proyectos/el-huevo-de-cristal/cubierta/el-huevo-de-cristal_portada_ebook.jpg`
 
-## El albatros y el cuervo · Archivo Arcano XV propuesto (envío a KDP: semana del 10 al 16 de enero de 2027)
+## El albatros y el cuervo · Archivo Arcano XV propuesto (envío a KDP: semana del 3 al 9 de enero de 2027)
 
 - **Formato**: solo tapa dura (propuesta), 210 págs. Edición bilingüe con 67 grabados de Gustave Doré. Precio, volumen y cubierta:
   **pendientes de aprobación del responsable; no publicar todavía**.
@@ -370,7 +370,7 @@ atribuirla a un artista.
   Grabados (dominio público) en `proyectos/el-viejo-marinero-y-el-cuervo/laminas/`.
 
 
-## El Golem · Archivo Arcano XIV propuesto (envío a KDP: semana del 17 al 23 de enero de 2027)
+## El Golem · Archivo Arcano XIV propuesto (envío a KDP: semana del 10 al 16 de enero de 2027)
 
 - **Formato**: tapa dura (316 págs.) y ebook, con 23 litografías de Hugo Steiner-Prag. Precio, volumen y cubierta: **pendientes de
   aprobación del responsable; no publicar todavía**.
@@ -386,7 +386,7 @@ atribuirla a un artista.
   `proyectos/el-golem-ilustrado/laminas/`.
 
 
-## Las confidencias de Arsène Lupin · Archivo Lupin, Dossier VI (envío a KDP: semana del 24 al 30 de enero de 2027)
+## Las confidencias de Arsène Lupin · Archivo Lupin, Dossier VI (envío a KDP: semana del 10 al 16 de enero de 2027)
 
 - **Formato**: tapa blanda (220 págs., 14,95 €) y ebook (2,99 €). Cubierta **pendiente de aprobación; no publicar todavía**.
 - **Sinopsis breve**: Un rayo de sol en una fachada, un anillo que no sale del dedo, un echarpe de seda roja partido en dos. De casi nada,

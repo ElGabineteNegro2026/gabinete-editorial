@@ -1,7 +1,7 @@
 # Ficha KDP — *Las confidencias de Arsène Lupin*
 
 Preparada por el Editor Jefe el 23-12-2026 (producción nocturna). Mercado principal: Amazon.es. Archivo Lupin, **Dossier VI**.
-**Envío: semana de KDP del 24 al 30 de enero de 2027.** Precio aprobado (2-12-2026): 14,95 € y 2,99 € (ebook).
+**Envío: semana de KDP del 10 al 16 de enero de 2027.** Precio aprobado (2-12-2026): 14,95 € y 2,99 € (ebook).
 **Pendiente del responsable** (consulta EJ-57): prólogo, apéndice, cubierta e ISBN.
 
 ## 1. Detalles (idénticos en tapa blanda y ebook)

@@ -1,6 +1,6 @@
 # La mujer alta. Cuentos de terror españoles del siglo XIX · Cámara Sellada
 
-**Fase:** **maquetado + cubierta → revisión** (7-12-2026). Texto limpio de los 12 cuentos; interior de 186 páginas;
+**Fase:** **aprobado, a falta de ISBN** (EJ-17, 30-12-2026). Texto limpio de los 12 cuentos; interior de 186 páginas;
 propuesta única de cubierta a la espera de aprobación.
 
 ## Decisiones del responsable
@@ -8,7 +8,7 @@ propuesta única de cubierta a la espera de aprobación.
 - 2-12-2026: precio aprobado, **14,95 €** tapa blanda y **2,99 €** ebook.
 
 ## Calendario
-- **Envío a KDP: semana del 10 al 16 de enero de 2027** (no crear el borrador antes del domingo 10).
+- **Envío a KDP: semana del 3 al 9 de enero de 2027** (adelantado por el responsable el 31-12-2026; no crear el borrador antes del domingo 3).
 
 ## Hecho (7-12-2026)
 - **Selección** (12 cuentos, ≈ 54.900 palabras), en `texto/01_…md` a `texto/12_…md`; el cuento que da título abre el libro y

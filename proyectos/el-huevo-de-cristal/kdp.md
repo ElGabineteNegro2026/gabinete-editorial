@@ -3,7 +3,7 @@
 Preparada por el Editor Jefe el 7-12-2026, en el orden de las pantallas de KDP. Mercado principal: Amazon.es.
 Límite Abisal, **vol. XXII (PROVISIONAL, CONSULTA)**. Traducción propia del inglés de trece relatos de H. G. Wells
 (1894-1906). Título aprobado el 2-12-2026; precio aprobado: **14,95 € tapa blanda · 3,99 € ebook** (DC-11, 11-12-2026; antes 15,95 €).
-**Envío: semana de KDP del 10 al 16 de enero de 2027.** No crear el borrador antes del domingo 10.
+**Envío: semana de KDP del 3 al 9 de enero de 2027.** No crear el borrador antes del domingo 3.
 **Derechos: Wells murió el 13-8-1946; dominio público en España desde el 1-1-2027. No publicar en ningún territorio
 antes de esa fecha** (en EE. UU. los relatos, anteriores a 1931, ya son libres).
 
