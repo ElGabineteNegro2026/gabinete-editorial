@@ -10,7 +10,7 @@ Título ya publicado: es una actualización (no consume cupo semanal). Título, 
 
 - El interior y el ebook están en el repositorio privado (`privado/narraciones-del-abismo/`), no aquí.
 - Páginas: 144 → 132 (−8 %), dentro del 10 % que admite KDP para una actualización (ayuda G202176900).
-- Derechos: edición con licencia; **no** marcar dominio público.
+- Derechos: obra original en dominio público con traducción propia. La opción de KDP la confirma el responsable.
 - Revisar en la descripción de Amazon que no se cite «El hombre de la multitud».
-- Declaración de IA: la responde el responsable.
+- Declaración de IA: la responde el responsable. Los once relatos los ha traducido la IA: hay que declararlo en «Traducciones».
 - Revisar la vista previa antes de publicar.
