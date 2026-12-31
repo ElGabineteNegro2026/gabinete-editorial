@@ -1,5 +1,7 @@
 # El libro de los enterrados vivos. Catalepsias, criptas y ataúdes arañados — antología (Archivo Arcano, tapa dura)
 
+> **APROBADO por el responsable el 31-12-2026** (proyecto `proyectos/el-libro-de-los-enterrados-vivos/`).
+
 > CONSULTA: propuesta el 31-12-2026, a petición del responsable (candidatos de terror).
 
 - **Autores**: varios, todos fallecidos antes de 1946.

@@ -1,5 +1,7 @@
 # El libro de los ajusticiados. Verdugos, guillotinas y cabezas que hablan — antología (Archivo Arcano, tapa dura)
 
+> **APROBADO por el responsable el 31-12-2026** (proyecto `proyectos/el-libro-de-los-ajusticiados/`).
+
 > CONSULTA: propuesta el 31-12-2026, a petición del responsable (candidatos de terror). Se presentó como «El libro de los verdugos y los
 > ajusticiados»; este título es más corto.
 

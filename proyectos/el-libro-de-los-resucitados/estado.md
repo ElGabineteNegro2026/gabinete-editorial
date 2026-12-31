@@ -10,4 +10,5 @@
 - Formato propuesto: tapa dura + ebook. Volumen o número propuesto: XII (CONSULTA). Precio: según la escala DC-2 (CONSULTA al maquetar).
 
 ## Pendiente
+- «El entierro prematuro» (Poe) queda reservado para *El libro de los enterrados vivos* (31-12-2026): no usarlo como suplente.
 - Cerrar sumario y fuentes; texto (traducción o limpieza), prólogo y apéndice, maqueta, cubierta (API de OpenAI, 1 imagen), `kdp.md`.
