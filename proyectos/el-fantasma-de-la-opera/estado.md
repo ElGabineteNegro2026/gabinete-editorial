@@ -97,3 +97,7 @@
   las láminas anteriores.
 - **Interior corregido publicado en KDP**, confirmado por el responsable el 29-12-2026. Nada pendiente. En la próxima revisión, cerrar el
   traspaso del 28-12 en `gabinete-coordinacion/traspasos/web-a-editor.md`, que aún dice «falta la resubida».
+
+## 31-12-2026 · Cubierta con el título grande
+- **Aprobada** por el responsable para la web y Amazon («Publícalas, tanto en la web como en Amazon»). Misma ilustración, ninguna imagen nueva. Archivos `cubierta/…_titulo_grande.*`; `libro.toml` ya la genera.
+- Web: publicada. KDP: ver abajo.

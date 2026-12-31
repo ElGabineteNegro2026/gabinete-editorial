@@ -229,3 +229,7 @@ Fuentes descargadas de Project Gutenberg en `fuente/`:
 
 ## 16-12-2026
 - **Cubierta nueva de Archivo Arcano (EJ-31) SUBIDA a KDP** por el responsable.
+
+## 31-12-2026 · Cubierta con el título grande
+- **Aprobada** por el responsable para la web y Amazon («Publícalas, tanto en la web como en Amazon»). Misma ilustración, ninguna imagen nueva. Archivos `cubierta/…_titulo_grande.*`; `libro.toml` ya la genera.
+- Web: publicada. KDP: ver abajo.

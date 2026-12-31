@@ -89,3 +89,7 @@
 
 ## 16-12-2026 · A la venta
 - **Publicado**: tapa dura en Amazon, **ASIN B0HW7ZKGH9** (dato del responsable).
+
+## 31-12-2026 · Cubierta con el título grande
+- **Aprobada** por el responsable para la web y Amazon («Publícalas, tanto en la web como en Amazon»). Misma ilustración, ninguna imagen nueva. Archivos `cubierta/…_titulo_grande.*`; `libro.toml` ya la genera.
+- Web: publicada. KDP: ver abajo.
