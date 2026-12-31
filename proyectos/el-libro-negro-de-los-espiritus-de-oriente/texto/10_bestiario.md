@@ -20,6 +20,8 @@
 
 **KITSUNE.** El zorro. Mensajero de Inari, el dios del arroz, y también embaucador, amante y ladrón de voluntades. Gana poder con los años y, con el poder, colas, hasta un máximo de nueve. Los fuegos que se ven de noche a lo lejos, donde nadie vive, son suyos. *Véase la lámina que acompaña este bestiario.*
 
+![Kawanabe Kyōsai, *Shōki, el matademonios, cabalga sobre un tigre y somete a los trasgos* (xilografía en color, 1887)](laminas/10b_kyosai_shoki.jpg)
+
 ->**II. DE LA CHINA**<-
 
 **GUI.** El espectro, en su sentido más amplio. Es lo que queda de quien no tiene descendientes que lo alimenten con ofrendas, o de quien murió a destiempo. Los ahorcados y los ahogados son los peores: necesitan que otro muera en el mismo sitio y de la misma manera para ocupar su lugar y quedar libres. *Véase «Vampiros, calaveras y otros muertos chinos».*

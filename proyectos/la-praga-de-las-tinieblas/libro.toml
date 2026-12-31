@@ -1,0 +1,25 @@
+# Cámara Sellada · tapa blanda + ebook. Título aprobado el 16-12-2026. Envío: 21-27 feb. 2027.
+# Volumen y subtítulo, PROVISIONALES (CONSULTA).
+coleccion = "camara-sellada"
+titulo = "La Praga de las tinieblas"
+subtitulo = "Relatos de fantasmas de la ciudad de Kafka y del Golem"
+autor = "Paul Leppin, Gustav Meyrink y otros"
+volumen = "XXI"
+isbn = "En trámite"
+creditos_obra = [
+  "Contenido y títulos originales:",
+  "PENDIENTE",
+]
+traduccion = "Traducción: El Gabinete Negro"
+capitulos_en_impar = false
+
+[cubierta]
+papel = "crema"
+ilustracion = "cubierta/ilustracion_portada_x2.png"
+grabado = false
+encuadre = [0.5, 0.5]
+titulo_portada = "LA PRAGA|DE LAS TINIEBLAS"
+subtitulo_portada = "Relatos de fantasmas de la ciudad de Kafka y del Golem"
+autor_portada = "Paul Leppin · Gustav Meyrink · Leyendas del gueto"
+paginas = 0
+sinopsis = "PENDIENTE"

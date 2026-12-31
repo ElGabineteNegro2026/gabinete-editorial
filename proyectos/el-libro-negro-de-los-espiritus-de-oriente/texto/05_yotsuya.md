@@ -1,18 +1,20 @@
 ## EL FANTASMA DE YOTSUYA
 
+@lamina laminas/05_hokusai_oiwa.jpg | Katsushika Hokusai, *Oiwa* (xilografía en color, *Cien historias de fantasmas*, 1831-1832)
+
 -->*James S. de Benneville,* The Yotsuya Kwaidan or O'Iwa Inari *(1917)*
 
 > *Selección de la novela que James S. de Benneville (1867-1928) publicó en 1917, basada en los relatos orales de los narradores profesionales japoneses, el* kōdan*, en las versiones de Momogawa y de Shunkintei Ryūō. Esta tradición narrativa difiere de la célebre obra de kabuki que Tsuruya Nanboku estrenó en 1825: aquí son otros los personajes, las culpas y las muertes. Se ofrecen pasajes completos, centrados en Oiwa; los saltos se resumen en cursiva.*
 
 ***
 
-*Edo, 1709. El anciano Tamiya Matazaemon, funcionario menor del shōgun en el barrio de Yotsuya, solo tiene una nieta, Oiwa: veintiséis años, educación exquisita, bondad proverbial y un rostro que la viruela dejó tan maltrecho que los mozos del barrio la llaman, a sus espaldas,* obake*, el espantajo. Para que la casa no se extinga hay que encontrarle marido. Un pariente lejano, Kondō Rokurōbei, recurre a Chōbei el Molinillo, tratante en metales y en mujeres, y este da con Yanagibara Kazuma, un adivino callejero de veintiún años, samurái sin señor, guapo, instruido y sin blanca. Le enseñan el jardín, los graneros y los artesonados. De la novia le dicen que está acatarrada. Kazuma acepta, y toma el nombre de Tamiya Iemon.*
+*Edo, 1709. El anciano Tamiya Matazaemon, funcionario menor del sogún en el barrio de Yotsuya, solo tiene una nieta, Oiwa: veintiséis años, educación exquisita, bondad proverbial y un rostro que la viruela dejó tan maltrecho que los mozos del barrio la llaman, a sus espaldas,* obake*, el espantajo. Para que la casa no se extinga hay que encontrarle marido. Un pariente lejano, Kondō Rokurōbei, recurre a Chōbei el Molinillo, tratante en metales y en mujeres, y este da con Yanagibara Kazuma, un adivino callejero de veintiún años, samurái sin señor, guapo, instruido y sin blanca. Le enseñan el jardín, los graneros y los artesonados. De la novia le dicen que está acatarrada. Kazuma acepta, y toma el nombre de Tamiya Iemon.*
 
 ***
 
 ->**I**<-
 
-Al anochecer se reunieron los invitados en los salones de los Tamiya. En un aposento privado estaban Kondō Rokurōbei y su mujer, Oiwa e Iemon. Con este nombre se había inscrito Kazuma al entrar formalmente en la casa. Era Chōbei quien había comprado el *wataboshi*, la capucha acolchada de borra de seda que lleva la novia en la gran ocasión de su vida. En las profundidades de aquella capucha Iemon apenas veía nada, salvo cierto brillo en el semblante. ¿De alegría, tal vez? Pronto, al menos, iba a satisfacer la curiosidad. Nueve veces, tres veces tres, se apuraron las copas de sake. Kondō Rokurōbei unió las manos de la pareja y exhortó a ambos a la mutua indulgencia, y a Oiwa a la obediencia ciega al marido. En aquel caso tan singular fue desgranando las máximas de Kaibara Ekken, como había hecho otras veinte veces con resultado favorable; el libro de Ekken era bastante reciente, de unas décadas atrás, y servía de guía a las mujeres. En verdad no era fácil el papel de casamentero, si no quería uno acabar a malas con alguna de las dos casas. Se sentía satisfecho: aquella pareja, al menos, ofrecía menos complicaciones que de costumbre. Lo que tenía de dudoso el asunto iba a ponerse ahora a prueba. En el momento crítico echó una ojeada a la galería para cerciorarse de que Chōbei estaba allí, como había prometido. Entonces se desataron las cintas y la capucha que ocultaba el rostro de Oiwa fue retirada.
+Al anochecer se reunieron los invitados en los salones de los Tamiya. En un aposento privado estaban Kondō Rokurōbei y su mujer, Oiwa e Iemon. Con este nombre se había inscrito Kazuma al entrar formalmente en la casa. Era Chōbei quien había comprado el *wataboshi*, la capucha acolchada de borra de seda que lleva la novia en la gran ocasión de su vida. En las profundidades de aquella capucha Iemon apenas veía nada, salvo cierto brillo en el semblante. ¿De alegría, tal vez? Pronto, al menos, iba a satisfacer la curiosidad. Nueve veces, tres veces tres, se apuraron las copas de sake. Kondō Rokurōbei unió las manos de la pareja y exhortó a ambos a la mutua indulgencia, y a Oiwa a la obediencia ciega al marido. En aquel caso tan singular fue desgranando las máximas del *Dōjikun* de Kaibara Ekken, como había hecho otras veinte veces con resultado favorable; el libro de Ekken era bastante reciente, de unas décadas atrás, y servía de guía a las mujeres. En verdad no era fácil el papel de casamentero, si no quería uno acabar a malas con alguna de las dos casas. Se sentía satisfecho: aquella pareja, al menos, ofrecía menos complicaciones que de costumbre. Lo que tenía de dudoso el asunto iba a ponerse ahora a prueba. En el momento crítico echó una ojeada a la galería para cerciorarse de que Chōbei estaba allí, como había prometido. Entonces se desataron las cintas y la capucha que ocultaba el rostro de Oiwa fue retirada.
 
 Iemon se puso en pie como movido por un resorte; luego volvió a sentarse a toda prisa, con una excusa entre dientes y las manos temblorosas. No podía apartar los ojos del blanco reluciente de la cara que tenía delante, de la superficie lisa y vidriada que quedaba en muchos sitios entre lo negro de las picaduras de viruela. Al quitar la capucha, el cabello se había desarreglado un poco, y destacaban más la frente ancha y despejada y los párpados gruesos, abotargados. En el fondo brillaban dos puntitos: los ojos. Párpados y ojos, como lo describió después Chōbei, parecían esas bolas de pasta blanca de arroz que llevan, hundida en el centro, la mancha oscura del relleno de judías. Nunca se había mostrado Oiwa con tanta desventaja. Se estaba quitando la vestidura blanca para presentarse con sus galas de desposada. Iemon aprovechó su ausencia para salir a la galería. Kondō, al dejar la estancia, le había hecho un guiño a Chōbei. Iemon casi tropezó con él y lo agarró del brazo. Hablaba agitado, en un susurro, como quien apenas encuentra la voz. Chōbei observó con satisfacción que estaba asustado, no furioso.
 
@@ -20,7 +22,7 @@ Iemon se puso en pie como movido por un resorte; luego volvió a sentarse a toda
 
 Chōbei contestó con frialdad:
 
-—Es la mujer de Tamiya Iemon: doña Oiwa, de la casa de Matazaemon; vuestra esposa por ocho mil generaciones. —Y luego, con rudeza—: Hacedme la merced de no ser necio, Iemon. Cuando uno compra una vaca o un caballo, ¿qué sabe del animal? Sus verdaderas cualidades están por averiguar. Doña Oiwa es fea; eso Chōbei lo admite. Está picada de viruelas y tal vez anda un poco encorvada. Pero si la hija del rico Tamiya, dueño de esta espléndida propiedad, hubiera sido una gran belleza, este Iemon no sería ahora su yerno ni el futuro amo de su fortuna. ¿Qué títulos tenía para tal puesto un adivino, un hombre cuyo linaje quizá no aguantaría que se hurgara mucho en él?
+—Es la mujer de Tamiya Iemon: doña Oiwa, heredera de Matazaemon; vuestra esposa por ocho mil generaciones. —Y luego, con rudeza—: Hacedme la merced de no ser necio, Iemon. Cuando uno compra una vaca o un caballo, ¿qué sabe del animal? Sus verdaderas cualidades están por averiguar. Doña Oiwa es fea; eso Chōbei lo admite. Está picada de viruelas y tal vez anda un poco encorvada. Pero si la hija del rico Tamiya, dueño de esta espléndida propiedad, hubiera sido una gran belleza, este Iemon no sería ahora su yerno ni el futuro amo de su fortuna. ¿Qué títulos tenía para tal puesto un adivino, un hombre cuyo linaje quizá no aguantaría que se hurgara mucho en él?
 
 Lo miró con fijeza y notó complacido que la última estocada había dado en el blanco. Chōbei tenía que saber más cosas de Iemon, antes Kazuma. Se prometió averiguarlas. Prosiguió:
 
@@ -30,7 +32,7 @@ Iemon no hizo caso de la indirecta. Tenía que soltar el único pensamiento que 
 
 —¡Contrahecha… y leprosa!
 
-Lo dijo con desesperación y convencimiento, los ojos clavados en Chōbei, y con una mirada tan despavorida que hasta Chōbei sintió lástima. Con un pie ya en la estancia, se volvió.
+Lo dijo con desesperación y convencimiento, los ojos clavados en Chōbei, y con una mirada tan despavorida que hasta Chōbei sintió lástima. Con un pie ya en la estancia, este se volvió.
 
 —Eso no es cierto; no lo es en absoluto.
 
@@ -66,7 +68,7 @@ E Iemon pactó consigo mismo que así lo haría. El presente compensaría el pas
 
 ***
 
-*Murió el abuelo; antes de que enrojecieran los arces lo siguió la abuela, no se sabe si con ayuda del lagarto. Iemon, amo ya de los Tamiya, empezó a frecuentar la casa del jefe del barrio, Itō Kwaiba, viejo rico, libertino y rencoroso, que tenía una cuenta pendiente con el difunto Matazaemon. Allí le sirvió el vino la concubina del anciano, la bella Ohana, y al reconocerse se derramó la copa: años atrás, cuando era monje, Iemon había dilapidado por ella los fondos del templo. Volvieron a verse. Pero Kwaiba iba a adoptar como heredero a Kibei, un esgrimista feo y colérico, y Ohana le estorbaba. Entre los dos tendieron una trampa a los amantes y les robaron una carta de amor, que el viejo hizo leer delante de ambos. Luego echó mano al sable. Kibei le aconsejó calma.*
+*Murió el abuelo; antes de que enrojecieran los arces lo siguió la abuela, no se sabe si con ayuda del lagarto. Iemon, amo ya de los Tamiya, empezó a frecuentar, con sus amigos Natsume e Imaizumi, la casa del jefe del barrio, Itō Kwaiba, viejo rico, libertino y rencoroso, que tenía una cuenta pendiente con el difunto Matazaemon. Allí le sirvió el vino la concubina del anciano, la bella Ohana, y al reconocerse se derramó la copa: dos años atrás, cuando era monje, Iemon había dilapidado por ella los fondos del templo. Volvieron a verse. Pero Kwaiba iba a adoptar como heredero a Kibei, un esgrimista feo y colérico, y Ohana le estorbaba. Entre los dos tendieron una trampa a los amantes y les robaron una carta de amor, que el viejo hizo leer delante de ambos. Luego echó mano al sable. Kibei le aconsejó calma.*
 
 ***
 
@@ -78,7 +80,7 @@ Kwaiba se contuvo. Fue como si alguien hubiera tirado de él hacia atrás. Se le
 
 —¡Como esposa! —exclamó Iemon, y la sorpresa pudo más que el miedo—. El honorable jefe no está en razón. Este Iemon no es más que el yerno de los Tamiya. Exigir que repudie a Oiwa es ir demasiado lejos. En verdad, aunque haya habido entre nosotros galanteos, nunca se llegó a la relación más íntima, ni ahora ni antes.
 
-—¡Mentís! —dijo Kwaiba con frialdad—. Y no hay que remontarse más allá de anoche. Pero esa no es la cuestión. Kwaiba le guarda a Matazaemon un rencor que aún no ha satisfecho. Lo pagará Oiwa. Con Iemon no se usará de rigor; al contrario, Kwaiba acude en su ayuda. Y tú, Kibei, también echarás una mano… ¡Ah! Gracias por tan pronto consentimiento. ¡Qué venganza deliciosa la que recoge Kwaiba! Hana, la ramera, ocupa el puesto de la señorita. ¡Y está enamorada de Iemon! En nuestros banquetes, a los demás les toca el pellejo de la tortilla, y a Iemon el centro. Luego se echa a Oiwa a la calle. A eso no puede oponerse él: cambia el ajo por la miel, y a la fea sapa Oiwa por Ohana, la flor. ¡Magnífico! ¡Magnífico! Pero ¿cómo? ¡Ah! Aquí llega Kondō, en el momento justo. Rokurōbei, ayúdanos con tu experiencia y tu influencia. Ayúdanos con Iemon, que quiere seguir pegado a la *obake*.
+—¡Mentís! —dijo Kwaiba con frialdad—. Y no hay que remontarse más allá de anoche. Pero esa no es la cuestión. Kwaiba le guarda a Matazaemon un rencor que aún no ha satisfecho. Lo pagará Oiwa. Con Iemon no se usará de rigor; al contrario, Kwaiba acude en su ayuda. Y tú, Kibei, también echarás una mano… ¡Ah! Gracias por tan pronto consentimiento. ¡Qué venganza deliciosa la que recoge Kwaiba! Hana, la ramera, ocupa el puesto de la señorita. ¡Y está enamorada de Iemon! En nuestros banquetes, a Natsume y a Imaizumi les toca el pellejo de la tortilla, y a Iemon el centro. Luego se echa a Oiwa a la calle. A eso no puede oponerse él: cambia el ajo por la miel, y a la fea sapa Oiwa por Ohana, la flor. ¡Magnífico! ¡Magnífico! Pero ¿cómo? ¡Ah! Aquí llega Kondō, en el momento justo. Rokurōbei, ayúdanos con tu experiencia y tu influencia. Ayúdanos con Iemon, que quiere seguir pegado a la *obake*.
 
 Cuando lo pusieron al corriente, Kondō se quedó horrorizado. Había llegado a la encrucijada, y en condiciones que lo obligaban a entrar en la conjura. Primero se revolvió contra Iemon con amargos reproches:
 
@@ -134,7 +136,7 @@ Todos, con una mueca de arrobo, dieron su asentimiento.
 
 ***
 
-*Iemon fingió haberse dado al juego. Los compinches, Natsume e Imaizumi, le «ganaban» cientos de* ryō*; y uno tras otro salieron de la casa los muebles, las ropas, los criados, todo camino del almacén de Kondō, donde ya vivía Ohana. A Oiwa le quedaron tres esteras y el vestido que llevaba puesto. Pidió arroz a su tío Yoemon, que le cerró la puerta. El marido solo volvía para insultarla y golpearla. Uno a uno, con lágrimas en los ojos, el jefe del barrio, el casamentero, el vecino Akiyama y hasta el monje Myōzen, del templo de la familia, le aconsejaron que se divorciara y se marchase. Ella respondía que una esposa no abandona la casa. La paciencia de Oiwa empezaba a costarle a Kwaiba su venganza, cuando Iemon prometió acabar al día siguiente.*
+*Iemon fingió haberse dado al juego. Natsume e Imaizumi le «ganaron» cien* ryō*; y uno tras otro salieron de la casa los muebles, las ropas, los criados, todo camino del almacén de Kondō, donde ya vivía Ohana. A Oiwa le quedaron tres esteras y el vestido que llevaba puesto; y el ungüento que le vendía un tal Suian, supuesto médico, sobornado para ello, le iba hinchando y desfigurando aún más el rostro. Pidió arroz a su tío, Tamiya Yoemon, que le cerró la puerta. El marido solo volvía para insultarla y golpearla. Uno a uno, con cara compungida, el jefe del barrio, el casamentero, el vecino Akiyama y hasta el monje Myōzen, del templo de la familia, le aconsejaron que se divorciara y se marchase. Ella respondía que una esposa no abandona la casa. La paciencia de Oiwa empezaba a costarle a Kwaiba su venganza, cuando Iemon prometió acabar al día siguiente.*
 
 ***
 
@@ -146,7 +148,7 @@ Al día siguiente, Oiwa terminó sus abluciones, se puso ropa recién lavada y t
 
 Se levantó, colocó las ofrendas y golpeó la campanilla. En ese momento se oyó ruido a la entrada. Iemon, con una caña de pescar y una cesta, y seguido de Natsume Kyūzō e Imaizumi Jinzaemon, irrumpió en la habitación. Los tres estaban más o menos borrachos. Oiwa, atónita, miraba a uno y a otro. Imaizumi cargaba con un barril. Kyūzō se lo tiró del hombro y cayó torpemente encima. Ninguno se había quitado las sucias sandalias de paja.
 
-—¿Para qué, en semejante cuadra? —hipó Kyūzō—. Y este sake… Kyūzō lo encontró fuera, a la puerta de la cocina, y Jinzaemon se lo echó al hombro. ¿De dónde ha salido, Iemon? ¡Puaj! Huele como si hubieran puesto el barril al borde del camino para alivio de los transeúntes. ¡Apesta, eso es lo que hace!
+—¿Para qué descalzarse en semejante cuadra? —hipó Kyūzō—. Y este sake… Kyūzō lo encontró fuera, a la puerta de la cocina, y Jinzaemon se lo echó al hombro. ¿De dónde ha salido, Iemon? ¡Puaj! Huele como si hubieran puesto el barril al borde del camino para alivio de los transeúntes. ¡Apesta, eso es lo que hace!
 
 Le dio una patada y saltó el tapón. El líquido inmundo se derramó por el suelo. Iemon se adueñó del barril y se sentó en él.
 
@@ -220,7 +222,7 @@ Chōbei tenía pronta la respuesta:
 
 —Itō conoce perfectamente el estado de esta casa. Asakusa y Honjo quedan lejos. Una petición de veinte *ryō* como fianza para entrar a servir en alguna parte lo conmovería; la otra, no. Además, a tanta distancia no podría indagar a fondo aunque quisiera. Diría que sí o que no, y nada más.
 
-Oiwa recordó lo que había dicho Kwaiba: que convenía que se marchara lejos. Las palabras y los actos de aquellos bribones encajaban de maravilla. Siguió un largo silencio. Con el corazón alborozado, Chōbei la vio levantarse. Apagó el fuego y reunió los pocos objetos personales que aún poseía. Al verla forcejear con los pesados postigos, acudió en su ayuda.
+Oiwa recordó lo que había dicho Kwaiba: que convenía que se marchara lejos. Las palabras y los actos de aquellos bribones encajaban de maravilla. Siguió un largo silencio. Con el corazón alborozado, Chōbei la vio levantarse. Ella apagó el fuego y reunió los pocos objetos personales que aún poseía. Al verla forcejear con los pesados postigos, acudió en su ayuda.
 
 —Por el momento, aceptad la hospitalidad de la pobre casa de Chōbei. Hay que curar esas heridas.
 
@@ -228,7 +230,7 @@ Oiwa aceptó, agradecida de todo corazón. Le tomó la mano como para besársela
 
 ***
 
-*Chōbei la curó, le pintó la cara y la vendió de por vida, en veinte* ryō*, a Toemon, patrón de las* yotaka *de Honjo. Oiwa se negó a salir a la calle. La azotaron, una y otra vez, hasta que se convencieron de que antes la matarían; y la mandaron a fregar a la cocina, donde durmió sobre la paja del carbón y lloró de alegría. Creía estar salvando a su marido. Entretanto, Iemon había celebrado sus bodas con Ohana. Al cabo de un año llamó a la reja de la casa Mobei, un buhonero de peines y collares que trabajaba para las buenas familias de Yotsuya. En ese momento salía la criada de la cocina a comprar* tōfu*.*
+*Chōbei la curó, le retiró el ungüento de Suian con una burla que ella no entendió, le pintó la cara y la vendió de por vida, en veinte* ryō*, a Toemon, patrón de las* yotaka *de Honjo. Oiwa se negó a salir a la calle. La azotaron, una y otra vez, hasta que se convencieron de que antes la matarían; y la mandaron a fregar a la cocina, donde durmió sobre la paja del carbón y lloró de alegría. Creía estar salvando a su marido. Entretanto, Iemon había celebrado sus bodas con Ohana. Al cabo de un año llamó a la reja de la casa Mobei, un buhonero de peines y collares que trabajaba para las buenas familias de Yotsuya. En ese momento salía la criada de la cocina a comprar* tōfu*.*
 
 ***
 
@@ -272,7 +274,7 @@ Mobei había caído de rodillas ante ella. Alzó unos ojos donde se mezclaban la
 
 Oiwa se apartó de él como de una serpiente.
 
-—¡Mobei, mientes! ¿Por qué contarle a esta Iwa semejante cuento? ¿No suenan todavía en sus oídos las palabras de Itō, de Akiyama, de Chōbei? ¿Qué otra cosa la ha consolado en estos meses amargos sino el recuerdo de su bondad? Este vestido, estos pies descalzos en la nieve, esta vida envilecida, ¿no son prueba de cómo ha luchado Iwa por el honor del marido y de la casa? Mobei, calumniar a hombres de bien trae mal fin. ¡Mobei miente! ¡Miente!
+—¡Mobei, mientes! ¿Por qué contarle a esta Iwa semejante cuento? ¿No suenan todavía en sus oídos las palabras de Itō, de Akiyama, de Chōbei? ¿Qué otra cosa la ha consolado en estos meses amargos sino el recuerdo de su bondad? Este vestido raído, estos pies descalzos en la nieve, esta vida envilecida, ¿no son prueba de cómo ha luchado Iwa por el honor del marido y de la casa? Mobei, calumniar a hombres de bien trae mal fin. ¡Mobei miente! ¡Miente!
 
 Él la agarró del vestido. Ahora lloraba.
 
@@ -280,17 +282,17 @@ Oiwa se apartó de él como de una serpiente.
 
 Oiwa estaba como congelada. Con las palabras de Mobei la luz iba inundándole la mente y el alma. Uno por uno seguía ahora con claridad los pasos de aquella infame conjura contra su paz y su honra. La habían embaucado, estafado, envilecido; y lo habían hecho Itō Kwaiba, el enemigo de Matazaemon, e Iemon, el hijo del enemigo de su sangre, Takahashi Daihachirō. Mobei seguía acurrucado a sus pies y veía con espanto el cambio repentino y terrible de su rostro. Las palabras le salieron primero en un susurro, con dificultad; luego se desbordaron en torrente:
 
-—¡Burlada, embaucada por el enemigo de mi sangre! ¡Y esta Iwa, atada e indefensa! ¡Ahora se entiende! El fin está cerca… ¡Ah! ¡El veneno! ¡El veneno! También él sube ahora; sube hasta el corazón y la cabeza de Iwa. ¡Maldito hombre! ¡Maldita mujer, que quiso ser la rival y destruir a la esposa! El tiempo es corto; ha llegado la hora. Las palabras oscuras de Chōbei se hacen luz. Hana envenenaba a Iwa por mano de aquel médico traidor;^[En capítulos omitidos, un tal Suian, vendedor de cosméticos y supuesto médico, proporciona a Oiwa un ungüento que le estropea aún más el rostro. (*N. del T.*)] Iemon quería matarla con la vida inmunda de este burdel. ¡Dioses de Japón! ¡Budas del universo! ¡Todopoderoso Amida, protector! ¡Kannon, señora de la misericordia! Dignaos escuchar la súplica de esta Iwa. ¡Emma, rey de los infiernos, no llames a juicio ante tu trono temible a la hija de los Tamiya, en el curso de siete existencias, hasta que se sacie la venganza de Iwa con el fin miserable de sus perseguidores! Que los caracteres sagrados que lleva escritos en el corazón para su salvación futura sean borrados como con hierro candente. Sobre Itō Kwaiba, Iemon, Akiyama Chōzaemon, Chōbei, sobre todos y cada uno de los que urdieron esta vileza cae la maldición de muerte de Iwa. Contra ellos, contra Natsume, contra Imaizumi, contra Yoemon, de los Tamiya, queda el rencor de Iwa, de los Tamiya. ¡Dioses y budas, concededme esta súplica!
+—¡Burlada, embaucada por el enemigo de mi sangre! ¡Y esta Iwa, atada e indefensa! ¡Ahora se entiende! El fin está cerca… ¡Ah! ¡El veneno! ¡El veneno! También él sube ahora; sube hasta el corazón y la cabeza de Iwa. ¡Maldito hombre! ¡Maldita mujer, que quiso ser la rival y destruir a la esposa! El tiempo es corto; ha llegado la hora. Las palabras oscuras de Chōbei se hacen luz. Hana envenenaba a Iwa por mano de aquel médico traidor; Iemon quería matarla con la vida inmunda de este burdel. ¡Dioses de Japón! ¡Budas del universo! ¡Todopoderoso Amida, protector! ¡Kannon, señora de la misericordia! Dignaos escuchar la súplica de esta Iwa. ¡Emma, rey de los infiernos, no llames a juicio ante tu trono temible a la hija de los Tamiya, en el curso de siete existencias, hasta que se sacie la venganza de Iwa con el fin miserable de sus perseguidores! Que los caracteres sagrados que lleva escritos en el corazón para su salvación futura sean borrados como con hierro candente. Sobre Itō Kwaiba, Iemon, Akiyama Chōzaemon, Chōbei, sobre todos y cada uno de los que urdieron esta vileza cae la maldición de muerte de Iwa. Contra ellos, contra Natsume, contra Imaizumi, contra Yoemon, de los Tamiya, queda el rencor de Iwa, de los Tamiya. ¡Dioses y budas, concededme esta súplica!
 
 Una mano violenta agarró a Mobei por el pecho del vestido. El hombre chilló de terror ante el rostro espantoso que se inclinaba sobre él. Una cara ancha, redonda, de un blanco muerto, hinchada; dos puntos malignos, penetrantes, que entre los párpados abultados lanzaban destellos como de sable, lo dejaron helado y sin voluntad. Uno de aquellos párpados colgaba horriblemente sobre la mejilla. Con el esfuerzo, la raja de la boca enseñaba los dientes anchos, negros, iguales, que parecían a punto de hacerle presa en el cuello, como se la hacía ya la mano vigorosa, cuyas uñas se le clavaban en el gaznate. Enmarcado por la masa revuelta de los cabellos, Mobei se vio aislado como en un universo vacío, a solas con aquella visión pavorosa.
 
 —¡Señora! ¡Señora Oiwa! ¡Señora de los Tamiya! ¡Mobei no ha hecho nada! Son otros los que han agraviado a Oiwa. ¡Mobei es inocente!… ¡Ah! ¡Ah!
 
-De miedo y de dolor rodó por el suelo, desmayado. Dos mujeres, Take y Kōta, corrieron a socorrerlo entre gritos. Oiwa estaba ya por entero en poder de su mal. Take retrocedió tambaleándose, con las manos en la cara para no ver aquel horror y para quitarse de los ojos la sangre que manaba de los hondos arañazos de Oiwa. Kōta la sujetó por detrás, por la cintura y los hombros. El codo de Oiwa subió como un disparo y alcanzó a la entrometida debajo de la barbilla; crujieron cuello y mandíbula, y Kōta cayó como muerta. Un criado que venía por la orilla del canal de Warigesui había llegado al cruce. Le pareció más prudente hacerse a un lado que intentar detener a aquella furia enloquecida que hendía el aire. En el ribazo hubo una pausa de un instante. Luego se oyó un chapoteo sordo, como el de un cuerpo pesado que cae al agua. Con un grito, el hombre echó a correr. No se veía rastro de nada. En aquel descampado no había a quién pedir ayuda, y no sentía deseo alguno de zambullirse a ciegas en la corriente hedionda. Se apresuró a volver adonde ya se juntaba la gente, alrededor de Mobei, tendido en el suelo, y de las rameras que gemían su castigo.
+De miedo y de dolor rodó por el suelo, desmayado. Dos mujeres, Take y Kōta, corrieron a socorrerlo entre gritos. Oiwa estaba ya por entero en poder de su mal. Take retrocedió tambaleándose, con las manos en la cara para no ver aquel horror y para quitarse de los ojos la sangre que manaba de los hondos arañazos que le había hecho Oiwa. Kōta la sujetó por detrás, por la cintura y los hombros. El codo de Oiwa subió como un disparo y alcanzó a la entrometida debajo de la barbilla; crujieron cuello y mandíbula, y Kōta cayó como muerta. Un criado que venía por la orilla del canal de Warigesui había llegado al cruce. Le pareció más prudente hacerse a un lado que intentar detener a aquella furia enloquecida que hendía el aire. En el ribazo hubo una pausa de un instante. Luego se oyó un chapoteo sordo, como el de un cuerpo pesado que cae al agua. Con un grito, el hombre echó a correr. No se veía rastro de nada. En aquel descampado no había a quién pedir ayuda, y no sentía deseo alguno de zambullirse a ciegas en la corriente hedionda. Se apresuró a volver adonde ya se juntaba la gente, alrededor de Mobei, tendido en el suelo, y de las rameras golpeadas, que gemían.
 
 ***
 
-*La primera en caer fue la casa de Chōbei. Su mujer, Otaki, a quien Oiwa había colmado de favores, supo aquel mismo día por las vecinas a quién había vendido su marido. Poco después, una anciana que subió a buscarla la halló inclinada sobre su hijo pequeño, y al volverse no era Otaki: era el rostro de Oiwa. Madre e hijo murieron a la vista de una multitud. A Chōbei lo expulsaron del barrio y no volvió a saberse de él por algún tiempo. En casa de Kwaiba, el criado Kakusuke, que era el hombre del canal, contó lo que había visto. El viejo llevaba ya otro muerto en la conciencia: Isuke, un servidor que lo había curado en secreto de un mal vergonzoso y que vivía de recordárselo, hasta que Kwaiba lo hizo encarcelar y envenenar. Iemon se burló de sus temores. Esa noche, sin embargo, se encendieron solas las luces de su altar, y de él cayó una serpiente que persiguió a Ohana por la estancia.*
+*La primera en caer fue la casa de Chōbei. Su mujer, Otaki, a quien Oiwa había colmado de favores, supo aquel mismo día, por dos mujeres de Toemon, a quién había vendido su marido. Poco después, una anciana que subió a buscarla la halló inclinada sobre su hijo pequeño, y al volverse no era Otaki: era el rostro de Oiwa. Mató al niño y, asomada a la ventana sobre la multitud que ya se juntaba, se quitó la vida. Al cadáver le faltaba la cabeza, y no apareció por más que la buscaron. A Chōbei lo expulsaron del barrio y no volvió a saberse de él por algún tiempo. En casa de Kwaiba, el criado Kakusuke, que era el hombre del canal, contó lo que había visto. El viejo llevaba ya otro muerto en la conciencia: Isuke, un servidor que lo había curado en secreto de un mal vergonzoso y que vivía de recordárselo, hasta que Kwaiba lo hizo encarcelar y envenenar. Iemon se burló de sus temores. Esa noche, sin embargo, se encendieron solas las luces de su altar, y de él cayó una serpiente que persiguió a Ohana por la estancia. Ella amaneció con fiebre alta.*
 
 ***
 
@@ -316,7 +318,7 @@ Del hombre esperaba más pronta respuesta que de Buda. Y era cierto que se oía 
 
 —¡Oiwa! ¡Es Oiwa! ¡Ah! ¡La cara hinchada, el párpado caído, el olor a cadáver en el aire! Se le agarra a Kwaiba a la garganta. ¡La *obake* quiere llevarse a Kwaiba vivo! ¡Ja, ja!
 
-Con una ráfaga más fuerte, un panel saltó del carril, giró en el aire y cayó con estrépito dentro de la estancia. El terror dio fuerzas al enfermo. Kwaiba se lanzó hacia delante como un loco. Era horrible ver aquella resurrección espectral de un hombre tambaleante, fofo, consumido, que infundía sin embargo el miedo que da la fuerza sin freno de un maníaco. Las mujeres, espantadas, se apelotonaron en el cuarto, ahora a oscuras, donde solo lucía una lámpara junto a la hornacina. ¿Estaba loco Kwaiba? Mientras los hombres luchaban sobre los restos del panel, ellas vieron en la oscuridad del pasillo, primero tenue como la niebla, luego bien clara, la figura de Oiwa. Con una larga túnica negra, la cara ancha y abotargada, de un verde lívido, el cabello en salvaje desorden, la frente abombada, los párpados hinchados y sin ojos, se erguía sobre los hombres enzarzados. De pronto, con una horrible mueca, le puso a Kwaiba ante el rostro la cabeza cortada que traía en la mano.^[Al morir Otaki, la mujer de Chōbei, no pudieron encontrar su cabeza. (*N. del T.*)] El viejo dio un alarido y cayó de espaldas cuan largo era. Los más valientes entraron con luces. Todos se agruparon alrededor de Kwaiba, que había perdido el sentido.
+Con una ráfaga más fuerte, un panel saltó del carril, giró en el aire y cayó con estrépito dentro de la estancia. El terror dio fuerzas al enfermo. Kwaiba se lanzó hacia delante como un loco. Era horrible ver aquella resurrección espectral de un hombre tambaleante, fofo, consumido, que infundía sin embargo el miedo que da la fuerza sin freno de un maníaco. Las mujeres, espantadas, se apelotonaron en el cuarto, ahora a oscuras, donde solo lucía una lámpara junto a la hornacina. ¿Estaba loco Kwaiba? Mientras los hombres luchaban sobre los restos del panel, ellas vieron en la oscuridad del pasillo, primero tenue como la niebla, luego bien clara, la figura de Oiwa. Con una larga túnica negra, la cara ancha y abotargada, de un verde lívido, el cabello en salvaje desorden, la frente abombada, los párpados hinchados y sin ojos, se erguía sobre los hombres enzarzados. De pronto, con una horrible mueca, le puso a Kwaiba ante el rostro la cabeza cortada que traía en la mano. El viejo dio un alarido y cayó de espaldas cuan largo era. Los más valientes entraron con luces. Todos se agruparon alrededor de Kwaiba, que había perdido el sentido.
 
 ***
 
@@ -356,7 +358,7 @@ Kakusuke replicó con una mirada socarrona:
 
 —El señor ha vivido a lo grande y ha amado sin medida. Hace bien el joven señor en reconsiderar su propósito.
 
-Pasaba la noche. Los dos hombres, agotados por las vigilias y los cuidados, tras luchar en vano contra el sueño, se habían dormido; Kakusuke, en el mismo cuarto que Kwaiba. En su sopor, Kibei estaba de vuelta en la sala de esgrima. El choque de los sables de madera y los gritos de los contendientes le sonaban muy claros en los oídos. Despertó, y era la lluvia y la tempestad, que sacudían y arañaban los postigos. Pero quien lo había despertado eran los gritos de Kakusuke, de pie junto a los paneles:
+Pasaba la noche. Los dos hombres, agotados por las vigilias y los cuidados, tras luchar en vano contra el sueño, se habían dormido; Kakusuke, en el mismo cuarto que Kwaiba. En su sopor, Kibei estaba de vuelta en la sala de esgrima. El choque de los sables de madera y los gritos de los contendientes le sonaban muy claros en los oídos. Despertó: la lluvia y la tempestad sacudían y arañaban los postigos. Pero lo que lo había despertado eran los gritos de Kakusuke, de pie junto a los paneles:
 
 —¡Señor! ¡Joven señor! ¡Venid, deprisa! ¡Daos prisa!
 
@@ -370,4 +372,205 @@ Corrió hacia las pesadas piedras para apartarlas y entrar bajo la red. La figur
 
 —*¡Namu Amida Butsu!* —respondió Kakusuke.
 
+***
+
+*Ni muerto descansó. Mientras lo lavaban, unas manos invisibles se llevaron su cuerpo danzando hacia la lluvia, y al amanecer lo encontraron en un cementerio, disputado por los perros. Aquella misma noche, Imaizumi sorprendió a su mujer con Natsume, los mató a los dos y se abrió el vientre. El monje Myōzen, demasiado curioso, quiso ver en el entierro la cara del viejo, y no pudo quitársela de la cabeza. La tarde del entierro enloqueció Okame, la mujer de Yoemon, el tío de Oiwa: prendió fuego a su propia casa, y hubo que encerrarla, atada, en la de Akiyama. Esa noche de tempestad vinieron a buscarlo de casa de Kondō: la hija pequeña, Otama, se había caído desde la galería sobre las cañas afiladas de la cerca. La mujer de Kondō culpaba a su marido; el marido, a Oiwa. Myōzen rezó por la niña y consoló a la madre, que mandó traer vino y fue a acostarse, llorando, junto al ataúd.*
+
+***
+
 ->**VI**<-
+
+Sirvieron el vino. Myōzen bebió. Luego volvió a beber. Los tragos le daban ánimos, para beber más, y le recordaron su ministerio.
+
+—Recemos todos. *¡Namu Myōhō Renge Kyō! ¡Namu Myōhō Renge Kyō!* ¡Maravillosa es la Ley! ¡Maravilloso el Sutra del Loto, que explica la Ley por la que se salvan los hombres y entran en el paraíso de Amida! Tened por seguro que las andanzas de Otama serán breves. Escaso es el poder de la vieja del Río de las Almas.^[La bruja que, según la creencia, acecha a los niños muertos en el Río de las Almas, les roba la ropa y los obliga a levantar grandes montones de piedras. (*N. del A.*)] Pronto se sentará la niña sobre un loto. Temprana será su entrada en el nirvana. *¡Namu Myōhō Renge Kyō!*… Honorable señor, que se unan todos. Mandad a los criados que nos acompañen.
+
+Con un gesto de la mano, Kondō ordenó obedecer a Tomobei, el criado, y a la doncella Kiku. Vigorosas sonaron las respuestas de todos. Myōzen bebió otra vez. Instaba a los demás a beber, y bebía a su vez cuando aceptaban. Iba pasando la noche. Era la hora octava, entre la una y las tres de la madrugada.
+
+—No os adormiléis. Evitadlo por todos los medios. ¡Ahora, una oración con fuerza! —Alzó la mano—: *¡Namu Myōhō Renge Kyō! ¡Namu Myōhō Renge Kyō!*
+
+Pero las respuestas flaqueaban.
+
+—Esto no puede ser —dijo Myōzen—, y menos a estas horas.
+
+Bebió otra vez, y descubrió que se había acabado el vino. Kondō cabeceaba. Tomobei, si estaba despierto, estaba sordo. Myōzen se levantó en persona para ir por más.
+
+Kondō aguzó el oído. Las campanas de los templos daban la hora al unísono, solemnes. La lluvia golpeteaba en los postigos. Se oyó un roce, un susurro, muy cerca, en la habitación contigua. Ahora era como si una mano recorriera el panel. Se levantó de un salto con el sable desnudo. Tenía los ojos clavados en los *shōji*, a la espera de una aparición. Luego asió con violencia aquel estorbo y lo apartó de golpe. Ante él se alzaba una figura alta, vestida de negro, de cara ancha y plana y frente abombada, con unos puntitos hundidos en los párpados hinchados en lugar de ojos, y el cabello en salvaje desorden alrededor del rostro, de un blanco muerto.
+
+—¡Oiwa! ¡Oiwa!
+
+La lámpara rodó por el suelo, pero no antes de que él asestara, de abajo arriba, un tajo feroz. Como un loco se arrojó sobre la aparición y siguió tirando cuchilladas en la oscuridad. Resonó un grito agudo. Kondō bailaba de alegría y pedía luces a voces:
+
+—¡Oiwa! ¡Oiwa! ¡Kondō ha matado a la *obake*, a la enemiga de su hija! ¡Alegraos con Kondō! ¡La venganza está cumplida!
+
+En la oscuridad y la confusión se oyó un gemido; luego otro, más débil; después, silencio. Tomobei llegó con una luz. Se inclinó sobre el cuerpo de la larga túnica negra y alzó hacia su jubiloso amo una cara llena de alarma.
+
+—¿De qué se alegra el señor? ¿Qué ha hecho el señor? Es Myōzen, el reverendo Myōzen, el que yace aquí muerto. Terrible ha sido el error del señor. Es muy posible que le cueste caro a la casa.
+
+—*¡Namu Myōhō Renge Kyō! ¡Namu Myōhō Renge Kyō!*
+
+El sable se había escurrido de la mano de Kondō. Con sincero dolor se arrodilló junto al desdichado monje, en busca de alguna señal de vida. ¡Ay! El tajo casi había partido en dos a Myōzen. Del hígado al pecho era todo una herida abierta, y yacía en un charco donde estaba casi toda la sangre de su cuerpo. Reunidas en torno al cadáver, aquellas cuatro personas se miraban con terror.
+
+Pom, pom, pom… pom, pom, pom, pom. Dieron un respingo y se apiñaron. El ruido sonaba a sus mismas espaldas.
+
+—Llaman a la puerta de atrás —dijo Tomobei.
+
+—Ve a abrir —ordenó Kondō.
+
+Tomobei se negó en redondo, sin respeto, casi con insolencia. Kondō recogió el sable ensangrentado y lo sopesó en la mano. ¿Para qué mezclar sangre vil con sangre buena? En vez de derribar a aquel hombre de un tajo, fue él mismo y abrió la media hoja de arriba. Fuera, en la tormenta, había una mujer empapada, con el pelo revuelto y la cara blanca como la tiza. A Kondō se le escapó una exclamación de sorpresa:
+
+—¡Okame, la de los Tamiya! ¿Qué haces tú aquí? Decían que Yoemon te tenía encerrada por loca.
+
+La mujer sonrió con aire de satisfacción.
+
+—Kondō Rokurōbei es vidente, además de asesino. A esta Kame la tenían atada y presa; casi divorciada, incluso. Myōzen, que acaba de morir a manos de Kondō, iba a declarar mañana el divorcio. Eso hay que agradecerle a Kondō. Pero ha muerto Otama. Kame quisiera darle el pésame y quemar una varilla de incienso por la niña. Dignaos dejarla entrar.
+
+—¿Cómo sabe Okame la muerte de Myōzen? —preguntó Rokurōbei bruscamente—. ¿Quién le ha contado lo de Otama?
+
+Ella se rio como una loca.
+
+—¿Quién? Oiwa; Oiwa es amiga de Kame. Ella le soltó las ataduras. «Ha muerto Otama, la de Kondō. Okame debe ir a consolar a la madre, amiga de esta Iwa. Vete allí, que Kondō ha asesinado al monje.» Y aquí estamos; Oiwa acompaña a Kame. Mirad, aquí está. —Señaló con la mano la tormenta y la oscuridad—. Dignaos dejarnos pasar a la habitación donde yace Otama. Oiwa y Kame quieren quemar incienso a la memoria de la preciosa criatura, de la pequeña Joya.^[*Tama* significa «joya». (*N. del T.*)]
+
+Con un rugido, Kondō la agarró por el pecho del vestido.
+
+—¡Fuera de aquí, vieja bruja!
+
+De un violento empujón la sentó en el suelo. La mujer se quedó en el barro, riendo a carcajadas, y tendió hacia él dos brazos descarnados. Kondō cerró de un portazo.
+
+Se arrodilló junto al cuerpo del monje, sinceramente afligido.
+
+—¡Ah! Oiwa anda por ahí fuera. ¿Cómo sabía esta loca lo que ha pasado? ¿En qué ofendió Myōzen a Oiwa para merecer así su odio?
+
+Okame había visto entrar al monje; había escuchado, de pie bajo la lluvia, las palabras desatinadas de Kondō, y le había visto en la mano el sable ensangrentado. Su cerebro enfermo había sumado alboroto y muerte. Lo de Otama lo había oído desde su encierro. A Kondō no se le ocurrió ninguna de estas explicaciones. Estaba a malas con Akiyama y no le había mandado aviso. Mientras cavilaba en el mejor modo de arreglarse con el templo, ya dolido por el golpe insensato que había abatido a un amigo, ya espantado por la fuerte indemnización que sin duda iban a exigirle los clérigos furiosos, se armó fuera un tumulto. Hubo gritos salvajes y un aullido de dolor. Después, una voz recia, triunfante:
+
+—¡Salid! ¡Salid todos! ¡Oiwa ha muerto! ¡Akiyama ha matado a la *obake*! ¡Se acabó la pesadilla del barrio! ¡Ayuda!
+
+Kondō se levantó de un salto y salió de la casa. ¿Sería cierto? ¿Habría triunfado otro donde él había fracasado? Su farol, y los de muchos más, iluminaron el sitio donde Akiyama Chōzaemon montaba guardia, muy valiente, junto al cuerpo tendido de la aparición. Volvía tarde de la ciudad baja y había entrado en el barrio encogido de terror. Iba pegado a las paredes, con los ojos en cada rincón oscuro, cuando vio una figura de mujer bajo el alero de la casa de Kondō Rokurōbei. Al acercarse, ella avanzó hacia él riendo a carcajadas. La luz del farol cayó sobre el rostro lívido, sobre el pelo en desorden. En un espasmo de miedo soltó el farol y, al desenvainar, descargó el golpe. La herida era casi idéntica a la de Myōzen. Los hombres allí reunidos se miraron unos a otros; luego miraron el cadáver de Okame, que yacía en medio de ellos. Se abrió la multitud y apareció Tamiya Yoemon. Allí estaban Kondō Rokurōbei y Akiyama Chōzaemon, con los sables ensangrentados y sin un rasguño en la piel. Ellos mismos se acusaban.
+
+***
+
+*A Akiyama lo arruinaron la justicia y los usureros. Vendió a su hija a una casa de Yoshiwara, la misma donde Kibei tenía a su cortesana. Kibei había perdido hacienda, criados y juicio, y allí ya no querían recibirlo: una noche entró con el sable en la mano, sembró la muerte de cuarto en cuarto, sin perdonar a su amante ni a la hija de Akiyama, y se abrió el vientre junto al estanque. Poco después, Akiyama amaneció ahorcado de un gran roble, a cuarenta pies del suelo. El barrio, aterrado, obligó a Iemon a pagar los exorcismos. Encerraron el espíritu de Oiwa en una caña de bambú envuelta en un sutra y la enterraron en el jardín de los Tamiya, bajo una estaca con letras sagradas. Ohana, que en trance había hablado por boca de la muerta, pareció sanar. Hubo dos semanas de paz. Pero un vecino arruinado por culpa de Iemon, Kamimura Goemon, la desenterró una noche de tormenta y la rajó de un golpe de azada, para que la muerta saliera a vengarlo. A la mañana siguiente lo encontraron con la azada clavada en el cráneo. Iemon se llevó la caña rota y la escondió en un armario.*
+
+***
+
+->**VII**<-
+
+Fue aquel mismo día, a la hora séptima, las tres de la tarde, cuando Ohana oyó una voz a la puerta:
+
+—¡Una petición! ¡Una petición!
+
+Retrocedió ante lo que vio. Había un mendigo a la entrada. Envuelto en una estera sucia, con los pies y los brazos asomando entre vendajes, parecía un insecto repugnante con su caparazón; llevaba la cara cubierta con un paño, y saltaban a la vista los horribles estragos de la lepra.
+
+—¿Qué haces aquí? No hay nada que darte. Vete ahora mismo.
+
+La respuesta llegó en un tono cuya misma aspereza parecía causar dolor a quien hablaba:
+
+—La petición es para Iemon. Dignaos avisarle.
+
+Con una mirada de miedo, Ohana se metió dentro. Iemon vio que temblaba y se puso en pie al instante.
+
+—¿Un mendigo ha asustado a Hana? Habrá que escarmentarlo. —Salió a la puerta—. ¿Un mendigo, y con esa facha? ¿Cómo te han dejado entrar en el barrio? Aquí no hay nada para ti. Si quieres librarte de los perros y de los palos, lárgate ahora mismo.
+
+El hombre no se movió de donde estaba. Abrió despacio la estera, de esas bastas con que se envuelven los barriles de sake. Iba vestido con harapos pegados entre sí por el humor inmundo de las llagas. Se quitó el paño de la cara. Las manchas espantosas, blancas y rojas; las cicatrices lívidas del leproso; la cabeza, con mechones de pelo sarnoso a punto de caerse con solo tocarlos, sobresaltaron incluso a Iemon, el antiguo monje. No habría tocado a aquel hombre, no lo habría echado a la fuerza, ni por toda la riqueza que un día tuvieron los Tamiya. El intruso advirtió el efecto producido.
+
+—A esto ha reducido a Chōbei la ira de Oiwa. ¿No reconoce Iemon, su antiguo vecino Kazuma, a Chōbei? Y, sin embargo, todo le viene por Iemon. Hijo, mujer, sustento, todo lo ha perdido. En la cárcel le robaron cuanto llevaba; echado a perder de alma y de cuerpo, se ha refugiado de noche en los tenderetes de los vendedores callejeros y, en las noches frías y húmedas, hasta en la boca de las inmundas alcantarillas. Dichoso es cuando el buen tiempo le permite echarse a descansar en las orillas del río. A buscar descanso; no a hallarlo. Oiwa está a su lado. Cuando se le cierran los párpados, algo lo despierta, y encuentra el rostro de ella pegado al suyo, clavándole los ojos. Ruega y suplica, pero no hay perdón. «Chōbei tiene una deuda que pagar a Iwa. En vida ha de pagarla con sufrimientos, y aun así no será lo que sufrió Iwa. No pienses en descansar.» Halló algún sostén en una hija, vendida hace tiempo a una casa de Yoshiwara, donde había crecido hasta ser el gran negocio del lugar. Su influencia lo podía todo; consiguió que lo dejaran entrar. Por una noche iba a tener Chōbei comida y cama. Pero esa noche llegó Kibei. Mató a la cortesana; la aplastó como se aplasta un insecto. Chōbei estuvo a punto de morir; pero Kibei lo dejó a merced de Oiwa. ¡A merced de Oiwa! —Quiso extender los brazos en un gesto de cansancio y desesperación; el dolor y el esfuerzo fueron excesivos, y gimió—. Anoche buscó Chōbei alivio. Hace años que el río tiene puente, para los que pasan y para consuelo de los desechos humanos. Estaba en el puente de Ryōgoku, y las aguas oscuras lo llamaban mientras corrían con fuerza hacia el mar. Un momento, y todo habría acabado. Iba a saltar cuando unas manos se posaron en sus hombros y lo arrastraron hacia atrás. Se volvió, ¡y era Oiwa! A su lado había otra criatura, aún más repulsiva que ella, con un párpado caído, la cabeza calva y la mirada feroz.^[Omino, la madre de Oiwa, a quien la novela supone también en pena. (*N. del T.*)] Y dijo Oiwa: «¿Conque Chōbei quiere acabar con todo, cuando tiene la abundancia ante los ojos? Chōbei no morirá sin el consentimiento de Iwa. Vete a Yotsuya; vete con Iemon y con Hana, que viven regalados en casa de los Tamiya. No te negarán su ayuda». Y así me trajo hasta aquí. Dignaos escuchar el ruego de Chōbei. Dejadlo morir en Yotsuya, sobre una estera; no en la tierra desnuda, para que lo arrojen al páramo y lo roan los perros. Concededle sepultura en el recinto de un templo. —Cambió de tema; las manos débiles y temblorosas apretaron el vientre—. ¡Ah! ¡Esta hambre que atenaza! Doble es el sufrimiento de Chōbei, del alma y del cuerpo. Si pide limosna o comida, rechazan al leproso. ¡Mirad! En esta mano quedan dos dedos. Con los de la otra se completa, a lo sumo, la cuenta de una sola. Ohana, dignaos darle a Chōbei una bola de arroz. Vos, al menos, no conocéis la punzada del hambre… ¡Ah! Aún conserva algo de aquella belleza y de aquel encanto por los que Iemon nos ha traído a todos la ruina.
+
+Ante la horrible mirada lasciva de aquel ser, Ohana huyó. Iemon, que se había quedado solo con él, habló. Había estado pensando.
+
+—Chōbei dice bien. Tiene derecho a que Iemon lo socorra. Morirá sobre su estera. Pero en ese estado no puede hacerse nada. Vete ahora. Compra ropa con que presentarte ante la gente. Lávate en el baño ese cuerpo lleno de pus. Después vuelve, y se te socorrerá.
+
+Envolvió un *ryō* en papel y se lo dio. Era la última moneda que poseía. Ohana volvió con cinco o seis bolas de arroz con sal. Fascinados, los dos contemplaron cómo los horribles muñones enfermos empujaban con torpeza la comida en la boca desdentada, la embutían y la deshacían para no perder el sabor de un solo grano.
+
+—Hasta mañana —dijo Chōbei.
+
+Recogió el bastón. En silencio, el hombre y la mujer lo siguieron con la mirada. «Apoyado en su caña de bambú, se alejó arrastrándose como un insecto.» Ohana miró a Iemon con aire de pregunta. Él volvió la cabeza.
+
+Al caer la tarde, Chōbei cruzó arrastrándose el puente de Ryōgoku. Se habían cumplido las palabras de Take, la de Toemon, que le había anunciado que acabaría allí, entre los mendigos. Tenía la sensación de que lo seguían. Se volvió al oír pasos. Al ver a un samurái con un sombrero hondo que le tapaba la cara, por costumbre se tendió en el camino, alargó las manos y pidió limosna. El hombre se apartó y pasó de largo con asco y con prisa. Chōbei siguió adelante. No llevaba rumbo. Con sorpresa se encontró, como tantas veces en los últimos tiempos, en el ribazo del canal de Warigesui. Miró hacia abajo, al lugar inmundo donde había desaparecido Oiwa.
+
+—Sucio final; pero final, a la postre. ¡Una noche! ¡Una noche de sueño! Dignaos, señora de los Tamiya, conceder a Chōbei el perdón y un respiro. Solo una hora de sueño.
+
+Colocó la estera con cuidado y se tendió en ella dolorosamente.
+
+—Morir sobre una estera. Eso dijo Iemon. —Se palpó los harapos—. Hizo bien en aceptar. Chōbei tenía otros medios de obligarlo. En fin, quedan para más adelante.
+
+Lo despertó un crujido insistente. Alguien se abría paso con cautela entre la hierba seca del invierno pasado; alguien se arrastraba hacia él. Se incorporó a medias. Al ver que ya no podía ocultarse, el hombre se le echó encima. Chōbei se puso trabajosamente en pie, como quien lucha por la vida.
+
+—¡La vida es cara! ¿Por qué matar a Chōbei, el leproso? ¿Es para probar un sable nuevo? Perdonadlo. La carne del leproso está demasiado podrida; mancha el arma. Chōbei fue samurái; lo sabe… ¡Ah! No hay cuartel. ¡Es Iemon! ¡Iemon, el de los Tamiya, quiere matar a Chōbei!
+
+En su desesperación gritaba juntos los dos nombres. Por miedo a que lo descubrieran o lo oyeran, Iemon no esperó más. Centelleó el arma al bajar. De pie junto al cuerpo, Iemon pareció indeciso. Pensó en registrarlo; hasta se inclinó sobre él. Pero no fue capaz de tocar aquellos harapos inmundos. Su delicadeza, casi femenina, retrocedía. Además, ¿qué más tenía él que ver con Chōbei, el leproso? Su cuenta estaba saldada. ¿Dejaría el cuerpo donde estaba? Si lo reconocían podía haber peligro, o por lo menos molestias. Buscó en torno el modo de hundirlo en aquellas aguas sin tener que manejar aquella repugnancia. En la orilla había un barril de salsa de soja, viejo pero bastante entero. Lo hizo rodar hasta el cadáver y, con la punta de los dedos, ciñó el cuerpo del muerto con el cordón de recogerse las mangas y lo ató bien fuerte a la redondez de las duelas. Llenó el barril de piedras, le encajó la tapa y de un empujón lo envió con su carga al Warigesui.
+
+—Eso lo mantendrá en el fondo. ¡Podrida carroña! Tres días, y no habrá quien lo reconozca.
+
+Y partió a buen paso hacia Yotsuya.
+
+->**VIII**<-
+
+Era la hora del Jabalí, las nueve de la noche, cuando Iemon llegó a su casa. Le sorprendió encontrar todavía abiertos los postigos del jardín. Alguien yacía boca abajo en la galería. Era Ohana. Alarmado, le preguntó qué le ocurría, y ella contestó con la voz de quien trata de contener un gran dolor:
+
+—Hana no lo sabe. Al abrir un armario para sacar las especias de la cena, saltó una rata. Le arañó la cara. Duele mucho, de verdad.
+
+Gemía. Iemon la levantó con suavidad. Al verle la expresión, dijo Ohana:
+
+—Hay un espejo en el tocador. Dignaos traérselo a Hana.
+
+No se lo trajo: el espejo había formado parte del ajuar de Oiwa. Trató de calmarla.
+
+—Déjalo; las heridas sanarán pronto. El dolor se irá.
+
+Ella lo apartó y corrió al tocador. Llevó el espejo de mano hasta la única lámpara que alumbraba la estancia y, horrorizada, contempló sus facciones. Tenía todo un lado de la cara de un rojo oscuro, casi negro, con la marca bien visible de cinco dedos, como si una mano la hubiera golpeado. Ninguna rata había hecho aquella herida. Ohana se dobló hasta casi tocar las rodillas con la cabeza. Iemon le puso la mano en el hombro.
+
+—No hagas caso. Al alba habrá pasado el dolor, de veras. Hana…
+
+Retrocedió ante la locura ceñuda del rostro que se alzaba hacia él.
+
+—¡Ah! ¡Ah! ¡Iemon! ¡Iemon! ¡Qué fácil te fue quedarte con todos mis bienes para derrocharlos en Ohana! Fue como coger un puñado de mijo mojado. ¡Y luego, bárbaro, me vendiste para la vida vil de una ramera callejera! ¡Ah! ¡Venganza!
+
+Iemon se echó atrás, despavorido. Ohana, que se creía Oiwa, había recaído por completo en la locura. Se levantó de un salto. Destrozó los biombos a golpes. Con el pesado espejo se volvió contra él para vengarse de sus agravios imaginarios. Iemon evitó por muy poco que lo hiriera al abalanzarse sobre ella para sujetarla. Consiguió apartarla de la lámpara, y así siguió la salvaje pelea en la habitación en penumbra. Al fin cedió la fuerza ficticia de la enferma. La mantuvo contra el suelo, domada. Cuando cayó en un sueño muy parecido a la inconsciencia, se atrevió a soltarla. Fue a un armario y guardó el espejo junto a la caña de bambú; escondidos quedaron los dos.
+
+Toda la noche veló a su lado. Agotado, cuando se hizo de día buscó una ayuda que se le prestó de buen grado. Pero la enfermera no tardó en despertarlo, asustada. Ohana deliraba con fiebre muy alta. La mujer no podía sujetarla. Terribles eran sus gritos, pero no más que las palabras que le salían de los labios:
+
+—¡Perdón, Oiwa! Con las drogas de Suian esta Hana quería paralizarte el cuerpo y el alma, envenenar las fuentes mismas de tu vida, quitarte toda esperanza de descendencia. ¡Ah! ¡Vano es el amor de un hombre! Se le concede todo, cuerpo y bienes. ¡Iemon vende a Hana para ramera de la calle! ¡Echadlo! ¡Socorro!… ¡Ah! Kwaiba acude, con toda su podredumbre. ¡Qué horrible es! Los grandes agujeros vacíos de los ojos, la carne amoratada, roída… ¡Puaj! ¡Apesta!… ¡No! ¡No es Kwaiba! ¡Es Chōbei, Chōbei el leproso, que quiere abrazar a Hana! Viene Iemon. Lleva el asesinato en los ojos; Hana lo ve, y Chōbei no. ¡Fuera! ¡Fuera!… ¡Otra vez! ¡Ahí viene ella!
+
+Agarró del brazo a la enfermera y señaló la lámpara recién encendida, que apenas aliviaba las sombras de la noche que caía. ¿Fueron imaginaciones de la mujer? Junto a la luz, de contornos borrosos, estaba sentada Oiwa. El cabello le colgaba alrededor de la cara y del cuerpo, vuelto a medias. La frente abombada y los párpados hinchados no admitían error. La mujer se soltó de la mano de la enferma y huyó de la casa. Iemon no intentó impedírselo. Estaba como paralizado. También él la había visto, y ya no dudaba.
+
+Al hombre, angustiado y rendido, le tocó velar una noche más. Durante el día había venido un alguacil a notificarle que se presentara a la mañana siguiente en las oficinas de Katada Tatewaki. Su señoría deseaba hacer una averiguación. Fueran cuales fuesen sus propios apuros, la citación no podía desoírse. Ohana había caído en un estado cataléptico. Cerca de la hora octava, la una de la madrugada, Iemon pensó en despejarse con unos instantes de reposo. Apenas tocó la almohada con la cabeza, se durmió.
+
+La campana del Ganshōji dio la hora. El bronce bramó y retumbó por toda la casa. Iemon despertó; una opresión de ahogo le invadía el cuerpo entero. Al abrir los ojos se encontró con el rostro ancho, blanco y plano de Oiwa. Los ojos de ella estaban ahora vivos y lanzaban destellos de fuego desde el fondo de los párpados abotargados. Sintió que el cabello revuelto le barría la cara cuando ella se balanceó un poco, sin dejar su sitio ni soltarle el pecho.
+
+—¡Ahora conoce Iemon a Iwa! ¡Ahora conoce Hana a Iwa! Juré apresaros y mataros a los dos durante siete vidas. ¡Ven! Es ahora cuando Iwa consuma su venganza.
+
+Mientras ella lo sacudía y lo oprimía, él fue saliendo poco a poco del sueño. Con un grito la arrojó hacia atrás. Se levantó de un salto y agarró el sable de la cabecera. Como un loco descargó golpe tras golpe sobre el cuerpo que tenía delante. A cada gemido respondía con otra cuchillada.
+
+Un alboroto en el exterior lo devolvió a la realidad. Pom, pom, pom… pom, pom, pom, pom. Llamaban a la puerta. Iemon despabiló a toda prisa la mecha de la lámpara y se inclinó sobre el cuerpo. ¡Ohana! El joven se quedó encorvado encima de ella, apoyado en el sable cubierto de sangre. Gruesas gotas de sudor frío le brotaban de la frente. Fuera gritó una voz:
+
+—¡En nombre de su señoría! ¡Abrid, o usaremos la fuerza!
+
+¿Por qué adelantaban la citación? Como un relámpago le vinieron a la mente los desdichados delirios de Ohana. Iemon ya no razonaba. Tenía en los ojos una luz astuta y demente. Se deslizó sin ruido hasta los postigos que daban al jardín. Allí no había nadie. Con la lluvia y la tempestad podría escapar. Cruzó la oscuridad, pero reparó en el hombre apostado en la puerta trasera. Se encaramó al tejado del cobertizo y se asomó a la calle de los templos. Estaba desierta. Con el sable ensangrentado cortó las puntas afiladas de las cañas, que ahora le ayudaron a saltar la tapia. Arrojó el arma. A los pocos minutos desaparecía calle abajo, a todo correr.
+
+Cuando Katada Tatewaki y sus hombres vencieron por fin la tenaz resistencia de la puerta principal, encontraron la casa vacía, salvo por el cadáver de Ohana, tendido en su charco de sangre. Aún estaba caliente. Lo tomó por un simple asesinato y dio órdenes más apremiantes de salir en persecución del fugitivo. Registró la casa con método, hasta el montón de la basura. Se incautó del sello de los Tamiya, que significaba mucho. Con una sonrisa escéptica examinó la caña de bambú rota que encontró en un armario. No enseñó el hallazgo a sus hombres.
+
+¿Adónde fue Iemon? Ni él mismo, infeliz, habría podido decir qué ocurrió en los días que siguieron. Recobró la conciencia en la oscuridad de una noche de primavera, poco antes del alba. Las estrellas empezaban a palidecer en oriente. El paisaje tenía esa luz lívida, inquietante, en la que no se sabe si va a imponerse el día o la noche. Iemon miró a su alrededor con sorpresa; luego se estremeció. A sus pies yacían las aguas estancadas de la sucia corriente del Warigesui. Había ido a descansar al ribazo, al mismo lugar donde Chōbei murió a sus manos.
+
+| En el Sanzugawa no hay montes ni hay puentes;
+| no hay flores en la senda que recorren los muertos.
+
+*Yama*, el monte, alude a Yamada Chōbei; *hashi*, el puente, a Takahashi Iemon; *hana*, la flor, a Ohana, la esposa de Iemon. Así interpretaron entonces el viejo poema.^[El Sanzugawa es el río que cruzan los muertos. El poema dice en japonés: *Yama mo nakereba, hashi mo nashi; shinde no tabiji hana wa nao nashi.* (*N. del A.*)]
+
+Iemon no podía más. Su carrera había terminado, y él lo sabía; pero ¿cómo acabar con la vida? En el fondo era un cobarde redomado. Decidió abrirse el vientre y sacó la daga que llevaba consigo. Se estremeció al ver el acero. ¡Ah! ¡Mejor el limo verde de las aguas de abajo! Volvió a meter la hoja en la vaina. Mientras contemplaba sombrío la corriente, dio un puntapié distraído a una piedra. La piedra, desprendida, osciló, rodó pesadamente por la orilla y se hundió con estrépito, removiendo aquellas profundidades fétidas. El efecto fue asombroso. Iemon, que la había seguido con la vista, lanzó de pronto un alarido de horror. Con los ojos fuera de las órbitas y los brazos en alto, se inclinó hacia el agua. Con los pelos de punta, vio subir a la superficie un objeto espantoso. El rostro de Chōbei, amoratado, hinchado, con los labios medio roídos y abiertos en una mueca diabólica, lo miraba desde abajo. Dejó caer los brazos y se tapó los ojos para no ver aquel horror. Una curiosidad atroz lo empujó a mirar otra vez. ¿Estaba loco? Ahora el barril, al girar despacio, sacaba a la luz la cara ancha y plana, la frente abombada, los párpados pesados, el cabello enredado y revuelto de Oiwa, la ahogada.
+
+Grito tras grito del miserable, ya frenético, rasgaron el aire. ¡Aquellas aguas! ¡Buscar allí la muerte! ¡No! ¡No! ¡Mil veces no! Se volvió para huir del lugar, pero las piernas no le obedecieron. Con desesperada resolución arrancó la hoja de la vaina y se abrió la ropa para asestarse el golpe mortal. Al alzar la daga, unas manos invisibles le agarraron el brazo. Quiso soltarse, y le agarraron el otro. Por todas partes lo sujetaban aquellas manos. Se enfureció, tiró, luchó como un loco por librarse de la presa. Después, vencido, se desmayó.
+
+Desde lo alto del ribazo, Katada Tatewaki había contemplado la pelea de sus hombres. Se adelantó y miró a la criatura atada e indefensa.
+
+—Es él, no hay duda.
+
+A una orden suya trajeron una caña de bambú y la pasaron entre las manos y los pies ligados. Así, como una fiera, llevaron a Iemon a la oficina del barrio más cercano.
+
+***
+
+*Chōbei, en efecto, tenía otros medios: cosido entre sus harapos apareció, envuelto en papel aceitado, el contrato de venta de Oiwa, con el sello de los Tamiya. Hablaron las mujeres de Toemon, habló Yoemon, habló Kondō. Iemon resistió varias veces el tormento, pero acabó poniendo el pulgar en la confesión. No era un samurái, sino un impostor, hijo de un degradado; y como a impostor se le castigó. A Yoemon lo redujeron a mendigar ante el templo de Asakusa. A Kondō lo desterraron a la isla de Sado, donde acabó, inválido y apaleado, al pie de un acantilado. A Iemon lo ataron a la cruz en el campo de ejecución de Shinagawa. No murió hasta la puesta del sol.*
+
+***
+
+->**IX**<-
+
+Estos sucesos no podían pasar inadvertidos ni para los piadosos ni para los medrosos. El día veintidós del segundo mes del segundo año de Kyōhō (3 de abril de 1717) se abrió al culto, con las debidas ceremonias, el santuario de Inari levantado para aplacar a la temible señora de los Tamiya. Lo habían construido en el solar de la casa que ocupó Matazaemon, con fachada a la calle de los templos y a la callejuela que corre al este, casi enfrente de la entrada del Shōganji. En el templo de la familia, el Myōgyōji, por el lado de Samegabashi, se le erigió una tumba con su estela. Con el tiempo, sin embargo, se dejó sentir la oposición. Se afirmaba que la señora Oiwa seguía recorriendo el barrio e infligiendo penas y castigos a sus vecinos. Con aire de triunfo se sacaban a relucir las últimas calamidades públicas: peste, epidemias, hambre y contribuciones. El santuario era una invitación a su presencia. A medida que la pintura nueva se hacía vieja, y luego mísera, en el que fuera famoso santuario, la gente se había vuelto indiferente. Venció la oposición, y sin dificultad se suprimieron el santuario y la tumba. Fue solo por un tiempo. Sin la protección de su Inari tutelar, el barrio resultó igual de desdichado, o más. No se sabe con exactitud cuándo se restableció, pero a finales del siglo XVIII estaba en pleno florecimiento. Era lugar predilecto de las mujeres de samurái que buscaban consuelo por la infidelidad o la brutalidad de sus maridos, y fortaleza en la fama de castidad de la célebre señora de los Tamiya. En 1825, el tercer Kikugorō dio renombre a Yotsuya con su representación del *Yotsuya Kaidan*, escrito para la escena por Tsuruya Nanboku (Katsu Byōzō). En los primeros años de Meiji, Shunkintei Ryūō, el famoso narrador, pregonó su gloria en Yoshiwara, y Oiwa pasó a ser una de las figuras en las fiestas de aquel barrio. De nuevo se le erigió una tumba en el Myōgyōji. Como no tenía nombre póstumo, el rector del templo le dio el de «Tokushō-in Myōnen Hishō Daishi», que puede interpretarse así: «La de condición apacible y ferviente en la plegaria; mujer del más alto resplandor». No juzgue el lector con dureza esta composición; ni su verdad.

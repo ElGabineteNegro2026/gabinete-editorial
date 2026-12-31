@@ -1,4 +1,8 @@
+# JAPÓN
+
 ## HŌICHI EL DESOREJADO
+
+@lamina laminas/01_yoshitoshi_taira-no-kiyomori.jpg | Tsukioka Yoshitoshi, *Taira no Kiyomori*, el jefe del clan Heike (xilografía en color, década de 1880)
 
 -->*Lafcadio Hearn, «The Story of Mimi-nashi-Hōïchi» (1904)*
 
@@ -8,7 +12,7 @@ Hace más de setecientos años, en Dan-no-ura, en el estrecho de Shimonoseki, se
 
 En otros tiempos los Heike estaban mucho más inquietos que ahora. Se alzaban de noche alrededor de los barcos que pasaban y trataban de hundirlos; y a todas horas acechaban a los nadadores para arrastrarlos al fondo. Para apaciguar a aquellos muertos se construyó en Akamagaseki^[O Shimonoseki. (*N. del A.*)] el templo budista de Amidaji. También se hizo un cementerio, muy cerca, junto a la playa; y en él se levantaron monumentos con los nombres del emperador ahogado y de sus grandes vasallos, y allí se celebraban con regularidad oficios budistas por sus espíritus. Una vez construido el templo y erigidas las tumbas, los Heike dieron menos trabajo que antes; pero siguieron haciendo, de cuando en cuando, cosas raras, prueba de que no habían encontrado la paz perfecta.
 
-Hace algunos siglos vivía en Akamagaseki un ciego llamado Hōichi, famoso por su arte de recitar y de tañer la *biwa*.^[Especie de laúd de cuatro cuerdas que se toca con un plectro, casi siempre de cuerno, y que acompaña sobre todo a la recitación. A los juglares de oficio que recitaban el *Heike monogatari* y otras historias trágicas se los llamaba *biwa-hōshi*, «monjes del laúd», acaso porque llevaban la cabeza rapada, como los monjes budistas. (*N. del A.*)] Desde niño lo habían adiestrado en la recitación y en el instrumento, y era todavía un muchacho cuando ya superaba a sus maestros. Como *biwa-hōshi* de oficio se hizo célebre, ante todo, por recitar la historia de los Heike y los Genji; y se cuenta que, cuando cantaba la batalla de Dan-no-ura, «ni los mismos demonios podían contener las lágrimas».
+Hace algunos siglos vivía en Akamagaseki un ciego llamado Hōichi, famoso por su arte de recitar y de tañer la *biwa*.^[Especie de laúd de cuatro cuerdas que se toca con un plectro, casi siempre de cuerno, y que acompaña sobre todo a la recitación. A los juglares de oficio que recitaban el *Heike monogatari* y otras historias trágicas se los llamaba *biwa-hōshi*, «monjes del laúd», acaso porque llevaban la cabeza rapada, como los monjes budistas. (*N. del A.*)] Desde niño lo habían adiestrado en la recitación y en el instrumento, y era todavía un muchacho cuando ya superaba a sus maestros. Como *biwa-hōshi* de oficio se hizo célebre, ante todo, por recitar la historia de los Heike y los Genji; y se cuenta que, cuando cantaba la batalla de Dan-no-ura, «ni los mismos demonios (*kijin*) podían contener las lágrimas».
 
 Al principio de su carrera Hōichi era muy pobre, pero encontró un buen amigo que lo ayudó. Al monje del Amidaji le gustaban la poesía y la música, y a menudo invitaba a Hōichi al templo para que tocase y recitase. Más adelante, muy impresionado por el arte prodigioso del muchacho, el monje le propuso que hiciera del templo su casa, y el ofrecimiento fue aceptado con gratitud. Le dieron a Hōichi una habitación en el edificio; y, a cambio del sustento y del techo, solo se le pedía que regalase al monje con su música algunas noches, cuando no tuviera otro compromiso.
 
@@ -46,7 +50,7 @@ La voz de la mujer respondió:
 
 —Recita la historia de la batalla de Dan-no-ura, porque es la que más honda compasión inspira.^[También podría traducirse: «porque la compasión de esa parte es la más honda». La palabra del original japonés es *aware*. (*N. del A.*)]
 
-Hōichi alzó entonces la voz y cantó el canto del combate en el mar amargo; y era maravilla cómo hacía sonar en la *biwa* el esfuerzo de los remos y el ímpetu de las naves, el zumbido y el silbar de las flechas, los gritos y el pisotear de los hombres, el estallido del acero contra los yelmos, el caer de los muertos a las olas. Y a derecha e izquierda, en las pausas de la música, oía voces que murmuraban alabanzas: «¡Qué artista prodigioso!», «¡Nunca en nuestra provincia se oyó tocar así!», «¡No hay en todo el imperio otro cantor como Hōichi!». Con ello cobró nuevos bríos, y tocó y cantó todavía mejor que antes, y a su alrededor se fue haciendo más hondo el silencio del asombro. Pero cuando llegó por fin a contar el destino de los hermosos y los desvalidos, la triste muerte de las mujeres y los niños, y el salto mortal de Nii-no-Ama con el infante imperial en los brazos, entonces todos los que escuchaban lanzaron a una un largo, larguísimo grito estremecido de angustia; y después lloraron y gimieron tan alto y con tal desvarío que el ciego se asustó de la violencia del dolor que había causado. Los sollozos y los lamentos duraron mucho tiempo. Pero poco a poco se fueron apagando; y de nuevo, en la gran quietud que siguió, Hōichi oyó la voz de la mujer que suponía ser la *rōjo*.
+Hōichi alzó entonces la voz y cantó el canto del combate en el mar amargo; y era maravilla cómo hacía sonar en la *biwa* el esfuerzo de los remos y el ímpetu de las naves, el zumbido y el silbar de las flechas, los gritos y el pisotear de los hombres, el estallido del acero contra los yelmos, el caer de los muertos a las olas. Y a derecha e izquierda, en las pausas de la música, oía voces que murmuraban alabanzas: «¡Qué artista prodigioso!», «¡Nunca en nuestra provincia se oyó tocar así!», «¡No hay en todo el imperio otro cantor como Hōichi!». Con ello cobró nuevos bríos, y tocó y cantó todavía mejor que antes, y a su alrededor se fue haciendo más hondo el silencio del asombro. Pero cuando llegó por fin a contar el destino de los hermosos y los desvalidos, la triste muerte de las mujeres y los niños, y el salto a la muerte de Nii-no-Ama con el infante imperial en los brazos, entonces todos los que escuchaban lanzaron a una un largo, larguísimo grito estremecido de angustia; y después lloraron y gimieron tan alto y con tal desvarío que el ciego se asustó de la violencia del dolor que había causado. Los sollozos y los lamentos duraron mucho tiempo. Pero poco a poco se fueron apagando; y de nuevo, en la gran quietud que siguió, Hōichi oyó la voz de la mujer que suponía ser la *rōjo*.
 
 —Aunque se nos había asegurado —dijo— que tañías la *biwa* con mucha maestría y que no tenías igual en el recitado, no sabíamos que nadie pudiera alcanzar la perfección que esta noche has demostrado. Nuestro señor se ha servido decir que se propone concederte una recompensa digna. Pero desea que actúes ante él una vez cada noche durante las seis noches próximas, tras las cuales emprenderá probablemente su augusto viaje de regreso. Mañana, por tanto, has de venir aquí a la misma hora. Se enviará a buscarte al vasallo que hoy te ha conducido… Hay otro asunto del que se me ha ordenado informarte. Se exige que no hables a nadie de tus visitas a esta casa mientras dure la augusta estancia de nuestro señor en Akamagaseki. Como viaja de incógnito,^[Tal es, al menos, el sentido de la expresión original, *shinobi no go-ryokō*: «hacer un augusto viaje disfrazado». (*N. del A.*)] ordena que no se haga mención alguna de estas cosas… Ahora eres libre de volver a tu templo.
 
@@ -80,7 +84,7 @@ Hōichi dudó mucho antes de hablar. Pero al fin, viendo que su proceder había 
 
 El monje dijo:
 
-—¡Hōichi, mi pobre amigo, estás ahora en gran peligro! ¡Qué desgracia que no me contases antes todo esto! Tu maravilloso talento para la música te ha metido, en verdad, en un extraño apuro. A estas alturas habrás comprendido que no has estado visitando casa alguna, sino pasando las noches en el cementerio, entre las tumbas de los Heike; y ante la tumba memorial de Antoku Tennō te ha encontrado esta noche nuestra gente, sentado bajo la lluvia. Todo lo que imaginabas era ilusión, menos la llamada de los muertos. Al obedecerles una vez, te pusiste en su poder. Si los obedeces de nuevo, después de lo que ya ha ocurrido, te harán pedazos. Pero, de todos modos, tarde o temprano te habrían destruido… El caso es que esta noche no podré quedarme contigo: me llaman para celebrar otro oficio. Pero antes de irme será preciso proteger tu cuerpo escribiendo en él los textos sagrados.
+—¡Hōichi, mi pobre amigo, estás ahora en gran peligro! ¡Qué desgracia que no me contases antes todo esto! Tu maravilloso talento para la música te ha metido, en verdad, en un extraño apuro. A estas alturas habrás comprendido que no has estado visitando casa alguna, sino pasando las noches en el cementerio, entre las tumbas de los Heike; y ante la tumba memorial de Antoku Tennō te ha encontrado esta noche nuestra gente, sentado bajo la lluvia. Todo lo que imaginabas era ilusión, menos la llamada de los muertos. Al obedecerlos una vez, te pusiste en su poder. Si los obedeces de nuevo, después de lo que ya ha ocurrido, te harán pedazos. Pero, de todos modos, tarde o temprano te habrían destruido… El caso es que esta noche no podré quedarme contigo: me llaman para celebrar otro oficio. Pero antes de irme será preciso proteger tu cuerpo escribiendo en él los textos sagrados.
 
 Antes de que se pusiera el sol, el monje y el acólito desnudaron a Hōichi; y luego, con sus pinceles, le trazaron en el pecho y en la espalda, en la cabeza, la cara y el cuello, en los brazos y las piernas, en las manos y los pies, hasta en las plantas de los pies y en todas las partes del cuerpo, el texto del sagrado sutra que llaman *Hannya-shin-kyō*.^[Nombre japonés del *Sutra del corazón*. No carece de interés, a propósito del uso mágico que se le da en el relato, que el asunto de este sutra sea la doctrina de la vacuidad de las formas, es decir, de la irrealidad de todos los fenómenos: «La forma es vacío, y el vacío es forma… No hay ojo, oído, nariz, lengua, cuerpo ni mente…». (*N. del A.*)] Hecho esto, el monje le dio sus instrucciones:
 
@@ -124,6 +128,8 @@ Con la ayuda de un buen médico, Hōichi no tardó en reponerse de sus heridas. 
 
 ## MUJINA
 
+@lamina laminas/01b_yoshitoshi_el-viejo-tejon.jpg | Tsukioka Yoshitoshi, *El viejo tejón* (xilografía en color, *Nuevas formas de treinta y seis fantasmas*, 1889)
+
 -->*Lafcadio Hearn, «Mujina» (1904)*
 
 > *De* Kwaidan *(1904). Un relato brevísimo, situado en una cuesta de Tokio que el autor describe como quien la conoce y puesto en boca de un viejo mercader, muerto unos treinta años antes. El* mujina *del título es una especie de tejón: según la creencia popular, ciertos animales podían cambiar de forma para burlarse de los hombres.*
@@ -165,6 +171,8 @@ Kii-no-kuni-zaka arriba corrió y corrió, y ante él todo estaba negro y vacío
 Y, en ese mismo instante, la luz se apagó.
 
 ## ROKURO-KUBI
+
+@lamina laminas/01c_hokusai_warai-hannya.jpg | Katsushika Hokusai, *La demonia que ríe* (xilografía en color, *Cien historias de fantasmas*, 1831-1832)
 
 -->*Lafcadio Hearn, «Rokuro-Kubi» (1904)*
 
@@ -260,6 +268,8 @@ Así se hizo el ladrón con la cabeza y el *koromo*, y durante algún tiempo and
 
 ## YUKI-ONNA
 
+@lamina laminas/01d_takeuchi_yuki-onna.jpg | Keishū Takeuchi, ilustración original para «Yuki-onna» (*Kwaidan*, Boston, 1904)
+
 -->*Lafcadio Hearn, «Yuki-Onna» (1904)*
 
 > *Hearn declara en el prólogo de* Kwaidan *(1904) que esta historia no la tomó de ningún libro: se la contó un campesino de Chōfu, en la provincia de Musashi, como leyenda de su aldea natal. Ignoraba si alguna vez se había escrito en japonés, pero aseguraba que la creencia había existido en casi todo el país, y en muchas formas curiosas.* Yuki-onna *significa «la mujer de la nieve».*
@@ -270,7 +280,7 @@ Volvían a casa Mosaku y Minokichi, una tarde muy fría, cuando los alcanzó una
 
 El viejo se durmió casi enseguida; pero el muchacho, Minokichi, estuvo mucho rato despierto, escuchando el viento terrible y los continuos latigazos de la nieve contra la puerta. El río bramaba, y la cabaña se mecía y crujía como un junco en alta mar. Era una tormenta espantosa; el aire se hacía por momentos más frío, y Minokichi tiritaba bajo el capote. Pero al fin, a pesar del frío, también él se quedó dormido.
 
-Lo despertó una rociada de nieve en la cara. La puerta de la cabaña había sido forzada; y, a la claridad de la nieve (*yuki-akari*), vio en la estancia a una mujer, una mujer toda de blanco. Estaba inclinada sobre Mosaku y le echaba el aliento, y su aliento era como un humo blanco y brillante. Casi en el mismo momento se volvió hacia Minokichi y se encorvó sobre él. Él quiso gritar, pero descubrió que no podía emitir ningún sonido. La mujer blanca se inclinó sobre él, más y más, hasta casi rozarlo con el rostro; y él vio que era muy hermosa, aunque sus ojos daban miedo. Durante un rato siguió mirándolo; luego sonrió y susurró:
+Lo despertó una rociada de nieve en la cara. La puerta de la cabaña había sido forzada; y, a la claridad de la nieve (*yuki-akari*), vio en la estancia a una mujer, una mujer toda de blanco. Estaba inclinada sobre Mosaku y le echaba el aliento, y su aliento era como un humo blanco y brillante. Casi en el mismo momento se volvió hacia Minokichi y se encorvó sobre él. Él quiso gritar, pero descubrió que no podía emitir ningún sonido. La mujer blanca se inclinó sobre él, más y más, hasta casi rozarlo con el rostro; y él vio que era muy hermosa, aunque sus ojos le dieron miedo. Durante un rato siguió mirándolo; luego sonrió y susurró:
 
 —Pensaba tratarte como al otro. Pero no puedo evitar sentir un poco de lástima por ti, porque eres tan joven… Eres un muchacho guapo, Minokichi, y ahora no voy a hacerte daño. Pero si alguna vez le cuentas a alguien, aunque sea a tu propia madre, lo que has visto esta noche, yo lo sabré, y entonces te mataré… ¡Recuerda lo que te digo!
 

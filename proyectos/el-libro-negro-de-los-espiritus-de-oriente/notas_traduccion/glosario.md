@@ -50,3 +50,20 @@ TERCERA PARTE: COREA
 - *yamen* (cursiva, invariable) y **canga** (redonda): con nota al pie en 09; si salen antes, en 07 u 08, la nota debe ir allí y quitarse de 09.
 - Superior Man (confuciano) → **hombre superior**. Kwan, God of War → en Corea **Kwan**, dios de la Guerra; en China, **Guan Yu** / Guandi.
 - Los 14 relatos coreanos elegidos son **todos de Im Bang**; ninguno de Yi Ryuk. Ni *gumiho* ni *dokkaebi* aparecen como tales en estos textos.
+
+## Añadidos de 01-04 (Hearn y Mitford)
+- Ya llevan nota: hora del Buey y *kaimyō* (02), *hatamoto* (02 y 03), *nembutsu*, *segaki* (01 y 03), *ofuda*, *mamori*, *shiryō/ikiryō* (03), *ingwa* (02), *ashigaru*, *wakatō*, *tantō* (02), *in-yō* (02 y 03). En 05 y 06 basta una mención breve.
+- *daimyō* → daimio; *shōgun* → sogún; *yashiki* → residencia, mansión; *retainer* → vasallo, hombre (de armas); *hatamoto*, *ryō*, *koromo* en cursiva. Sufijos: Hagiwara-sama, Okatsu-san.
+- Trato en Hearn: usted/tú. En Mitford: vos.
+- Fiesta de los Muertos = Bon. «Existencias» para *lives* en sentido budista.
+
+## Añadidos de 05 y 06 (de Benneville)
+- *Namu Amida Butsu* (*nembutsu*, Tierra Pura) y *Namu Myōhō Renge Kyō* (*Daimoku*, secta de Nichiren): en cursiva, sin traducir en el diálogo, con nota la primera vez. *Butsudan* con nota en 06. *Shōji* en cursiva, sin nota.
+- *Obake* en cursiva. *Cut belly* → abrirse el vientre. *Hatamoto* → vasallo directo del shōgun. Amida, Emma, Kannon (no Kwannon).
+- **Hora del Buey**: de Benneville la hace equivaler a la una de la madrugada; Hearn, de dos a cuatro (nota en 02). La nota de 06 recoge la discrepancia.
+
+## Añadidos de 07 y 08 (China)
+- Notas de Giles y de Wieger, firmadas «(*N. de Giles*)» y «(*N. de Wieger*)», porque no son los autores de los cuentos.
+- *Cash / sapèque* → **sapeca**; *ligature* → ligadura; *li* en cursiva (medio kilómetro largo). Grados: bachiller, licenciado, doctor. *Satellite infernal* → alguacil infernal. *Shensi / Chân-si* → **Shaanxi**; *Chän-si* → Shanxi.
+- Giles «devil» → **demonio** (el monstruo) o **espectro** (la muerta). Wieger *koëi* → **espectro**; *revenant* → aparecido.
+- Enlaces para prólogo, apéndice y bestiario: Pu Songling, «El cadáver resucitado» = Wieger n.º 11; «El farol de peonías» (03) tiene su original chino en Wieger n.º 15 (no incluido); la necesidad de un «sustituto» (07, «La piel pintada») reaparece en Wieger, «La cuerda de la ahorcada».

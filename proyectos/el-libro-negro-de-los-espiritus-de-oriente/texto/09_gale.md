@@ -1,3 +1,5 @@
+# COREA
+
 ## UNA HISTORIA DE ZORROS
 
 -->*Im Bang, «A Story of the Fox», versión de James S. Gale (1913)*
@@ -17,6 +19,8 @@ Era medianoche y todos dormían. Nadie respondió y nadie acudió. Entonces la m
 ¡Qué lástima que nadie acudiera en auxilio de Kwai y diera buena cuenta de la bestia!
 
 ## LA GATA MONTÉS
+
+@lamina laminas/09_anonimo_familia-de-tigres.jpg | Anónimo coreano, *Familia de tigres* (tinta y color, finales del siglo XIX)
 
 -->*Im Bang, «The Wild-Cat Woman», versión de James S. Gale (1913)*
 
@@ -50,7 +54,7 @@ Se sacudía y tiraba, pero Kim apretaba cada vez más. Al poco, después de much
 
 -->*Im Bang, «The Old Woman Who Became a Goblin», versión de James S. Gale (1913)*
 
-> *Gale no acompaña este relato de comentario alguno, y tampoco Im Bang le añade moraleja. Es uno de los más breves del manuscrito: una casa corriente del sur de Seúl, un letrado ausente y una mendiga a la que se ofrece techo a cambio de trabajo.*
+> *Gale no acompaña este relato de comentario alguno, y tampoco Im Bang le añade moraleja. Le bastan una casa corriente del sur de Seúl, un letrado ausente y una mendiga a la que se ofrece techo a cambio de trabajo.*
 
 Había una vez un letrado confuciano que vivía en la parte sur de Seúl. Cuentan que un día salió a dar un paseo y su mujer se quedó sola en casa. Mientras él estaba fuera llegó pidiendo limosna una vieja que parecía una monja budista, pues, aunque era muy anciana, no tenía arrugas en la cara. La mujer del letrado le preguntó si sabía coser. Ella dijo que sí, y la señora le hizo esta propuesta:
 
@@ -64,7 +68,7 @@ La mujer del letrado, muy satisfecha del trato, la admitió en la casa y la puso
 
 Como se le negó, se fue hecha una furia; pero volvió al poco rato acompañada de un viejo decrépito que parecía un mendigo budista.
 
-Los dos entraron con todo descaro en la estancia y tomaron posesión de ella; vaciaron la vieja caja de las tablillas^[Las que llevan el nombre de los antepasados de la familia, a los que se hacen ofrendas. (*N. del T.*)] que había en la repisa de la pared y desaparecieron ambos en su interior, de manera que no se los veía en absoluto: solo se oían sus voces. Según el capricho que les daba, pedían de comer o exigían otras cosas. Si la mujer del letrado dejaba de complacerlos en el menor detalle, le enviaban pestes y dolencias, y así sus hijos enfermaron y murieron. Los parientes, al saberlo, acudieron a ver qué pasaba; pero también ellos contrajeron la peste, cayeron enfermos y murieron. Poco a poco nadie se atrevió ya a acercarse al lugar, y acabó por saberse que aquellas dos criaturas tenían prisionera a la mujer. Durante un tiempo los vecinos veían salir humo de la chimenea todos los días, y por él sabían que aún vivía; pero al cabo de cinco o seis días el humo cesó, y entonces supieron que le había llegado su fin. Nadie se atrevió siquiera a preguntar.
+Los dos entraron con todo descaro en la estancia y tomaron posesión de ella; vaciaron la vieja caja de las tablillas^[Las que llevan el nombre de los antepasados de la familia, a los que se hacen ofrendas. (*N. del T.*)] que había en la repisa de la pared y desaparecieron ambos en su interior, de manera que no se los veía en absoluto: solo se oían sus voces. Según el capricho que les daba, pedían de comer o exigían otras cosas. Si la mujer del letrado dejaba de complacerlos en el menor detalle, le enviaban pestes y dolencias, y así sus hijos enfermaron y murieron. Los parientes, al saberlo, acudieron a ver qué pasaba; pero también ellos contrajeron la peste, cayeron enfermos y murieron. Poco a poco nadie se atrevió ya a acercarse al lugar, y acabó por saberse que aquellos dos trasgos tenían prisionera a la mujer. Durante un tiempo los vecinos veían salir humo de la chimenea todos los días, y por él sabían que aún vivía; pero al cabo de cinco o seis días el humo cesó, y entonces supieron que le había llegado su fin. Nadie se atrevió siquiera a preguntar.
 
 ## DIEZ MIL DEMONIOS
 
@@ -98,7 +102,7 @@ El hombre los reprendió con dureza, a grandes voces.
 
 —Estos demonios —dijo— han desobedecido mis órdenes, han causado enfermedades y han pecado gravemente. Y, lo que es peor que todo, han saltado la tapia de la casa de un alto dignatario.
 
-Mandó que les dieran cien golpes de vara, que les pusieran la canga^[Tabla pesada, con un agujero para el cuello, que se hacía llevar a los reos. (*N. del T.*)] y que los encerraran bien en la cárcel. Luego llamó a los demás y les dijo:
+Mandó que les dieran cien golpes de vara, que les pusieran la canga y que los encerraran bien en la cárcel. Luego llamó a los demás y les dijo:
 
 —¡No propaguéis enfermedades! ¿Entendido?
 
@@ -110,7 +114,7 @@ El príncipe Han, que no había dejado de mirar, vio que el hombre se quedaba se
 
 »Fui con él y, cuando hubimos cruzado la cresta de los montes y nos adentramos en la quietud de la noche, se sacó un libro del pecho y me lo dio, diciendo: “Yo, que soy viejo y estoy para morir, guardo aquí un gran secreto que hace mucho deseo legar a alguien digno. He recorrido Corea de punta a punta y no había encontrado al hombre hasta ahora, que te conozco a ti; y mi corazón está satisfecho. Acéptalo, te lo ruego”.
 
-»Abrí el libro y vi que era un catálogo de demonios, con escritura mágica intercalada y una explicación de las leyes que rigen el mundo de los espíritus. El viejo monje escribió una fórmula mágica, le prendió fuego y al punto se congregaron incontables demonios, de lo que me alarmé mucho. Se sentó entonces conmigo, fue diciendo los nombres uno tras otro y habló así a los demonios: “Ya soy viejo y me voy; por eso voy a poneros al cuidado de este joven. Obedecedlo y todo irá bien”.
+»Abrí el libro y vi que era un catálogo de demonios, con escritura mágica intercalada y una explicación de las leyes que rigen el mundo de los espíritus. El viejo monje escribió una fórmula mágica, le prendió fuego y al punto se congregaron incontables demonios, cosa que me alarmó mucho. Se sentó entonces conmigo, fue diciendo los nombres uno tras otro y habló así a los demonios: “Ya soy viejo y me voy; por eso voy a poneros al cuidado de este joven. Obedecedlo y todo irá bien”.
 
 »Yo tenía ya el libro, así que los llamé a mi presencia, les leí las nuevas órdenes y los despedí.
 
@@ -160,7 +164,7 @@ Le pedí que me lo contara, y respondió:
 
 ***
 
-*Nota.* Son varias las razones por las que un lugar puede llamarse «casa encantada». Lo está por el hecho de que haya trasgos en ella. Si entra en ese lugar un hombre bueno, un «hombre superior»,^[El hombre de virtud cumplida, ideal de la moral confuciana. (*N. del T.*)] los trasgos se mudan, y no se oye decir palabra de encantamientos. Choi vio al trasgo y salió muy maltrecho.
+*Nota.* Son varias las razones por las que un lugar puede llamarse «casa encantada». Lo está por el hecho de que haya trasgos en ella. Si entra en ese lugar un hombre bueno, un «hombre superior», los trasgos se mudan, y no se oye decir palabra de encantamientos. Choi vio al trasgo y salió muy maltrecho.
 
 Entiendo que no se trata solo de que los hombres teman a los trasgos, sino de que ellos también temen a los hombres. Que sean tan pocas las personas a quienes temen es lo más triste de todo. Choi tenía miedo de los trasgos: por eso lo molestaron.
 
@@ -172,13 +176,13 @@ Entiendo que no se trata solo de que los hombres teman a los trasgos, sino de qu
 
 Vivió una vez en Seúl un hombre llamado Yi Chang que contaba a menudo, como experiencia propia, la siguiente historia. Era pobre y no tenía casa, así que vivía casi siempre en habitaciones que le prestaban. Cuando se veía muy apurado, llegaba a meterse en casas encantadas y se quedaba a vivir en ellas. Una vez, después de buscar alojamiento en vano, oyó hablar de una de esas casas en el barrio de la Tinta (uno de los distritos de Seúl), al pie de la Montaña del Sur; llevaba generaciones encantada y se encontraba vacía. Chang hizo averiguaciones y al final decidió ocuparla.
 
-Primero, para saber si de verdad estaba encantada, llamó a sus hermanos mayores, Hugh y Haw,^[Así transcribe Gale los dos nombres, con oído inglés. (*N. del T.*)] y a cinco o seis parientes, e hizo que le ayudaran a limpiarla y durmieran allí. La casa tenía en lo alto una habitación cerrada con llave. Mirando por una rendija se veía en ella una silla de tablilla,^[Asiento reservado a la tablilla que representa al difunto; más adelante, «la silla de los espíritus». (*N. del T.*)] con su soporte; había también un arpa vieja sin cuerdas, un par de zapatos gastados y algunos palos y trozos de madera. Nada más había en el cuarto. La capa de polvo era espesa, como si se hubiera ido acumulando durante largos años.
+Primero, para saber si de verdad estaba encantada, llamó a sus hermanos mayores, Hugh y Haw,^[Así transcribe Gale los dos nombres. (*N. del T.*)] y a cinco o seis parientes, e hizo que le ayudaran a limpiarla y durmieran allí. La casa tenía en lo alto una habitación cerrada con llave. Mirando por una rendija se veía en ella una silla de tablilla,^[Asiento reservado a la tablilla que representa al difunto; más adelante, «la silla de los espíritus». (*N. del T.*)] con su soporte; había también un arpa vieja sin cuerdas, un par de zapatos gastados y algunos palos y trozos de madera. Nada más había en el cuarto. La capa de polvo era espesa, como si se hubiera ido acumulando durante largos años.
 
-La compañía, después de beber vino, se sentó en torno a la mesa y se puso a jugar para pasar la noche en vela. Ya tarde, cerca de la medianoche, oyeron de pronto un sonido de arpas y un gran gentío de voces, aunque las palabras se confundían y no se entendían. Era como si se hubiera reunido mucha gente en el alboroto de un banquete. Deliberaron entonces sobre lo que debían hacer. Uno desenvainó una espada y abrió de un golpe un agujero en el tabique que daba a la torre. Al instante apareció por el otro lado una hoja afilada que apuntaba hacia ellos. Era de color azul. Atemorizados y consternados, desistieron de meterse más con aquel lugar. Pero el sonido del arpa y la jarana siguieron hasta la mañana. Al clarear el día la compañía se disolvió, se retiró del lugar y no se atrevió nunca más a entrar en él.
+Después de beber vino se sentaron en torno a la mesa y se pusieron a jugar para pasar la noche en vela. Ya tarde, cerca de la medianoche, oyeron de pronto un sonido de arpas y un gran gentío de voces, aunque las palabras se confundían y no se entendían. Era como si se hubiera reunido mucha gente en el alboroto de un banquete. Deliberaron entonces sobre lo que debían hacer. Uno desenvainó una espada y abrió de un golpe un agujero en el tabique que daba a la torre. Al instante apareció por el otro lado una hoja afilada que apuntaba hacia ellos. Era de color azul. Atemorizados y consternados, desistieron de meterse más con aquel lugar. Pero el sonido del arpa y la jarana siguieron hasta la mañana. Al clarear el día se separaron, se retiraron del lugar y no se atrevieron nunca más a entrar en él.
 
-Había en el barrio del Sur otra casa encantada que Chang deseaba ocupar, así que llamó una vez más a sus amigos y hermanos para hacer la prueba y ver si de verdad lo estaba. Al entrar encontraron en el recinto dos perros, uno negro y otro canela, tumbados en el corredor abierto, uno en cada extremo. Tenían los ojos de un rojo de fuego, y aunque la compañía les gritó no se movieron. Ni ladraban ni mordían. Pero, al dar la medianoche, los dos animales se levantaron, bajaron al patio y empezaron a aullar al cielo de tinta de la manera más ominosa. Iban y venían a saltos. En ese momento, además, dobló la esquina de la casa alguien vestido con ropajes de ceremonia. Los dos perros lo recibieron con gran alborozo, brincando delante y detrás de él, contentos de su llegada. Subió al corredor y se sentó. De inmediato aparecieron cinco o seis demonios de muchos colores y se inclinaron ante él, delante del espacio abierto. El hombre condujo entonces a los demonios y a los perros dos o tres veces alrededor de la casa. Subían en tropel al corredor y volvían a saltar al patio; iban y venían, adelante y atrás, hasta que al fin desaparecieron todos misteriosamente. Los demonios se metieron en un agujero debajo del suelo, y los perros subieron a su sitio y se echaron.
+Había en el barrio del Sur otra casa encantada que Chang deseaba ocupar, así que llamó una vez más a sus amigos y hermanos para hacer la prueba y ver si de verdad lo estaba. Al entrar encontraron en el recinto dos perros, uno negro y otro canela, tumbados en el corredor abierto, uno en cada extremo. Tenían los ojos de un rojo de fuego, y aunque todos les gritaron no se movieron. Ni ladraban ni mordían. Pero, al dar la medianoche, los dos animales se levantaron, bajaron al patio y empezaron a aullar al cielo de tinta de la manera más ominosa. Iban y venían a saltos. En ese momento, además, dobló la esquina de la casa alguien vestido con ropajes de ceremonia. Los dos perros lo recibieron con gran alborozo, brincando delante y detrás de él, contentos de su llegada. Subió al corredor y se sentó. De inmediato aparecieron cinco o seis demonios de muchos colores y se inclinaron ante él, en el espacio abierto de delante. El hombre condujo entonces a los demonios y a los perros dos o tres veces alrededor de la casa. Subían en tropel al corredor y volvían a saltar al patio; iban y venían, adelante y atrás, hasta que al fin desaparecieron todos misteriosamente. Los demonios se metieron en un agujero debajo del suelo, y los perros subieron a su sitio y se echaron.
 
-La compañía lo había visto todo desde la habitación interior. Cuando llegó el día examinaron el lugar y miraron por las grietas del entarimado, pero no vieron más que un cedazo viejo y gastado y unas cuantas escobas de desecho. Fueron detrás de la casa y encontraron otra escoba vieja metida en la chimenea. Mandaron a un criado que las recogiera y las hiciera quemar. Los perros siguieron tumbados como estaban todo el día, sin comer ni moverse. Algunos del grupo quisieron matar a aquellas bestias, pero no se atrevieron, tan temible era su aspecto.
+El grupo lo había visto todo desde la habitación interior. Cuando llegó el día, examinaron el lugar y miraron por las grietas del entarimado, pero no vieron más que un cedazo viejo y gastado y unas cuantas escobas de desecho. Fueron detrás de la casa y encontraron otra escoba vieja metida en la chimenea. Mandaron a un criado que las recogiera y las hiciera quemar. Los perros siguieron tumbados como estaban todo el día, sin comer ni moverse. Algunos del grupo quisieron matar a aquellas bestias, pero no se atrevieron, tan temible era su aspecto.
 
 También aquella noche se quedaron, deseosos de ver si se repetían los mismos fenómenos. De nuevo, a medianoche, los dos perros bajaron al patio y empezaron a ladrar al cielo. Volvió el hombre de los ropajes de ceremonia, y volvieron los demonios, igual que el día anterior.
 
@@ -357,6 +361,8 @@ Desde entonces los habitantes de Seúl empezaron a hacer fieles ofrendas al dios
 
 ## EL REY DE YOM-NA (EL INFIERNO)
 
+@lamina laminas/09b_anonimo_el-cuarto-rey-del-infierno.jpg | Anónimo coreano, *El cuarto rey del infierno* (color sobre seda, finales del siglo XIV)
+
 -->*Im Bang, «The King of Yom-na (Hell)», versión de James S. Gale (1913)*
 
 > *Yom-na es el nombre coreano del rey Yama, juez de los muertos en la tradición budista. Gale recuerda que Pak Chom, el ministro que se menciona al final, fue censor real y murió en la guerra contra los japoneses de 1592. Im Bang declara de quién oyó la historia.*
@@ -373,7 +379,7 @@ Alzando los ojos vio lo que parecía un rey sentado en un trono; agrupados a amb
 
 —¿De dónde vienes? ¿Cómo te llamas? ¿Qué edad tienes? ¿De qué vives? Di la verdad, y nada de fingimientos.
 
-—Mi apellido es tal y mi nombre es cual —respondió el letrado, muerto de miedo—. Tengo tantos años, y mi familia vive desde hace varias generaciones en Yon-nan, provincia de Whang-hai. Soy torpe y mal dotado por naturaleza, así que no he hecho nada de particular. Toda la vida he oído decir que quien reza las cuentas con amor y piedad en el corazón escapa del infierno, y por eso he dedicado mi tiempo a invocar al Buda y a repartir limosnas.
+—Mi apellido es tal y mi nombre es cual —respondió el letrado, muerto de miedo—. Tengo tantos años, y mi familia vive desde hace varias generaciones en Yon-nan, provincia de Whang-hai. Soy torpe y mal dotado por naturaleza, así que no he hecho nada de particular. Toda la vida he oído decir que quien pasa las cuentas del rosario con amor y piedad en el corazón escapa del infierno, y por eso he dedicado mi tiempo a invocar al Buda y a repartir limosnas.
 
 Oído esto, el secretario fue enseguida a comunicárselo al rey. Pasado un rato volvió con un mensaje:
 
@@ -441,7 +447,7 @@ Y poco después murió.
 
 En el año 1594 Hong había enfermado de tifus y, tras diez días de sufrimiento, había muerto. Prepararon el cuerpo para el entierro y lo pusieron en un ataúd. Luego los amigos y parientes se retiraron, y su mujer se quedó sola velándolo. De pronto el cuerpo se dio la vuelta y cayó al suelo con un golpe sordo. La mujer, aterrada, se desmayó, y los demás miembros de la familia acudieron corriendo en su ayuda. Desde ese momento el cuerpo recobró sus funciones, y Hong vivió.
 
-—En mi sueño —contó— fui a cierta región, un lugar de gran espanto donde había muchas personas de pie y unos ogros horrendos, unos con cabeza de toro y otros con cara de fiera. Se apiñaban a mi alrededor, brincaban y se abalanzaban sobre mí por todos lados. Un escriba de ropajes negros, sentado en una tarima, me habló así: «Hay en la tierra tres religiones: el confucianismo, el budismo y el taoísmo. Según el budismo, sabes que el cielo y el infierno son los lugares donde se decide entre las buenas y las malas obras de los hombres. Tú has sido siempre un blasfemo del Buda y un negador de la vida futura; te has portado siempre como si lo supieras todo, entre bravatas y alborotos. Ahora se te va a enviar al infierno, y diez mil kalpas^[Kalpa: una era en el cómputo budista. (*N. de Gale*)] no bastarán para sacarte de él».
+—En mi sueño —contó— fui a cierta región, un lugar de gran espanto donde había muchas personas de pie y unos ogros horrendos, unos con cabeza de toro y otros con cara de fiera. Se apiñaban a mi alrededor, brincaban y se abalanzaban sobre mí por todos lados. Un escriba de ropajes negros, sentado en una tarima, me habló así: «Hay en la tierra tres religiones: el confucianismo, el budismo y el taoísmo. Según el budismo, sabes que el cielo y el infierno son los lugares donde se decide entre las buenas y las malas obras de los hombres. Tú has blasfemado siempre del Buda y has negado la vida futura; te has portado como si lo supieras todo, entre bravatas y alborotos. Ahora se te va a enviar al infierno, y diez mil kalpas^[Kalpa: una era en el cómputo budista. (*N. de Gale*)] no bastarán para sacarte de él».
 
 »Vinieron entonces dos o tres alguaciles armados de lanzas y se me llevaron. Yo gritaba: “¡Os equivocáis! ¡Se me condena sin culpa!”. En aquel preciso momento, cierto Buda de rostro de oro resplandeciente vino sonriendo hacia mí y dijo: “En verdad hay aquí algún error. Este hombre ha de alcanzar los ochenta y tres años y llegar a dignatario de segundo grado antes de morir”. Luego se dirigió a mí y me preguntó: “¿Cómo es que has venido aquí? La orden era arrestar y traer a cierto Hong de Chon-ju, no a ti. Pero, ya que has venido, mira bien el lugar antes de irte y cuenta después al mundo lo que hayas visto”.
 

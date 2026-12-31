@@ -1,16 +1,190 @@
 ## LA MANSIÓN DE LOS PLATOS
 
+@lamina laminas/06_hokusai_sarayashiki.jpg | Katsushika Hokusai, *La mansión de los platos* (xilografía en color, *Cien historias de fantasmas*, 1831-1832)
+
 -->*James S. de Benneville,* Bakemono Yashiki *(1921)*
 
-> *James S. de Benneville (1867-1928), norteamericano afincado en Yokohama, volcó al inglés los relatos de los narradores profesionales japoneses. Esta selección procede de los tres últimos capítulos (XXVI a XXVIII) de* Bakemono Yashiki *(«La casa encantada»), que terminó de escribir allí en noviembre de 1916 y se publicó en 1921. Los cortes se señalan en cursiva. La primera nota resume los capítulos anteriores, donde muere la muchacha que cuenta los platos.*
+> *James S. de Benneville (1867-1928), norteamericano afincado en Yokohama, volcó al inglés los relatos de los narradores profesionales japoneses. Esta selección procede de los últimos capítulos (XXIV a XXVIII) de* Bakemono Yashiki *(«La casa encantada»), que terminó de escribir allí en noviembre de 1916 y se publicó en 1921. Reúne la historia de Okiku, la muchacha que cuenta los platos; los antecedentes y los cortes se resumen en cursiva.*
 
 ***
 
-*Okiku, hija de un bandido ajusticiado, fue entregada como esclava a la mansión que Aoyama Shūzen, hatamoto o vasallo directo del shōgun, tenía en el barrio de Banchō, en Edo. Shūzen la quiso por concubina y ella se negó: tenía en secreto marido, el samurái sin señor Wataru Sampei, y un hijo de tres años, Jumatsu. También la pretendió, con el mismo resultado, el chambelán Chūdayū. Okiku guardaba diez platos preciosos, don del primer shōgun Tokugawa a la casa; una noche, al contarlos ante su amo, el décimo apareció hecho pedazos. Lo había roto Chūdayū para perderla. Shūzen le cobró el plato en dedos y mandó arrojarla al viejo pozo del jardín, donde le dio muerte. Aquella misma noche, la esposa de Shūzen, que había azuzado el castigo, dio a luz un hijo sin dedos y murió oyendo contar. Nevaba. A esa misma hora, el marido volvía a casa.*
+*Edo, en tiempos del tercer shōgun Tokugawa. Aoyama Shūzen, hatamoto o vasallo directo del shōgun, hombre duro y temido, ha elegido para vivir una mansión del barrio de Banchō por el viejo pozo de su jardín, del que se cuenta que salen fantasmas. Allí sirve como esclava de por vida Okiku, hija del bandido Jinnai, a quien Shūzen, como magistrado, mandó al cadalso. Shūzen la quiere por concubina, y como prenda de ese rango se le han confiado diez platos preciosos, don del primer shōgun Tokugawa a la casa. Ella ha confesado al fin por qué se niega: tiene marido, el samurái sin señor Wataru Sampei, y un hijo de tres años, Jumatsu. Shūzen amenaza con dar tormento a los dos si ella no cede la noche siguiente, después de la cuenta de los platos. El chambelán Chūdayū le ofrece la huida a cambio de sus favores; rechazado, le jura que lo pagará y corre a las habitaciones de la esposa de Shūzen, que está encinta y aborrece a la muchacha.*
 
 ***
 
 ->**I**<-
+
+Una doncella vino a llamarla a presencia de Shūzen. Las mujeres de la casa conocían ya la situación de Okiku y lo que sentía, y habían acabado por mirar con bondad a aquella rival que no quería serlo. La muchacha se sobresaltó al verla.
+
+—¡Okiku! Si no es más que la cuenta de los platos… como siempre.
+
+La ayudó a ponerse el traje de ceremonia. Con toda la magnificencia de su atavío y el cabello peinado en alto, Okiku la siguió. Espléndida era a la vista; en su corazón, «iba como la oveja al matadero».
+
+La señora estaba sentada muy cerca de Shūzen. Había también otras camareras, y Chūdayū, y varios hombres de la casa. Aquel homenaje al espíritu del fundador de la dinastía, rendido en la persona de sus platos, era cosa de costumbre; y, sin embargo, pesaba en el aire una opresión, una curiosidad contenida que clavaba todos los ojos en Okiku. Despacio, con gracia, llevó ella la caja ante su señor y se inclinó.
+
+—Ábrela.
+
+La palabra salió seca y áspera de los labios de Shūzen.
+
+—Uno.
+
+—Hum.
+
+—Dos.
+
+—Hum.
+
+—Tres, cuatro.
+
+—Hum.
+
+—Cinco.
+
+—Hum.
+
+—Seis, siete.
+
+—Hum.
+
+—Ocho.
+
+—Hum.
+
+—Nueve… ¡Oh! ¡Oh! —Y luego, espantada—: ¿Qué voy a hacer?
+
+Con horror miraba Okiku los pedazos del décimo plato, que yacían en el fondo. Shūzen, sacudido por la ira y la excitación, se inclinó hacia delante. Las hojas de malva,^[Las hojas de malva (*aoi*) son el blasón de la casa Tokugawa, la de los shōgun. (*N. del T.*)] machacadas hasta hacerse polvo, apenas se distinguían. Okiku no daba crédito a sus ojos. Maquinalmente empezó a pasar los dedos por la pila de porcelana: uno, dos, tres… Llegaron hasta nueve.
+
+—¿Qué voy a hacer?
+
+La malignidad y la fiereza con que habló Shūzen estremecieron a los presentes:
+
+—¡Mala mujer! He aquí una muestra del odio de Kiku a este Shūzen, y, a través de él, de su deslealtad a la casa venerada. ¿Qué explicación puedes dar? ¿Qué reparación?
+
+Despacio, sin esperanza, Okiku levantó la cabeza. Sorprendió entonces la mirada de triunfo que se cruzaban la señora y Chūdayū, y todo se le hizo claro. Aquella era la venganza con que el chambelán la había amenazado. Habló con voz de moribunda:
+
+—No es obra de Kiku. Hija del criminal Jinnai, no guarda rencor ni a su señor ni al soberano; solo querría rezar en este mundo para que aquellas culpas se olviden en otra existencia. Dignaos, mi señor, creer a esta Kiku. Aquí obra la maldad. Hace apenas un rato, Chūdayū…
+
+El hombre se adelantó de un salto.
+
+—¡Embustera!… Mi señor, esta mujer quiere salvarse con una calumnia. Bien clara ha dejado su mala voluntad al negarse a obedecer vuestra llamada. Aquí está la prueba de su intención y de su rebeldía contra la casa del soberano. ¡Para esto no hay más castigo que la muerte!
+
+—¡Para esto no hay más castigo que la muerte! —repitió la voz dura de la señora.
+
+Shūzen habló:
+
+—«Por una ramita quebrada del ciruelo en flor, córtese la rama entera.» Son palabras de Yoshitsune.^[Minamoto no Yoshitsune (1159-1189), el guerrero más célebre de la historia de Japón. (*N. del T.*)] Kiku, eres una mujer vil y traidora, indigna del favor del Cielo y de la bondad de Shūzen. Ahora mientes: con el cuento de un hijo y un marido, para huir del lecho de Shūzen; con insinuaciones y calumnias, para echar tu crimen sobre otros… ¡Aquí!
+
+A la orden, los hombres la arrastraron hasta ponerla a su alcance. Shūzen le agarró una mano.
+
+—Diez eran los platos. Roto uno, se ha perdido la cuenta. Hay que dar satisfacción. Confiésalo todo… ¿No? Por uno se deben diez.
+
+Tenía muy cerca un brasero. Tiró del brazo de ella hasta ponerlo encima y sacó la daga.
+
+—Uno.
+
+Cortado por la articulación de en medio, el dedo cayó en la ceniza.
+
+—Dos.
+
+—Dos —respondió débilmente Okiku.
+
+—Tres.
+
+—Tres.
+
+—Cuatro.
+
+—Cuatro.
+
+—Cinco.
+
+—Cinco.
+
+Shūzen se echó a reír.
+
+—No podrá quejarse Kiku de que la dejan manca. Le quedan los muñones.
+
+A una seña suya se adelantó Chūdayū, asió con rudeza la mano que sangraba y la apretó contra las brasas para cauterizarla. A Kiku se le escapó un gemido ahogado. Las mujeres, espantadas, se estremecieron y volvieron la cara; la señora soltó una carcajada. Kiku alzó la cabeza y la miró largamente.
+
+Shūzen le tomó el otro brazo, y el castigo siguió.
+
+—Seis… ¿No confiesas?
+
+Uno a uno cayeron los demás, hasta que no quedó más que el pulgar. Entonces la señora se abalanzó como un demonio. Arrebató a su marido el arma afilada, apretó la hoja y levantó, triunfante, el dedo arrancado hasta la muñeca. El propio Shūzen se puso en pie, atónito. Todo era agitación y desorden. La mujer, fuera de sí, quería gritar y se ahogaba en su propia rabia. La rodearon y se la llevaron a sus habitaciones.
+
+Un gesto de la mano, y se fueron todos menos Chūdayū. Shūzen se debatía entre el odio y la certeza de haber sido engañado. Además, solo el cuerpo estaba mutilado, y en la maldad de su corazón quería manchar también el alma de aquella mujer. Se inclinó sobre la figura inerte.
+
+—Tú lo has querido, Kiku. Confiesa y sométete. Aún te queda una vida por la que suplicar… ¡Ah! Es verdad: tú, malvada, querías perder a Shūzen con la tentación. Vas a llevar el rencor hasta el final.
+
+La respuesta llegó como de muy lejos:
+
+—¡Ay! A esta Kiku le echan encima ropas mojadas.^[«Ropas mojadas» (*nureginu*) se llama en japonés a la culpa imputada en falso. (*N. del T.*)] Una mentira destruye a quien ya no tiene gusto por la vida. Sí: el rencor llegará hasta el final. Contra ese traidor de Chūdayū, contra Aoyama y contra su casa, el rencor. ¡Recordadlo bien!
+
+Shūzen se irguió, furioso.
+
+—¡Chūdayū, agarra a esta mujer! ¡Al jardín con ella!
+
+Con mano experta, el chambelán la ató de pies y manos. Luego, detrás de Shūzen, la arrastró por la nieve hasta el viejo pozo.
+
+—Aquí es —dijo Shūzen, sin más.
+
+Quitaron el cubo y le pasaron la cuerda por debajo de los brazos.
+
+—Tú lo has querido, Kiku. Con tu castigo se da satisfacción a la casa del soberano. Ve a reunirte en los infiernos con tu padre Jinnai, junto a la Fuente Amarilla… Chūdayū, mátala poco a poco.
+
+Como el chambelán vacilaba, él mismo empujó el cuerpo. Rápida fue la caída. Se oyó el golpe en el agua.
+
+—¡Arriba!
+
+Chūdayū tiró con ansia y sacó a Okiku hasta el brocal.
+
+—¿No confiesas todavía?
+
+—¡Sí! Rencor es el último pensamiento. Rencor contra Chūdayū; contra este Aoyama, contra él y los suyos.
+
+Los largos cabellos mojados que colgaban en torno a la cara, blanca como la tiza; los ojos fijos, desorbitados; las ropas empapadas y en desorden de la muchacha medio ahogada fueron demasiado para Chūdayū. Ahora era él quien tenía miedo, y quiso salvarla.
+
+—Mi señor, ¿no está cumplido el propósito? Una súplica…
+
+—¡Cobarde! ¿Te dan miedo los fantasmas? De seguro que Kiku visitará el lecho de Chūdayū; quizá era eso lo que deseabas.
+
+Pero Chūdayū estaba asustado de veras, y no se avergonzaba de mostrarlo.
+
+—Dignaos perdonarla, mi señor… Okiku, esto no es cosa de Chūdayū. Cuando seas fantasma, dígnate perseguir al señor. Es el señor quien te mata.
+
+Suplicaba; pero la voz seguía susurrando, inexorable:
+
+—¡El rencor! Contra Chūdayū…
+
+Entonces, aterrado, él mismo buscó el final:
+
+—¡Ah! ¡Vil ramera!… Mi señor, dignaos cortar esa maldición, y con ella el aliento de esta mujer.
+
+—Tú lo has querido, Chūdayū… —Y Shūzen acabó la frase—: Pásale el vientre con el sable. Es orden de tu señor.
+
+Chūdayū dudó. Después, apartando la vista, hundió el arma una vez, y otra. Se oyó un ruido sordo, como de acero que entra en algo blando. Un grito desgarrador atravesó el aire: era como seda que se rasga. Shūzen se acercó al brocal y miró aquellos ojos abiertos por la agonía. Luego le dio en la garganta el golpe de gracia con la daga, y se la arrojó a Chūdayū para que la limpiase. El hombre cumplió su tarea como un autómata; trajo la pesada piedra que había de ir atada a la larga vestidura. Al verlo tan torpe, Shūzen se encogió de hombros con desprecio y cortó la cuerda de un tajo. Un último chapoteo, en el fondo.
+
+A Chūdayū se le doblaron las piernas.
+
+—¡Ah, mi señor! ¡Okiku me agarra del cuello!
+
+Una mano fría se había posado en él, y chillaba de miedo. Shūzen se volvió.
+
+—¡Necio! Es un terrón de nieve que te ha caído del árbol. ¡A la cama! En verdad, en estos tiempos la gente como tú no sirve para nada.
+
+A grandes pasos volvió a la galería. Miró un momento los copos, que bajaban pesados como borra de algodón, y la figura de Chūdayū, que iba hacia su alojamiento tambaleándose como un borracho. Se rio, cerró los postigos y se sentó ante el sake caliente. Pero la mujer no se le iba del pensamiento.
+
+—¡Qué necia! Una cosa sin importancia le habría dado posición entre los demás e influencia sobre este Shūzen… ¡Ja, ja! ¡Qué asustado iba Chūdayū! No son los dedos de sombra de los muertos los que hacen el bien o el mal, sino los músculos de los vivos, vestidos de carne. En cuanto a tus fantasmas…
+
+Chasqueó los dedos y bebió con sorna. Así pasó las primeras horas de la noche.
+
+***
+
+*Aquella misma noche, la esposa de Shūzen dio a luz antes de tiempo un hijo sin dedos, y murió oyendo una voz que contaba hasta nueve y rompía a llorar. A esa hora, bajo la nieve, un hombre volvía a su casa, al otro lado del río: era Wataru Sampei, el marido de Okiku.*
+
+***
+
+->**II**<-
 
 Era pobre, y tosca y escasa la ropa con que regresaba a través de la oscuridad. Los copos caían ya húmedos y pesados, se arremolinaban y retorcían con el viento creciente y se iban convirtiendo en una cellisca helada que calaba los huesos y contra la que poco podía la capa de paja. Con aquella traza, Wataru Sampei era el jardinero que se ganaba malamente la vida en un oficio que solo conocía por accidente y de prestado. En su mísera casa era el samurái: guardaba sus dos sables como un tesoro, bien envueltos y escondidos en el armario, y luchaba por vivir para criar a aquel niño, Jumatsu, en su mismo culto, a la espera de tiempos mejores y del castigo de los advenedizos del Sur. También aquella noche había cumplido con un deber de samurái: la peregrinación a la Kannon de Asakusa. Okiku creía en la eficacia de las oraciones a la diosa de la misericordia. El día en que él volvió a verla, como quien pasa por la calle, ella le había dicho una palabra apresurada, más insinuada que dicha, y él, que tenía poca fe, había asentido con un gesto. Pero aquel gesto obligaba tanto como un juramento escrito y sellado con sangre.
 
@@ -36,7 +210,7 @@ Una mano pareció estrujar el corazón de Sampei.
 
 El niño no podía mentir; a su edad ni siquiera habría sabido inventar una historia que casara tan bien con la turbadora visión de su padre. El pequeño siguió entre lágrimas:
 
-—No fue culpa suya. Alguien rompió el plato de las hojas de malva^[Las hojas de malva (*aoi*) son el blasón de la casa Tokugawa, la de los shōgun. (*N. del T.*)] y le echó la culpa a madre. Entonces el señor la mató. La quería por concubina, y por eso llegó a odiarla y se creyó enseguida el cuento. No fue culpa suya. Eso dijo, y se fue.
+—No fue culpa suya. Alguien rompió el plato de las hojas de malva y le echó la culpa a madre. Entonces el señor la mató. La quería por concubina, y por eso llegó a odiarla y se creyó enseguida el cuento. No fue culpa suya. Eso dijo, y se fue.
 
 —¿Adónde?
 
@@ -56,7 +230,7 @@ Rezó con fervor por un alma que había partido. No estaba convencido, pero sent
 
 ***
 
-->**II**<-
+->**III**<-
 
 Sampei bajó despacio por la cuesta de Gomizaka y siguió el foso del castillo. Le costaba lo indecible alejarse de aquel lugar. El niño empezó a gimotear.
 
@@ -88,11 +262,11 @@ Sampei pagó la cuenta y, con Jumatsu bien envuelto contra la tormenta, salió a
 
 ***
 
-*Encaminó sus pasos al barrio de Yoshiwara, donde servía como cortesana Oyui, hermana de Okiku. La casualidad, o la mano de la muerta, había llevado allí la noche anterior al chambelán Chūdayū, que huía de una voz que contaba platos; y Oyui le había oído confesar su crimen en sueños. Los dos cuñados se repartieron la venganza: ella se encargaría del criado; él, del amo. Aquella noche, mientras Chūdayū, dormido, volvía a contar con el fantasma, Oyui le hundió la daga. El hombre tardó unas horas en morir y lo confesó todo. Los magistrados, asustados de ver mezclado en el caso a un vasallo del shōgun, resolvieron callar, consultar a sus superiores y buscar a Sampei, que había dejado al niño con su casero y se había esfumado. Así llegó el séptimo día.*
+*Encaminó sus pasos al barrio de Yoshiwara, donde servía como cortesana Oyui, hermana de Okiku. La casualidad, o la mano de la muerta, había llevado allí la noche anterior al chambelán Chūdayū, que huía de una voz que contaba platos; y Oyui le había oído confesar su crimen en sueños. Los dos cuñados se repartieron la venganza: ella se encargaría del criado; él, del amo. Aquella noche, mientras Chūdayū, dormido, volvía a contar con el fantasma, Oyui le hundió la daga. El hombre tardó unas horas en morir y lo confesó todo. Los magistrados, asustados de ver mezclado en el caso a un vasallo del sogún, resolvieron callar, consultar a sus superiores y buscar a Sampei, que había dejado al niño con su casero y se había esfumado. Así llegó el séptimo día.*
 
 ***
 
-->**III**<-
+->**IV**<-
 
 La mansión de Aoyama resplandecía de luces. Los invitados miraban a su alrededor las muchas lámparas, las camareras de delicado atavío, el lujo del servicio y de los manjares; y luego se miraban a la cara unos a otros. Aquella docena larga de caballeros pensaba lo mismo: era indecoroso. Apenas habían sacado de la casa el cadáver de la esposa para llevarlo a la pira. Cierto que el código del samurái prohíbe la ostentación del dolor, y que el reciente ascenso del anfitrión daba pretexto para una celebración. Pero, en conjunto, aquel banquete parecía una exhibición indecente de alegría.
 
@@ -104,7 +278,7 @@ Quien así cuchicheaba, medio en broma y medio con una reprobación feroz, era E
 
 Ōkubo Hikoroku fue el primero en abordar el asunto en la mesa.
 
-—Aoyama, ¿no es esta una reunión extraña? Aquí estamos todos, miembros de la Hermandad del Aguante; vasallos directos, hombres que se sientan junto a la rodilla del soberano y están prestos a la llamada del combate. Pero esto, con tanto brillo de sedas y de mujeres, es fiesta y espectáculo para nobles de la corte, una velada para contemplar la luna y su luz sobre la nieve. Dignaos explicarlo.
+—Aoyama, ¿no es esta una reunión extraña? Aquí estamos todos, miembros de la Hermandad del Aguante; vasallos directos, hombres próximos al soberano y prestos a la llamada del combate. Pero esto, con tanto brillo de sedas y de mujeres, es fiesta y espectáculo para nobles de la corte, una velada para contemplar la luna y su luz sobre la nieve. Dignaos explicarlo.
 
 Aoyama sonrió. Habría podido dar alguna excusa formal por aquella excentricidad, pero Saburōzaemon habló en su lugar:
 
@@ -168,7 +342,7 @@ Hikoroku contestó con su ruda franqueza:
 
 Endō quedó reprendido a su vez.
 
-->**IV**<-
+->**V**<-
 
 Shūzen volvía a ser él mismo. Idos el vino, los invitados y el alboroto, era otra vez el amo frío, sereno y temido de unas horas antes. Los servidores se retiraron con respeto. A solas, meditó sobre lo ocurrido. Reconocía y medía el odio concentrado en las palabras y los actos de Endō Saburōzaemon, que había azuzado a Ōkubo y lo había irritado a él hasta sacarlo de quicio. Shūzen se preguntaba qué pretendía exactamente. A su edad, ni siquiera entre los de su casta se buscaban los hombres para sacar los aceros. El asunto era mucho más serio; iba en él la deshonra. Le habría gustado penetrar en los motivos íntimos de aquel sujeto. ¡Qué inapreciable habría sido la ayuda de Chūdayū, que conocía los entresijos de todas las mansiones de Edo, y en particular las de los íntimos de su señor! Pero había desaparecido como si se lo hubiera tragado la tierra. Shūzen le había perdonado demasiadas veces la mano larga con el dinero de su amo para castigarlo ahora con dureza por algún desfalco. El hombre le había sido útil en muchos negocios turbios: sobornos, solicitaciones, tercerías; y era un testigo servicial y acomodaticio. Chūdayū se habría deslizado hasta el fondo de aquel asunto en un santiamén.
 
@@ -194,7 +368,7 @@ Se puso en pie, agarró el sable de la cabecera y desenvainó. Con un grito ahog
 
 La rabia y el odio gruñían en la voz de Shūzen:
 
-—¡Bandido, ladrón, truhan! ¡Meterse así en presencia de un vasallo del shōgun! ¡Tu nombre! ¿Quién irrumpe de noche ante Shūzen y estorba sus placeres?
+—¡Bandido, ladrón, truhan! ¡Meterse así en presencia de un vasallo del sogún! ¡Tu nombre! ¿Quién irrumpe de noche ante Shūzen y estorba sus placeres?
 
 Áspera e insultante fue la risa de Sampei. Señaló con el sable desnudo el cadáver ensangrentado de la infeliz camarera, a quien Shūzen había matado tomándola por el fantasma de otra que llevaba su mismo nombre.
 
@@ -202,7 +376,7 @@ La rabia y el odio gruñían en la voz de Shūzen:
 
 —¡Favorece a Shūzen!
 
-Casi al mismo tiempo lanzaron los dos la invocación y se arrojaron el uno sobre el otro. A Sampei lo empujaban la cólera y la venganza; a Aoyama, la alegría salvaje de la pelea. Por fin un adversario digno, un regusto auténtico de los viejos campos de batalla. Sampei era el más joven, pero estaba también menos ejercitado que Shūzen, y en su estado de miseria apenas era rival para el soldado veterano. Este, sin embargo, no pudo menos de admirar los recursos con que paraba sus feroces ataques y la belleza de su hoja, forjada por Muramasa, que parecía obrar por su cuenta y buscarle la vida.
+Casi al mismo tiempo lanzaron los dos la invocación y se arrojaron el uno sobre el otro. A Sampei lo empujaban la cólera y la venganza; a Aoyama, la alegría salvaje de la pelea. Por fin un adversario digno, un regusto auténtico de los viejos campos de batalla. Sampei era el más joven, pero estaba también menos ejercitado que Shūzen, y en su estado de miseria apenas era rival para el soldado veterano. Este, sin embargo, no pudo menos de admirar los recursos con que paraba sus feroces ataques y la belleza de la hoja de su enemigo, forjada por Muramasa, que parecía obrar por su cuenta y buscarle la vida.
 
 —¡Botín para Shūzen, el sable de Sampei! —gritó, exultante.
 
@@ -218,15 +392,11 @@ Cuando los servidores, despertados por los gritos y el choque de los sables, cay
 
 Y de este modo Sampei, con amargo pesar, se halló vengado, pero todavía con vida.
 
-->**V**<-
+***
 
-Al día siguiente, la presencia de los enviados del consejo mudó las cosas. Junto con el informe de Makishima se reclamó la persona de Wataru Sampei, cuyo relato encajaba con las pruebas reunidas. La investigación ahondó más y más en los asuntos domésticos de Aoyama. Grande era allí el desorden: crueldad, lujuria, indisciplina. Sobre este último cargo, la indisciplina, cayó con gusto el disgusto oficial. Salió a la luz la historia del monstruo, a todas luces inútil para servir al soberano. Se decretó la extinción de la casa, con pérdida de rango y de rentas. En la medida en que a un muerto se le puede infligir deshonra, Shūzen la sufrió.
+*Los enviados del consejo sacaron a la luz los desórdenes de aquella mansión, y la casa de Aoyama fue declarada extinta, sin rango ni rentas. A Sampei lo tomó bajo su custodia el señor de Satsuma, que lo trató con respeto; pero no podía perdonarse la muerte de un vasallo del shōgun, y recibió la orden de abrirse el vientre. El hombre que le sirvió de padrino adoptó al pequeño Jumatsu. Oyui, libre meses después por un indulto, se hizo monja, y rezó hasta el fin de sus días por su padre, por su hermana y por Sampei.*
 
-Mucho mejor fue la suerte de Sampei. El caso de la mansión de Banchō ya no podía ocultarse bajo el celemín. Era asunto de un vasallo directo, de aquellos a quienes tanto odiaban los daimios. El señor de Satsuma solicitó y obtuvo la custodia del preso. Durante las semanas siguientes, Sampei fue objeto del respeto y los desvelos de sus guardianes; tanto más por ser un antiguo vasallo de Takeda, en una casa donde no se guardaba gran afecto a los Tokugawa. Irrumpir en la mansión de un vasallo del shōgun y dar muerte a su señor no podía perdonarse, y el mundo oficial se alegró de unir esta sentencia a la de la indisciplina. Cuando llegó la orden inevitable de abrirse el vientre, fue un chambelán del señor de Satsuma quien le sirvió de padrino; y Sampei supo que aquel hombre recibiría a su hijito y lo adoptaría como suyo. Así halló él su fin, y su casa tan valerosa herencia. Así quedó burlada la malicia de Shūzen, que con el último aliento había denunciado a su matador como marido de Okiku. El magistrado de la ciudad, Horibe Izumi no Kami, que cerró la causa, proclamó:
-
-—No habiéndose probado matrimonio entre Sampei y Kiku, y perteneciendo al hombre la prole, se declara sin culpa al niño Jumatsu. En cuanto a la mujer Yui, quede detenida hasta que se examinen su conducta y su condición.
-
-El examen no llegó nunca, ni se pretendía que llegara. Durante unos meses, Oyui estuvo retenida en casa de Horibe. Después murió el tercer shōgun y se concedió un perdón general a los delincuentes comunes. En virtud de él quedó libre, y la casa de Yoshiwara recibió un aviso, o tuvo el buen sentido de no reclamar sus servicios. Se hizo monja, se cortó la larga y hermosa cabellera y rezó en este mundo por las almas de su padre, de su hermana y de aquel que había sido para ella más que un hermano en la venganza. Y así a lo largo de los años, hasta la liberación última e irrevocable de toda condición terrenal.
+***
 
 ->**VI**<-
 
@@ -258,7 +428,7 @@ Empezó la recitación, acompañado por su mujer. Los dos entonaron la plegaria:
 
 —*¡Namu Amida Butsu! ¡Namu Amida Butsu!* ¡Gloria a Amida, el señor Buda!
 
-Y vuelta a empezar con el sutra. Avanzaban las horas de la noche. Marido y mujer tenían cada vez más sueño; cada vez salían más lentas las palabras de la sagrada escritura. Al fin el hombre dio una cabezada y se durmió, como hacía rato que se había dormido ella. En el Gekkeiji sonó la hora del Buey,^[La una de la madrugada, según el autor; la hora predilecta de los aparecidos japoneses. (*N. del T.*)] y su pesado retumbo llenó todo el distrito. El hombre despertó sobresaltado. ¿Qué chillido espantoso era aquel? Muy cerca, en la habitación contigua, una voz de mujer se puso a contar. ¡Y qué voz!
+Y vuelta a empezar con el sutra. Avanzaban las horas de la noche. Marido y mujer tenían cada vez más sueño; cada vez salían más lentas las palabras de la sagrada escritura. Al fin el hombre dio una cabezada y se durmió, como hacía rato que se había dormido ella. En el Gekkeiji sonó la hora del Buey,^[Suele fijarse entre las dos y las cuatro de la madrugada; el autor la sitúa a la una. (*N. del T.*)] y su pesado retumbo llenó todo el distrito. El hombre despertó sobresaltado. ¿Qué chillido espantoso era aquel? Muy cerca, en la habitación contigua, una voz de mujer se puso a contar. ¡Y qué voz!
 
 —Uno, dos, tres… —Y así hasta—: Nueve… ¡Ay, desdichada de mí! ¡Falta uno! ¡Qué voy a hacer!
 
@@ -294,7 +464,7 @@ Y se fue riéndose, mientras el posadero, ahora furioso, atendía a sus míseros
 
 ->**VII**<-
 
-La orden llegó a los santos varones, y la daba el propio shōgun. Había que poner fin a aquellos sucesos indecorosos, tan cerca de la morada del soberano. Los monjes del Denzū-in, templo a cuya sombra reposaban tantos muertos de los Tokugawa, tenían fama por su saber y su piedad.
+La orden llegó a los santos varones, y la daba el propio sogún. Había que poner fin a aquellos sucesos indecorosos, tan cerca de la morada del soberano. Los monjes del Denzū-in, templo a cuya sombra reposaban tantos muertos de los Tokugawa, tenían fama por su saber y su piedad.
 
 ***
 

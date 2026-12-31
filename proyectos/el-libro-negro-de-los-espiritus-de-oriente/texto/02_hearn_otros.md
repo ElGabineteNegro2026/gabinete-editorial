@@ -10,7 +10,7 @@ Cuando ella murió, él se hallaba de viaje. Al regresar y enterarse de lo ocurr
 
 Fue enseguida a ver a un *inyōshi*^[Maestro en la ciencia del *in-yō*, la antigua filosofía china de la naturaleza, basada en un principio masculino y otro femenino que impregnan el universo. (*N. del A.*)] y le suplicó que lo socorriera. El *inyōshi* conocía la historia de la muerta y había visto el cuerpo. Dijo al suplicante:
 
-—Un peligro muy grande le amenaza. Intentaré salvarlo. Pero tiene que prometerme que hará todo lo que yo le mande. Solo hay un modo de que se salve. Es un modo espantoso. Pero, si no encuentra el valor de intentarlo, ella lo despedazará miembro a miembro. Si es capaz de ser valiente, vuelva a verme esta tarde, antes de la puesta del sol.
+—Un peligro muy grande lo amenaza. Intentaré salvarlo. Pero tiene que prometerme que hará todo lo que yo le mande. Solo hay un modo de que se salve. Es un modo espantoso. Pero, si no encuentra el valor de intentarlo, ella lo despedazará miembro a miembro. Si es capaz de ser valiente, vuelva a verme esta tarde, antes de la puesta del sol.
 
 El hombre se estremeció, pero prometió hacer cuanto se le exigiera.
 
@@ -66,6 +66,8 @@ El nombre de esa aldea no aparece en ningún nomenclátor japonés de nuestros d
 
 ## LA PROMESA ROTA
 
+@lamina laminas/02_hokusai_kohada-koheiji.jpg | Katsushika Hokusai, *Kohada Koheiji* (xilografía en color, *Cien historias de fantasmas*, 1831-1832)
+
 -->*Lafcadio Hearn, «Of a Promise Broken» (1901)*
 
 > *De* A Japanese Miscellany *(1901). Una nota de Hearn precisa que es una leyenda de Izumo, la provincia de la costa del mar del Japón donde había vivido en sus primeros tiempos en el país. No la leyó: se la contó un amigo, y las últimas líneas recogen la breve discusión que ambos tuvieron cuando el narrador hubo terminado.*
@@ -98,7 +100,7 @@ Cuando lo dijo hablaba con el corazón, porque amaba a la mujer que estaba a pun
 
 —Tendrás la campanilla, y cualquier otra cosa que desees.
 
-—No deseo nada más —dijo ella—… Amor mío, siempre has sido muy bueno conmigo. Ahora puedo morir feliz.
+—No deseo nada más… —dijo ella—. Amor mío, siempre has sido muy bueno conmigo. Ahora puedo morir feliz.
 
 Entonces cerró los ojos y murió, con la misma facilidad con que se duerme un niño cansado. Estaba hermosa en la muerte, y tenía una sonrisa en el rostro.
 
@@ -116,7 +118,7 @@ Nada vino a turbar la dicha de la joven esposa hasta el séptimo día después d
 
 Hacia la hora del Buey^[En el antiguo Japón era la hora de los fantasmas. Empezaba a las dos de la madrugada y duraba hasta las cuatro, pues cada hora japonesa equivalía a dos de las nuestras. (*N. del A.*)] oyó fuera, en la noche, el tañido de una campanilla, una campanilla de peregrino budista; y se preguntó qué peregrino podía pasar a semejante hora por el barrio de los samuráis. Al poco rato, tras una pausa, la campanilla sonó mucho más cerca. Era evidente que el peregrino se aproximaba a la casa; pero ¿por qué se aproximaba por detrás, donde no había camino?… De pronto los perros se pusieron a gañir y a aullar de un modo insólito y horrible, y a ella la invadió un miedo como el miedo de los sueños… Aquel tañido venía, no cabía duda, del jardín… Trató de levantarse para despertar a una criada. Pero descubrió que no podía levantarse, que no podía moverse, que no podía llamar… Y cerca, cada vez más cerca, venía el tañido de la campanilla; y ¡ah, cómo aullaban los perros!… Entonces, leve como una sombra furtiva, se deslizó en la estancia una Mujer, aunque todas las puertas estaban cerradas y ninguna mampara se había movido; una Mujer vestida con el sudario, que llevaba en la mano una campanilla de peregrino. No tenía ojos, porque hacía mucho que había muerto; y el cabello suelto le caía a chorros sobre la cara; y a través de la maraña miró sin ojos y habló sin lengua:
 
-—¡En esta casa no! ¡En esta casa no te quedarás! Aquí todavía soy yo la señora. Te irás; y a nadie le dirás el motivo de tu marcha. Si se lo dices a él, ¡te haré pedazos!
+—¡En esta casa no! ¡En esta casa no te quedarás! Aquí todavía soy yo la señora. Te irás; y a nadie le dirás el motivo de tu marcha. Si se lo dices *a él*, ¡te haré pedazos!
 
 Dicho esto, la aparecida se desvaneció. La recién casada perdió el sentido del espanto, y así permaneció hasta el alba.
 
@@ -234,6 +236,8 @@ Yukiko se cortó el cabello y se hizo monja mendicante, con el nombre religioso 
 
 ## LA CASCADA DE LOS FANTASMAS
 
+@lamina laminas/02c_yeto_yurei-daki.jpg | Genjirō Yeto, ilustración original para «The Legend of Yurei-Daki» (*Kottō*, Nueva York, 1902)
+
 -->*Lafcadio Hearn, «The Legend of Yurei-Daki» (1902)*
 
 > *Abre* Kottō *(1902) y encabeza sus «viejas historias», nueve relatos que Hearn seleccionó de antiguos libros japoneses «para ilustrar algunas creencias extrañas». La cascada se llama en japonés* Yūrei-daki *y está junto a la aldea de Kurosaka, en la provincia de Hōki. Los hechos, según el narrador, eran bastante recientes: apenas treinta y cinco años atrás.*
@@ -296,17 +300,19 @@ Y de los abrigos desatados cayó al suelo un fardo de ropitas empapadas en sangr
 
 ## EN UNA TAZA DE TÉ
 
+@lamina laminas/02d_yeto_en-una-taza-de-te.jpg | Genjirō Yeto, ilustración original para «In a Cup of Tea» (*Kottō*, Nueva York, 1902)
+
 -->*Lafcadio Hearn, «In a Cup of Tea» (1902)*
 
 > *Segunda de las «viejas historias» de* Kottō *(1902). Hearn la escogió por una razón singular: el relato japonés está sin terminar, y nadie sabe por qué. Le puso al frente unas líneas sobre la emoción que producen esas narraciones interrumpidas, y al final deja la palabra al lector. Los hechos se fechan a comienzos del tercer año de la era Tenwa, unos doscientos veinte años antes de que él los contara.*
 
 ¿Habéis intentado alguna vez subir por la escalera de una vieja torre, que asciende en espiral a través de la oscuridad, y en el corazón de esa oscuridad os habéis encontrado al borde, cubierto de telarañas, de la nada? ¿O habéis seguido uno de esos senderos de la costa, tallados en la cara de un acantilado, solo para descubrir, a la vuelta de un recodo, que estabais en el filo quebrado de un derrumbe? El valor emocional de tales experiencias, desde el punto de vista literario, lo demuestran la fuerza de las sensaciones que despiertan y la viveza con que se recuerdan.
 
-Pues bien, en los viejos libros de cuentos japoneses se han conservado, curiosamente, ciertos fragmentos de ficción que producen una experiencia casi semejante… Quizá el escritor era perezoso; quizá había reñido con el editor; quizá lo llamaron de pronto, dejó su mesita y nunca volvió; quizá la muerte detuvo el pincel en mitad justa de una frase. Pero ningún mortal podrá decirnos nunca con exactitud por qué quedaron inacabadas estas cosas… Elijo un ejemplo típico.
+Pues bien, en los viejos libros de cuentos japoneses se han conservado, curiosamente, ciertos fragmentos de ficción que producen una experiencia casi semejante… Quizá el escritor era perezoso; quizá había reñido con el editor; quizá lo llamaron de pronto, dejó su mesita y nunca volvió; quizá la muerte detuvo el pincel justo en mitad de una frase. Pero ningún mortal podrá decirnos nunca con exactitud por qué quedaron inacabadas estas cosas… Elijo un ejemplo típico.
 
 ***
 
-El cuarto día del primer mes del tercer año de Tenwa, es decir, hace unos doscientos veinte años, el señor Nakagawa Sado, que iba a hacer una visita de Año Nuevo, se detuvo con su séquito en una casa de té de Hakusan, en el distrito de Hongō, en Edo. Mientras la comitiva descansaba, uno de los servidores del señor, un *wakatō*^[Asistente armado de un samurái; su relación con él era la del escudero con el caballero. (*N. del A.*)] llamado Sekinai, sintió mucha sed y se llenó de té una gran taza de agua. Se la llevaba a los labios cuando de repente advirtió, en la transparente infusión amarilla, la imagen o el reflejo de un rostro que no era el suyo. Sobresaltado, miró a su alrededor, pero no vio a nadie cerca. El rostro del té parecía, por el peinado, el de un joven samurái: era extrañamente nítido, y muy hermoso, delicado como el de una muchacha. Y parecía el reflejo de un rostro vivo, porque los ojos y los labios se movían. Desconcertado por la misteriosa aparición, Sekinai tiró el té y examinó la taza con cuidado. Resultó ser una taza muy barata, sin adorno alguno. Buscó otra taza y la llenó, y de nuevo apareció la cara en el té. Pidió entonces té recién hecho y volvió a llenar la taza; y una vez más apareció el extraño rostro, ahora con una sonrisa burlona. Pero Sekinai no se dejó asustar.
+El cuarto día del primer mes del tercer año de Tenwa, es decir, hace unos doscientos veinte años, el señor Nakagawa Sado, que iba a hacer una visita de Año Nuevo, se detuvo con su séquito en una casa de té de Hakusan, en el distrito de Hongō, en Edo. Mientras la comitiva descansaba, uno de los servidores del señor, un *wakatō*^[Asistente armado de un samurái; su relación con él era la del escudero con el caballero. (*N. del A.*)] llamado Sekinai, sintió mucha sed y se llenó de té una taza grande, de las de beber agua. Se la llevaba a los labios cuando de repente advirtió, en la transparente infusión amarilla, la imagen o el reflejo de un rostro que no era el suyo. Sobresaltado, miró a su alrededor, pero no vio a nadie cerca. El rostro del té parecía, por el peinado, el de un joven samurái: era extrañamente nítido, y muy hermoso, delicado como el de una muchacha. Y parecía el reflejo de un rostro vivo, porque los ojos y los labios se movían. Desconcertado por la misteriosa aparición, Sekinai tiró el té y examinó la taza con cuidado. Resultó ser una taza muy barata, sin adorno alguno. Buscó otra taza y la llenó, y de nuevo apareció la cara en el té. Pidió entonces té recién hecho y volvió a llenar la taza; y una vez más apareció el extraño rostro, ahora con una sonrisa burlona. Pero Sekinai no se dejó asustar.
 
 —Seas quien seas —murmuró—, no te burlarás más de mí.
 
@@ -362,7 +368,7 @@ Chūgorō pareció muy turbado y alarmado por estas palabras. Pero, tras un brev
 
 —Voy a contártelo todo; pero tengo que rogarte que me guardes el secreto. Si repites lo que te diga, puede ocurrirme una gran desgracia.
 
-»Fue a principios de la primavera pasada, hará unos cinco meses, cuando empecé a salir de noche por una historia de amor. Una noche en que volvía a la residencia después de visitar a mis padres, vi a una mujer de pie a la orilla del río, no lejos de la puerta principal. Iba vestida como una persona de alto rango, y me pareció extraño que una mujer tan bien vestida estuviera allí sola a semejante hora. Pero no me creí con derecho a preguntarle nada, y ya iba a pasar de largo sin hablarle cuando dio un paso y me tiró de la manga. Entonces vi que era muy joven y hermosa. “¿No quieres acompañarme hasta el puente? —me dijo—. Tengo algo que decirte”. Tenía la voz muy suave y agradable; y sonreía al hablar, y a su sonrisa era difícil resistirse. Así que fui con ella hacia el puente; y por el camino me dijo que me había visto muchas veces entrar y salir de la residencia y que se había prendado de mí. “Deseo tenerte por marido —dijo—; si puedo gustarte, sabremos hacernos muy felices el uno al otro”. Yo no sabía qué contestarle, pero me pareció encantadora. Cuando nos acercábamos al puente me tiró otra vez de la manga y me hizo bajar por la ribera hasta el borde mismo del río. “Entra conmigo”, me susurró, y me arrastró hacia el agua. Allí es profunda, como sabes, y de pronto le tuve miedo e intenté volverme atrás. Ella sonrió, me tomó de la muñeca y dijo: “¡Ah, conmigo nunca debes tener miedo!”. Y, no sé cómo, al contacto de su mano quedé más desvalido que un niño. Me sentía como quien en sueños trata de correr y no puede mover ni pies ni manos. Se metió en el agua profunda y me llevó con ella; y ya no vi ni oí ni sentí nada, hasta que me encontré caminando a su lado por lo que parecía ser un gran palacio, lleno de luz. No estaba mojado ni tenía frío: todo a mi alrededor era seco, tibio y hermoso. No podía comprender dónde me hallaba ni cómo había llegado allí. La mujer me llevaba de la mano: atravesamos una sala tras otra, no sé cuántas salas, todas vacías, pero bellísimas, hasta que entramos en un aposento de huéspedes de mil esteras. Al fondo, ante una gran alcoba, ardían luces y había cojines dispuestos como para un banquete; pero no vi convidados. Me llevó al puesto de honor, junto a la alcoba, se sentó frente a mí y dijo: “Esta es mi casa. ¿Crees que podrías ser feliz aquí conmigo?”. Al hacerme la pregunta sonrió, y yo pensé que su sonrisa era más hermosa que cualquier otra cosa del mundo; y de todo corazón contesté: “Sí…”. En aquel mismo momento me acordé de la historia de Urashima,^[Pescador de la leyenda que se casó bajo el mar con la hija del rey Dragón; cuando quiso volver a su aldea, habían pasado siglos. (*N. del T.*)] y se me ocurrió que ella podía ser la hija de un dios; pero me dio miedo preguntarle nada… Al poco rato entraron unas criadas con vino de arroz y muchos platos, que pusieron delante de nosotros. Entonces la que estaba sentada ante mí dijo: “Esta noche será nuestra noche de bodas, puesto que te gusto; y este es nuestro banquete nupcial”. Nos prometimos el uno al otro por el tiempo de siete existencias; y después del festín nos condujeron a la cámara nupcial que nos habían preparado.
+»Fue a principios de la primavera pasada, hará unos cinco meses, cuando empecé a salir de noche por una historia de amor. Una noche en que volvía a la residencia después de visitar a mis padres, vi a una mujer de pie a la orilla del río, no lejos de la puerta principal. Iba vestida como una persona de alto rango, y me pareció extraño que una mujer tan bien vestida estuviera allí sola a semejante hora. Pero no me creí con derecho a preguntarle nada, y ya iba a pasar de largo sin hablarle cuando dio un paso y me tiró de la manga. Entonces vi que era muy joven y hermosa. “¿No quieres acompañarme hasta el puente? —me dijo—. Tengo algo que decirte”. Tenía la voz muy suave y agradable; y sonreía al hablar, y a su sonrisa era difícil resistirse. Así que fui con ella hacia el puente; y por el camino me dijo que me había visto muchas veces entrar y salir de la residencia y que se había prendado de mí. “Deseo tenerte por marido —dijo—; si puedo gustarte, sabremos hacernos muy felices el uno al otro”. Yo no sabía qué contestarle, pero me pareció encantadora. Cuando nos acercábamos al puente me tiró otra vez de la manga y me hizo bajar por la ribera hasta el borde mismo del río. “Entra conmigo”, me susurró, y me arrastró hacia el agua. Allí es profunda, como sabes, y de pronto le tuve miedo e intenté volverme atrás. Ella sonrió, me tomó de la muñeca y dijo: “¡Ah, conmigo nunca debes tener miedo!”. Y, no sé cómo, al contacto de su mano quedé más desvalido que un niño. Me sentía como quien en sueños trata de correr y no puede mover ni pies ni manos. Se metió en el agua profunda y me llevó con ella; y ya no vi ni oí ni sentí nada, hasta que me encontré caminando a su lado por lo que parecía ser un gran palacio, lleno de luz. No estaba mojado ni tenía frío: todo a mi alrededor era seco, tibio y hermoso. No podía comprender dónde me hallaba ni cómo había llegado allí. La mujer me llevaba de la mano: atravesamos una sala tras otra, no sé cuántas salas, todas vacías, pero bellísimas, hasta que entramos en un aposento de huéspedes de mil esteras. Al fondo, ante un gran nicho, ardían luces y había cojines dispuestos como para un banquete; pero no vi convidados. Me llevó al puesto de honor, junto al nicho, se sentó frente a mí y dijo: “Esta es mi casa. ¿Crees que podrías ser feliz aquí conmigo?”. Al hacerme la pregunta sonrió, y yo pensé que su sonrisa era más hermosa que cualquier otra cosa del mundo; y de todo corazón contesté: “Sí…”. En aquel mismo momento me acordé de la historia de Urashima,^[Pescador de la leyenda que se casó bajo el mar con la hija del rey Dragón; cuando quiso volver a su aldea, habían pasado siglos. (*N. del T.*)] y se me ocurrió que ella podía ser la hija de un dios; pero me dio miedo preguntarle nada… Al poco rato entraron unas criadas con vino de arroz y muchos platos, que pusieron delante de nosotros. Entonces la que estaba sentada ante mí dijo: “Esta noche será nuestra noche de bodas, puesto que te gusto; y este es nuestro banquete nupcial”. Nos prometimos el uno al otro por el tiempo de siete existencias; y después del festín nos condujeron a la cámara nupcial que nos habían preparado.
 
 »Era todavía muy de mañana cuando me despertó y me dijo: “Amor mío, ya eres de verdad mi marido. Pero, por razones que no puedo decirte y que no debes preguntar, es preciso que nuestro matrimonio siga siendo secreto. Retenerte aquí hasta que amaneciera nos costaría la vida a los dos. Por eso te ruego que no te disgustes si ahora tengo que mandarte de vuelta a la casa de tu señor. Puedes venir a mí esta noche otra vez, y todas las noches a partir de hoy, a la misma hora en que nos encontramos. Espérame siempre junto al puente, y no tendrás que esperar mucho. Pero recuerda, por encima de todo, que nuestro matrimonio ha de ser un secreto y que, si hablas de él, probablemente nos separarán para siempre”.
 
@@ -394,7 +400,7 @@ Cuando las campanas de los templos anunciaron la hora del alba, Chūgorō intent
 
 Se hizo todo cuanto podía hacerse por salvar la vida de Chūgorō, pero en vano. Murió al ponerse el sol. Entonces su compañero contó la historia entera.
 
-—¡Ah! ¡Debí sospecharlo! —exclamó el doctor—… Ningún poder habría podido salvarlo. No es el primero al que ella destruye.
+—¡Ah! ¡Debí sospecharlo!… —exclamó el doctor—. Ningún poder habría podido salvarlo. No es el primero al que ella destruye.
 
 —¿Quién es? ¿O qué es? —preguntó el *ashigaru*—. ¿Una Mujer Zorro?
 
@@ -407,3 +413,5 @@ Se hizo todo cuanto podía hacerse por salvar la vida de Chūgorō, pero en vano
 —Pero ¿qué clase de criatura?
 
 —Una Rana, ni más ni menos. ¡Una Rana, grande y fea!
+
+![Genjirō Yeto, ilustración original para «The Story of Chūgorō» (*Kottō*, Nueva York, 1902)](laminas/02e_yeto_chugoro.jpg)
