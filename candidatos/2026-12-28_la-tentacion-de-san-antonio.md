@@ -1,5 +1,7 @@
 # La tentación de san Antonio, con las litografías de Odilon Redon — Gustave Flaubert (Archivo Arcano, tapa dura)
 
+> **EN RESERVA** (31-12-2026): el responsable prefiere candidatos de terror.
+
 > CONSULTA: propuesta el 28-12-2026. Solo candidatos de tapa dura en diciembre (decisión del responsable, 21-12-2026).
 
 - **Autor**: Gustave Flaubert (1821-1880). **Ilustrador**: Odilon Redon (1840-1916).

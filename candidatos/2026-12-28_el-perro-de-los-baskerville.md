@@ -1,5 +1,7 @@
 # El perro de los Baskerville, con las ilustraciones de Sidney Paget — Arthur Conan Doyle (Archivo Arcano, tapa dura)
 
+> **EN RESERVA** (31-12-2026): el responsable prefiere candidatos de terror.
+
 > CONSULTA: propuesta el 28-12-2026. Solo candidatos de tapa dura en diciembre (decisión del responsable, 21-12-2026).
 
 - **Autor**: Arthur Conan Doyle (1859-1930). **Ilustrador**: Sidney Paget (1860-1908).
