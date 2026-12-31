@@ -50,6 +50,6 @@
 - 31-12-2026: **contenido A+** («Las cinco estancias», `aplus/`) enviado y aprobado en KDP (Amazon.es, B0HYCXZTTM).
 
 ## 31-12-2026 · Cubierta con título grande
-- Versión alternativa preparada a petición del responsable: `cubierta/*_titulo_grande.*` (mismas medidas, 246 págs.). **La enviada a KDP sigue siendo la del 30-12**; el
-  responsable decide si se cambia (EJ-69; actualización del mismo libro, sin cupo). Para regenerarla, en `[cubierta_maestra]`: `titulo = "~El libro de las|Brujas"`,
-  `margen_titulo = 0.95`, `cuerpo_menor = 28`, `cuerpos_titulo = [80]`, `aire_lineas = 0.13`, `escala_ilustracion = 0.95`, `fundido_arriba = 0.10`, `ancla_ilustracion = 0.30`.
+- **Aprobada por el responsable** (EJ-69): sustituye a la enviada a KDP el 30-12 (mismas medidas, 246 págs.). Archivos: `cubierta/el-libro-de-las-brujas_cubierta_tapa_dura.pdf` y
+  `…_portada_ebook.jpg`. La anterior queda en el historial de git.
+- **Pendiente del responsable**: subirla a KDP como actualización, cuando termine la revisión, y cambiar la imagen en la web.

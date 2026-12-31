@@ -28,4 +28,4 @@
 - «¿Un loco?» se ha traducido de la edición Conard (1909); no se ha visto el *Figaro* de 1884.
 
 ## 31-12-2026 · Cubierta con título grande
-- A petición del responsable, título grande según la norma de la colección (misma ilustración, reencuadrada; 0 imágenes nuevas). Falta su aprobación, con el resto de la consulta.
+- A petición del responsable, título grande según la norma de la colección (misma ilustración, reencuadrada; 0 imágenes nuevas). **Cubierta aprobada por el responsable (31-12-2026)**.

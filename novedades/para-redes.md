@@ -426,7 +426,7 @@ atribuirla a un artista.
 
 ## El libro de las plagas · Archivo Arcano XVI, propuesto (envío a KDP: semana del 7 al 13 de febrero de 2027)
 
-- **Formato**: tapa dura (270 págs.) y ebook, con 19 imágenes de época. Precio, volumen y cubierta **pendientes de aprobación; no publicar todavía**.
+- **Formato**: tapa dura (270 págs.) y ebook, con 19 imágenes de época. Cubierta aprobada (31-12-2026). Precio y volumen **pendientes de aprobación; no publicar todavía**.
 - **Sinopsis breve**: Un príncipe da un baile mientras la peste devasta su reino, un carro recoge en Londres a un gaitero dormido y un viejo profesor cuenta a sus nietos
   salvajes cómo se acabó el mundo en 2013. Once textos sobre epidemias, de Boccaccio a Jack London, con láminas de Harry Clarke, Goya y Doré.
 - **Ganchos para redes:**
@@ -452,7 +452,7 @@ atribuirla a un artista.
 
 ## El libro de la locura · Archivo Arcano XVII, propuesto (envío a KDP: semana del 14 al 20 de febrero de 2027)
 
-- **Formato**: tapa dura (268 págs.) y ebook, con 12 imágenes de época. Precio, volumen, subtítulo y cubierta **pendientes de aprobación; no publicar todavía**.
+- **Formato**: tapa dura (268 págs.) y ebook, con 12 imágenes de época. Cubierta aprobada (31-12-2026). Precio, volumen y subtítulo **pendientes de aprobación; no publicar todavía**.
 - **Sinopsis breve**: Un oficinista se descubre rey de España, un viajero cena en un manicomio donde nadie quiere hablar del sistema y un médico encuentra por fin a alguien con quien
   conversar: el loco del pabellón número 6. Once textos, de Pinel a Hoyos y Vinent, con láminas de Goya, Redon y Munch.
 - **Ganchos para redes:**
@@ -465,7 +465,7 @@ atribuirla a un artista.
 
 ## El draug · Límite Abisal XXIII, propuesto (envío a KDP: semana del 14 al 20 de febrero de 2027)
 
-- **Formato**: tapa blanda (216 págs.) y ebook. Precio, volumen, subtítulo y cubierta **pendientes de aprobación; no publicar todavía**. No decir «inédito» ni «primera traducción».
+- **Formato**: tapa blanda (216 págs.) y ebook. Cubierta aprobada (31-12-2026). Precio, volumen y subtítulo **pendientes de aprobación; no publicar todavía**. No decir «inédito» ni «primera traducción».
 - **Sinopsis breve**: En las Lofoten hay noches de temporal en que otra barca navega junto a la tuya. La gobierna un ahogado con un manojo de algas por cabeza, y le falta la mitad.
   Relatos del mar y la montaña de Jonas Lie, traducidos del noruego, y la novela corta *El vidente*.
 - **Ganchos para redes:**
