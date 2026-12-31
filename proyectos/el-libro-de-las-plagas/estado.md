@@ -20,8 +20,8 @@
 
 ## Pendiente del responsable (EJ-60)
 - Aprobar el sumario, el prólogo firmado (borrador) y la cubierta; fijar volumen (XVI propuesto), precios (24,95 € / 5,99 €, propuesta) y autor principal en KDP (propuesta: Poe).
-- **Comprobado el 31-12-2026**: «El rey Peste» no está en *Narraciones del abismo*; **«La máscara de la Muerte Roja» sí**. Propuesta: mantenerla, porque la traducción es
-  nueva y da el subtítulo y la cubierta (CONSULTA EJ-60).
+- **Comprobado el 31-12-2026**: «El rey Peste» no está en *Narraciones del abismo*; **«La máscara de la Muerte Roja» sí**. **Aprobado** mantenerla: la traducción es
+  nueva y da el subtítulo y la cubierta.
 - ISBN y plantilla de tapa dura de KDP (270 págs., crema).
 
 ## Avisos
