@@ -47,4 +47,4 @@
 - El auto de fe recoge acusaciones atroces (niños, sexo con el demonio) arrancadas en un proceso inquisitorial. Se edita como documento; el apéndice lo dice.
 - Lecturas de Cervantes sin cotejar con edición crítica (tabla en `02_cervantes.md`).
 - Las láminas de Goya, Durero y Baldung incluyen desnudos.
-- 31-12-2026: **contenido A+** («Las cinco estancias», `aplus/`) enviado a KDP para aprobación (Amazon.es, B0HYCXZTTM).
+- 31-12-2026: **contenido A+** («Las cinco estancias», `aplus/`) enviado y aprobado en KDP (Amazon.es, B0HYCXZTTM).

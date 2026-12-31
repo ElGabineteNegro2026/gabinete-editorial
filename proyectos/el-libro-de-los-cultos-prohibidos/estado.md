@@ -134,4 +134,4 @@ ISBN 9798163698226 (el mismo de la edición publicada).
 - 30-12-2026: interior corregido y cubierta nueva **cargados en KDP** (tapa dura, B0HNMF5QZP) y guardados como «cambios sin publicar». Vista previa y lomo de 450 págs. comprobados. Falta el «publica» del responsable.
 - 30-12-2026: el responsable pide que el título se lea en miniatura y **aprueba la cubierta con el título grande** en tres líneas (misma ilustración, marco, contracubierta y lomo). Sustituye en KDP a la guardada; sin publicar.
 - **30-12-2026: reedición ENVIADA a KDP** con el visto bueno del responsable («publícalo»): interior corregido de 450 págs. y cubierta con título grande, mismo ISBN y precio. En revisión (hasta 72 h). Pendiente: portada nueva en la web.
-- 30-12-2026: **contenido A+ nuevo** («Las cinco estancias», `aplus/`) enviado a KDP para aprobación (Amazon.es, B0HNMF5QZP). Sustituye al antiguo.
+- 30-12-2026: **contenido A+ nuevo** («Las cinco estancias», `aplus/`) enviado a KDP y aprobado, comprobado el 31-12 (Amazon.es, B0HNMF5QZP). Sustituye al antiguo.
