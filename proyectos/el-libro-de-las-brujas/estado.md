@@ -48,3 +48,8 @@
 - Lecturas de Cervantes sin cotejar con edición crítica (tabla en `02_cervantes.md`).
 - Las láminas de Goya, Durero y Baldung incluyen desnudos.
 - 31-12-2026: **contenido A+** («Las cinco estancias», `aplus/`) enviado y aprobado en KDP (Amazon.es, B0HYCXZTTM).
+
+## 31-12-2026 · Cubierta con título grande
+- Versión alternativa preparada a petición del responsable: `cubierta/*_titulo_grande.*` (mismas medidas, 246 págs.). **La enviada a KDP sigue siendo la del 30-12**; el
+  responsable decide si se cambia (EJ-69; actualización del mismo libro, sin cupo). Para regenerarla, en `[cubierta_maestra]`: `titulo = "~El libro de las|Brujas"`,
+  `margen_titulo = 0.95`, `cuerpo_menor = 28`, `cuerpos_titulo = [80]`, `aire_lineas = 0.13`, `escala_ilustracion = 0.95`, `fundido_arriba = 0.10`, `ancla_ilustracion = 0.30`.

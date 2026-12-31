@@ -26,3 +26,6 @@
 - Escenas duras (malos tratos en los manicomios, asesinato, perro sacrificado en Andréiev) y léxico de época sobre los enfermos, judíos y mujeres: se traducen como están y el apéndice lo dice.
 - Datos del apéndice tomados de Wikipedia, sin segunda fuente: Pussin en la Salpêtrière, ingreso de Nerval en 1841. La identificación de «N.» con Norris es muy probable, no segura.
 - «¿Un loco?» se ha traducido de la edición Conard (1909); no se ha visto el *Figaro* de 1884.
+
+## 31-12-2026 · Cubierta con título grande
+- A petición del responsable, título grande según la norma de la colección (misma ilustración, reencuadrada; 0 imágenes nuevas). Falta su aprobación, con el resto de la consulta.

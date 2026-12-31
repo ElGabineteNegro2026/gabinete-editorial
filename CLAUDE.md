@@ -209,7 +209,7 @@ python3 scripts/cubierta.py proyectos/<slug>     # cubierta KDP (tapa blanda o d
     - lomo: doble filete de bronce, autor arriba (si es uno solo), título en vertical, «ARCHIVO ARCANO» y número abajo;
     - **título grande en tres líneas**, legible en miniatura (responsable, 30 y 31-12-2026): «El libro de los» en pequeño y el resto en dos
       líneas grandes (`titulo = "~El libro de los|Pactos|con el diablo"`, con `margen_titulo`, `cuerpo_menor` y `cuerpos_titulo`; ejemplos:
-      *Cultos prohibidos* y *Pactos*). Comprobarlo reduciendo la portada a 160 px de ancho;
+      *Cultos prohibidos* y *Pactos*); si el tema es una sola palabra, dos líneas (*Plagas*). Comprobarlo reduciendo la portada a 160 px de ancho;
     - nada de grabados de dominio público en la portada (quedan para las láminas interiores).
     - la zona del código de barras de KDP (2 × 1,2 in abajo a la derecha de la contracubierta) queda libre: «EL GABINETE NEGRO»
       va por encima de ella (el script ya lo hace).

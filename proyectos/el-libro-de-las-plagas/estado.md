@@ -31,3 +31,6 @@
   de Sevilla se omitió, con […], una confesión de incesto.
 - Las ilustraciones de Gonin tienen 960 px de ancho (≈ 300 ppp a 8 cm): Wikimedia no dejó bajar más.
 - No se usan las ilustraciones de Gordon Grant para London (m. 1962: con derechos).
+
+## 31-12-2026 · Cubierta con título grande
+- A petición del responsable, título grande según la norma de la colección (misma ilustración, reencuadrada; 0 imágenes nuevas). Falta su aprobación, con el resto de la consulta.
