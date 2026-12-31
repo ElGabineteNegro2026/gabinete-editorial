@@ -22,3 +22,9 @@ Abierto el 31-12-2026 (producción nocturna). Cada traductor añade al final (co
 01 `01_feijoo.md` SEÑALES DE MUERTE ACTUAL (1733; selección, ≈ 5.000 palabras) · 02 `02_galt.md` EL ENTERRADO VIVO (1821) · 03 `03_balzac.md` LA GRANDE BRETÈCHE (1832) · 04 `04_poe.md` EL ENTIERRO PREMATURO (1844) ·
 05 `05_zola.md` LA MUERTE DE OLIVIER BÉCAILLE (1879) · 06 `06_maupassant.md` EL TIC (1884) · 07 `07_corelli.md` EN LA CRIPTA DE LOS ROMANI (*Vendetta!*, 1886; selección, ≈ 9.000) · 08 `08_tebb.md` DOCUMENTOS DEL ARCHIVO: CASOS DE ENTIERRO PREMATURO
 (Tebb y Vollum, 1896; selección, ≈ 12.000)
+
+## Añadidos de los textos 02-06
+- **Galt**: la revista no lleva firma. Escribir siempre «atribuido a John Galt».
+- *Croque-mort, undertaker's man* → «hombre / empleado de la funeraria»; *bière* → «féretro» (para distinguir de *cercueil*, «ataúd»); *galvanic battery* → «batería galvánica».
+- *Monsieur / madame* + apellido → «el señor / la señora» (Balzac, Zola). En Poe se dejan en francés, porque así están en el original inglés.
+- La leyenda de la dama de la sortija (ladrón que corta el dedo y despierta a la muerta) es el asunto de Maupassant: si aparece en Tebb o en Feijoo, no contarla en notas ni en el prólogo.

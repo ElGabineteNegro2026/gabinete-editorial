@@ -1,0 +1,41 @@
+# Archivo Arcano XIX (propuesto) · tapa dura + ebook. Título aprobado el 31-12-2026. Envío: 14-20 mar. 2027.
+# Todos los autores, fallecidos antes de 1946. Fuentes: fuente/. Traducciones propias.
+coleccion = "archivo-arcano"
+titulo = "El libro de los ajusticiados"
+subtitulo = "Verdugos, guillotinas y cabezas que hablan"
+autor = "Franz Kafka · Alexandre Dumas · Charles Dickens y otros"
+volumen = "XIX"
+isbn = "En trámite"
+creditos_obra = [
+  "Honoré de Balzac: «El Verdugo» (1830)",
+  "Mariano José de Larra: «Un reo de muerte» (1835)",
+  "Alexandre Dumas: «Le Soufflet de Charlotte Corday» y «Solange», de «Les Mille et Un Fantômes» (1849)",
+  "Charles Dickens: «The Bride’s Chamber», de «The Lazy Tour of Two Idle Apprentices» (1857)",
+  "Auguste Villiers de l’Isle-Adam: «Le Secret de l’échafaud» (1883) y «La Torture par l’espérance» (1888)",
+  "Thomas Hardy: «The Withered Arm» (1888)",
+  "Ambrose Bierce: «An Occurrence at Owl Creek Bridge» (1890)",
+  "Franz Kafka: «In der Strafkolonie» (1919)",
+]
+traduccion = "Traducción: El Gabinete Negro"
+capitulos_en_impar = false
+
+[cubierta]
+papel = "crema"
+
+[cubierta_maestra]
+paginas = 240
+volumen = "XIX"
+autores = "Kafka · Dumas · Dickens|Hardy · Balzac · Villiers · Bierce"
+titulo = "~El libro de los|Ajusticiados"   # título grande (norma del 30-12-2026)
+margen_titulo = 0.95
+cuerpo_menor = 28
+cuerpos_titulo = [44]
+aire_lineas = 0.10
+escala_ilustracion = 0.90
+fundido_arriba = 0.06
+subtitulo = "Verdugos, guillotinas y cabezas que hablan"
+lomo = "El libro de los ajusticiados"
+ilustracion = "cubierta/ilustracion_portada.png"
+gancho = "Cuando caiga la cuchilla, guiñe un ojo"
+aire_subtitulo = 0.14
+sinopsis = "PENDIENTE"

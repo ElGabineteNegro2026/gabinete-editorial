@@ -2,11 +2,11 @@
 
 ## Una novela de fantasmas de Praga
 
+## LIBRO PRIMERO · I
+
 -->*Paul Leppin, «Severins Gang in die Finsternis. Ein Prager Gespensterroman» (1914)*
 
 > *Paul Leppin publicó esta novela en 1914, en la editorial Delphin, de Múnich, con cubierta y frontispicio de Richard Teschner. El subtítulo la llama «novela de fantasmas de Praga», pero el lector no debe esperar sábanas ni cadenas: el fantasma es la ciudad. La obra se divide en dos libros, el primero dedicado a un año en la vida de un joven oficinista; el segundo, a una taberna. De otoño a otoño, el paseo dura poco más de un año.*
-
-## LIBRO PRIMERO · I
 
 ->**LIBRO PRIMERO. Un año en la vida de Severin**<-
 

@@ -8,7 +8,9 @@ volumen = "XXI"
 isbn = "En trámite"
 creditos_obra = [
   "Contenido y títulos originales:",
-  "PENDIENTE",
+  "Paul Leppin: «Severins Gang in die Finsternis. Ein Prager Gespensterroman» (1914)",
+  "Gustav Meyrink: «Das Präparat», «Die Pflanzen des Dr. Cinderella», «Das Wachsfigurenkabinett» y «Der Albino» (1903-1908)",
+  "Leyendas de «Sippurim» (ed. de Wolf Pascheles, Praga, 1847 y ss.): L. Weisel, «Der Golem» y «Die Pinchasgasse»; S. Kohn, «Der Kadisch vor Col-Nidre in der Altneu-Synagoge»",
 ]
 traduccion = "Traducción: El Gabinete Negro"
 capitulos_en_impar = false
@@ -20,6 +22,8 @@ grabado = false
 encuadre = [0.5, 0.5]
 titulo_portada = "LA PRAGA|DE LAS TINIEBLAS"
 subtitulo_portada = "Relatos de fantasmas de la ciudad de Kafka y del Golem"
-autor_portada = "Paul Leppin · Gustav Meyrink · Leyendas del gueto"
+autor_portada = "Paul Leppin y Gustav Meyrink"
 paginas = 0
-sinopsis = "PENDIENTE"
+sinopsis = "Severin tiene veintitrés años y un empleo que lo consume. De noche echa a andar por Praga, por las tabernas, los jardines de los hospitales y los solares de la Judería derribada, buscando un destino que no sabe nombrar. La ciudad se lo va ofreciendo en forma de mujeres, de venenos y de un sótano llamado La Araña.\n\n*El paseo de Severin hacia las tinieblas* (1914), de Paul Leppin, es la novela de fantasmas de la Praga en la que vivía Kafka. La acompañan cuatro relatos de Gustav Meyrink, el autor de *El Golem*, y tres leyendas del gueto, entre ellas la del rabino Löw y su criatura de barro. En la Cámara Sellada, el horror no grita: susurra."
+cita = "«Tenía siempre la sensación de que lo rozaban unas manos invisibles»."
+cita_autor = "Paul Leppin"
