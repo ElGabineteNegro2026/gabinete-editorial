@@ -8,7 +8,7 @@
 
 ***
 
-*Edo, en tiempos del tercer shōgun Tokugawa. Aoyama Shūzen, hatamoto o vasallo directo del shōgun, hombre duro y temido, ha elegido para vivir una mansión del barrio de Banchō por el viejo pozo de su jardín, del que se cuenta que salen fantasmas. Allí sirve como esclava de por vida Okiku, hija del bandido Jinnai, a quien Shūzen, como magistrado, mandó al cadalso. Shūzen la quiere por concubina, y como prenda de ese rango se le han confiado diez platos preciosos, don del primer shōgun Tokugawa a la casa. Ella ha confesado al fin por qué se niega: tiene marido, el samurái sin señor Wataru Sampei, y un hijo de tres años, Jumatsu. Shūzen amenaza con dar tormento a los dos si ella no cede la noche siguiente, después de la cuenta de los platos. El chambelán Chūdayū le ofrece la huida a cambio de sus favores; rechazado, le jura que lo pagará y corre a las habitaciones de la esposa de Shūzen, que está encinta y aborrece a la muchacha.*
+*Edo, en tiempos del tercer sogún Tokugawa. Aoyama Shūzen, hatamoto o vasallo directo del sogún, hombre duro y temido, ha elegido para vivir una mansión del barrio de Banchō por el viejo pozo de su jardín, del que se cuenta que salen fantasmas. Allí sirve como esclava de por vida Okiku, hija del bandido Jinnai, a quien Shūzen, como magistrado, mandó al cadalso. Shūzen la quiere por concubina, y como prenda de ese rango se le han confiado diez platos preciosos, don del primer sogún Tokugawa a la casa. Ella ha confesado al fin por qué se niega: tiene marido, el samurái sin señor Wataru Sampei, y un hijo de tres años, Jumatsu. Shūzen amenaza con dar tormento a los dos si ella no cede la noche siguiente, después de la cuenta de los platos. El chambelán Chūdayū le ofrece la huida a cambio de sus favores; rechazado, le jura que lo pagará y corre a las habitaciones de la esposa de Shūzen, que está encinta y aborrece a la muchacha.*
 
 ***
 
@@ -52,7 +52,7 @@ La palabra salió seca y áspera de los labios de Shūzen.
 
 —Nueve… ¡Oh! ¡Oh! —Y luego, espantada—: ¿Qué voy a hacer?
 
-Con horror miraba Okiku los pedazos del décimo plato, que yacían en el fondo. Shūzen, sacudido por la ira y la excitación, se inclinó hacia delante. Las hojas de malva,^[Las hojas de malva (*aoi*) son el blasón de la casa Tokugawa, la de los shōgun. (*N. del T.*)] machacadas hasta hacerse polvo, apenas se distinguían. Okiku no daba crédito a sus ojos. Maquinalmente empezó a pasar los dedos por la pila de porcelana: uno, dos, tres… Llegaron hasta nueve.
+Con horror miraba Okiku los pedazos del décimo plato, que yacían en el fondo. Shūzen, sacudido por la ira y la excitación, se inclinó hacia delante. Las hojas de malva,^[Las hojas de malva (*aoi*) son el blasón de la casa Tokugawa, la de los sogún. (*N. del T.*)] machacadas hasta hacerse polvo, apenas se distinguían. Okiku no daba crédito a sus ojos. Maquinalmente empezó a pasar los dedos por la pila de porcelana: uno, dos, tres… Llegaron hasta nueve.
 
 —¿Qué voy a hacer?
 
@@ -394,7 +394,7 @@ Y de este modo Sampei, con amargo pesar, se halló vengado, pero todavía con vi
 
 ***
 
-*Los enviados del consejo sacaron a la luz los desórdenes de aquella mansión, y la casa de Aoyama fue declarada extinta, sin rango ni rentas. A Sampei lo tomó bajo su custodia el señor de Satsuma, que lo trató con respeto; pero no podía perdonarse la muerte de un vasallo del shōgun, y recibió la orden de abrirse el vientre. El hombre que le sirvió de padrino adoptó al pequeño Jumatsu. Oyui, libre meses después por un indulto, se hizo monja, y rezó hasta el fin de sus días por su padre, por su hermana y por Sampei.*
+*Los enviados del consejo sacaron a la luz los desórdenes de aquella mansión, y la casa de Aoyama fue declarada extinta, sin rango ni rentas. A Sampei lo tomó bajo su custodia el señor de Satsuma, que lo trató con respeto; pero no podía perdonarse la muerte de un vasallo del sogún, y recibió la orden de abrirse el vientre. El hombre que le sirvió de padrino adoptó al pequeño Jumatsu. Oyui, libre meses después por un indulto, se hizo monja, y rezó hasta el fin de sus días por su padre, por su hermana y por Sampei.*
 
 ***
 

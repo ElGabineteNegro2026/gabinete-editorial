@@ -57,9 +57,9 @@ inglés y del francés, prólogo, apéndice, bestiario y notas, de la casa. Lám
 |---|---|
 | ISBN | En trámite |
 | Tinta y papel | Blanco y negro, **papel crema** · 6 × 9 in, sin sangrado · acabado mate |
-| Manuscrito | `interior/el-libro-negro-de-los-espiritus-de-oriente_interior_6x9.pdf` (**@PAGS@ páginas**) |
+| Manuscrito | `interior/el-libro-negro-de-los-espiritus-de-oriente_interior_6x9.pdf` (**312 páginas**) |
 | Cubierta | `cubierta/el-libro-negro-de-los-espiritus-de-oriente_cubierta_tapa_dura.pdf`, **lomo provisional** |
-| Precio (Amazon.es) | @PRECIO@ |
+| Precio (Amazon.es) | **24,95 €** tapa dura · **5,99 €** ebook (propuesta, como *Pactos*, de 318 págs.). Otros mercados, propuesta: 26,99 $ · 21,99 £ · 24,95 € en el resto de la zona euro |
 
 ## 6. Contenido generado por IA (responder con verdad)
 

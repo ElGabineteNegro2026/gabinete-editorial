@@ -1,4 +1,5 @@
 # JAPÓN
+## De Lafcadio Hearn a los narradores de Edo
 
 ## HŌICHI EL DESOREJADO
 
@@ -24,15 +25,15 @@ Hōichi, sobresaltado, no acertó a responder en el primer momento; y la voz lla
 
 —¡Hōichi!
 
-—*Hai!*^[Respuesta con la que se indica que se ha oído y que se atiende. (*N. del T.*)] —contestó el ciego, asustado por la amenaza que había en la voz—. ¡Soy ciego! ¡No puedo saber quién me llama!
+—*¡Hai!*^[Respuesta con la que se indica que se ha oído y que se atiende. (*N. del T.*)] —contestó el ciego, asustado por la amenaza que había en la voz—. ¡Soy ciego! ¡No puedo saber quién me llama!
 
 —No hay nada que temer —dijo el desconocido, con más suavidad—. Estoy alojado cerca de este templo y me envían a ti con un mensaje. Mi actual señor, persona de altísimo rango, se encuentra ahora en Akamagaseki con numeroso y noble séquito. Deseaba contemplar el escenario de la batalla de Dan-no-ura, y hoy ha visitado el lugar. Ha oído hablar del arte con que recitas la historia del combate y quiere escucharte. Tomarás, pues, tu *biwa* y vendrás conmigo al instante a la casa donde aguarda la augusta asamblea.
 
 En aquellos tiempos no se desobedecía a la ligera la orden de un samurái. Hōichi se calzó las sandalias, tomó la *biwa* y se fue con el desconocido, que lo guiaba con destreza, pero lo obligaba a caminar muy deprisa. La mano que lo conducía era de hierro, y el ruido metálico que acompañaba cada zancada del guerrero demostraba que iba armado de pies a cabeza: sería, probablemente, algún guardia de palacio en acto de servicio. A Hōichi se le pasó el primer susto. Empezó a pensar que estaba de suerte; pues, recordando lo que el vasallo había dicho de una «persona de altísimo rango», supuso que el señor que deseaba oír la recitación no podía ser menos que un daimio de primera clase. Al poco rato el samurái se detuvo, y Hōichi advirtió que habían llegado ante un gran portón; y se extrañó, porque no recordaba en aquella parte de la ciudad ninguna puerta grande, salvo la principal del Amidaji.
 
-—*Kaimon!*^[Fórmula respetuosa que pide que se abra una puerta. La usaban los samuráis para solicitar entrada a los guardias de la residencia de un señor. (*N. del A.*)] —gritó el samurái.
+—*¡Kaimon!*^[Fórmula respetuosa que pide que se abra una puerta. La usaban los samuráis para solicitar entrada a los guardias de la residencia de un señor. (*N. del A.*)] —gritó el samurái.
 
-Se oyó descorrer una tranca, y ambos entraron. Atravesaron un trecho de jardín y se detuvieron de nuevo ante alguna entrada; y el vasallo exclamó en voz alta:
+Se oyó quitar una tranca, y ambos entraron. Atravesaron un trecho de jardín y se detuvieron de nuevo ante alguna entrada; y el vasallo exclamó en voz alta:
 
 —¡Los de dentro! He traído a Hōichi.
 
@@ -44,7 +45,7 @@ Le dijeron a Hōichi que se pusiera cómodo, y encontró un cojín dispuesto par
 
 Pero recitarla entera habría exigido muchas noches, y Hōichi se atrevió a preguntar:
 
-—Puesto que la historia completa no se cuenta en poco tiempo, ¿qué parte se dignan desear que recite ahora?
+—Puesto que la historia completa no se cuenta en poco tiempo, ¿qué parte desea la augusta asamblea que recite ahora?
 
 La voz de la mujer respondió:
 
@@ -116,7 +117,7 @@ Por fin la voz ronca murmuró muy cerca de él:
 
 En aquel instante Hōichi sintió que unos dedos de hierro le asían las orejas ¡y se las arrancaban! Aunque el dolor fue muy grande, no dio un solo grito. Los pesados pasos se alejaron por la veranda, bajaron al jardín, salieron al camino, cesaron. A ambos lados de la cabeza el ciego sentía correr algo espeso y tibio, pero no se atrevió a levantar las manos…
 
-Antes del amanecer volvió el monje. Fue derecho y a toda prisa a la veranda de atrás, pisó algo viscoso, resbaló y lanzó un grito de horror, porque vio, a la luz de la linterna, que lo viscoso era sangre. Pero distinguió a Hōichi allí sentado, en la postura de la meditación, manando todavía sangre de las heridas.
+Antes del amanecer volvió el monje. Fue derecho y a toda prisa a la veranda de atrás, pisó algo viscoso, resbaló y lanzó un grito de horror, porque vio, a la luz de la linterna, que lo viscoso era sangre. Pero distinguió a Hōichi allí sentado, en la postura de la meditación, con la sangre manándole todavía de las heridas.
 
 —¡Mi pobre Hōichi! —exclamó el monje, espantado—. ¿Qué es esto?… ¿Estás herido?
 
@@ -140,7 +141,7 @@ Todo por culpa de un *mujina* que solía andar por allí.
 
 El último hombre que vio al *mujina* fue un viejo mercader del barrio de Kyōbashi, que murió hará unos treinta años. Esta es la historia, tal como él la contaba:
 
-Una noche, a hora avanzada, subía deprisa la Kii-no-kuni-zaka cuando vio a una mujer en cuclillas junto al foso, completamente sola y llorando con amargura. Temiendo que quisiera ahogarse, se detuvo para ofrecerle cuanta ayuda o consuelo estuviera en su mano. Parecía una persona menuda y grácil, iba muy bien vestida y llevaba el cabello peinado como una muchacha de buena familia.
+Una noche, a hora avanzada, subía deprisa la Kii-no-kuni-zaka cuando vio a una mujer en cuclillas junto al foso, sola y llorando con amargura. Temiendo que quisiera ahogarse, se detuvo para ofrecerle cuanta ayuda o consuelo estuviera en su mano. Parecía una persona menuda y grácil, iba muy bien vestida y llevaba el cabello peinado como una muchacha de buena familia.
 
 —*Ojochū*^[«Honorable doncella»: fórmula de cortesía para dirigirse a una señorita desconocida. (*N. del A.*)] —exclamó, acercándose a ella—, *ojochū*, ¡no llore así!… Dígame qué le pasa; y si hay algún modo de ayudarla, la ayudaré con mucho gusto.
 
@@ -158,7 +159,7 @@ Kii-no-kuni-zaka arriba corrió y corrió, y ante él todo estaba negro y vacío
 
 —¡Ah!… ¡Aah!… ¡*Aaah*!…
 
-—*Kore! Kore!* —exclamó con aspereza el hombre de los fideos—. ¡Eh! ¿Qué le ocurre? ¿Le han hecho daño?
+—*¡Kore! ¡Kore!* —exclamó con aspereza el hombre de los fideos—. ¡Eh! ¿Qué le ocurre? ¿Le han hecho daño?
 
 —No…, nadie me ha hecho daño —jadeó el otro—. Solo que… ¡Ah!… ¡*Aah*!…
 
@@ -166,7 +167,7 @@ Kii-no-kuni-zaka arriba corrió y corrió, y ante él todo estaba negro y vacío
 
 —Ladrones no…, ladrones no —balbució el hombre, aterrorizado—. He visto… He visto a una mujer… junto al foso… y me ha enseñado… ¡Ah! ¡No puedo decirle lo que me ha enseñado!…
 
-—*He!* ¿No sería algo como ESTO lo que le ha enseñado? —exclamó el hombre de los fideos, pasándose la mano por la cara, que al punto se volvió igual que un huevo…
+—*¡He!* ¿No sería algo como ESTO lo que le ha enseñado? —exclamó el hombre de los fideos, pasándose la mano por la cara, que al punto se volvió igual que un huevo…
 
 Y, en ese mismo instante, la luz se apagó.
 
@@ -180,7 +181,7 @@ Y, en ese mismo instante, la luz se apagó.
 
 Hace casi quinientos años hubo un samurái llamado Isogai Heidazaemon Taketsura, al servicio del señor Kikuchi, de Kyūshū. Este Isogai había heredado de muchos antepasados guerreros una aptitud natural para los ejercicios militares y una fuerza extraordinaria. Siendo aún un muchacho, ya superaba a sus maestros en el manejo de la espada, en el tiro con arco y en el uso de la lanza, y había mostrado todas las prendas de un soldado audaz y diestro. Más tarde, en tiempos de la guerra de Eikyō,^[El periodo Eikyō duró de 1429 a 1441. (*N. del A.*)] se distinguió tanto que le fueron concedidos grandes honores. Pero cuando la casa de Kikuchi cayó en la ruina, Isogai se encontró sin señor. Le habría sido fácil entonces entrar al servicio de otro daimio; pero, como nunca había buscado la gloria solo para sí, y como su corazón seguía siendo fiel a su antiguo amo, prefirió renunciar al mundo. Se cortó, pues, el cabello y se hizo monje errante, con el nombre budista de Kairyō.
 
-Pero siempre, bajo el *koromo*^[Así se llama la túnica exterior de un monje budista. (*N. del A.*)] del monje, conservó Kairyō vivo y ardiente el corazón del samurái. Como en otros años se había reído del peligro, así ahora lo despreciaba; y con cualquier tiempo y en cualquier estación viajaba para predicar la buena Ley en lugares adonde ningún otro monje se habría atrevido a ir. Porque aquella época era una época de violencia y desorden, y en los caminos no había seguridad para el viajero solitario, aunque se tratase de un monje.
+Pero siempre, bajo el *koromo*^[Así se llama la túnica exterior de un monje budista. (*N. del A.*)] del monje, conservó Kairyō vivo y ardiente el corazón del samurái. Como en otros años se había reído del peligro, así ahora lo despreciaba; y con cualquier tiempo y en cualquier estación viajaba para predicar la buena Ley en lugares adonde ningún otro monje se habría atrevido a ir. Porque aquella era una época de violencia y desorden, y en los caminos no había seguridad para el viajero solitario, aunque se tratase de un monje.
 
 En el curso de su primer viaje largo, Kairyō tuvo ocasión de visitar la provincia de Kai. Una tarde, mientras cruzaba las montañas de aquella provincia, lo sorprendió la oscuridad en un paraje muy solitario, a leguas de cualquier aldea. Se resignó, por tanto, a pasar la noche bajo las estrellas; y, habiendo encontrado un trecho de hierba a propósito, al borde del camino, se tendió en él y se dispuso a dormir. Siempre había acogido de buen grado la incomodidad: hasta una roca desnuda era para él buena cama cuando no se hallaba otra mejor, y la raíz de un pino, una almohada excelente. Tenía el cuerpo de hierro, y jamás se preocupaba del rocío ni de la lluvia, de la escarcha ni de la nieve.
 
@@ -222,7 +223,7 @@ Al oír la noticia, la cabeza del *aruji*, que se distinguía muy bien a la luz 
 
 —¡Si me han movido el cuerpo, ya no es posible que vuelva a unirme a él! ¡Entonces tengo que morir!… ¡Y todo por obra de ese monje! ¡Antes de morir alcanzaré a ese monje! ¡Lo haré pedazos! ¡Lo devoraré!… *¡Y ahí está!* ¡Detrás de ese árbol, escondido detrás de ese árbol! ¡Miradlo! ¡El gordo cobarde!…
 
-Y en ese mismo momento la cabeza del *aruji*, seguida de las otras cuatro, se abalanzó sobre Kairyō. Pero el fornido monje se había armado ya arrancando un árbol joven; y con aquel árbol golpeaba las cabezas según llegaban, apartándolas de sí con golpes formidables. Cuatro huyeron. Pero la del *aruji*, aunque aporreada una y otra vez, seguía saltando a la desesperada sobre el monje, y al fin lo apresó por la manga izquierda de la túnica. Kairyō, sin embargo, con igual presteza la agarró por el moño y le asestó golpe tras golpe. No soltó su presa, pero lanzó un largo gemido, y después dejó de luchar. Estaba muerta. Pero sus dientes seguían aferrados a la manga y, con toda su fuerza, Kairyō no logró abrirle las quijadas.
+Y en ese mismo momento la cabeza del *aruji*, seguida de las otras cuatro, se abalanzó sobre Kairyō. Pero el fornido monje se había armado ya arrancando un árbol joven; y con él sacudía a las cabezas según llegaban y las lanzaba lejos con fuerza tremenda. Cuatro huyeron. Pero la del *aruji*, aunque aporreada una y otra vez, seguía saltando a la desesperada sobre el monje, y al fin lo apresó por la manga izquierda de la túnica. Kairyō, sin embargo, con igual presteza la agarró por el moño y le asestó golpe tras golpe. La cabeza no soltó su presa, pero lanzó un largo gemido, y después dejó de luchar. Estaba muerta. Pero sus dientes seguían aferrados a la manga y, con toda su fuerza, Kairyō no logró abrirle las quijadas.
 
 Con la cabeza colgada aún de la manga, volvió a la casa, y allí vio a los otros cuatro *rokuro-kubi* acurrucados juntos, con las cabezas magulladas y sangrantes ya reunidas con los cuerpos. Pero, cuando lo descubrieron en la puerta trasera, gritaron todos: «¡El monje! ¡El monje!», y huyeron por la otra puerta hacia el bosque.
 
@@ -242,7 +243,7 @@ Pero los magistrados no se rieron. Lo tomaron por un criminal empedernido, y su 
 
 Y la cabeza, que aún sujetaba entre los dientes el *koromo* que le habían quitado a Kairyō de los hombros, fue puesta ante los jueces. El anciano le dio vueltas y más vueltas, la examinó con cuidado y descubrió en la nuca varios extraños caracteres rojos. Llamó la atención de sus colegas sobre ellos, y les hizo ver también que los bordes del cuello no mostraban por ningún lado señales de haber sido cortados con arma alguna. Al contrario, la línea de separación era tan lisa como aquella por donde la hoja que cae se desprende del tallo… Entonces dijo el anciano:
 
-—Estoy completamente seguro de que el monje no nos ha dicho sino la verdad. Esta es la cabeza de un *rokuro-kubi*. En el libro *Nan-hō-i-butsu-shi* está escrito que en la nuca de un verdadero *rokuro-kubi* se encuentran siempre ciertos caracteres rojos. Ahí están los caracteres: vosotros mismos podéis ver que no han sido pintados. Es bien sabido, además, que desde tiempos muy antiguos habitan demonios de esa clase en las montañas de la provincia de Kai… Pero usted, señor —exclamó, volviéndose hacia Kairyō—, ¿qué especie de monje es, tan recio? Ciertamente, ha dado pruebas de un valor que pocos monjes poseen, y tiene más aire de soldado que de religioso. ¿Perteneció acaso a la clase de los samuráis?
+—Estoy completamente seguro de que el monje no nos ha dicho sino la verdad. Esta es la cabeza de un *rokuro-kubi*. En el libro *Nan-hō-i-butsu-shi* está escrito que en la nuca de un verdadero *rokuro-kubi* se encuentran siempre ciertos caracteres rojos. Ahí están los caracteres: vosotros mismos podéis ver que no han sido pintados. Es bien sabido, además, que desde tiempos muy antiguos habitan demonios de esa clase en las montañas de la provincia de Kai… Pero usted, señor —exclamó, volviéndose hacia Kairyō—, ¿qué especie de monje es, tan recio? Sin duda ha dado pruebas de un valor que pocos monjes poseen, y tiene más aire de soldado que de religioso. ¿Perteneció acaso a la clase de los samuráis?
 
 —Lo ha adivinado usted, señor —respondió Kairyō—. Antes de hacerme monje seguí mucho tiempo la profesión de las armas, y en aquellos días jamás temí a hombre ni a diablo. Mi nombre era entonces Isogai Heidazaemon Taketsura, de Kyūshū; quizá haya entre ustedes alguno que lo recuerde.
 
@@ -264,7 +265,7 @@ Kairyō respondió:
 
 Y Kairyō, riendo a carcajadas, siguió su camino.
 
-Así se hizo el ladrón con la cabeza y el *koromo*, y durante algún tiempo anduvo por los caminos haciendo de monje demonio. Pero al llegar a las cercanías de Suwa se enteró de la verdadera historia de la cabeza, y le entró miedo de que el espíritu del *rokuro-kubi* le trajera desgracias. Decidió, pues, devolver la cabeza al lugar de donde había salido y enterrarla con su cuerpo. Dio con la casita solitaria en las montañas de Kai, pero no había nadie allí, y no pudo encontrar el cuerpo. Enterró, por tanto, la cabeza sola, en el bosquecillo de detrás de la casa; mandó poner una lápida sobre la sepultura e hizo celebrar un oficio de *segaki*^[Oficio budista por los muertos que han caído en la condición de *gaki*, o espíritus hambrientos. (*N. del A.*)] por el espíritu del *rokuro-kubi*. Y esa lápida, conocida como la Lápida del Rokuro-kubi, puede verse (así, al menos, lo afirma el narrador japonés) todavía hoy.
+Así se hizo el ladrón con la cabeza y el *koromo*, y durante algún tiempo anduvo por los caminos haciendo de monje demonio. Pero al llegar a las cercanías de Suwa se enteró de la verdadera historia de la cabeza, y le entró miedo de que el espíritu del *rokuro-kubi* le trajera desgracias. Decidió, pues, devolver la cabeza al lugar de donde había salido y enterrarla con su cuerpo. Dio con la casita solitaria en las montañas de Kai, pero no había nadie allí, y no pudo encontrar el cuerpo. Enterró, por tanto, la cabeza sola, en el bosquecillo de detrás de la casa; mandó poner una lápida sobre la sepultura e hizo celebrar un oficio de *segaki*^[Oficio budista, con ofrendas de alimentos, por los muertos que no tienen quien cuide de ellos y han caído en la condición de *gaki*, o espíritus hambrientos. (*N. del A.*)] por el espíritu del *rokuro-kubi*. Y esa lápida, conocida como la Lápida del Rokuro-kubi, puede verse (así, al menos, lo afirma el narrador japonés) todavía hoy.
 
 ## YUKI-ONNA
 
@@ -282,9 +283,9 @@ El viejo se durmió casi enseguida; pero el muchacho, Minokichi, estuvo mucho ra
 
 Lo despertó una rociada de nieve en la cara. La puerta de la cabaña había sido forzada; y, a la claridad de la nieve (*yuki-akari*), vio en la estancia a una mujer, una mujer toda de blanco. Estaba inclinada sobre Mosaku y le echaba el aliento, y su aliento era como un humo blanco y brillante. Casi en el mismo momento se volvió hacia Minokichi y se encorvó sobre él. Él quiso gritar, pero descubrió que no podía emitir ningún sonido. La mujer blanca se inclinó sobre él, más y más, hasta casi rozarlo con el rostro; y él vio que era muy hermosa, aunque sus ojos le dieron miedo. Durante un rato siguió mirándolo; luego sonrió y susurró:
 
-—Pensaba tratarte como al otro. Pero no puedo evitar sentir un poco de lástima por ti, porque eres tan joven… Eres un muchacho guapo, Minokichi, y ahora no voy a hacerte daño. Pero si alguna vez le cuentas a alguien, aunque sea a tu propia madre, lo que has visto esta noche, yo lo sabré, y entonces te mataré… ¡Recuerda lo que te digo!
+—Pensaba tratarte como al otro. Pero no puedo evitar sentir un poco de lástima por ti: ¡eres tan joven!… Eres un muchacho guapo, Minokichi, y ahora no voy a hacerte daño. Pero si alguna vez le cuentas a alguien, aunque sea a tu propia madre, lo que has visto esta noche, yo lo sabré, y entonces te mataré… ¡Recuerda lo que te digo!
 
-Con estas palabras se apartó de él y salió por la puerta. Entonces él se encontró con que podía moverse; se levantó de un salto y miró afuera. Pero a la mujer no se la veía por ninguna parte, y la nieve entraba furiosa en la cabaña. Minokichi cerró la puerta y la aseguró apoyando contra ella varios leños. Se preguntó si la habría abierto el viento; pensó que acaso solo había soñado, y que tal vez había tomado el resplandor de la nieve en el vano de la puerta por la figura de una mujer blanca; pero no podía estar seguro. Llamó a Mosaku, y se asustó porque el viejo no respondía. Alargó la mano en la oscuridad, tocó la cara de Mosaku ¡y notó que era de hielo! Mosaku estaba rígido y muerto…
+Con estas palabras se apartó de él y salió por la puerta. Entonces él notó que ya podía moverse; se levantó de un salto y miró afuera. Pero a la mujer no se la veía por ninguna parte, y la nieve entraba furiosa en la cabaña. Minokichi cerró la puerta y la aseguró apoyando contra ella varios leños. Se preguntó si la habría abierto el viento; pensó que acaso solo había soñado, y que tal vez había tomado el resplandor de la nieve en el vano de la puerta por la figura de una mujer blanca; pero no podía estar seguro. Llamó a Mosaku, y se asustó porque el viejo no respondía. Alargó la mano en la oscuridad, tocó la cara de Mosaku ¡y notó que era de hielo! Mosaku estaba rígido y muerto…
 
 Al alba la tormenta había pasado; y cuando el barquero volvió a su puesto, poco después de salir el sol, encontró a Minokichi tendido sin sentido junto al cuerpo helado de Mosaku. Lo atendieron sin tardanza, y pronto volvió en sí; pero quedó enfermo mucho tiempo por el frío de aquella noche terrible. También lo había asustado mucho la muerte del viejo; pero no dijo nada de la visión de la mujer de blanco. En cuanto estuvo repuesto volvió a su oficio, y cada mañana iba solo al bosque y al anochecer regresaba con sus haces de leña, que su madre le ayudaba a vender.
 
@@ -308,6 +309,6 @@ Entonces Minokichi le contó la noche terrible en la cabaña del barquero, y có
 
 Oyuki arrojó la costura, se levantó, se encorvó sobre Minokichi allí donde estaba sentado y le gritó a la cara:
 
-—¡Era yo…, yo…, yo! ¡Era Yuki! ¡Y te dije entonces que te mataría si alguna vez decías una sola palabra!… ¡De no ser por esos niños que duermen ahí, te mataría ahora mismo! Y más te vale cuidarlos bien, muy bien; porque, si alguna vez tienen motivo de queja contra ti, ¡te trataré como mereces!…
+—¡Era yo…, yo…, yo! ¡Era Yuki! ¡Y te dije entonces que te mataría si alguna vez decías una sola palabra de aquello!… ¡De no ser por esos niños que duermen ahí, te mataría ahora mismo! Y más te vale cuidarlos bien, muy bien; porque, si alguna vez tienen motivo de queja contra ti, ¡te trataré como mereces!…
 
 Mientras gritaba, la voz se le fue adelgazando, como un lamento del viento; luego se deshizo en una niebla blanca y brillante que subió en espiral hasta las vigas del techo y salió, estremecida, por el agujero del humo… Nunca más se la volvió a ver.

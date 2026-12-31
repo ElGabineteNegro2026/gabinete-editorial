@@ -21,7 +21,7 @@ capitulos_en_impar = false
 papel = "crema"
 
 [cubierta_maestra]
-paginas = 300
+paginas = 312
 volumen = "XIII"
 autores = "Hearn · Pu Songling · Im Bang|Mitford · De Benneville · Wieger"
 titulo = "~El libro negro de los|Espíritus|de Oriente"   # título grande (norma del 30-12-2026)

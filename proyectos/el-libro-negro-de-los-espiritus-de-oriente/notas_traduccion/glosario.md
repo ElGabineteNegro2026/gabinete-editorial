@@ -38,7 +38,7 @@ PRIMERA PARTE: JAPÓN (partes: `# JAPÓN` va en el fichero 01; `# CHINA` en el 0
 03 `03_hearn_farol.md`: EL FAROL DE PEONÍAS (*A Passional Karma*, 1899; sin las notas eruditas que no hagan falta)
 04 `04_mitford.md`: LA GATA VAMPIRO DE NABESHIMA (1871)
 05 `05_yotsuya.md`: EL FANTASMA DE YOTSUYA (*The Yotsuya Kwaidan*, 1917; **selección**, ≈ 13.000 palabras)
-06 `06_sarayashiki.md`: LA MANSIÓN DE LOS PLATOS (*Bakemono Yashiki*, 1921, caps. XXVI-XXVIII; **selección**, ≈ 6.000 palabras)
+06 `06_sarayashiki.md`: LA MANSIÓN DE LOS PLATOS (*Bakemono Yashiki*, 1921, caps. XXIV-XXVIII; **selección**, ≈ 8.600 palabras)
 SEGUNDA PARTE: CHINA
 07 `07_giles.md`: LA PIEL PINTADA · EL CADÁVER RESUCITADO · EL JUEZ LU · LA ESPADA MÁGICA · LIANXIANG, LA MUCHACHA ZORRO · LAS PUPILAS QUE HABLABAN (Pu Songling, versión de Giles, 1880)
 08 `08_wieger.md`: VAMPIROS, CALAVERAS Y OTROS MUERTOS CHINOS (Wieger, *Folk-lore chinois moderne*, 1909; **selección** de 14-16 relatos breves, ≈ 6.500 palabras)

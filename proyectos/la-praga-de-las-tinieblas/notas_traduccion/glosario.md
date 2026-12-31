@@ -19,3 +19,7 @@ Abierto el 31-12-2026 (producción nocturna). Cada traductor añade al final (co
 02 `02_meyrink.md`: EL PREPARADO ANATÓMICO · LAS PLANTAS DEL DOCTOR CINDERELLA · EL GABINETE DE FIGURAS DE CERA · EL ALBINO (Gustav Meyrink, 1903-1908)
 03 `03_sippurim.md`: leyendas del gueto (*Sippurim*, ed. de Wolf Pascheles): EL GOLEM y otras de L. Weisel; EL KADDISH ANTES DE KOL NIDRÉ, de S. Kohn
 04 `04_wiener.md`: por decidir (Oskar Wiener, *Das Haupt der Medusa*, 1919)
+
+## Añadidos de 01 (Leppin)
+- Topónimos fijados: Vinohrady (Weinberge), Vyšehrad, Petřín (Hasenburg/Laurenziberg), Olšany (Wolschan), Pankrác, Podskalí, František, plaza de la Ciudad Vieja (Altstädter Ring), plaza de Carlos (Karlsplatz), calle de Fernando (Ferdinandsstraße), Mercado de la Fruta (Obstmarkt), calle de las Espuelas (Spornergasse).
+- Saneamiento del barrio judío (*Assanation*): «saneamiento», ya con nota al pie en 01, libro primero, II; no repetirla. Panoptikum = gabinete de figuras de cera. Kreuzer y heller, en redonda e invariables.

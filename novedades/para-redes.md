@@ -473,3 +473,16 @@ atribuirla a un artista.
   2. Ángel Ganivet leyó a Jonas Lie y avisó de que en España nos costaría entender a sus troles: aquí las figuras no se mantienen mucho tiempo a media luz.
   3. ¿Por qué hierve el Maelstrom? Según Lie, por una pelea de matrimonio.
 - **Portada** (propuesta): `proyectos/el-draug/cubierta/el-draug_portada_ebook.jpg`.
+
+
+## El libro negro de los espíritus de Oriente · Archivo Arcano XIII (envío a KDP: semana del 17 al 23 de enero de 2027)
+
+- **Formato**: tapa dura (312 págs.) y ebook, con 20 imágenes de época. Subtítulo aprobado: *Fantasmas japoneses, chinos y coreanos*. Cubierta y precio **pendientes de aprobación; no publicar todavía**.
+- **Sinopsis breve**: En un viejo pozo de Edo una mujer cuenta platos cada noche, llega a nueve y grita. Más de treinta relatos de aparecidos del Japón, China y Corea, de Lafcadio Hearn a Pu Songling, con las
+  venganzas de Oiwa y Okiku, un bestiario y estampas de Hokusai, Hiroshige y Yoshitoshi.
+- **Ganchos para redes:**
+  1. Uno, dos, tres… Okiku siempre llega a nueve. Hizo falta un monje muy listo para saber qué contestarle. (No decir qué: es el final.)
+  2. ¿Por qué los fantasmas japoneses no tienen pies y, sin embargo, se oyen sus sandalias?
+  3. Según los chinos, todos tenemos dos almas. La buena se marcha al morir. La otra, a veces, se queda.
+- **No decir** «inédito» ni «primera traducción». Los relatos chinos y coreanos se traducen de versiones inglesas y francesas de época.
+- **Portada** (propuesta): `proyectos/el-libro-negro-de-los-espiritus-de-oriente/cubierta/el-libro-negro-de-los-espiritus-de-oriente_portada_ebook.jpg`. Láminas en `laminas/`: las cuatro de Hokusai son excelentes para carrusel.

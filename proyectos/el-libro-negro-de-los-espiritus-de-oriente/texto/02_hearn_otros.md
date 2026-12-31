@@ -16,7 +16,7 @@ El hombre se estremeció, pero prometió hacer cuanto se le exigiera.
 
 ***
 
-Al ponerse el sol, el *inyōshi* fue con él a la casa donde yacía el cuerpo. El *inyōshi* descorrió las puertas y mandó entrar a su cliente. Oscurecía muy deprisa.
+Al ponerse el sol, el *inyōshi* fue con él a la casa donde yacía el cuerpo. Descorrió las puertas y mandó entrar a su cliente. Oscurecía muy deprisa.
 
 —¡No me atrevo! —balbució el hombre, temblando de pies a cabeza—. ¡No me atrevo ni a mirarla!
 
@@ -30,9 +30,9 @@ La muerta yacía boca abajo.
 
 —Ahora tiene que ponerse a horcajadas sobre ella —dijo el *inyōshi*— y sentarse firme en su espalda, como si montara a caballo… ¡Vamos! ¡Tiene que hacerlo!
 
-El hombre tiritaba de tal modo que el *inyōshi* hubo de sostenerlo; tiritaba de una manera horrible, pero obedeció.
+El hombre temblaba de tal modo que el *inyōshi* hubo de sostenerlo; temblaba de una manera horrible, pero obedeció.
 
-—Ahora tome su pelo en las manos —ordenó el *inyōshi*—: la mitad en la derecha, la mitad en la izquierda… ¡Así!… Tiene que agarrarlo como una brida. Enrósqueselo en las manos, en las dos, bien apretado. ¡Eso es!… ¡Escúcheme! Tiene que quedarse así hasta la mañana. Durante la noche tendrá motivos para sentir miedo, motivos de sobra. Pero, pase lo que pase, no le suelte el pelo. Si lo suelta, aunque sea un solo segundo, ¡lo hará trizas!
+—Ahora agárrele el pelo con las manos —ordenó el *inyōshi*—: la mitad en la derecha, la mitad en la izquierda… ¡Así!… Tiene que sujetarlo como una brida. Enrósqueselo en las manos, en las dos, bien apretado. ¡Eso es!… ¡Escúcheme! Tiene que quedarse así hasta la mañana. Durante la noche tendrá motivos para sentir miedo, motivos de sobra. Pero, pase lo que pase, no le suelte el pelo. Si lo suelta, aunque sea un solo segundo, ¡lo hará trizas!
 
 El *inyōshi* susurró entonces unas palabras misteriosas al oído del cuerpo y dijo al jinete:
 
@@ -48,7 +48,7 @@ Hora tras hora estuvo el hombre sentado sobre el cadáver, presa de un negro ter
 
 Entonces se irguió, muy alta, y saltó hacia las puertas, y las abrió de golpe, y se lanzó a la noche, llevando siempre encima el peso del hombre. Pero él, con los ojos cerrados, mantenía las manos enroscadas en la larga cabellera, muy prietas, muy prietas, aunque sentía un miedo tan grande que ni gemir podía. Hasta dónde llegó ella, nunca lo supo. No vio nada; solo oía el ruido de sus pies descalzos en la oscuridad, *picha-picha*, *picha-picha*, y el silbido de su respiración mientras corría.
 
-Al fin ella dio la vuelta, regresó corriendo a la casa y se tendió en el suelo, exactamente como al principio. Debajo del hombre jadeó y gimió hasta que empezaron a cantar los gallos. Después quedó inmóvil.
+Al fin ella dio la vuelta, regresó corriendo a la casa y se tendió en el suelo, igual que al principio. Debajo del hombre jadeó y gimió hasta que empezaron a cantar los gallos. Después quedó inmóvil.
 
 Pero el hombre, castañeteándole los dientes, siguió sentado sobre ella hasta que, al salir el sol, llegó el *inyōshi*.
 
@@ -86,7 +86,7 @@ Cuando lo dijo hablaba con el corazón, porque amaba a la mujer que estaba a pun
 
 —Entonces, amor mío —dijo ella—, dejarás que me entierren en el jardín, ¿verdad que sí?, cerca de aquellos ciruelos que plantamos al fondo. Hace mucho que quería pedírtelo; pero pensaba que, si volvías a casarte, no te gustaría tener mi tumba tan cerca. Ahora has prometido que ninguna otra mujer ocupará mi lugar, de modo que no tengo por qué callar mi deseo… ¡Me gustaría tanto que me enterraran en el jardín! Creo que en el jardín oiría de vez en cuando tu voz, y que aún podría ver las flores en primavera.
 
-—Se hará como deseas —respondió él—. Pero no hables ahora de entierros: no estás tan enferma que hayamos perdido toda esperanza.
+—Se hará como deseas —respondió él—. Pero no hables ahora de entierros: no estás tan enferma como para que hayamos perdido toda esperanza.
 
 —*Yo* sí —replicó ella—; moriré esta mañana… Pero ¿me enterrarás en el jardín?
 
@@ -122,19 +122,19 @@ Hacia la hora del Buey^[En el antiguo Japón era la hora de los fantasmas. Empez
 
 Dicho esto, la aparecida se desvaneció. La recién casada perdió el sentido del espanto, y así permaneció hasta el alba.
 
-Sin embargo, a la alegre luz del día dudó de que fuera real lo que había visto y oído. El recuerdo de la amenaza le pesaba aún tanto que no se atrevió a hablar de la visión ni a su marido ni a nadie; pero casi llegó a convencerse de que solo había sido un mal sueño, que la había puesto enferma.
+Sin embargo, a la alegre luz del día dudó de que fuera real lo que había visto y oído. El recuerdo de la amenaza le pesaba aún tanto que no se atrevió a hablar de la visión ni a su marido ni a nadie; pero casi llegó a convencerse de que solo había sido un mal sueño, que la había dejado indispuesta.
 
 La noche siguiente, en cambio, ya no pudo dudar. De nuevo, a la hora del Buey, los perros empezaron a aullar y a gañir; de nuevo resonó la campanilla, acercándose despacio desde el jardín; de nuevo quien la escuchaba se esforzó en vano por levantarse y gritar; de nuevo entró la muerta en la estancia y dijo en un silbido:
 
 —¡Te irás, y a nadie le dirás por qué tienes que irte! Si se lo susurras siquiera *a él*, ¡te haré pedazos!…
 
-Esta vez la aparecida llegó hasta el lecho, y se inclinó sobre él, y masculló y gesticuló…
+Esta vez la aparecida llegó hasta el lecho, y se inclinó sobre él, mascullando y haciendo visajes…
 
 A la mañana siguiente, cuando el samurái volvió del castillo, su joven esposa se postró ante él, suplicante:
 
 —Le ruego —dijo— que perdone mi ingratitud y mi gran descortesía al hablarle así; pero quiero irme a mi casa. Quiero irme ahora mismo.
 
-—¿No eres feliz aquí? —preguntó él, sinceramente sorprendido—. ¿Se ha atrevido alguien a tratarte mal en mi ausencia?
+—¿No eres feliz aquí? —preguntó él, con sincera sorpresa—. ¿Se ha atrevido alguien a tratarte mal en mi ausencia?
 
 —No es eso… —contestó ella entre sollozos—. Aquí todos han sido demasiado buenos conmigo… Pero no puedo seguir siendo su esposa. Tengo que irme…
 
@@ -148,7 +148,7 @@ Ella respondió, temblando y llorando:
 
 —Devolverte ahora a los tuyos, sin que haya falta de tu parte, parecería un acto vergonzoso. Si me das una buena razón de tu deseo, cualquier razón que me permita explicar el asunto con honor, puedo escribirte el acta de divorcio. Pero, mientras no me des una razón, y una buena razón, no me divorciaré de ti; porque el honor de nuestra casa debe quedar por encima de todo reproche.
 
-Entonces ella se sintió obligada a hablar, y se lo contó todo, y añadió, en una agonía de terror:
+Entonces ella se sintió obligada a hablar, y se lo contó todo, y añadió, en un paroxismo de terror:
 
 —¡Ahora que se lo he dicho, me matará! ¡Me matará!…
 
@@ -174,7 +174,7 @@ La cabeza no se veía por ninguna parte; y la herida atroz mostraba que no la ha
 
 ***
 
-—Es una historia perversa —le dije al amigo que me la había contado—. La venganza de la muerta, de haberse tomado, debería haberse tomado en el hombre.
+—Es una historia perversa —le dije al amigo que me la había contado—. La venganza de la muerta, si es que había de cumplirse, debería haber recaído en el hombre.
 
 —Así piensan los hombres —respondió—. Pero no es eso lo que siente una mujer…
 
@@ -188,7 +188,7 @@ Tenía razón.
 
 La esposa del daimio se moría, y sabía que se moría.^[*Ingwa* es el término del budismo japonés para el mal karma, o consecuencia funesta de las faltas cometidas en una existencia anterior. El curioso título del relato quizá lo explique mejor la doctrina budista de que los muertos solo tienen poder para dañar a los vivos a causa de las malas acciones que sus víctimas cometieron en alguna vida pasada. (*N. del A.*)] No había podido dejar el lecho desde comienzos del otoño del décimo año de Bunsei. Era ahora el cuarto mes del duodécimo año de Bunsei, el año 1829 según el cómputo occidental, y los cerezos estaban en flor. Ella pensaba en los cerezos de su jardín y en la alegría de la primavera. Pensaba en sus hijos. Pensaba en las diversas concubinas de su marido; sobre todo en la dama Yukiko, de diecinueve años.
 
-—Mi querida esposa —dijo el daimio—, has sufrido mucho durante tres largos años. Hemos hecho cuanto hemos podido para que sanaras: te hemos velado de noche y de día, hemos rezado por ti y hemos ayunado a menudo por tu causa. Pero, a pesar de nuestros amorosos cuidados, y a pesar de la ciencia de nuestros mejores médicos, parece que el fin de tu vida no está lejos. Probablemente nuestra pena será mayor que la tuya cuando tengas que dejar lo que Buda llamó con tanta verdad «esta casa en llamas del mundo». Ordenaré que se celebren, cueste lo que cueste, todos los ritos religiosos que puedan servirte para tu próximo renacimiento; y todos rezaremos por ti sin descanso, para que no tengas que vagar por el Espacio Negro, sino que entres pronto en el Paraíso y alcances la condición de Buda.
+—Mi querida esposa —dijo el daimio—, has sufrido mucho durante tres largos años. Hemos hecho cuanto hemos podido para que sanaras: te hemos velado de noche y de día, hemos rezado por ti y hemos ayunado a menudo por tu causa. Pero, a pesar de nuestros amorosos cuidados, y a pesar de la ciencia de nuestros mejores médicos, parece que el fin de tu vida no está lejos. Acaso nuestra pena sea mayor que la tuya cuando tengas que dejar lo que Buda llamó con tanta verdad «esta casa en llamas del mundo». Ordenaré que se celebren, cueste lo que cueste, todos los ritos religiosos que puedan servirte para tu próximo renacimiento; y todos rezaremos por ti sin descanso, para que no tengas que vagar por el Espacio Negro, sino que entres pronto en el Paraíso y alcances la condición de Buda.
 
 Hablaba con la mayor ternura, sin dejar de acariciarla. Entonces ella, con los párpados cerrados, le respondió con una voz tan tenue como la de un insecto:
 
@@ -216,7 +216,7 @@ Como la niñera vuelve la espalda al niño para que se agarre a ella, así ofrec
 
 Pero, en cuanto estuvo de pie, deslizó veloz las manos flacas por encima de los hombros, bajo el vestido, apresó los pechos de la muchacha y estalló en una carcajada perversa.
 
-—¡Ya tengo mi deseo! —gritó—. ¡Ya tengo la flor del cerezo que deseaba,^[En la poesía y en los proverbios japoneses, la belleza física de una mujer se compara con la flor del cerezo, y su belleza moral, con la del ciruelo. (*N. del A.*)] y no es la flor del jardín!… No podía morirme sin conseguir mi deseo. ¡Ya lo tengo! ¡Ah, qué delicia!
+—¡Ya se ha cumplido mi deseo! —gritó—. ¡Ya tengo la flor del cerezo que deseaba,^[En la poesía y en los proverbios japoneses, la belleza física de una mujer se compara con la flor del cerezo, y su belleza moral, con la del ciruelo. (*N. del A.*)] y no es la del jardín!… No podía morirme sin conseguirla. ¡Ya la tengo! ¡Ah, qué delicia!
 
 Y con estas palabras cayó de bruces sobre la muchacha encorvada, y murió.
 
@@ -232,7 +232,7 @@ Y, sin embargo, aquello no era más que el principio del horror.
 
 Aunque parecían marchitas y exangües, aquellas manos no estaban muertas. De cuando en cuando se movían, sigilosas, como grandes arañas grises. Y desde entonces, noche tras noche, empezando siempre a la hora del Buey, apresaban, y oprimían, y torturaban. Solo a la hora del Tigre^[Empezaba a las cuatro de la madrugada. (*N. del A.*)] cesaba el dolor.
 
-Yukiko se cortó el cabello y se hizo monja mendicante, con el nombre religioso de Dassetsu. Mandó hacer un *ihai* (tablilla mortuoria) con el *kaimyō* de su difunta señora, «Myō-Kō-In-Den Chizan-Ryō-Fu Daishi», y lo llevó consigo en todas sus peregrinaciones; y cada día, ante él, suplicaba humildemente perdón a la muerta y celebraba un oficio budista para que el espíritu celoso hallara descanso. Pero el mal karma que había hecho posible semejante aflicción no podía agotarse pronto. Todas las noches, a la hora del Buey, las manos la atormentaron sin falta durante más de diecisiete años, según el testimonio de aquellos a quienes contó por última vez su historia, cuando se detuvo una noche en casa de Noguchi Dengozaemon, en la aldea de Tanaka, distrito de Kawachi, provincia de Shimotsuke. Fue en el tercer año de Kōka (1846). Desde entonces no volvió a saberse nada de ella.
+Yukiko se cortó el cabello y se hizo monja mendicante, con el nombre religioso de Dassetsu. Mandó hacer un *ihai* (tablilla mortuoria) con el *kaimyō* de su difunta señora, «Myō-Kō-In-Den Chizan-Ryō-Fu Daishi», y lo llevó consigo en todas sus peregrinaciones; y cada día, ante él, suplicaba perdón a la muerta y celebraba un oficio budista para que el espíritu celoso hallara descanso. Pero el mal karma que había hecho posible semejante aflicción no podía agotarse pronto. Todas las noches, a la hora del Buey, las manos la atormentaron sin falta durante más de diecisiete años, según el testimonio de aquellos a quienes contó por última vez su historia, cuando se detuvo una noche en casa de Noguchi Dengozaemon, en la aldea de Tanaka, distrito de Kawachi, provincia de Shimotsuke. Fue en el tercer año de Kōka (1846). Desde entonces no volvió a saberse nada de ella.
 
 ## LA CASCADA DE LOS FANTASMAS
 
@@ -272,13 +272,13 @@ Y salió disparada a la calle, con el niño dormido a la espalda.
 
 ***
 
-La noche era de escarcha, pero clara. Calle abajo, por la calle vacía, corría Okatsu; y vio que todas las casas tenían la fachada cerrada a cal y canto, por el frío cortante. Salió de la aldea y siguió corriendo por el camino real, *picha-picha*, con el gran silencio de los arrozales helados a uno y otro lado, y sin más luz que la de las estrellas. Durante media hora siguió el camino abierto; luego torció por otro más angosto que serpenteaba al pie de unos riscos. El sendero se hacía más oscuro y más áspero a medida que avanzaba; pero ella lo conocía bien, y pronto oyó el bramido sordo del agua. Unos minutos más, y el sendero se ensanchó en una cañada, y el bramido sordo se convirtió de golpe en estruendo; y ante sí vio surgir, sobre una masa de negrura, el largo resplandor de la cascada. Distinguió confusamente el santuario; la caja del dinero. Se abalanzó; alargó la mano…
+La noche era de escarcha, pero clara. Por la calle vacía corría Okatsu; y vio que todas las casas tenían la fachada cerrada a cal y canto, por el frío cortante. Salió de la aldea y siguió corriendo por el camino real, *picha-picha*, con el gran silencio de los arrozales helados a uno y otro lado, y sin más luz que la de las estrellas. Durante media hora siguió el camino abierto; luego torció por otro más angosto que serpenteaba al pie de unos riscos. El sendero se hacía más oscuro y más áspero a medida que avanzaba; pero ella lo conocía bien, y pronto oyó el bramido sordo del agua. Unos minutos más, y el sendero se ensanchó en una cañada, y el bramido sordo se convirtió de golpe en estruendo; y ante sí vio surgir, sobre una masa de negrura, el largo resplandor de la cascada. Distinguió confusamente el santuario; la caja del dinero. Se abalanzó; alargó la mano…
 
-—*Oi!* ¡Okatsu-san!^[La exclamación *oi!* sirve para llamar la atención de una persona. (*N. del A.*)] —llamó de pronto, por encima del estrépito del agua, una voz de advertencia.
+—*¡Oi!* ¡Okatsu-san!^[La exclamación *oi* sirve para llamar la atención de una persona. (*N. del A.*)] —llamó de pronto, por encima del estrépito del agua, una voz de advertencia.
 
 Okatsu se quedó inmóvil, atónita de terror.
 
-—*Oi!* ¡Okatsu-san! —volvió a resonar la voz, esta vez con más amenaza en el tono.
+—*¡Oi!* ¡Okatsu-san! —volvió a resonar la voz, esta vez con más amenaza en el tono.
 
 Pero Okatsu era, en verdad, una mujer audaz. Se repuso al instante de su estupor, agarró la caja y echó a correr. No oyó ni vio nada más que la asustara hasta llegar al camino real, donde se detuvo un momento a cobrar aliento. Luego siguió corriendo sin parar, *picha-picha*, hasta que llegó a Kurosaka y aporreó la puerta de la *asa-toriba*.
 
@@ -294,7 +294,7 @@ Pero Okatsu era, en verdad, una mujer audaz. Se repuso al instante de su estupor
 
 Y luego, con un grito ronco, la anciana vociferó:
 
-—*Ara!* ¡Es sangre!
+—*¡Ara!* ¡Es sangre!
 
 Y de los abrigos desatados cayó al suelo un fardo de ropitas empapadas en sangre, del que asomaban dos piececitos morenos y dos manitas morenas: nada más. ¡Al niño le habían arrancado la cabeza!…
 
@@ -304,11 +304,11 @@ Y de los abrigos desatados cayó al suelo un fardo de ropitas empapadas en sangr
 
 -->*Lafcadio Hearn, «In a Cup of Tea» (1902)*
 
-> *Segunda de las «viejas historias» de* Kottō *(1902). Hearn la escogió por una razón singular: el relato japonés está sin terminar, y nadie sabe por qué. Le puso al frente unas líneas sobre la emoción que producen esas narraciones interrumpidas, y al final deja la palabra al lector. Los hechos se fechan a comienzos del tercer año de la era Tenwa, unos doscientos veinte años antes de que él los contara.*
+> *Segunda de las «viejas historias» de* Kottō *(1902). Hearn la escogió por una razón singular: el relato japonés, según él, quedó sin terminar, y nadie sabe por qué. Le puso al frente unas líneas sobre la emoción que producen esas narraciones interrumpidas, y al final deja la palabra al lector. Los hechos se fechan a comienzos del tercer año de la era Tenwa, unos doscientos veinte años antes de que él los contara.*
 
 ¿Habéis intentado alguna vez subir por la escalera de una vieja torre, que asciende en espiral a través de la oscuridad, y en el corazón de esa oscuridad os habéis encontrado al borde, cubierto de telarañas, de la nada? ¿O habéis seguido uno de esos senderos de la costa, tallados en la cara de un acantilado, solo para descubrir, a la vuelta de un recodo, que estabais en el filo quebrado de un derrumbe? El valor emocional de tales experiencias, desde el punto de vista literario, lo demuestran la fuerza de las sensaciones que despiertan y la viveza con que se recuerdan.
 
-Pues bien, en los viejos libros de cuentos japoneses se han conservado, curiosamente, ciertos fragmentos de ficción que producen una experiencia casi semejante… Quizá el escritor era perezoso; quizá había reñido con el editor; quizá lo llamaron de pronto, dejó su mesita y nunca volvió; quizá la muerte detuvo el pincel justo en mitad de una frase. Pero ningún mortal podrá decirnos nunca con exactitud por qué quedaron inacabadas estas cosas… Elijo un ejemplo típico.
+Pues bien, en los viejos libros de cuentos japoneses se han conservado, curiosamente, ciertos fragmentos de ficción que producen una emoción muy semejante… Quizá el escritor era perezoso; quizá había reñido con el editor; quizá lo llamaron de pronto, dejó su mesita y nunca volvió; quizá la muerte detuvo el pincel justo en mitad de una frase. Pero ningún mortal podrá decirnos nunca con exactitud por qué quedaron inacabadas estas cosas… Elijo un ejemplo típico.
 
 ***
 
@@ -358,9 +358,9 @@ Soy capaz de imaginar varios finales posibles, pero ninguno de ellos satisfaría
 
 > *Última de las nueve «viejas historias» de* Kottō *(1902), tomadas, según Hearn, del* Shin-chomon-shū, *del* Hyaku monogatari, *del* Uji-jūi-monogatari-shō *y de «otros viejos libros japoneses»; no aclara de cuál sale esta. Transcurre en Edo, a la orilla del río, entre soldados de a pie al servicio de un vasallo del sogún.*
 
-Hace mucho tiempo vivía en el barrio de Koishikawa, en Edo, un *hatamoto*^[Samurái al servicio directo del sogún. (*N. del A.*)] llamado Suzuki, cuya residencia estaba situada a la orilla del Edogawa, no lejos del puente llamado Naka-no-hashi. Y entre los hombres de este Suzuki había un *ashigaru*^[Los *ashigaru* eran la clase más baja de los vasallos en servicio militar. (*N. del A.*)] de nombre Chūgorō. Era Chūgorō un mozo guapo, muy amable y despierto, y muy querido por sus compañeros.
+Hace mucho tiempo vivía en el barrio de Koishikawa, en Edo, un *hatamoto*^[Literalmente, «sostén del estandarte»: samurái de la fuerza militar propia del sogún, la clase más alta de los de su condición. (*N. del A.*)] llamado Suzuki, cuya residencia estaba situada a la orilla del Edogawa, no lejos del puente llamado Naka-no-hashi. Y entre los hombres de este Suzuki había un *ashigaru*^[Los *ashigaru* eran la clase más baja de los vasallos en servicio militar. (*N. del A.*)] de nombre Chūgorō. Era Chūgorō un mozo guapo, muy amable y despierto, y muy querido por sus compañeros.
 
-Durante varios años permaneció Chūgorō al servicio de Suzuki, y se condujo tan bien que nadie halló falta en él. Pero al cabo los otros *ashigaru* descubrieron que Chūgorō tenía la costumbre de salir de la residencia todas las noches, por el jardín, y de no volver hasta poco antes del alba. Al principio no le dijeron nada de tan extraño proceder, porque sus ausencias no estorbaban ninguna de sus obligaciones y las suponían debidas a algún amorío. Pero al cabo de un tiempo empezó a verse pálido y débil; y sus compañeros, sospechando alguna locura grave, decidieron intervenir. Así, una noche, cuando estaba a punto de escabullirse de la casa, un vasallo entrado en años lo llamó aparte y le dijo:
+Durante varios años permaneció Chūgorō al servicio de Suzuki, y se condujo tan bien que nadie halló falta en él. Pero al fin los otros *ashigaru* descubrieron que Chūgorō tenía la costumbre de salir de la residencia todas las noches, por el jardín, y de no volver hasta poco antes del alba. Al principio no le dijeron nada de tan extraño proceder, porque sus ausencias no estorbaban ninguna de sus obligaciones y las suponían debidas a algún amorío. Pero al cabo de un tiempo empezó a verse pálido y débil; y sus compañeros, sospechando alguna locura grave, decidieron intervenir. Así, una noche, cuando estaba a punto de escabullirse de la casa, un vasallo entrado en años lo llamó aparte y le dijo:
 
 —Chūgorō, muchacho, sabemos que sales todas las noches y que no vuelves hasta la madrugada, y hemos notado que tienes mala cara. Tememos que andes en malas compañías y que te estés arruinando la salud. Y, si no puedes darnos una buena razón de tu conducta, consideraremos que es nuestro deber informar del asunto al oficial superior. En cualquier caso, puesto que somos tus camaradas y amigos, es justo que sepamos por qué sales de noche, contra la costumbre de esta casa.
 
@@ -370,7 +370,7 @@ Chūgorō pareció muy turbado y alarmado por estas palabras. Pero, tras un brev
 
 »Fue a principios de la primavera pasada, hará unos cinco meses, cuando empecé a salir de noche por una historia de amor. Una noche en que volvía a la residencia después de visitar a mis padres, vi a una mujer de pie a la orilla del río, no lejos de la puerta principal. Iba vestida como una persona de alto rango, y me pareció extraño que una mujer tan bien vestida estuviera allí sola a semejante hora. Pero no me creí con derecho a preguntarle nada, y ya iba a pasar de largo sin hablarle cuando dio un paso y me tiró de la manga. Entonces vi que era muy joven y hermosa. “¿No quieres acompañarme hasta el puente? —me dijo—. Tengo algo que decirte”. Tenía la voz muy suave y agradable; y sonreía al hablar, y a su sonrisa era difícil resistirse. Así que fui con ella hacia el puente; y por el camino me dijo que me había visto muchas veces entrar y salir de la residencia y que se había prendado de mí. “Deseo tenerte por marido —dijo—; si puedo gustarte, sabremos hacernos muy felices el uno al otro”. Yo no sabía qué contestarle, pero me pareció encantadora. Cuando nos acercábamos al puente me tiró otra vez de la manga y me hizo bajar por la ribera hasta el borde mismo del río. “Entra conmigo”, me susurró, y me arrastró hacia el agua. Allí es profunda, como sabes, y de pronto le tuve miedo e intenté volverme atrás. Ella sonrió, me tomó de la muñeca y dijo: “¡Ah, conmigo nunca debes tener miedo!”. Y, no sé cómo, al contacto de su mano quedé más desvalido que un niño. Me sentía como quien en sueños trata de correr y no puede mover ni pies ni manos. Se metió en el agua profunda y me llevó con ella; y ya no vi ni oí ni sentí nada, hasta que me encontré caminando a su lado por lo que parecía ser un gran palacio, lleno de luz. No estaba mojado ni tenía frío: todo a mi alrededor era seco, tibio y hermoso. No podía comprender dónde me hallaba ni cómo había llegado allí. La mujer me llevaba de la mano: atravesamos una sala tras otra, no sé cuántas salas, todas vacías, pero bellísimas, hasta que entramos en un aposento de huéspedes de mil esteras. Al fondo, ante un gran nicho, ardían luces y había cojines dispuestos como para un banquete; pero no vi convidados. Me llevó al puesto de honor, junto al nicho, se sentó frente a mí y dijo: “Esta es mi casa. ¿Crees que podrías ser feliz aquí conmigo?”. Al hacerme la pregunta sonrió, y yo pensé que su sonrisa era más hermosa que cualquier otra cosa del mundo; y de todo corazón contesté: “Sí…”. En aquel mismo momento me acordé de la historia de Urashima,^[Pescador de la leyenda que se casó bajo el mar con la hija del rey Dragón; cuando quiso volver a su aldea, habían pasado siglos. (*N. del T.*)] y se me ocurrió que ella podía ser la hija de un dios; pero me dio miedo preguntarle nada… Al poco rato entraron unas criadas con vino de arroz y muchos platos, que pusieron delante de nosotros. Entonces la que estaba sentada ante mí dijo: “Esta noche será nuestra noche de bodas, puesto que te gusto; y este es nuestro banquete nupcial”. Nos prometimos el uno al otro por el tiempo de siete existencias; y después del festín nos condujeron a la cámara nupcial que nos habían preparado.
 
-»Era todavía muy de mañana cuando me despertó y me dijo: “Amor mío, ya eres de verdad mi marido. Pero, por razones que no puedo decirte y que no debes preguntar, es preciso que nuestro matrimonio siga siendo secreto. Retenerte aquí hasta que amaneciera nos costaría la vida a los dos. Por eso te ruego que no te disgustes si ahora tengo que mandarte de vuelta a la casa de tu señor. Puedes venir a mí esta noche otra vez, y todas las noches a partir de hoy, a la misma hora en que nos encontramos. Espérame siempre junto al puente, y no tendrás que esperar mucho. Pero recuerda, por encima de todo, que nuestro matrimonio ha de ser un secreto y que, si hablas de él, probablemente nos separarán para siempre”.
+»Era todavía de madrugada cuando me despertó y me dijo: “Amor mío, ya eres de verdad mi marido. Pero, por razones que no puedo decirte y que no debes preguntar, es preciso que nuestro matrimonio siga siendo secreto. Retenerte aquí hasta que amaneciera nos costaría la vida a los dos. Por eso te ruego que no te disgustes si ahora tengo que mandarte de vuelta a la casa de tu señor. Puedes venir a mí esta noche otra vez, y todas las noches a partir de hoy, a la misma hora en que nos encontramos. Espérame siempre junto al puente, y no tendrás que esperar mucho. Pero recuerda, por encima de todo, que nuestro matrimonio ha de ser un secreto y que, si hablas de él, probablemente nos separarán para siempre”.
 
 »Yo prometí obedecerla en todo, acordándome del destino de Urashima, y ella me condujo por muchas salas, todas vacías y hermosas, hasta la entrada. Allí volvió a tomarme de la muñeca, y de repente todo se oscureció, y no supe más hasta que me encontré de pie, solo, en la orilla del río, junto al Naka-no-hashi. Cuando llegué a la residencia, las campanas de los templos aún no habían empezado a tocar.
 
@@ -378,7 +378,7 @@ Chūgorō pareció muy turbado y alarmado por estas palabras. Pero, tras un brev
 
 ***
 
-Al viejo *ashigaru* le sorprendió y le alarmó esta historia. Sentía que Chūgorō le había dicho la verdad, y la verdad sugería posibilidades desagradables. Probablemente toda aquella experiencia era una ilusión, y una ilusión forjada por algún poder maligno con un fin perverso. Con todo, si el muchacho estaba de verdad embrujado, era más digno de lástima que de reproche, y cualquier intervención por la fuerza podía acabar en daño. Así que el *ashigaru* le contestó con bondad:
+Al viejo *ashigaru* lo sorprendió y lo alarmó esta historia. Sentía que Chūgorō le había dicho la verdad, y la verdad sugería posibilidades desagradables. Probablemente toda aquella experiencia era una ilusión, y una ilusión forjada por algún poder maligno con un fin perverso. Con todo, si el muchacho estaba de verdad embrujado, era más digno de lástima que de reproche, y cualquier intervención por la fuerza podía acabar en daño. Así que el *ashigaru* le contestó con bondad:
 
 —Nunca hablaré de lo que me has contado; nunca, al menos, mientras sigas vivo y sano. Ve a reunirte con esa mujer, pero… ¡guárdate de ella! Mucho me temo que te esté engañando algún espíritu malvado.
 

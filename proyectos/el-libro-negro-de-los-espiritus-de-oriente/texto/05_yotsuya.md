@@ -372,6 +372,8 @@ Corrió hacia las pesadas piedras para apartarlas y entrar bajo la red. La figur
 
 —*¡Namu Amida Butsu!* —respondió Kakusuke.
 
+![Utagawa Kunisada, *El fantasma de Oiwa* (xilografía en color, década de 1860)](laminas/05b_kunisada_el-fantasma-de-oiwa.jpg)
+
 ***
 
 *Ni muerto descansó. Mientras lo lavaban, unas manos invisibles se llevaron su cuerpo danzando hacia la lluvia, y al amanecer lo encontraron en un cementerio, disputado por los perros. Aquella misma noche, Imaizumi sorprendió a su mujer con Natsume, los mató a los dos y se abrió el vientre. El monje Myōzen, demasiado curioso, quiso ver en el entierro la cara del viejo, y no pudo quitársela de la cabeza. La tarde del entierro enloqueció Okame, la mujer de Yoemon, el tío de Oiwa: prendió fuego a su propia casa, y hubo que encerrarla, atada, en la de Akiyama. Esa noche de tempestad vinieron a buscarlo de casa de Kondō: la hija pequeña, Otama, se había caído desde la galería sobre las cañas afiladas de la cerca. La mujer de Kondō culpaba a su marido; el marido, a Oiwa. Myōzen rezó por la niña y consoló a la madre, que mandó traer vino y fue a acostarse, llorando, junto al ataúd.*
