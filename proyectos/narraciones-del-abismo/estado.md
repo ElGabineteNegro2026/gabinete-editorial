@@ -14,4 +14,4 @@ Título publicado (ISBN 9798197055200). Fase: **revisión** (reedición terminad
 - CONSULTA: origen de la ilustración (declaración de IA).
 - Falta: visto bueno del responsable, subida a KDP y publicación. Después, portada y páginas en la web.
 - 31-12-2026, 18:39: el responsable envía tapa blanda y ebook a Amazon; comprobado en la biblioteca de KDP: «Actualizaciones en revisión» en los dos. Falta que Amazon los acepte.
-- Pendiente: ficha web (id 514) con los datos antiguos (144 págs., Luis Gallego, fragmento y páginas interiores, portada).
+- 31-12-2026: ficha web (id 514), página de Límite Abisal y Librería actualizadas con la edición nueva, aprobado por el responsable.
