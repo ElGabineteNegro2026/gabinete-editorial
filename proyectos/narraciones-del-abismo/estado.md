@@ -8,6 +8,8 @@ Título publicado (ISBN 9798197055200). Fase: **revisión** (reedición terminad
 - Texto, interior y ebook solo en `gabinete-coordinacion/privado/narraciones-del-abismo/`.
 - 31-12-2026: el responsable decide mantener el crédito «Traducción: Luis Gallego».
 - 31-12-2026, más tarde: el responsable aprueba traducir *Usher* de nuevo desde el inglés, cotejar el resto y retraducir lo que coincida con traducciones protegidas. **Hecho: los once relatos, traducidos de nuevo** (IA, desde Project Gutenberg). Sustituye a la versión corregida; el crédito de Luis Gallego ya no se aplica. Sigue en 132 págs. y con la misma cubierta.
-- CONSULTA: crédito «Traducción del inglés: El Gabinete Negro».
+- 31-12-2026, 18:21: el responsable APRUEBA el interior, la cubierta y el crédito «Traducción del inglés: El Gabinete Negro», y encarga actualizar KDP (borrador sin publicar).
+- KDP: tapa blanda 6MZW6MJV0FZ (ASIN B0H2CTSWBM), ebook A1MS4JNKF4N5G7 (B0H2PMKNB5).
+- Pendiente: el audiolibro (B0H2NFB1GQ) y las 4 traducciones de Kindle Translate salen del texto antiguo.
 - CONSULTA: origen de la ilustración (declaración de IA).
 - Falta: visto bueno del responsable, subida a KDP y publicación. Después, portada y páginas en la web.
