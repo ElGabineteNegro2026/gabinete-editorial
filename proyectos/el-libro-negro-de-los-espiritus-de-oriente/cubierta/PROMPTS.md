@@ -1,0 +1,6 @@
+
+## 20261231_2223 · gpt-image-2 · 1024x1536
+
+An Edo-period Japanese ghost woman (yurei) with very long loose black hair covering half of her pale mournful face, wearing a plain white burial kimono that dissolves into smoke below the waist, rises from an old round stone well at night; one thin hand hangs limp, the other rests on the rim of the well; beside her a tattered paper lantern floats, lit from within, and small will-o'-the-wisp flames drift around; behind, a crooked pine, reeds, a crescent moon and the faint roof of an abandoned temple; at the foot of the well a white fox with glowing eyes looks up at her. Composition inspired by nineteenth-century Japanese woodblock ghost prints, dignified and eerie, no gore; the head of the ghost is large and placed in the upper third. Style: highly detailed antique steel engraving with fine cross-hatching, monochrome sepia and aged antique gold lines on a pure black background, the scene fades softly into black at every edge, vertical composition with a strong central subject, Victorian gothic atmosphere. Book cover artwork for a classic horror/mystery edition. No text, no letters, no typography, no title, no border, no frame, no watermark.
+
+- ilustracion_20261231_2223_1.png

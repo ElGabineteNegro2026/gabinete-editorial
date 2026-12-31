@@ -1,0 +1,39 @@
+# Archivo Arcano XIII · tapa dura + ebook. Título aprobado el 16-12-2026; subtítulo, el 31-12-2026. Envío: 17-23 ene. 2027.
+# Todos los autores y traductores de las fuentes, fallecidos antes de 1946. Fuentes: fuente/. Traducciones propias.
+coleccion = "archivo-arcano"
+titulo = "El libro negro de los espíritus de Oriente"
+subtitulo = "Fantasmas japoneses, chinos y coreanos"
+autor = "Lafcadio Hearn · Pu Songling · Im Bang y otros"
+volumen = "XIII"
+isbn = "En trámite"
+creditos_obra = [
+  "Lafcadio Hearn: «Kwaidan» (1904), «In Ghostly Japan» (1899), «Shadowings» (1900), «A Japanese Miscellany» (1901) y «Kottō» (1902); selección",
+  "A. B. Mitford: «The Vampire Cat of Nabéshima», de «Tales of Old Japan» (1871)",
+  "James S. de Benneville: «The Yotsuya Kwaidan, or O’Iwa Inari» (1917) y «Bakemono Yashiki» (1921); selección",
+  "Pu Songling: «Liaozhai zhiyi», según la versión inglesa de Herbert A. Giles, «Strange Stories from a Chinese Studio» (1880); selección",
+  "Léon Wieger: «Folk-lore chinois moderne» (1909); selección",
+  "Im Bang: relatos según la versión inglesa de James S. Gale, «Korean Folk Tales: Imps, Ghosts and Fairies» (1913); selección",
+]
+traduccion = "Traducción: El Gabinete Negro"
+capitulos_en_impar = false
+
+[cubierta]
+papel = "crema"
+
+[cubierta_maestra]
+paginas = 300
+volumen = "XIII"
+autores = "Hearn · Pu Songling · Im Bang|Mitford · De Benneville · Wieger"
+titulo = "~El libro negro de los|Espíritus|de Oriente"   # título grande (norma del 30-12-2026)
+margen_titulo = 0.95
+cuerpo_menor = 26
+cuerpos_titulo = [62, 62]
+aire_lineas = 0.13
+escala_ilustracion = 0.90
+fundido_arriba = 0.06
+subtitulo = "Fantasmas japoneses,|chinos y coreanos"
+lomo = "El libro negro de los espíritus de Oriente"
+ilustracion = "cubierta/ilustracion_portada.png"
+gancho = "Uno, dos, tres… y falta un plato"
+aire_subtitulo = 0.14
+sinopsis = "PENDIENTE"
