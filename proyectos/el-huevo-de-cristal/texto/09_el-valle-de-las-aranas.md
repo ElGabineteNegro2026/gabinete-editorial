@@ -2,7 +2,7 @@
 
 Hacia el mediodía, los tres perseguidores doblaron bruscamente un recodo del lecho del torrente y se encontraron ante un valle muy ancho y espacioso. La difícil y sinuosa zanja de guijarros por la que habían seguido el rastro de los fugitivos durante tanto tiempo se abría en una ancha ladera, y, con un mismo impulso, los tres hombres dejaron el rastro y subieron a caballo a una pequeña eminencia sembrada de árboles de un pardo oliváceo, y allí se detuvieron, los otros dos, como les correspondía, un poco detrás del hombre de la brida tachonada de plata.
 
-Durante un rato escrutaron con ojos ávidos la gran extensión que tenían a sus pies. Se alejaba más y más, sin más que unos cuantos grupos de espinos secos aquí y allá, y el vago indicio de algún barranco ya sin agua, para romper su desolación de hierba amarilla. Sus lejanías purpúreas se fundían por fin con las laderas azuladas de las colinas más lejanas —colinas quizá de una clase más verde—, y sobre ellas, sostenidas invisiblemente y como suspendidas en el azul, estaban las cumbres nevadas de unas montañas que se hacían más grandes y audaces hacia el noroeste, a medida que las laderas del valle se iban juntando. Y hacia el oeste el valle se abría, hasta que una oscuridad lejana bajo el cielo indicaba dónde empezaba el bosque. Pero los tres hombres no miraban ni al este ni al oeste, sino solo, fijamente, al otro lado del valle.
+Durante un rato escrutaron con ojos ávidos la gran extensión que tenían a sus pies. Se alejaba más y más, sin más que unos cuantos grupos de espinos secos aquí y allá, y el vago indicio de algún barranco ya sin agua, para romper su desolación de hierba amarilla. Sus lejanías purpúreas se fundían por fin con las laderas azuladas de las colinas más lejanas —colinas quizá de una clase más verde—, y sobre ellas, sostenidas invisiblemente y como suspendidas en el azul, estaban las cumbres nevadas de unas montañas que se hacían más grandes y abruptas hacia el noroeste, a medida que las laderas del valle se iban juntando. Y hacia el oeste el valle se abría, hasta que una oscuridad lejana bajo el cielo indicaba dónde empezaba el bosque. Pero los tres hombres no miraban ni al este ni al oeste, sino solo, fijamente, al otro lado del valle.
 
 El hombre enjuto del labio partido por una cicatriz fue el primero en hablar.
 
@@ -54,7 +54,7 @@ Frenó en seco para no chocar con el hombre enjuto, que se había detenido al pe
 
 Durante un rato se obligó a interesarse por el rastreo. Luego, cuando volvieron a ponerse en marcha, se quedó estudiando la sombra, el sombrero y el hombro de su amo, que aparecían y desaparecían detrás de los contornos más cercanos del hombre enjuto. Llevaban cuatro días cabalgando desde los mismos confines del mundo hasta aquel lugar desolado, escasos de agua, sin nada más que una tira de carne seca debajo de las sillas, por rocas y montañas por donde, sin duda, nadie salvo aquellos fugitivos había pasado nunca… ¡para *eso*!
 
-¡Y todo aquello por una muchacha, una simple niña caprichosa! ¡Y aquel hombre tenía ciudades enteras de gente dispuesta a cumplir sus órdenes más bajas: muchachas, mujeres! ¿Por qué, en nombre de la locura apasionada, *esta* en particular?, se preguntaba el hombrecillo, y miraba al mundo con el ceño fruncido y se lamía los labios resecos con una lengua ennegrecida. Era la manera de ser del amo, y eso era todo lo que sabía. Precisamente porque ella intentaba escapar de él…
+¡Y todo aquello por una muchacha, una simple niña caprichosa! ¡Y aquel hombre tenía ciudades enteras de gente dispuesta a cumplir sus órdenes más bajas: muchachas, mujeres! ¿Por qué, en nombre de la locura apasionada, *esta* en particular?, se preguntaba el hombrecillo, y miraba al mundo con el ceño fruncido y se lamía los labios resecos con la lengua ennegrecida. Era la manera de ser del amo, y eso era todo lo que sabía. Solo porque ella intentaba escapar de él…
 
 Su mirada sorprendió toda una hilera de cañas de altos penachos que se inclinaban al unísono, y luego las colas de seda que le colgaban delante del cuello aletearon y cayeron. La brisa se hacía más fuerte. De algún modo quitaba a las cosas su quietud rígida, y eso estaba bien.
 
@@ -70,7 +70,7 @@ Los tres se detuvieron en seco.
 
 —Algo viene hacia nosotros.
 
-Y, mientras hablaba, un animal amarillo coronó una elevación y se les vino encima. Era un gran perro salvaje que venía con el viento a favor, con la lengua fuera, a un paso constante, corriendo con tal intensidad de propósito que no parecía ver a los jinetes a los que se acercaba. Corría con el hocico en alto, sin seguir, era evidente, ni rastro ni presa. Al acercarse, el hombrecillo buscó la espada.
+Y, mientras hablaba, un animal amarillo coronó una elevación y se les vino encima. Era un gran perro salvaje que venía con el viento a favor, con la lengua fuera, a un paso constante, y corría con un empeño tan intenso que no parecía ver a los jinetes a los que se acercaba. Corría con el hocico en alto, sin seguir, era evidente, ni rastro ni presa. Al acercarse, el hombrecillo buscó la espada.
 
 —Está rabioso —dijo el jinete enjuto.
 
@@ -86,7 +86,7 @@ Durante un rato el hombre de la brida tachonada de plata se quedó mirando valle
 
 Y puso de nuevo en marcha su caballo de un tirón.
 
-El hombrecillo dejó el misterio insoluble de un perro que huía de nada más que el viento y se sumió en profundas cavilaciones sobre el carácter humano. «¡Adelante! —se susurró—. ¿Por qué ha de serle dado a un hombre decir “¡Adelante!” con ese efecto de estupenda violencia? Siempre, toda su vida, el hombre de la brida de plata ha estado diciendo eso. ¡Si lo dijera *yo*…!», pensó el hombrecillo. Pero la gente se maravillaba cuando se desobedecía al amo, incluso en las cosas más disparatadas. Aquella muchacha mestiza le parecía a él, le parecía a todo el mundo, loca, casi blasfema. El hombrecillo, a modo de comparación, reflexionó sobre el jinete enjuto del labio partido, tan fornido como su amo, tan valiente y, en realidad, quizá más valiente, y, sin embargo, para él no había más que obediencia, nada más que obedecer como es debido y con firmeza…
+El hombrecillo dejó el misterio insoluble de un perro que no huía más que del viento y se sumió en profundas cavilaciones sobre el carácter humano. «¡Adelante! —se susurró—. ¿Por qué ha de serle dado a un hombre decir “¡Adelante!” con ese efecto de estupenda violencia? Siempre, toda su vida, el hombre de la brida de plata ha estado diciendo eso. ¡Si lo dijera *yo*…!», pensó el hombrecillo. Pero la gente se maravillaba cuando se desobedecía al amo, incluso en las cosas más disparatadas. Aquella muchacha mestiza le parecía a él, le parecía a todo el mundo, loca, casi blasfema. El hombrecillo, a modo de comparación, reflexionó sobre el jinete enjuto del labio partido, tan fornido como su amo, tan valiente y, en realidad, quizá más valiente, y, sin embargo, para él no había más que obediencia, nada más que obedecer como es debido y con firmeza…
 
 Ciertas sensaciones de las manos y las rodillas devolvieron al hombrecillo a cosas más inmediatas. Se dio cuenta de algo. Se adelantó hasta ponerse junto a su enjuto compañero.
 
@@ -102,7 +102,7 @@ Siguieron cabalgando un rato en silencio. Los dos primeros iban con la vista baj
 
 Y entonces vio primero una y luego una segunda gran bola blanca, una gran bola blanca y brillante como una gigantesca cabeza de vilano de cardo, que el viento empujaba a través del camino. Aquellas bolas se elevaban muy alto en el aire, y caían y volvían a subir, y se enganchaban un momento, y seguían apresuradas y pasaban; pero, al verlas, la inquietud de los caballos aumentó.
 
-Luego, al poco, vio que más de aquellos globos a la deriva —y enseguida muchísimos más— venían a toda prisa hacia él valle abajo.
+Luego, al poco, vio que otros globos como aquellos, a la deriva —y enseguida muchísimos más—, venían a toda prisa hacia él valle abajo.
 
 Oyeron unos chillidos. Un enorme jabalí cruzó el camino a la carrera, volviendo la cabeza solo un instante para mirarlos, y luego se lanzó de nuevo valle abajo. Y entonces los tres se detuvieron y se quedaron sentados en las sillas, mirando fijamente la bruma cada vez más espesa que se les venía encima.
 
@@ -118,9 +118,9 @@ Y se miraron unos a otros.
 
 —¡Maldita sea! —gritó el jefe—. Allá arriba el aire está lleno de eso. Si sigue a este paso mucho tiempo, nos detendrá del todo.
 
-Un sentimiento instintivo, como el que pone en fila a una manada de ciervos ante la proximidad de alguna cosa ambigua, les impulsó a volver los caballos de cara al viento, avanzar unos pasos y mirar fijamente aquella multitud de masas flotantes que avanzaba. Venían con el viento a favor, con una especie de rapidez suave, subiendo y bajando sin ruido, hundiéndose hasta el suelo, rebotando muy alto, planeando, todo con una unanimidad perfecta, con una seguridad tranquila y deliberada.
+Un sentimiento instintivo, como el que pone en fila a una manada de ciervos ante la proximidad de alguna cosa ambigua, les impulsó a volver los caballos de cara al viento, avanzar unos pasos y mirar fijamente aquella multitud de masas flotantes que avanzaba. Venían con el viento a favor, con una especie de rapidez suave, subiendo y bajando sin ruido, posándose en el suelo, rebotando muy alto, planeando, todo con una unanimidad perfecta, con una seguridad tranquila y deliberada.
 
-A derecha e izquierda de los jinetes pasaban las avanzadillas de aquel extraño ejército. Ante una que rodaba por el suelo, deshaciéndose sin forma y estirándose de mala gana en largas cintas y bandas que se agarraban a todo, los tres caballos empezaron a espantarse y a encabritarse. Al amo le entró una impaciencia súbita e irracional. Maldijo a los globos a la deriva sin rodeos.
+A derecha e izquierda de los jinetes pasaban las avanzadillas de aquel extraño ejército. Ante una que rodaba por el suelo, deshaciéndose sin forma y estirándose de mala gana en largas cintas y bandas que se agarraban a todo, los tres caballos empezaron a espantarse y a encabritarse. Al amo le entró una impaciencia súbita e irracional. Maldijo sin rodeos aquellos globos a la deriva.
 
 —¡Adelante! —gritó—. ¡Adelante! ¿Qué importan estas cosas? ¿Cómo *van* a importar? ¡Volvamos al rastro!
 
@@ -128,7 +128,7 @@ Se puso a maldecir a su caballo y le serró la boca con el bocado. Gritó de rab
 
 —¡Seguiré ese rastro, os digo! —gritó—. ¿Dónde está el rastro?
 
-Sujetó la brida de su caballo, que caracoleaba, y buscó entre la hierba. Un hilo largo y pegajoso le cayó sobre la cara, un gallardete gris se le enredó en el brazo de la brida, una cosa grande y activa con muchas patas le corrió por la nuca. Levantó la vista y descubrió una de aquellas masas grises anclada, por así decirlo, por encima de él mediante aquellas cosas, y sacudiendo los extremos como se sacude una vela cuando una barca vira…, pero sin ruido.
+Sujetó la brida de su caballo, que caracoleaba, y buscó entre la hierba. Un hilo largo y pegajoso le cayó sobre la cara, un gallardete gris se le enredó en el brazo de la brida, una cosa grande y ágil, con muchas patas, le corrió por la nuca. Levantó la vista y descubrió una de aquellas masas grises anclada, por así decirlo, por encima de él mediante aquellas cosas, y sacudiendo los extremos como se sacude una vela cuando una barca vira…, pero sin ruido.
 
 Tuvo una impresión de muchos ojos, de una densa tripulación de cuerpos achaparrados, de largas patas de muchas articulaciones que tiraban de sus amarras para hacer caer la cosa sobre él. Durante un rato se quedó mirando hacia arriba, refrenando a su caballo encabritado con el instinto nacido de años de equitación. Luego el plano de una espada le golpeó la espalda, y una hoja relampagueó por encima de su cabeza y cortó el globo de tela de araña a la deriva, y toda la masa se elevó suavemente y se alejó, libre.
 
@@ -144,31 +144,31 @@ El amo se encontró mirando hacia el suelo, a una cosa roja aplastada que, a pes
 
 Lo que ocurrió entonces fue como la confusión de una batalla. El hombre de la brida de plata vio pasar al hombrecillo por su lado, lanzando tajos furiosos a telarañas imaginarias, y le vio chocar contra el caballo del hombre enjuto y derribarlo, a él y a su jinete. Su propio caballo avanzó una docena de pasos antes de que pudiera refrenarlo. Luego levantó la vista para esquivar peligros imaginarios, y luego volvió a mirar atrás y vio un caballo que rodaba por el suelo, y al hombre enjuto de pie, dando tajos por encima de él a una masa gris desgarrada y ondeante que se desplegaba y los envolvía a ambos. Y, tan densas y rápidas como el vilano en un erial un día de viento de julio, las masas de telaraña seguían llegando.
 
-El hombrecillo había desmontado, pero no se atrevía a soltar su caballo. Intentaba arrastrar hacia atrás a la bestia, que se debatía, con la fuerza de un brazo, mientras con el otro daba tajos sin ton ni son. Los tentáculos de una segunda masa gris se habían enredado en la refriega, y aquella segunda masa gris llegó a sus amarras y se hundió lentamente.
+El hombrecillo había desmontado, pero no se atrevía a soltar su caballo. Intentaba arrastrar hacia atrás a la bestia, que se debatía, con la fuerza de un brazo, mientras con el otro daba tajos sin ton ni son. Los tentáculos de una segunda masa gris se habían enredado en la refriega, y aquella segunda masa gris echó sus amarras y descendió lentamente.
 
-El amo apretó los dientes, aferró la brida, bajó la cabeza y espoleó a su caballo hacia delante. El caballo caído rodó sobre sí mismo; había sangre y formas que se movían sobre sus ijares, y el hombre enjuto, abandonándolo de pronto, corrió hacia su amo, quizá diez pasos. Tenía las piernas envueltas y estorbadas por lo gris; hacía movimientos inútiles con la espada. De él ondeaban gallardetes grises; tenía un velo fino y gris sobre la cara. Con la mano izquierda se golpeaba algo en el cuerpo y, de pronto, tropezó y cayó. Luchó por levantarse, volvió a caer y, de pronto, horriblemente, empezó a aullar:
+El amo apretó los dientes, aferró la brida, bajó la cabeza y espoleó a su caballo hacia delante. El caballo caído rodó sobre sí mismo; había sangre y formas que se movían sobre sus ijares, y el hombre enjuto, abandonándolo de pronto, corrió hacia su amo, unos diez pasos quizá. Tenía las piernas envueltas y trabadas en gris; hacía movimientos inútiles con la espada. De él ondeaban gallardetes grises; tenía un velo fino y gris sobre la cara. Con la mano izquierda se golpeaba algo en el cuerpo y, de pronto, tropezó y cayó. Luchó por levantarse, volvió a caer y, de pronto, horriblemente, empezó a aullar:
 
 —¡Oh… ohú, ohúh!
 
 El amo veía las grandes arañas encima de él, y otras en el suelo.
 
-Mientras se esforzaba por obligar a su caballo a acercarse a aquel objeto gris que gesticulaba y chillaba y se debatía arriba y abajo, se oyó un estrépito de cascos, y el hombrecillo, en el acto de montar, sin espada, en equilibrio boca abajo atravesado sobre el caballo blanco y agarrado a sus crines, pasó como un torbellino. Y de nuevo un pegajoso hilo de gasa gris barrió la cara del amo. A su alrededor y por encima de él, según le parecía, aquella telaraña silenciosa y a la deriva giraba y se le acercaba…
+Mientras se esforzaba por obligar a su caballo a acercarse a aquel objeto gris que gesticulaba y chillaba y se debatía, levantándose y cayendo, se oyó un estrépito de cascos, y el hombrecillo, en el acto de montar, sin espada, en equilibrio boca abajo atravesado sobre el caballo blanco y agarrado a sus crines, pasó como un torbellino. Y de nuevo un pegajoso hilo de gasa gris barrió la cara del amo. A su alrededor y por encima de él, según le parecía, aquella telaraña silenciosa y a la deriva giraba y se le acercaba…
 
 Hasta el día de su muerte no supo nunca cómo ocurrió exactamente lo que sucedió en aquel momento. ¿Hizo él, en efecto, dar la vuelta a su caballo, o fue este el que, por su cuenta, salió desbocado tras su compañero? Baste decir que un segundo después galopaba a rienda suelta valle abajo, con la espada girando furiosamente por encima de la cabeza. Y a su alrededor, en la brisa que arreciaba, las aeronaves de las arañas, sus fardos aéreos y sus sábanas aéreas, le parecían lanzarse en una persecución consciente.
 
 Cataplán, cataplán, pum, pum…; el hombre de la brida de plata cabalgaba sin mirar hacia dónde, con la cara aterrada mirando hacia arriba, ora a la derecha, ora a la izquierda, y el brazo de la espada dispuesto a dar tajos. Y unos cientos de yardas por delante de él, con una cola de telaraña desgarrada arrastrándose detrás, cabalgaba el hombrecillo del caballo blanco, todavía mal sentado en la silla. Los juncos se inclinaban ante ellos, el viento soplaba fresco y fuerte; por encima del hombro, el amo veía las telas que se apresuraban para darles alcance…
 
-Estaba tan atento a escapar de las telas de araña que solo cuando su caballo se recogió para saltar se dio cuenta del barranco que tenía delante. Y entonces se dio cuenta solo para malinterpretarlo y entorpecer. Iba inclinado hacia delante sobre el cuello del caballo, y se enderezó y se echó hacia atrás demasiado tarde.
+Estaba tan atento a escapar de las telas de araña que solo cuando su caballo se recogió para saltar se dio cuenta del barranco que tenía delante. Y si se dio cuenta entonces, fue solo para equivocarse y estorbar. Iba inclinado hacia delante sobre el cuello del caballo, y se enderezó y se echó hacia atrás demasiado tarde.
 
-Pero, si con la excitación no había sabido saltar, al menos no había olvidado cómo caer. En el aire volvió a ser un jinete. Salió despedido limpiamente, con apenas una magulladura en el hombro, y su caballo rodó, dando coces espasmódicas, y quedó inmóvil. Pero la punta de la espada del amo se clavó en el suelo duro y se partió limpiamente, como si el Azar se negara a tenerle ya por su caballero, y el extremo astillado le pasó a un dedo de la cara.
+Pero, si con la excitación no había sabido saltar, al menos no había olvidado cómo caer. En el aire volvió a ser un jinete. Salió despedido limpiamente, con apenas una magulladura en el hombro, y su caballo rodó, dando coces espasmódicas, y quedó inmóvil. Pero la espada del amo se clavó de punta en el suelo duro y se partió en dos, como si el Azar se negara a tenerle ya por su caballero, y el extremo astillado le pasó a un dedo de la cara.
 
-En un momento estuvo en pie, escrutando sin aliento las telas de araña que se precipitaban sobre él. Por un momento pensó en correr, y luego pensó en el barranco y dio media vuelta. Se apartó corriendo una vez para esquivar un terror a la deriva, y luego bajó trepando velozmente por las paredes escarpadas, fuera del alcance del vendaval.
+En un momento estuvo en pie, escrutando sin aliento las telas de araña que se precipitaban sobre él. Por un momento pensó en correr, y luego pensó en el barranco y dio media vuelta. Se apartó corriendo una vez para esquivar un terror a la deriva, y luego se descolgó velozmente por las paredes escarpadas, fuera del alcance del vendaval.
 
 Allí, al abrigo de las orillas más empinadas del torrente seco, podía agazaparse y ver pasar a salvo aquellas extrañas masas grises, una tras otra, hasta que amainara el viento y fuera posible escapar. Y allí permaneció agazapado mucho tiempo, viendo cómo las extrañas masas grises y harapientas arrastraban sus gallardetes por el estrecho cielo que le quedaba.
 
 Una vez cayó en el barranco, muy cerca de él, una araña extraviada —medía un pie largo de pata a pata, y su cuerpo era como media mano de hombre—, y, después de observar durante un rato su monstruosa presteza para buscar y huir y de tentarla a morder su espada rota, levantó la bota de tacón de hierro y la aplastó hasta hacerla papilla. Mientras lo hacía, soltó un juramento, y durante un rato buscó arriba y abajo otra más.
 
-Luego, al poco, cuando estuvo más seguro de que aquellos enjambres de arañas no podían caer en el barranco, encontró un sitio donde sentarse, y se sentó y se sumió en profundas reflexiones y empezó, a su manera, a roerse los nudillos y a morderse las uñas. Y de esto le sacó la llegada del hombre del caballo blanco. Le oyó mucho antes de verle, como un estrépito de cascos, unos pasos que tropezaban y una voz tranquilizadora. Luego apareció el hombrecillo, una figura lastimosa, todavía con una cola de telaraña blanca arrastrándose tras él. Se acercaron el uno al otro sin hablar, sin saludarse. El hombrecillo estaba agotado y avergonzado hasta el punto de una amargura sin esperanza, y se detuvo por fin cara a cara con su amo, que seguía sentado. Este se encogió un poco bajo la mirada de su subordinado.
+Luego, al poco, cuando estuvo más seguro de que aquellos enjambres de arañas no podían caer en el barranco, encontró un sitio donde sentarse, y se sentó y se sumió en profundas reflexiones y empezó, según su costumbre, a roerse los nudillos y a morderse las uñas. Y de esto le sacó la llegada del hombre del caballo blanco. Le oyó mucho antes de verle, como un estrépito de cascos, unos pasos que tropezaban y una voz tranquilizadora. Luego apareció el hombrecillo, una figura lastimosa, todavía con una cola de telaraña blanca arrastrándose tras él. Se acercaron el uno al otro sin hablar, sin saludarse. El hombrecillo estaba agotado y avergonzado hasta una amargura sin remedio, y se detuvo por fin cara a cara con su amo, que seguía sentado. Este se encogió un poco bajo la mirada de su subordinado.
 
 —¿Y bien? —dijo por fin, sin ninguna pretensión de autoridad.
 
@@ -204,13 +204,13 @@ El amo volvió a roerse los nudillos, y su semblante se ensombreció.
 
 Se puso de pie bruscamente cuando el hombrecillo se movió. Durante un minuto, quizá, estuvieron frente a frente. Por encima de ellos pasaban, empujadas por el viento, las bolas de las arañas. Hubo un rápido movimiento entre los guijarros; una carrera, un grito de desesperación, un jadeo y un golpe…
 
-Hacia el anochecer cayó el viento. El sol se puso en una serenidad tranquila, y el hombre que había poseído la brida de plata salió por fin del barranco, con mucha cautela y por una pendiente suave; pero ahora llevaba de la brida el caballo blanco que había pertenecido al hombrecillo. Habría vuelto junto a su caballo para recuperar su brida guarnecida de plata, pero temía que la noche y una brisa que arreciara pudieran sorprenderle todavía en el valle, y además le disgustaba mucho pensar que quizá encontraría a su caballo envuelto en telarañas y quizá desagradablemente devorado.
+Hacia el anochecer amainó el viento. El sol se puso en una calma serena, y el hombre que había poseído la brida de plata salió por fin del barranco, con mucha cautela y por una pendiente suave; pero ahora llevaba de la brida el caballo blanco que había pertenecido al hombrecillo. Habría vuelto junto a su caballo para recuperar su brida guarnecida de plata, pero temía que la noche y una brisa que arreciara pudieran sorprenderle todavía en el valle, y además le disgustaba mucho pensar que acaso encontraría a su caballo envuelto en telarañas y quizá devorado de manera desagradable.
 
 Y, al pensar en aquellas telarañas, y en todos los peligros que había pasado, y en la manera en que se había salvado aquel día, su mano buscó un pequeño relicario que le colgaba del cuello, y lo apretó un momento con sincera gratitud. Al hacerlo, sus ojos recorrieron el valle.
 
 —Estaba ciego de pasión —dijo—, y ahora ella ha recibido su merecido. Ellos también, sin duda…
 
-¡Y he aquí que, muy lejos, en las laderas boscosas del otro lado del valle, pero en la claridad del ocaso, nítida e inconfundible, vio una pequeña espiral de humo!
+¡Y he aquí que, muy lejos, en las laderas boscosas del otro lado del valle, pero en la claridad del ocaso, nítida e inconfundible, vio una pequeña columna de humo!
 
 Al verla, su expresión de serena resignación se convirtió en una ira asombrada. ¿Humo? Hizo girar la cabeza del caballo blanco y vaciló. Y, mientras lo hacía, un leve susurro de aire recorrió la hierba a su alrededor. Lejos, sobre unos juncos, se mecía una sábana gris hecha jirones. Miró las telarañas; miró el humo.
 

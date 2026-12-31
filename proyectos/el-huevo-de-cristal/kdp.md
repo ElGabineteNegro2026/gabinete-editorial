@@ -7,7 +7,7 @@ Límite Abisal, **vol. XXII (PROVISIONAL, CONSULTA)**. Traducción propia del in
 **Derechos: Wells murió el 13-8-1946; dominio público en España desde el 1-1-2027. No publicar en ningún territorio
 antes de esa fecha** (en EE. UU. los relatos, anteriores a 1931, ya son libres).
 
-**Pendiente antes de subir**: aprobación del prólogo, del volumen y de la cubierta; lectura de corrección; ISBN.
+**Pendiente antes de subir**: ISBN (prólogo, volumen y cubierta, aprobados el 30-12-2026; lectura de corrección, hecha el 31-12-2026).
 Maqueta: 218 páginas.
 
 ---

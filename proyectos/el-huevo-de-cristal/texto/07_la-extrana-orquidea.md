@@ -1,8 +1,8 @@
 ## LA FLORACIÓN DE LA EXTRAÑA ORQUÍDEA
 
-La compra de orquídeas tiene siempre un cierto sabor especulativo. Tiene uno delante el bulto pardo y arrugado de tejido, y por lo demás debe confiar en su propio juicio, o en el subastador, o en su buena suerte, según le incline su gusto. La planta puede estar moribunda o muerta, o puede ser simplemente una compra respetable, un precio justo por su dinero, o quizá —pues la cosa ha ocurrido una y otra vez— ante los ojos encantados del afortunado comprador se despliega lentamente, día tras día, alguna variedad nueva, alguna riqueza inédita, un extraño giro del labelo, una coloración más sutil o un mimetismo inesperado. El orgullo, la belleza y el beneficio florecen juntos en una delicada espiga verde, y, quién sabe, incluso la inmortalidad. Porque el nuevo milagro de la naturaleza puede necesitar un nuevo nombre específico, ¿y qué más cómodo que el de su descubridor? *Johnsmithia*. Ha habido nombres peores.
+La compra de orquídeas tiene siempre un cierto sabor especulativo. Tiene uno delante el bulto pardo y arrugado de tejido, y para lo demás debe confiar en su propio juicio, o en el subastador, o en su buena suerte, según su inclinación. La planta puede estar moribunda o muerta, o puede ser simplemente una compra respetable, un precio justo por su dinero, o quizá —pues la cosa ha ocurrido una y otra vez— ante los ojos encantados del afortunado comprador se despliega lentamente, día tras día, alguna variedad nueva, alguna riqueza inédita, un extraño giro del labelo, una coloración más sutil o un mimetismo inesperado. El orgullo, la belleza y el beneficio florecen juntos en una delicada espiga verde, y, quién sabe, incluso la inmortalidad. Porque el nuevo milagro de la naturaleza puede necesitar un nuevo nombre específico, ¿y qué más cómodo que el de su descubridor? *Johnsmithia*. Ha habido nombres peores.
 
-Era quizá la esperanza de algún feliz descubrimiento de este tipo lo que hacía de Winter-Wedderburn un asistente tan asiduo a aquellas subastas; esa esperanza y también, tal vez, el hecho de que no tenía nada más que hacer en el mundo que le interesara lo más mínimo. Era un hombre tímido, solitario, bastante inútil, provisto de unas rentas justas para mantener a raya el aguijón de la necesidad, y sin la suficiente energía nerviosa para buscarse ocupaciones exigentes. Habría podido coleccionar sellos o monedas, traducir a Horacio, encuadernar libros o inventar nuevas especies de diatomeas. Pero dio la casualidad de que cultivaba orquídeas, y tenía un ambicioso invernadero pequeño.
+Era quizá la esperanza de algún feliz descubrimiento de este tipo lo que hacía de Winter-Wedderburn un asistente tan asiduo a aquellas subastas; esa esperanza y también, tal vez, el hecho de que no tenía nada más que hacer en el mundo que le interesara lo más mínimo. Era un hombre tímido, solitario, más bien poca cosa, provisto de unas rentas justas para mantener a raya el aguijón de la necesidad, y sin la suficiente energía nerviosa para buscarse ocupaciones exigentes. Habría podido coleccionar sellos o monedas, traducir a Horacio, encuadernar libros o inventar nuevas especies de diatomeas. Pero dio la casualidad de que cultivaba orquídeas, y tenía un invernadero pequeño, pero ambicioso.
 
 —Tengo el presentimiento —dijo mientras tomaba el café— de que hoy me va a pasar algo.
 
@@ -14,7 +14,7 @@ Porque «pasarle algo» a uno era un eufemismo que para ella solo significaba un
 
 —No me ha entendido. No me refiero a nada desagradable…, aunque apenas sé a qué me refiero.
 
-»Hoy —prosiguió, tras una pausa— Peters va a subastar un lote de plantas de las Andamán y de las Indias. Iré a la ciudad a ver lo que tienen. Puede que compre algo bueno sin saberlo. A lo mejor es eso.
+»Hoy —prosiguió, tras una pausa— la casa Peters va a subastar un lote de plantas de las Andamán y de las Indias. Iré a la ciudad a ver lo que tienen. Puede que compre algo bueno sin saberlo. A lo mejor es eso.
 
 Tendió la taza para que le sirvieran la segunda taza de café.
 
@@ -40,13 +40,13 @@ Y entonces Wedderburn miró el reloj.
 
 Echó una mirada por la ventana al cielo sereno y al jardín soleado, y luego, nervioso, a la cara de su prima.
 
-—Creo que más le vale llevarse un paraguas si va a Londres —dijo ella con una voz que no admitía réplica—. Hay mucho camino de aquí a la estación a la vuelta.
+—Creo que más le vale llevarse un paraguas si va a Londres —dijo ella con una voz que no admitía réplica—. Que a la vuelta queda todo el camino desde la estación.
 
-Cuando regresó, estaba en un estado de suave excitación. Había hecho una compra. Rara vez conseguía decidirse lo bastante deprisa como para comprar, pero esta vez lo había logrado.
+Cuando regresó, estaba en un estado de ligera excitación. Había hecho una compra. Rara vez conseguía decidirse lo bastante deprisa como para comprar, pero esta vez lo había logrado.
 
 —Hay vandas —dijo—, y un dendrobio, y algunos paleonofis.
 
-Contemplaba sus compras con cariño mientras tomaba la sopa. Estaban extendidas delante de él sobre el mantel inmaculado, y le iba contando a su prima todo lo que sabía de ellas mientras serpenteaba despacio por la cena. Tenía la costumbre de revivir por la noche todas sus visitas a Londres, para entretenimiento de ella y suyo.
+Contemplaba sus compras con cariño mientras tomaba la sopa. Estaban extendidas delante de él sobre el mantel inmaculado, y le iba contando a su prima todo lo que sabía de ellas mientras cenaba sin prisa, entre digresiones. Tenía la costumbre de revivir por la noche todas sus visitas a Londres, para entretenimiento de ella y suyo.
 
 —Sabía que hoy iba a pasar algo. Y he comprado todo esto. Algunas… algunas, estoy seguro, ¿sabe?, algunas van a ser notables. No sé por qué, pero estoy tan seguro como si alguien me lo hubiera dicho de que algunas van a resultar notables.
 
@@ -64,9 +64,9 @@ Contemplaba sus compras con cariño mientras tomaba la sopa. Estaban extendidas 
 
 Wedderburn sonrió y examinó la raíz con la cabeza ladeada.
 
-—Desde luego, no es un trozo de materia muy bonito. Pero nunca se puede juzgar estas cosas por su aspecto seco. Puede resultar una orquídea bellísima. ¡Qué ocupado voy a estar mañana! Tengo que ver esta noche exactamente qué hacer con todo esto, y mañana me pondré a trabajar.
+—Desde luego, no es un trozo de materia muy bonito. Pero nunca se puede juzgar estas cosas por el aspecto que tienen en seco. Puede resultar una orquídea bellísima. ¡Qué ocupado voy a estar mañana! Tengo que ver esta noche exactamente qué hacer con todo esto, y mañana me pondré a trabajar.
 
-»Encontraron al pobre Batten muerto, o moribundo, en un manglar, no recuerdo bien —volvió a empezar al poco—, con una de estas mismas orquídeas aplastada debajo del cuerpo. Llevaba unos días indispuesto con alguna clase de fiebre indígena, y supongo que se desmayó. Esos manglares son muy insalubres. Dicen que las sanguijuelas de la selva le sacaron hasta la última gota de sangre. Puede que sea esta misma planta la que le costó la vida conseguir.
+»Encontraron al pobre Batten muerto o moribundo, no recuerdo bien, en un manglar —volvió a empezar al poco—, con una de estas mismas orquídeas aplastada debajo del cuerpo. Llevaba unos días indispuesto con alguna fiebre del país, y supongo que se desmayó. Esos manglares son muy insalubres. Dicen que las sanguijuelas de la selva le sacaron hasta la última gota de sangre. Puede que conseguir esta misma planta le costara la vida.
 
 —No por eso me parece mejor.
 
@@ -82,7 +82,7 @@ Wedderburn sonrió y examinó la raíz con la cabeza ladeada.
 
 Los días siguientes estuvo, en efecto, singularmente ocupado en su pequeño invernadero lleno de vapor, afanándose con carbón vegetal, trozos de teca, musgo y todos los demás misterios del cultivador de orquídeas. Consideraba que estaba viviendo una época prodigiosamente rica en acontecimientos. Por las noches hablaba de aquellas orquídeas nuevas a sus amigos, y una y otra vez volvía a su expectativa de algo extraño.
 
-Varias de las vandas y el dendrobio murieron bajo sus cuidados, pero al poco la extraña orquídea empezó a dar señales de vida. Él estaba encantado, y en cuanto lo descubrió sacó a su ama de llaves de en medio de la preparación de la mermelada para que la viera enseguida.
+Varias de las vandas y el dendrobio murieron bajo sus cuidados, pero al poco la extraña orquídea empezó a dar señales de vida. Él estaba encantado, y en cuanto lo descubrió arrancó a su ama de llaves de la mermelada que estaba preparando para que la viera enseguida.
 
 —Eso es un brote —dijo—, y dentro de poco habrá ahí un montón de hojas, y esas cositas que salen aquí son raicillas aéreas.
 
@@ -90,7 +90,7 @@ Varias de las vandas y el dendrobio murieron bajo sus cuidados, pero al poco la 
 
 —¿Por qué no?
 
-—No lo sé. Parecen dedos que intentan alcanzarla a una. No puedo evitar mis simpatías y antipatías.
+—No lo sé. Parecen dedos que intentan alcanzarla a una. Una no elige lo que le gusta y lo que no.
 
 —No lo sé con seguridad, pero no *creo* que haya ninguna orquídea de las que conozco que tenga raicillas aéreas exactamente así. Puede ser imaginación mía, claro. Mire, están un poco aplanadas en las puntas.
 
@@ -102,7 +102,7 @@ Su ama de llaves se encogió de hombros.
 
 —De todos modos, no me gusta —dijo.
 
-A Wedderburn le dolió un poco su antipatía por la planta. Pero eso no le impidió hablarle de las orquídeas en general, y de aquella orquídea en particular, siempre que le venía en gana.
+A Wedderburn le dolió un poco la antipatía de ella por la planta. Pero eso no le impidió hablarle de las orquídeas en general, y de aquella orquídea en particular, siempre que le venía en gana.
 
 —Hay cosas tan raras en las orquídeas —dijo un día—, tantas posibilidades de sorpresa… ¿Sabe?, Darwin estudió su fecundación y demostró que toda la estructura de una flor de orquídea corriente estaba ideada para que las polillas llevaran el polen de planta en planta. Pues bien, parece que se conocen muchísimas orquídeas cuya flor no puede servir de ningún modo para la fecundación de esa manera. Algunos *Cypripedium*, por ejemplo: no se conoce ningún insecto que pueda fecundarlos, y de algunos nunca se han encontrado semillas.
 
@@ -110,11 +110,11 @@ A Wedderburn le dolió un poco su antipatía por la planta. Pero eso no le impid
 
 —Con estolones y tubérculos y esa clase de brotes. Eso es fácil de explicar. El enigma es: ¿para qué son las flores?
 
-»Es muy posible —añadió— que *mi* orquídea sea algo extraordinario en ese sentido. Si es así, la estudiaré. Muchas veces he pensado en hacer investigaciones como hizo Darwin. Pero hasta ahora no he encontrado el tiempo, o ha pasado otra cosa que me lo ha impedido. Las hojas empiezan a abrirse ya. ¡Ojalá viniera a verlas!
+»Es muy posible —añadió— que *mi* orquídea sea algo extraordinario en ese sentido. Si es así, la estudiaré. Muchas veces he pensado en hacer investigaciones como hizo Darwin. Pero hasta ahora no he encontrado tiempo, o ha pasado otra cosa que me lo ha impedido. Las hojas empiezan a abrirse ya. ¡Ojalá viniera a verlas!
 
-Pero ella dijo que en el invernadero de las orquídeas hacía tanto calor que le daba dolor de cabeza. Había vuelto a ver la planta una vez, y las raicillas aéreas, algunas de las cuales medían ya más de un pie, le habían recordado por desgracia unos tentáculos que se estiraban en busca de algo; y se le metieron en los sueños, creciendo tras ella con increíble rapidez. De modo que había decidido, con entera satisfacción por su parte, que no volvería a ver aquella planta, y Wedderburn tuvo que admirar sus hojas solo. Eran de la forma ancha corriente, de un verde intenso y brillante, con manchas y puntos de un rojo oscuro hacia la base. No conocía otras hojas exactamente iguales. La planta estaba sobre un banco bajo, cerca del termómetro, y al lado había un sencillo dispositivo con un grifo que goteaba sobre las tuberías de agua caliente y mantenía el aire cargado de vapor. Y ahora pasaba las tardes con cierta regularidad meditando sobre la próxima floración de aquella extraña planta.
+Pero ella dijo que en el invernadero de las orquídeas hacía tanto calor que le daba dolor de cabeza. Había vuelto a ver la planta una vez, y las raicillas aéreas, algunas de las cuales medían ya más de un pie, le habían recordado por desgracia unos tentáculos que se estiraban en busca de algo; y se le metieron en los sueños, creciendo tras ella con increíble rapidez. De modo que había decidido, con entera satisfacción por su parte, que no volvería a ver aquella planta, y Wedderburn tuvo que admirar a solas sus hojas. Eran de la forma ancha corriente, de un verde intenso y brillante, con manchas y puntos de un rojo oscuro hacia la base. No conocía otras hojas exactamente iguales. La planta estaba sobre un banco bajo, cerca del termómetro, y al lado había un sencillo dispositivo con un grifo que goteaba sobre las tuberías de agua caliente y mantenía el aire cargado de vapor. Y ahora pasaba las tardes con cierta regularidad meditando sobre la próxima floración de aquella extraña planta.
 
-Y por fin ocurrió la gran cosa. En cuanto entró en el pequeño invernadero de cristal supo que la espiga había reventado, aunque su gran *Palæonophis lowii* ocultaba el rincón donde estaba su nueva favorita. Había un olor nuevo en el aire, un perfume rico, intensamente dulce, que se imponía a todos los demás en aquel invernadero pequeño, abarrotado y humeante.
+Y por fin llegó el gran acontecimiento. En cuanto entró en el pequeño invernadero de cristal supo que la espiga se había abierto, aunque su gran *Palæonophis lowii* ocultaba el rincón donde estaba su nueva favorita. Había un olor nuevo en el aire, un perfume rico, intensamente dulce, que se imponía a todos los demás en aquel invernadero pequeño, abarrotado y lleno de vapor.
 
 En cuanto lo notó, corrió hacia la extraña orquídea. ¡Y he aquí que las espigas verdes y colgantes tenían ahora tres grandes manchas de flores, de las que procedía aquella dulzura abrumadora! Se detuvo ante ellas en un éxtasis de admiración.
 
@@ -132,27 +132,27 @@ Fue derecha al invernadero y, abriendo la puerta, le llamó por su nombre. No hu
 
 Durante un minuto, quizá, se quedó inmóvil.
 
-Estaba tendido boca arriba al pie de la extraña orquídea. Las raicillas aéreas, como tentáculos, ya no se mecían libremente en el aire, sino que estaban apiñadas, una maraña de cuerdas grises, y tensas, con las puntas pegadas a su barbilla, a su cuello y a sus manos.
+Estaba tendido boca arriba al pie de la extraña orquídea. Las raicillas aéreas, como tentáculos, ya no se mecían libremente en el aire, sino que estaban apiñadas, una maraña de cuerdas grises, tirantes, con las puntas pegadas a su barbilla, a su cuello y a sus manos.
 
 Ella no comprendió. Luego vio que por debajo de uno de los tentáculos exultantes, sobre su mejilla, corría un hilillo de sangre.
 
 Con un grito inarticulado corrió hacia él e intentó apartarle de aquellas ventosas de sanguijuela. Rompió dos de los tentáculos, y su savia goteó roja.
 
-Entonces el perfume abrumador de las flores empezó a darle vueltas a la cabeza. ¡Cómo se aferraban a él! Tiró de las duras cuerdas, y él y la inflorescencia blanca le daban vueltas alrededor. Sintió que se desmayaba; sabía que no debía. Le dejó, abrió a toda prisa la puerta más cercana y, después de jadear un momento al aire libre, tuvo una idea brillante. Cogió una maceta y rompió los cristales del fondo del invernadero. Luego volvió a entrar. Tiró ahora con renovadas fuerzas del cuerpo inmóvil de Wedderburn, e hizo caer al suelo con estrépito la extraña orquídea. Esta seguía aferrada con la más feroz tenacidad a su víctima. Frenética, la arrastró, a ella y a él, al aire libre.
+Entonces el perfume abrumador de las flores empezó a marearla. ¡Cómo se aferraban a él! Tiró de las duras cuerdas, y él y la inflorescencia blanca flotaron ante sus ojos. Sintió que se desmayaba; sabía que no debía. Le dejó, abrió a toda prisa la puerta más cercana y, después de jadear un momento al aire libre, tuvo una idea brillante. Cogió una maceta y rompió los cristales del fondo del invernadero. Luego volvió a entrar. Tiró ahora con renovadas fuerzas del cuerpo inmóvil de Wedderburn, e hizo caer al suelo con estrépito la extraña orquídea. Esta seguía aferrada con la más feroz tenacidad a su víctima. Frenética, arrastró a la una y al otro al aire libre.
 
 Entonces se le ocurrió arrancar las raicillas chupadoras una por una, y un minuto después le había liberado y le arrastraba lejos del horror.
 
 Estaba blanco y sangraba por una docena de marcas circulares.
 
-El hombre de los recados subía por el jardín, asombrado por el estrépito de cristales, y la vio salir arrastrando el cuerpo inanimado con las manos manchadas de rojo. Por un momento pensó cosas imposibles.
+El mozo de la casa subía por el jardín, asombrado por el estrépito de cristales, y la vio salir arrastrando el cuerpo inanimado con las manos manchadas de rojo. Por un momento pensó cosas imposibles.
 
 —¡Traiga agua! —gritó ella, y su voz disipó las fantasías de él.
 
-Cuando volvió con el agua, con una diligencia insólita, la encontró llorando de emoción, con la cabeza de Wedderburn sobre las rodillas, limpiándole la sangre de la cara.
+Cuando volvió con el agua, con una diligencia insólita, la encontró llorando de agitación, con la cabeza de Wedderburn sobre las rodillas, limpiándole la sangre de la cara.
 
 —¿Qué pasa? —dijo Wedderburn, abriendo débilmente los ojos y volviendo a cerrarlos enseguida.
 
-—Vaya a decirle a Annie que venga aquí conmigo, y luego vaya enseguida a buscar al doctor Haddon —dijo ella al hombre de los recados en cuanto trajo el agua; y añadió, al ver que dudaba—: Se lo contaré todo cuando vuelva.
+—Vaya a decirle a Annie que venga aquí conmigo, y luego vaya enseguida a buscar al doctor Haddon —dijo ella al mozo en cuanto trajo el agua; y añadió, al ver que dudaba—: Se lo contaré todo cuando vuelva.
 
 Al poco Wedderburn volvió a abrir los ojos y, viendo que le inquietaba el enigma de su situación, ella le explicó:
 

@@ -76,9 +76,9 @@ Publicado en *The Graphic* en la Navidad de 1897. Fue uno de los primeros relato
 
 **ESTA EDICIÓN**
 
-La traducción se ha hecho a partir de los textos ingleses de las colecciones publicadas en vida del autor, en las transcripciones de Wikisource en inglés; para «El valle de las arañas» y «El imperio de las hormigas», del texto de la edición Atlantic de las obras de Wells (1924-1927), revisado por él mismo, y para «El cuerpo robado», del de *Tales of the Unexpected* (1922).
+La traducción se ha hecho a partir de los textos ingleses de las colecciones publicadas en vida del autor, según Wikisource; para «El valle de las arañas» y «El imperio de las hormigas», del texto de la edición Atlantic de las obras de Wells (1924-1927), revisado por él, y para «El cuerpo robado», del de *Tales of the Unexpected* (1922).
 
-Mantenemos en inglés los nombres de personas y de lugares, y en cursiva las palabras que el propio Wells deja en francés, latín o portugués. Las medidas inglesas (millas, pies, yardas, pulgadas) se conservan cuando forman parte del ambiente; se han pasado a metros solo en algún diálogo donde la cifra exacta no importa.
+Mantenemos en inglés los nombres de personas y los topónimos sin forma española asentada, y en cursiva las palabras que el propio Wells deja en francés, latín, alemán o portugués. Las medidas inglesas (millas, pies, yardas, pulgadas) se conservan cuando forman parte del ambiente; se han pasado a metros solo en algún diálogo donde la cifra exacta no importa.
 
 Al cerrar el libro, quizá el lector mire con otros ojos el pisapapeles de cristal de su mesa.
 

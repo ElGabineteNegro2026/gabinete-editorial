@@ -60,7 +60,7 @@ De pronto se dio la vuelta y se lanzó de cabeza contra el gran electroimán, co
 
 —¿Qué me ha pasado, en nombre del cielo?
 
-Se quedó allí, lívido de terror y temblando violentamente, con el brazo derecho agarrado al izquierdo, donde había chocado con el imán.
+Se quedó allí, lívido de terror y temblando violentamente, agarrándose con la mano derecha el brazo izquierdo, que había chocado con el imán.
 
 Para entonces yo estaba nervioso y bastante asustado.
 
@@ -154,7 +154,7 @@ Describía la isla como un lugar más bien desolado, con muy poca vegetación, s
 
 Recuerdo una cosa curiosa, y fue cuando tuvo muchísimas ganas de fumar. Le pusimos una pipa en las manos —casi se sacó un ojo con ella— y se la encendimos. Pero no notaba ningún sabor. Después he descubierto que a mí me pasa lo mismo —no sé si es lo habitual—: no puedo disfrutar del tabaco en absoluto si no veo el humo.
 
-Pero la parte más extraña de su visión llegó cuando Wade le mandó salir en una silla de ruedas para que tomara el aire. Los Davidson alquilaron una silla y encargaron a aquel criado suyo, sordo y testarudo, Widgery, que se ocupara de ella. Las ideas de Widgery sobre las excursiones saludables eran peculiares. Mi hermana, que había ido a la perrera municipal, se los encontró en Camden Town, camino de King's Cross: Widgery trotaba tan satisfecho, y Davidson, evidentemente muy angustiado, intentaba con sus débiles gestos de ciego llamar la atención de Widgery.
+Pero la parte más extraña de su visión llegó cuando Wade le mandó salir en una silla de ruedas para que tomara el aire. Los Davidson alquilaron una silla y encargaron a aquel criado suyo, sordo y testarudo, Widgery, que se ocupara de ella. Las ideas de Widgery sobre las excursiones saludables eran peculiares. Mi hermana, que había ido al refugio de perros, se los encontró en Camden Town, camino de King's Cross: Widgery trotaba tan satisfecho, y Davidson, evidentemente muy angustiado, intentaba con sus débiles gestos de ciego llamar la atención de Widgery.
 
 Se echó a llorar, literalmente, cuando mi hermana le habló.
 
@@ -174,7 +174,7 @@ Era del todo incapaz de explicar qué le pasaba, pero mi hermana decidió que de
 
 Durante tres semanas, Davidson permaneció en aquel estado singular, viendo lo que entonces imaginábamos un mundo del todo fantasmal y completamente ciego al mundo que le rodeaba. Luego, un martes, cuando fui a verle, me encontré con el viejo Davidson en el pasillo.
 
-—¡Se ve el pulgar! —dijo el anciano caballero, en un perfecto arrebato de alegría.
+—¡Se ve el pulgar! —dijo el anciano caballero, en un verdadero arrebato de alegría.
 
 Se estaba poniendo el gabán a duras penas.
 
@@ -186,7 +186,7 @@ Entré a toda prisa a ver a Davidson. Sostenía un librito delante de la cara, y
 
 Desde entonces Davidson empezó a mejorar. Su relato del cambio, como su relato de la visión, era extrañamente convincente. En algunas zonas de su campo visual el mundo fantasma se fue debilitando, se volvió transparente, por así decirlo, y a través de aquellos huecos translúcidos empezó a ver vagamente el mundo real que le rodeaba. Las zonas crecieron en tamaño y en número, se juntaron y se extendieron, hasta que solo quedaron aquí y allá algunos puntos ciegos en sus ojos. Pudo levantarse y moverse por su cuenta, comer solo otra vez, leer, fumar y comportarse de nuevo como un ciudadano corriente. Al principio le resultaba muy confuso tener aquellas dos imágenes superpuestas como las vistas cambiantes de una linterna mágica, pero al poco tiempo empezó a distinguir lo real de lo ilusorio.
 
-Al principio se alegró sin fingimiento, y parecía más que deseoso de completar su curación haciendo ejercicio y tomando tónicos. Pero, a medida que aquella extraña isla suya empezó a desvanecerse, le entró por ella un interés singular. Quería sobre todo volver a bajar al fondo del mar, y pasaba la mitad del tiempo vagando por los barrios bajos de Londres, a orillas del río, intentando encontrar el pecio anegado que había visto a la deriva. El resplandor de la luz del día real no tardó en impresionarle con tanta viveza que borraba todo lo de su mundo de sombras, pero de noche, en una habitación a oscuras, todavía podía ver las rocas salpicadas de blanco de la isla y a los torpes pingüinos tambaleándose de acá para allá. Pero incluso estos se fueron debilitando cada vez más, y por fin, poco después de casarse con mi hermana, los vio por última vez.
+Al principio se alegró sin fingimiento, y parecía más que deseoso de completar su curación haciendo ejercicio y tomando tónicos. Pero, a medida que aquella extraña isla suya empezó a desvanecerse, le entró por ella un interés singular. Quería sobre todo volver a bajar al fondo del mar, y pasaba la mitad del tiempo vagando por las zonas bajas de Londres, junto al río, con la intención de encontrar el pecio anegado que había visto a la deriva. El resplandor de la luz del día real no tardó en impresionarle con tanta viveza que borraba todo lo de su mundo de sombras, pero de noche, en una habitación a oscuras, todavía podía ver las rocas salpicadas de blanco de la isla y a los torpes pingüinos tambaleándose de acá para allá. Pero incluso estos se fueron debilitando cada vez más, y por fin, poco después de casarse con mi hermana, los vio por última vez.
 
 Y ahora contaré lo más extraño de todo. Unos dos años después de su curación cené con los Davidson, y después de la cena vino de visita un hombre llamado Atkins. Es teniente de la Armada Real, un hombre agradable y hablador. Era amigo de mi cuñado, y pronto lo fue también mío. Resultó que estaba prometido con una prima de Davidson y, de paso, sacó una especie de cartera de bolsillo para fotografías para enseñarnos un retrato nuevo de su *fiancée*.
 
@@ -202,12 +202,12 @@ Davidson lo miró distraídamente. Luego, de pronto, se le iluminó la cara.
 
 —No veo cómo puede haberlo visto. Hace seis años que no sale de los mares del Sur, y antes…
 
-—Pero… —empezó Davidson, y luego—: Sí, es el barco que soñé; estoy seguro de que es el barco que soñé. Estaba fondeado frente a una isla plagada de pingüinos, y disparó un cañonazo.
+—Pero… —empezó Davidson, y luego—: Sí, es el barco que soñé; estoy seguro de que es el barco que soñé. Estaba al pairo frente a una isla plagada de pingüinos, y disparó un cañonazo.
 
 —¡Santo Dios! —dijo Atkins, que ya había oído los pormenores del ataque—. ¿Cómo demonios pudo soñar eso?
 
 Y entonces, poco a poco, salió a relucir que el mismo día del ataque de Davidson el buque de Su Majestad *Fulmar* se encontraba efectivamente frente a un peñón al sur de la isla de las Antípodas. Un bote había desembarcado de noche para recoger huevos de pingüino, se había retrasado y, como se acercaba una tormenta, la tripulación del bote había esperado hasta la mañana para volver al barco. Atkins había sido uno de ellos, y corroboró palabra por palabra las descripciones que Davidson había hecho de la isla y del bote. Ninguno de nosotros tiene la menor duda de que Davidson vio realmente aquel lugar. De algún modo inexplicable, mientras él se movía de un lado a otro de Londres, su vista se movía de un lado a otro, de manera correspondiente, por aquella isla lejana. *Cómo* es un misterio absoluto.
 
-Con esto se completa la notable historia de los ojos de Davidson. Es quizá el caso mejor documentado que existe de visión real a distancia. No hay explicación a la vista, salvo la que ha apuntado el profesor Wade. Pero su explicación invoca la Cuarta Dimensión y una disertación sobre clases teóricas de espacio. Hablar de que hay «un pliegue en el espacio» me parece un puro disparate; quizá porque no soy matemático. Cuando le dije que nada cambiaría el hecho de que aquel lugar está a ocho mil millas de distancia, me respondió que dos puntos pueden estar a un metro el uno del otro en una hoja de papel y, sin embargo, juntarse doblando el papel. Quizá el lector capte su argumento; yo, desde luego, no. Su idea parece ser que Davidson, agachado entre los polos del gran electroimán, sufrió una torsión extraordinaria en sus elementos retinianos a causa del cambio repentino en el campo de fuerzas provocado por el rayo.
+Con esto se completa la notable historia de los ojos de Davidson. Es quizá el caso mejor documentado que existe de visión real a distancia. No hay explicación a la vista, salvo la que ha apuntado el profesor Wade. Pero su explicación invoca la Cuarta Dimensión y una disertación sobre tipos teóricos de espacio. Hablar de que hay «un pliegue en el espacio» me parece un puro disparate; quizá porque no soy matemático. Cuando le dije que nada cambiaría el hecho de que aquel lugar está a ocho mil millas de distancia, me respondió que dos puntos pueden estar a un metro el uno del otro en una hoja de papel y, sin embargo, juntarse doblando el papel. Quizá el lector capte su argumento; yo, desde luego, no. Su idea parece ser que Davidson, agachado entre los polos del gran electroimán, sufrió una torsión extraordinaria en sus elementos retinianos a causa del cambio repentino en el campo de fuerzas provocado por el rayo.
 
 Piensa que, como consecuencia de esto, quizá sea posible vivir con la vista en una parte del mundo mientras se vive con el cuerpo en otra. Ha hecho incluso algunos experimentos en apoyo de sus opiniones; pero, hasta ahora, solo ha conseguido dejar ciegos a unos cuantos perros. Creo que ese es el resultado neto de su trabajo, aunque hace algunas semanas que no le veo. Últimamente he estado tan ocupado con mi trabajo en la instalación de Saint Pancras que he tenido pocas ocasiones de ir a visitarle. Pero toda su teoría me parece fantasiosa. Los hechos relativos a Davidson se sitúan en un terreno completamente distinto, y puedo dar fe personalmente de la exactitud de todos los detalles que he dado.

@@ -2,7 +2,7 @@
 
 **Fase:** texto traducido completo (trece relatos, borrador), **maquetado** (218 págs.) y **cubierta** propuesta
 (7-12-2026). Pendientes: aprobaciones (prólogo, volumen, cubierta), lectura de corrección, ISBN.
-Prólogo, volumen XXII, cubierta y sumario aprobados (EJ-18, 30-12-2026): quedan la lectura de corrección y el ISBN.
+Prólogo, volumen XXII, cubierta y sumario aprobados (EJ-18, 30-12-2026): quedaban la lectura de corrección (**hecha el 31-12-2026**) y el ISBN. **Solo falta el ISBN.**
 Envío a KDP: **semana del 3 al 9 de enero de 2027** (adelantado por el responsable el 31-12-2026).
 
 **Derechos:** H. G. Wells murió el 13-8-1946 → **dominio público en España desde el 1-1-2027**. No publicar antes.
@@ -65,9 +65,16 @@ Tienda de curiosidades en penumbra con el huevo de cristal que muestra un paisaj
 6. **ISBN**: «En trámite» (¿ISBN gratuito de KDP?). Precios fuera de la zona euro: propuesta en `kdp.md`.
 
 ## Pendiente
-- Lectura de corrección completa (cotejo con el inglés de los pasajes dudosos anotados en `notas_traduccion/`).
+- ~~Lectura de corrección completa~~: hecha el 31-12-2026.
 - Comprobar en BNE / base ISBN las traducciones españolas vivas de los relatos (no afirmar «inédito»).
 - Entrada en `novedades/para-redes.md` cuando se acerque el lanzamiento.
 
 ## 14-12-2026
 - **DC-11** (aprobada el 11-12-2026): tapa blanda **14,95 €** · 14,99 $ · 12,99 £; ebook sin cambios (3,99 € / 3,99 $ / 3,49 £). Aplicado en `kdp.md` y `titulos.csv`.
+
+## 31-12-2026 · Lectura de corrección (producción nocturna)
+- Los trece relatos, cotejados enteros con el inglés por dos correctores: unos 350 cambios (`notas_traduccion/revision_01-06.md` y `revision_07-13.md`). No faltaba ningún
+  párrafo; se corrigen errores de sentido, calcos y repeticiones. En el apéndice, una precisión sobre los topónimos.
+- Maqueta final, DOCX y EPUB rehechos: **218 páginas**, igual que antes; **la cubierta aprobada no cambia**.
+- **Prólogo (aprobado): no se ha tocado.** Matices que el responsable puede querer corregir: a Wallace la puerta «se le ha vuelto a ofrecer tres veces» (tres son las del último año; en total, más);
+  «no se atreve a cruzar la puerta» (de niño la cruza; de adulto pasa de largo por prisa o ambición); la cita final de «La estrella» está abreviada sin indicarlo.
