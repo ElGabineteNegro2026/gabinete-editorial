@@ -22,7 +22,7 @@
 - ISBN y plantilla de tapa dura de KDP (268 págs., crema).
 
 ## Avisos
-- Comprobar que «El sistema del doctor Tarr y el profesor Fether» no está en *Narraciones del abismo*.
+- ~~Comprobar «El sistema del doctor Tarr y el profesor Fether»~~: **no está** en *Narraciones del abismo* (comprobado el 31-12-2026).
 - Escenas duras (malos tratos en los manicomios, asesinato, perro sacrificado en Andréiev) y léxico de época sobre los enfermos, judíos y mujeres: se traducen como están y el apéndice lo dice.
 - Datos del apéndice tomados de Wikipedia, sin segunda fuente: Pussin en la Salpêtrière, ingreso de Nerval en 1841. La identificación de «N.» con Norris es muy probable, no segura.
 - «¿Un loco?» se ha traducido de la edición Conard (1909); no se ha visto el *Figaro* de 1884.
