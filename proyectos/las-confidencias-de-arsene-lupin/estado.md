@@ -16,8 +16,10 @@
 ## Decisiones del responsable (31-12-2026)
 - Envío a KDP adelantado a la semana del **10-16 ene. 2027** (antes, 24-30 ene.).
 
-## Pendiente del responsable (EJ-57)
-- Aprobar prólogo, apéndice y cubierta. ISBN de KDP.
+- **Aprobados prólogo, apéndice y cubierta** (EJ-57).
+
+## Pendiente del responsable
+- ISBN de KDP.
 
 ## Avisos
 - Relato 7: al texto francés le falta una réplica; se ha restituido por el sentido («—¿Sonia Krichnoff?»).

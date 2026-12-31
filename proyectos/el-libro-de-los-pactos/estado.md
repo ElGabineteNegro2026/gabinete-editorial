@@ -1,6 +1,6 @@
 # El libro de los pactos con el diablo · Archivo Arcano (tapa dura ilustrada), vol. X propuesto
 
-**Fase:** revisión (25-12-2026): texto, láminas, maqueta y propuesta de cubierta hechos. Antes: aprobado (2-12-2026)
+**Fase:** aprobado, a falta de ISBN y plantilla (31-12-2026). Antes: revisión (25-12-2026): texto, láminas, maqueta y propuesta de cubierta hechos. Antes: aprobado (2-12-2026)
 
 ## Decisiones del responsable
 - 2-12-2026: aprueba el título en Archivo Arcano (orden: primero *La guerra de los mundos*, después *El fantasma de la Ópera*; *Pactos* en febrero).
@@ -36,3 +36,8 @@
 
 ## 31-12-2026 · Calendario
 - El responsable adelanta el envío a KDP a la semana del **10-16 ene. 2027** (antes, 31 ene.-6 feb.).
+
+## Decisiones del responsable (31-12-2026, EJ-59)
+- Aprobados: sumario, prólogo, subtítulo ***Almas vendidas, de Fausto a Stevenson***, Balzac como autor principal, precios de otros mercados y palabras clave.
+- Cubierta aprobada, con el título en tres líneas grandes. **Hecho** (misma ilustración, reencuadrada; 0 imágenes nuevas): «El libro de los / PACTOS / con el diablo».
+  Interior regenerado con el subtítulo (318 págs.).

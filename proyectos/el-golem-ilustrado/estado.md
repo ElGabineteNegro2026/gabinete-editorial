@@ -1,4 +1,4 @@
-# El Golem · Archivo Arcano (tapa dura), vol. XIV propuesto
+# El Golem · Archivo Arcano (tapa dura), vol. XIV
 
 **Fase:** revisión (23-12-2026): texto, láminas, maqueta y propuesta de cubierta hechos. Antes: aprobado (21-12-2026)
 
@@ -19,8 +19,10 @@
 - **Cubierta** (1 imagen de OpenAI), lomo **provisional** (316 págs.). Borrador de prólogo, apéndice y `kdp.md`.
 - `scripts/cubierta_archivo_arcano_dracula.py`: dos opciones nuevas, `aire_subtitulo` e `ilustracion_contra`.
 
-## Pendiente del responsable (EJ-56)
-- Aprobar el prólogo firmado (borrador) y la cubierta; volumen (XIV), precio (propuesta: 27,95 € · 29,99 $ · 24,99 £; ebook, 5,99 €).
+## Decisiones del responsable (31-12-2026, EJ-56)
+- Aprobados prólogo, cubierta, volumen XIV y precios: 27,95 € · 29,99 $ · 24,99 £; ebook, 5,99 €.
+
+## Pendiente del responsable
 - ISBN y plantilla de tapa dura de KDP (316 págs., crema).
 
 ## Avisos

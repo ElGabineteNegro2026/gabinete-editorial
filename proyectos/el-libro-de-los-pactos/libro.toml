@@ -1,8 +1,8 @@
-# Archivo Arcano X · tapa dura + ebook. Aprobado el 2-12-2026 (título, volumen, formato y precio). Envío: 31 ene.-6 feb. 2027.
+# Archivo Arcano X · tapa dura + ebook. Aprobado el 2-12-2026 (título, volumen, formato y precio). Envío: 10-16 ene. 2027.
 # Todos los autores, fallecidos antes de 1946. Fuentes: fuente/. Traducciones propias.
 coleccion = "archivo-arcano"
 titulo = "El libro de los pactos con el diablo"
-subtitulo = "De Teófilo a Stevenson"          # PROPUESTO: CONSULTA
+subtitulo = "Almas vendidas, de Fausto a Stevenson"   # aprobado el 31-12-2026; espacios duros para que parta tras la coma
 autor = "Honoré de Balzac · R. L. Stevenson · Nikolái Gógol y otros"
 volumen = "X"
 isbn = "En trámite"
@@ -30,12 +30,18 @@ papel = "crema"
 paginas = 318            # maqueta del 25-12-2026; lomo PROVISIONAL hasta tener la plantilla de KDP
 volumen = "X"
 autores = "Balzac · Stevenson · Gógol|Le Fanu · Hawthorne · Calderón"
-titulo = "El libro de los|pactos con|el diablo"
-subtitulo = "De Teófilo a Stevenson"
+titulo = "~El libro de los|Pactos|con el diablo"   # tres líneas, como Cultos prohibidos
+margen_titulo = 0.95
+cuerpo_menor = 26
+cuerpos_titulo = [70, 39]
+aire_lineas = 0.10
+subtitulo = "Almas vendidas, de Fausto a Stevenson"
 lomo = "El libro de los pactos con el diablo"
 ilustracion = "cubierta/ilustracion_portada.png"   # API de OpenAI (gpt-image-2), 24-12-2026; con aire añadido arriba
 ventana = [318.0, 640.0]
-ancla_ilustracion = 0.0
-aire_subtitulo = 0.16
+ancla_ilustracion = 0.6
+escala_ilustracion = 0.80
+fundido_arriba = 0.08
+aire_subtitulo = 0.12
 gancho = "El diablo cumple"
 sinopsis = "Un vicario quiere recobrar su cargo. Un cajero que ha robado medio millón tiene tres días para desaparecer. Un marinero de Hawái compra una botella que solo se puede vender por menos de lo que costó. Y a un preso del manicomio lo visita de noche un hombre de ojos demasiado brillantes, que conoce la salida.\n\nDoce historias de pactos, del siglo XIII a 1891. El diablo rara vez falla. Quien no quiere pagar es casi siempre el otro."

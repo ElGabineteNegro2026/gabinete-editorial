@@ -1,8 +1,8 @@
 # Ficha KDP — *El Golem* (edición ilustrada)
 
 Preparada por el Editor Jefe el 23-12-2026 (producción nocturna). Mercado principal: Amazon.es. **Formatos: tapa dura y ebook**
-(Archivo Arcano, vol. XIV propuesto). **Envío: semana de KDP del 10 al 16 de enero de 2027** (tapa dura; el ebook, del 17 al 23).
-**Pendiente del responsable** (consulta EJ-56): prólogo firmado, cubierta, volumen, precios, ISBN y plantilla de KDP.
+(Archivo Arcano, vol. XIV). **Envío: semana de KDP del 10 al 16 de enero de 2027** (tapa dura; el ebook, del 17 al 23).
+Prólogo, cubierta, volumen y precios, aprobados el 31-12-2026 (EJ-56). **Pendiente del responsable**: ISBN y plantilla de KDP.
 
 **Derechos.** Meyrink murió el 4-12-1932 y Steiner-Prag, el 10-9-1945: dominio público en España. Traducción propia del alemán, prólogo y
 apéndice, de la casa. Láminas: `laminas/CREDITOS.md`.
@@ -60,7 +60,7 @@ apéndice, de la casa. Láminas: `laminas/CREDITOS.md`.
 | Tinta y papel | Blanco y negro, **papel crema** · 6 × 9 in, sin sangrado · acabado mate |
 | Manuscrito | `interior/el-golem-ilustrado_interior_6x9.pdf` (**316 páginas**) |
 | Cubierta | `cubierta/el-golem-ilustrado_cubierta_tapa_dura.pdf`, **lomo provisional** |
-| Precio propuesto | **27,95 €** · 29,99 $ · 24,99 £ (como *El fantasma de la Ópera*, 348 págs.) — CONSULTA |
+| Precio (aprobado el 31-12-2026) | **27,95 €** · 29,99 $ · 24,99 £ (como *El fantasma de la Ópera*, 348 págs.) |
 
 ## 6. Contenido generado por IA (responder con verdad)
 
@@ -71,7 +71,7 @@ apéndice, de la casa. Láminas: `laminas/CREDITOS.md`.
 | Traducción | **Sí**: traducción hecha y revisada por Claude (IA de Anthropic). La declaración la completa el responsable. |
 
 ## 7. Ebook
-`ebook/el-golem-ilustrado_kindle_create.docx` (para Kindle Create) o `ebook/el-golem-ilustrado.epub`. Precio propuesto: 5,99 € (CONSULTA).
+`ebook/el-golem-ilustrado_kindle_create.docx` (para Kindle Create) o `ebook/el-golem-ilustrado.epub`. Precio: 5,99 € (aprobado el 31-12-2026).
 
 ## 8. Después de publicar
 1. Contenido A+ con la plantilla «Las cinco estancias» (las láminas de Steiner-Prag dan las tres piezas).

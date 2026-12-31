@@ -2,7 +2,7 @@
 
 Preparada por el Editor Jefe el 25-12-2026 (producción nocturna). Mercado principal: Amazon.es. **Formatos: tapa dura y ebook**
 (Archivo Arcano X). **Envío: semana de KDP del 10 al 16 de enero de 2027.** Título, volumen, formato y precio, aprobados el 2-12-2026.
-**Pendiente del responsable** (EJ-59): subtítulo, prólogo firmado, cubierta, autor principal, ISBN y plantilla de KDP.
+Sumario, subtítulo, prólogo, cubierta y autor principal, aprobados el 31-12-2026. **Pendiente del responsable**: ISBN y plantilla de KDP.
 
 **Derechos.** Todos los autores murieron antes de 1946 (el último, Stevenson, en 1894): dominio público. Traducciones del alemán, el
 inglés, el ruso y el francés, versiones de los textos medievales, prólogo, apéndice y notas, de la casa. Láminas: `laminas/CREDITOS.md`.
@@ -13,9 +13,9 @@ inglés, el ruso y el francés, versiones de los textos medievales, prólogo, ap
 |---|---|
 | Idioma | Español |
 | Título | `El libro de los pactos con el diablo` |
-| Subtítulo | `De Teófilo a Stevenson` (propuesto) |
+| Subtítulo | `Almas vendidas, de Fausto a Stevenson` (aprobado el 31-12-2026) |
 | Serie | `Archivo Arcano (El Gabinete Negro)`, volumen **10** |
-| Autor principal | `Honoré de` `Balzac` (propuesta) |
+| Autor principal | `Honoré de` `Balzac` (aprobado el 31-12-2026) |
 | Colaboradores | `Robert Louis Stevenson`, `Nikolái Gógol`, `J. Sheridan Le Fanu`, `Nathaniel Hawthorne`, `Charles Baudelaire`, `Charles Robert Maturin`, `Charles Nodier`, `Pedro Calderón de la Barca`, `Gonzalo de Berceo` (Autor; KDP admite 9) |
 | Derechos de publicación | **«Soy el propietario de los derechos de autor…»**: traducción y edición propias |
 | Contenido explícito | No |
@@ -50,16 +50,7 @@ inglés, el ruso y el francés, versiones de los textos medievales, prólogo, ap
 2. **Literatura y ficción › Terror › Ocultismo** (o «› Sobrenatural»)
 3. **Literatura y ficción › Clásicos**
 
-## 4. Palabras clave (7 × ≤ 50 caracteres)
-1. `pacto con el diablo relatos clásicos antología`
-2. `fausto historia del doctor fausto 1587 español`
-3. `melmoth el errabundo balzac maturin gótico`
-4. `el diablillo de la botella stevenson`
-5. `cuentos del diablo libro ilustrado tapa dura`
-6. `terror clásico siglo xix demonios y almas`
-7. `regalo libro gótico lucifer grabados delacroix`
-
-**Propuesta de cambio (31-12-2026, EJ-59)**: las de arriba repiten palabras del título y usan «libro», que KDP no acepta. Sustitutas:
+## 4. Palabras clave (7 × ≤ 50 caracteres; aprobadas el 31-12-2026)
 1. `relatos de miedo clásicos para adultos`
 2. `fausto mefistófeles alma vendida leyenda alemana`
 3. `melmoth el errabundo balzac maturin`
@@ -76,7 +67,7 @@ inglés, el ruso y el francés, versiones de los textos medievales, prólogo, ap
 | Tinta y papel | Blanco y negro, **papel crema** · 6 × 9 in, sin sangrado · acabado mate |
 | Manuscrito | `interior/el-libro-de-los-pactos_interior_6x9.pdf` (**318 páginas**) |
 | Cubierta | `cubierta/el-libro-de-los-pactos_cubierta_tapa_dura.pdf`, **lomo provisional** |
-| Precio (Amazon.es) | **24,95 €** tapa dura · **5,99 €** ebook (aprobados el 2-12-2026). Otros mercados: pendientes |
+| Precio (Amazon.es) | **24,95 €** tapa dura · **5,99 €** ebook (aprobados el 2-12-2026). Otros mercados, tapa dura (aprobados el 31-12-2026): **26,99 $ · 21,99 £ · 24,95 €** en el resto de la zona euro |
 
 ## 6. Contenido generado por IA (responder con verdad)
 
