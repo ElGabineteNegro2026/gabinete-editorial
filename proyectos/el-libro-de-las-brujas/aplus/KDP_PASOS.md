@@ -25,7 +25,7 @@ Después, con *Añadir módulo*, crea estos cinco en este orden:
 - Título del módulo: (vacío)
 - Imagen 1 (600 × 600): `3_lamina_1.jpg` · título: Logroño, 1610 · texto: La coroza y la sentencia, leída ante todos. Capricho 23 de Francisco de Goya, que acompaña aquí al auto de fe de Zugarramurdi. · alt: Aguafuerte de Goya: una persona con coroza, cabizbaja, escucha la lectura de su sentencia
 - Imagen 2 (600 × 600): `3_lamina_2.jpg` · título: La carrera hasta el puente · texto: Un borracho vio bailar a las brujas y no supo callarse. Grabado de Thomas Landseer, de 1830, para el Tam o’ Shanter de Robert Burns. · alt: Grabado de 1830: un jinete huye al galope de noche, con una bruja agarrada a la cola
-- Imagen 3 (600 × 600): `3_lamina_3.jpg` · título: El vuelo · texto: Así viajaban al aquelarre, según los jueces. Xilografía del Compendium maleficarum, un tratado de brujería de 1608. · alt: Xilografía de 1608: una bruja vuela a lomos de una bestia ante un grupo que la mira
+- Imagen 3 (600 × 600): `3_lamina_3.jpg` · título: El vuelo · texto: Se untaban, decían los jueces, y echaban a volar. Volaverunt, capricho 61 de Francisco de Goya, de 1799. · alt: Aguafuerte de Goya: una mujer vuela con el manto abierto sobre unas figuras encogidas
 
 ## 4. Encabezado de imagen con texto estándar · «La pieza»
 - Imagen (970 × 600): `4_pieza.jpg` (1940 × 1200).

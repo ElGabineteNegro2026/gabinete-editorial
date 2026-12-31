@@ -1,7 +1,7 @@
 # Contenido A+ de El libro de las brujas (Archivo Arcano IX, tapa dura, ASIN B0HYCXZTTM).
 # Genera las imágenes:  python3 scripts/aplus.py proyectos/el-libro-de-las-brujas
 # Los campos «texto_titulo», «titulo», «texto», «alt» y la tabla se copian tal cual en KDP. Guía: plantillas/aplus.md
-# Sin láminas con desnudos (Durero, Baldung, varios Goya): Amazon puede rechazarlas.
+# Sin láminas con desnudos (Durero, Baldung, varios Goya, el vuelo de Guazzo): Amazon puede rechazarlas.
 
 [umbral]
 ilustracion = "cubierta/ilustracion_20261224_2218_1.png"
@@ -39,11 +39,11 @@ texto = "Un borracho vio bailar a las brujas y no supo callarse. Grabado de Thom
 alt = "Grabado de 1830: un jinete huye al galope de noche, con una bruja agarrada a la cola"
 
 [[laminas]]
-archivo = "laminas/01c_guazzo_el-vuelo.jpg"
-caja = [0.2, 0.0, 0.79]
+archivo = "laminas/08_goya_volaverunt.jpg"
+caja = [0.02, 0.0, 0.96]
 titulo = "El vuelo"
-texto = "Así viajaban al aquelarre, según los jueces. Xilografía del Compendium maleficarum, un tratado de brujería de 1608."
-alt = "Xilografía de 1608: una bruja vuela a lomos de una bestia ante un grupo que la mira"
+texto = "Se untaban, decían los jueces, y echaban a volar. Volaverunt, capricho 61 de Francisco de Goya, de 1799."
+alt = "Aguafuerte de Goya: una mujer vuela con el manto abierto sobre unas figuras encogidas"
 
 [pieza]
 portada = "cubierta/el-libro-de-las-brujas_portada_ebook.jpg"
