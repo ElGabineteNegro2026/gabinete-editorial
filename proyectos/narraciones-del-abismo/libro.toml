@@ -14,7 +14,7 @@ creditos_obra = [
   "Edgar Allan Poe (1809-1849)",
   "Edición revisada, 2027.",
 ]
-nota_dp = "Traducciones publicadas con la licencia correspondiente."
+nota_dp = "Traducción: Luis Gallego, publicada con la licencia correspondiente."
 capitulos_en_impar = true
 
 [cubierta]
