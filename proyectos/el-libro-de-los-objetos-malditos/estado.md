@@ -76,4 +76,4 @@
 
 ## 30-12-2026 · Cubierta con el título grande
 - **Aprobada** por el responsable: título en tres líneas, legible en miniatura. Archivos `cubierta/…_titulo_grande.*`; `libro.toml` ya la genera.
-- **NO cargar en KDP hasta que el responsable lo indique.** Hasta entonces no sustituye a la cubierta sin sufijo.
+- 31-12-2026: el responsable pide publicarla también en Amazon; carga en KDP en curso (sin enviar todavía). En la web, publicada.

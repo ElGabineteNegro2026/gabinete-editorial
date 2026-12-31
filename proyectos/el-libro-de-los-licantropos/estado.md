@@ -232,4 +232,4 @@ Fuentes descargadas de Project Gutenberg en `fuente/`:
 
 ## 31-12-2026 · Cubierta con el título grande
 - **Aprobada** por el responsable para la web y Amazon («Publícalas, tanto en la web como en Amazon»). Misma ilustración, ninguna imagen nueva. Archivos `cubierta/…_titulo_grande.*`; `libro.toml` ya la genera.
-- Web: publicada. KDP: ver abajo.
+- Web: publicada el 31-12-2026. KDP: carga en curso, sin enviar todavía.
