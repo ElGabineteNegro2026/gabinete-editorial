@@ -1,5 +1,7 @@
 ## EL BRAZO MARCHITO
 
+@lamina laminas/06_velde_paisaje-con-patibulo.jpg | Esaias van de Velde, *Paisaje con patíbulo, cerca de Haarlem* (aguafuerte, h. 1610-1630)
+
 -->*Thomas Hardy, «The Withered Arm» (1888)*
 
 > *Thomas Hardy (1840-1928) publicó este relato en* Blackwood’s Magazine, *en enero de 1888, y lo recogió ese mismo año en* Wessex Tales. *La acción transcurre en su Wessex imaginario, trasunto de Dorset, en la primera mitad del siglo XIX, cuando todavía se ahorcaba por quemar un almiar y el campo creía a pies juntillas en el mal de ojo. Casterbridge es Dorchester, la capital del condado: allí vio Hardy, a los dieciséis años, ahorcar a una mujer. Se traduce íntegro.*
@@ -30,7 +32,7 @@ Y, al decirlo, volvió la cara para poder mirar de reojo, por detrás de la cola
 
 La discusión se fue acalorando tanto que el ronroneo de los chorros de leche empezó a ir a tirones, hasta que una voz gritó con autoridad desde el vientre de otra vaca:
 
-—¡Vamos a ver! ¿Qué demontre nos importa a nosotros la edad del señor Lodge, ni la señora nueva del señor Lodge? Yo voy a tener que pagarle nueve libras al año de renta por cada una de estas lecheras, tengan él y ella los años que tengan. A lo vuestro, que se nos va a hacer de noche antes de acabar. Ya se está poniendo la tarde colorada.
+—¡Vamos a ver! ¿Qué demontre nos importa a nosotros la edad del señor Lodge, ni la señora nueva del señor Lodge? Yo voy a tener que pagarle nueve libras al año de renta por cada una de estas lecheras, tengan él y ella los años que tengan. A lo vuestro, que se nos va a hacer de noche antes de acabar. Ya se está cerrando la tarde.
 
 El que hablaba era el lechero en persona, el amo de los ordeñadores y de las ordeñadoras.
 
@@ -118,7 +120,7 @@ Ella estaba ya en casa, tras el ordeño del día en la lechería apartada, y lav
 
 —Entonces, los ojos no los tendrá oscuros como yo.
 
-—No, tirando a azules; y la boca, muy bonita y muy roja; y cuando se ríe se le ven los dientes blancos.
+—No, tirando a azules; y la boca, muy bonita y muy roja; y cuando sonríe se le ven los dientes blancos.
 
 —¿Es alta? —preguntó la mujer con viveza.
 
@@ -224,7 +226,7 @@ Se descubrió la mano y el brazo izquierdos; y su forma se presentó a la mirada
 
 —¿Cómo ha sido? —preguntó maquinalmente.
 
-—No lo sé —contestó la señora Lodge, moviendo la cabeza—. Una noche, cuando estaba profundamente dormida, y soñaba que me encontraba lejos, en un sitio extraño, me entró de repente un dolor ahí, en el brazo, tan agudo que me despertó. Supongo que me daría un golpe durante el día, aunque no lo recuerdo. —Y añadió, riéndose—: Le digo a mi querido esposo que parece talmente que se hubiera puesto furioso y me hubiera pegado ahí. Bah, seguro que se me quita pronto.
+—No lo sé —contestó la señora Lodge, moviendo la cabeza—. Una noche, cuando estaba profundamente dormida, y soñaba que me encontraba lejos, en un sitio extraño, me entró de repente un dolor ahí, en el brazo, tan agudo que me despertó. Supongo que me daría un golpe durante el día, aunque no lo recuerdo. —Y añadió, riéndose—: Le digo a mi querido esposo que parece como si se hubiera puesto furioso y me hubiera pegado ahí. Bah, seguro que se me quita pronto.
 
 —¡Ja, ja! Sí… ¿Y qué noche le salió?
 
@@ -328,7 +330,7 @@ Salió poco antes de la hora convenida, y media hora de andar a buen paso la lle
 
 Apenas se hablaron, y emprendieron al punto la subida hacia el interior de aquel solemne territorio, muy por encima del rico suelo de aluvión que habían dejado media hora antes. Fue una larga caminata; unas nubes espesas oscurecían el aire, aunque no era más que primera hora de la tarde; y el viento aullaba lúgubremente por los cerros del páramo, que bien pudo ser el mismo que presenció la agonía de Ina, rey de Wessex, presentado a los siglos venideros como Lear. Gertrude Lodge era la que más hablaba, y Rhoda le contestaba con preocupados monosílabos. Le repugnaba de un modo extraño caminar por el lado de su compañera en que iba colgado el brazo enfermo, y se pasaba al otro cuando por descuido se encontraba cerca de él. Mucho brezo habían rozado sus pies cuando bajaron a un camino de carros, junto al cual estaba la casa del hombre que buscaban.
 
-No ejercía a las claras sus artes curativas, ni le importaba nada que siguieran o no, pues lo que le daba de comer era el comercio de aulaga, turba, arena cortante y otros productos del país. Es más, aparentaba no creer gran cosa en sus propios poderes, y cuando unas verrugas que le habían enseñado para que las curase desaparecían milagrosamente —lo que, hay que reconocerlo, sucedía sin falta—, decía como si tal cosa: «Bah, si yo lo único que hago es beberme un vaso de ponche a su salud; a lo mejor es todo casualidad», y cambiaba inmediatamente de conversación.
+No ejercía a las claras sus artes curativas, ni le importaba nada que siguieran o no, pues lo que le daba de comer era el comercio de aulaga, turba, arena viva y otros productos del país. Es más, aparentaba no creer gran cosa en sus propios poderes, y cuando unas verrugas que le habían enseñado para que las curase desaparecían milagrosamente —lo que, hay que reconocerlo, sucedía sin falta—, decía como si tal cosa: «Bah, si yo lo único que hago es beberme un vaso de grog a su salud; a lo mejor es todo casualidad», y cambiaba inmediatamente de conversación.
 
 Estaba en casa cuando llegaron; en realidad las había visto bajar a su valle. Era un hombre de barba gris y cara rojiza, y en el primer momento en que vio a Rhoda la miró de un modo singular. La señora Lodge le explicó a qué venía; y él, quitándose méritos, le examinó el brazo.
 
@@ -356,7 +358,7 @@ Cuando salió la señora Lodge, y le dio la luz en la cara, se la vio palidísim
 
 —¿Y qué ha visto usted? —quiso saber Rhoda.
 
-—Nada de que… tenga ganas de hablar.
+—Nada de lo que… tenga ganas de hablar.
 
 Era notable la tirantez de sus modales; tenía la cara tan rígida que parecía envejecida, y recordaba vagamente a la cara de la alcoba de Rhoda.
 
@@ -370,9 +372,9 @@ No se volvió a aludir al asunto durante el largo y melancólico camino a casa. 
 
 ->**VI. Un segundo intento**<-
 
-Pasaron cinco o seis años, y la vida conyugal de los señores Lodge fue a dar en lo prosaico, y en algo peor. El labrador andaba por lo común sombrío y callado: la mujer a la que había cortejado por su gracia y su belleza tenía torcido y desfigurado el miembro izquierdo; además, no le había dado hijos, con lo que era probable que él fuera el último de una familia que llevaba en aquel valle unos doscientos años. Pensaba en Rhoda Brook y en su hijo, y temía que aquello fuese un castigo del cielo.
+Pasó media docena de años, y la vida conyugal de los señores Lodge fue a dar en lo prosaico, y en algo peor. El labrador andaba por lo común sombrío y callado: la mujer a la que había cortejado por su gracia y su belleza tenía torcido y desfigurado el miembro izquierdo; además, no le había dado hijos, con lo que era probable que él fuera el último de una familia que llevaba en aquel valle unos doscientos años. Pensaba en Rhoda Brook y en su hijo, y temía que aquello fuese un castigo del cielo.
 
-Gertrude, tan alegre y tan ilustrada en otro tiempo, se iba convirtiendo en una mujer irritable y supersticiosa, que dedicaba todas sus horas a probar en su dolencia cuantos remedios de curandero encontraba. Quería sinceramente a su marido, y siempre abrigaba en secreto, contra toda esperanza, la de volver a ganarse su corazón si recobraba al menos una parte de su hermosura. De ahí que tuviera el gabinete forrado de frascos, paquetes y tarros de ungüento de todas clases; y hasta manojos de hierbas místicas, amuletos y libros de nigromancia, de los que en sus tiempos de colegiala se habría burlado como de una locura.
+Gertrude, tan alegre y tan ilustrada en otro tiempo, se iba convirtiendo en una mujer irritable y supersticiosa, que dedicaba todas sus horas a probar en su dolencia cuantos remedios de curandero encontraba. Quería sinceramente a su marido, y siempre abrigaba en secreto, contra toda esperanza, la ilusión de volver a ganarse su corazón si recobraba al menos una parte de su hermosura. De ahí que tuviera el gabinete forrado de frascos, paquetes y tarros de ungüento de todas clases; y hasta manojos de hierbas místicas, amuletos y libros de nigromancia, de los que en sus tiempos de colegiala se habría burlado como de una locura.
 
 —Maldito si no te envenenas un día de estos con esas pócimas de botica y esos mejunjes de bruja —dijo su marido una vez que los ojos le fueron a dar en la nutrida formación.
 
@@ -412,7 +414,7 @@ Ella le nombró algunos del centenar de medicamentos y contrahechizos que había
 
 —Tiene usted que tocar con el brazo el cuello de un hombre que hayan ahorcado.
 
-Ella se sobresaltó un poco ante la imagen que había evocado.
+Ella se sobresaltó un poco ante la imagen que él había evocado.
 
 —Antes de que se enfríe; recién descolgado —prosiguió el conjurador, impasible.
 
@@ -426,7 +428,7 @@ No tenía más que decirle; y, cuando la hubo dejado en una senda que llevaba de
 
 Aquella comunicación se le hundió a Gertrude en lo más hondo del pensamiento. Era de natural más bien tímido; y probablemente, de cuantos remedios hubiera podido sugerirle el brujo bueno, no habría otro que le inspirase tanta aversión como este, por no hablar de los inmensos obstáculos que se oponían a su empleo.
 
-Casterbridge, la capital del condado, estaba a doce o quince millas; y aunque en aquellos tiempos, en que se ajusticiaba por robar un caballo, por incendio y por allanar una casa, rara vez pasaban unas sesiones del tribunal sin un ahorcado, no era probable que ella pudiera llegar hasta el cuerpo del criminal sin ayuda. Y el miedo a la cólera de su marido la retraía de decirle a él, o a nadie de los suyos, una sola palabra de lo que Trendle le había sugerido.
+Casterbridge, la capital del condado, estaba a doce o quince millas; y aunque en aquellos tiempos, en que se ajusticiaba por robar un caballo, por incendio y por asaltar una casa, rara vez pasaban unas sesiones del tribunal sin un ahorcado, no era probable que ella pudiera llegar hasta el cuerpo del criminal sin ayuda. Y el miedo a la cólera de su marido la retraía de decirle a él, o a nadie de los suyos, una sola palabra de lo que Trendle le había sugerido.
 
 Durante meses no hizo nada, y sobrellevó su deformidad con la misma paciencia que antes. Pero su naturaleza de mujer, que anhelaba un amor renovado por medio de una belleza renovada (no tenía más que veinticinco años), la espoleaba sin cesar a probar lo que, en todo caso, difícilmente podía hacerle daño. «Lo que vino por un hechizo, por un hechizo se irá, seguro», se decía. Cada vez que su imaginación le pintaba el acto, retrocedía aterrada ante la posibilidad de llevarlo a cabo; luego, las palabras del conjurador, «Le dará un vuelco a la sangre», se le aparecían como susceptibles de una interpretación no menos científica que espantosa; volvía el deseo dominante y la empujaba otra vez.
 

@@ -61,7 +61,7 @@ La cubierta sugiere, sin mostrar una ejecución (normas de publicidad de Amazon)
 |---|---|
 | ISBN | En trámite |
 | Tinta y papel | Blanco y negro, **papel crema** · 6 × 9 in, sin sangrado · acabado mate |
-| Manuscrito | `interior/el-libro-de-los-ajusticiados_interior_6x9.pdf` (**@PAGS@ páginas**) |
+| Manuscrito | `interior/el-libro-de-los-ajusticiados_interior_6x9.pdf` (**204 páginas**) |
 | Cubierta | `cubierta/el-libro-de-los-ajusticiados_cubierta_tapa_dura.pdf`, **lomo provisional** |
 | Precio (Amazon.es) | **24,95 €** tapa dura · **5,99 €** ebook (propuesta, escala DC-2). Otros mercados: pendientes |
 

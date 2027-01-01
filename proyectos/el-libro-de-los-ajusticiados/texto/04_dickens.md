@@ -2,13 +2,13 @@
 
 -->*Charles Dickens,* The Lazy Tour of Two Idle Apprentices, *capítulo IV (1857)*
 
-> *En septiembre de 1857, Charles Dickens y Wilkie Collins recorrieron el norte de Inglaterra y lo contaron a medias en la revista* Household Words, *con los nombres de Francis Goodchild, que no sabe estarse quieto, y Thomas Idle, que no sabe hacer otra cosa y lleva un tobillo lastimado. En una vieja posada de Lancaster, donde aún se sirve tarta nupcial, alguien llama a su puerta. Del capítulo IV se omite el arranque, la charla de sobremesa de los dos ociosos; desde la descripción de la casa hasta el final, el texto va completo.*
+> *En septiembre de 1857, Charles Dickens y Wilkie Collins recorrieron el norte de Inglaterra y lo contaron a medias en la revista* Household Words, *con los nombres de Francis Goodchild, que no sabe estarse quieto, y Thomas Idle, que no sabe hacer otra cosa y lleva un tobillo lastimado. En una vieja posada de Lancaster, donde aún se sirve tarta nupcial, alguien abre una y otra vez su puerta. Se omite el arranque del capítulo, una charla de los dos ociosos; desde la descripción de la casa, el texto va completo.*
 
 La casa era una auténtica casa antigua, de lo más pintoresco, repleta de viejas tallas, de vigas y de entrepaños, con una excelente escalera de otros tiempos y una galería, o escalera alta, separada de ella por una curiosa balaustrada de roble viejo, o de la vieja caoba de Honduras. Era, es y seguirá siendo, por muchos años, una casa notablemente pintoresca; y cierto grave misterio que acechaba en lo hondo de los viejos entrepaños de caoba, como si fueran otros tantos remansos de agua oscura —de la misma, sin duda, que los había rodeado cuando eran árboles—, le daba un aire muy misterioso después de anochecer.
 
 Cuando el señor Goodchild y el señor Idle se apearon a la puerta y entraron en el hermoso y sombrío zaguán, los recibió media docena de ancianos silenciosos, de negro, vestidos todos exactamente igual, que se deslizaron escaleras arriba con el servicial posadero y el camarero —aunque sin que pareciese que les estorbaban, ni que les importase estorbarles o no— y que, al entrar los huéspedes en su gabinete, desfilaron a derecha e izquierda por la vieja escalera. Era entonces pleno día, y un día radiante. Pero el señor Goodchild había dicho, una vez cerrada la puerta: «¿Quién demonios serán esos viejos?». Y después, tanto al salir como al entrar, había notado que no se veía viejo alguno.
 
-Tampoco habían vuelto a aparecer desde entonces los ancianos, ni ninguno de los ancianos. Los dos amigos habían pasado una noche en la casa, y de los ancianos no habían visto nada más. El señor Goodchild, en sus vagabundeos, había mirado por los pasillos y echado ojeadas a las puertas, sin tropezar con viejo alguno; ni parecía tampoco que nadie del establecimiento echase en falta a ningún viejo, ni lo esperase.
+Tampoco habían vuelto a aparecer desde entonces los ancianos, ni ninguno de los ancianos. Los dos amigos habían pasado una noche en la casa, y de los ancianos no habían visto nada más. El señor Goodchild, en sus vagabundeos, había mirado por los pasillos y echado ojeadas por las puertas, sin tropezar con viejo alguno; ni parecía tampoco que nadie del establecimiento echase en falta a ningún viejo, ni lo esperase.
 
 Otra circunstancia singular les llamó la atención. Era que la puerta de su gabinete no se quedaba nunca en paz un cuarto de hora. La abrían con vacilación, la abrían con aplomo, la abrían un poco, la abrían mucho…, y siempre volvían a cerrarla de golpe sin una palabra de explicación. Estaban leyendo, estaban escribiendo, estaban comiendo, estaban bebiendo, estaban charlando, estaban dormitando; la puerta se abría siempre en el momento más inesperado, ellos miraban hacia allí, se cerraba de golpe otra vez, y no se veía a nadie. Cuando esto había sucedido ya cosa de cincuenta veces, el señor Goodchild le había dicho en broma a su compañero:
 
@@ -112,7 +112,7 @@ Así que ya no quedaban más que dos. Los cuales dos eran Él y la hija rubia y 
 
 A la muchacha la formaron en el miedo a él y en la convicción de que no había modo de escapársele. Le enseñaron, desde el principio, a mirarlo como a su futuro marido, como al hombre que tenía que casarse con ella; el destino que le hacía sombra; la certidumbre decretada que jamás podría eludir. La pobre tonta era cera blanca y blanda en manos de los dos, y tomó la forma que quisieron imprimirle. Con el tiempo se endureció. Se volvió parte de ella misma. Inseparable de ella, y no se le podía arrancar sino arrancándole la vida.
 
-Once años vivió en la casa oscura y en su lóbrego jardín. Él sentía celos hasta de la luz y del aire que le llegaban, y la tenían bien encerrada. Cegó las anchas chimeneas, tapó las ventanitas, dejó que la hiedra de recio tronco vagase a su antojo por la fachada, que el musgo se amontonase en los frutales sin podar del jardín de tapias rojas, que la maleza invadiese sus senderos verdes y amarillos. La rodeó de imágenes de pena y desolación. Hizo que la llenaran de miedo a aquel lugar y a las historias que de él se contaban, y que luego, so pretexto de corregirla, la dejaran allí a solas, o la obligaran a andar por él encogida en la oscuridad. Cuando tenía el ánimo más abatido y más lleno de terrores, entonces salía él de alguno de los escondrijos desde donde la acechaba, y se le presentaba como su único amparo.
+Once años vivió en la casa oscura y en su lóbrego jardín. Él sentía celos hasta de la luz y del aire que le llegaban, y la tenían bien encerrada. Cegó las anchas chimeneas, tapó las ventanitas, dejó que la hiedra de recio tronco vagase a su antojo por la fachada, que el musgo se amontonase en los frutales sin podar del jardín de tapias rojas, que la maleza invadiese sus senderos verdes y amarillos. La rodeó de imágenes de pena y desolación. Hizo que la llenaran de miedo a aquel lugar y a las historias que de él se contaban, y que luego, so pretexto de corregírselo, la dejaran allí a solas, o la obligaran a andar por él encogida en la oscuridad. Cuando tenía el ánimo más abatido y más lleno de terrores, entonces salía él de alguno de los escondrijos desde donde la acechaba, y se le presentaba como su único amparo.
 
 Así, por haber sido desde su infancia la única encarnación que la vida le ofrecía del poder de forzar y del poder de aliviar, del poder de atar y del poder de desatar, quedó asegurado su ascendiente sobre la debilidad de ella. Tenía veintiún años y veintiún días cuando él la llevó a la lóbrega casa, Novia de tres semanas, medio lela, asustada y sumisa.
 
@@ -202,7 +202,7 @@ El joven, al zafarse de él, le descargó un golpe con el brazo que le cruzó la
 
 —¡Cómo!
 
-—Me subí a él —dijo el joven, señalando el árbol— por primera vez hace cerca de cuatro años. Me subí para mirarla. La vi. Hablé con ella. Me he subido muchas veces, para verla y escucharla. ¡Era yo un niño, escondido entre las hojas, cuando desde ese mirador me dio esto!
+—Me subí a él —dijo el joven, señalando el árbol— por primera vez hace cerca de cuatro años. Me subí para mirarla. La vi. Hablé con ella. Me he subido muchas veces, por si la veía o la oía. ¡Era yo un niño, escondido entre las hojas, cuando desde ese mirador me dio esto!
 
 Enseñó un mechón de pelo de lino, atado con una cinta de luto.
 
@@ -226,7 +226,7 @@ Conforme cambiaban las estaciones, y cambiaba el árbol, su imaginación percib�
 
 Entretanto, daba vueltas y más vueltas a su Dinero. Andaba en el tráfico negro, en el tráfico del polvo de oro y en casi todos los tráficos secretos que rendían grandes ganancias. En diez años le había dado tantas vueltas a su Dinero que los mercaderes y armadores que trataban con él no mintieron —por una vez— cuando declararon que había aumentado su fortuna en un Mil Doscientos por Ciento.
 
-Poseyó sus riquezas hace cien años, cuando a la gente se la podía perder con facilidad. Había sabido quién era el muchacho porque oyó hablar de la búsqueda que hicieron; pero la cosa se fue apagando, y al muchacho lo olvidaron.
+Poseyó sus riquezas hace cien años, cuando la gente podía perderse con facilidad. Había sabido quién era el muchacho porque oyó hablar de la búsqueda que hicieron; pero la cosa se fue apagando, y al muchacho lo olvidaron.
 
 Diez veces se había repetido la ronda anual de los cambios del árbol desde la noche del entierro a su pie, cuando descargó sobre este lugar una gran tormenta. Estalló a medianoche y estuvo rugiendo hasta el amanecer. La primera noticia que le dio aquella mañana el viejo criado fue que había caído un Rayo en el árbol.
 
@@ -234,7 +234,7 @@ Había hendido el tronco de un modo muy sorprendente, y el tronco yacía en dos 
 
 Pronto empezaron a venir, y en número tan peligroso, que cerró la cancela del jardín y se negó a admitir a nadie más. Pero hubo ciertos hombres de ciencia que viajaron desde lejos para examinar el árbol y, en mala hora, los dejó pasar. ¡Mala peste se los lleve, los dejó pasar!
 
-Querían desenterrar los restos de raíz y examinarlos de cerca, y también la tierra de alrededor. ¡Jamás, mientras él viviera! Le ofrecieron dinero. ¡Ellos! ¡Hombres de ciencia, a los que habría podido comprar por gruesas de un solo plumazo! Volvió a enseñarles la cancela, y le echó la llave y la tranca.
+Querían arrancar de raíz aquellos restos y examinarlos de cerca, y también la tierra de alrededor. ¡Jamás, mientras él viviera! Le ofrecieron dinero. ¡Ellos! ¡Hombres de ciencia, a los que habría podido comprar por gruesas de un solo plumazo! Volvió a enseñarles la cancela, y le echó la llave y la tranca.
 
 Pero estaban empeñados en hacer lo que querían hacer, y sobornaron al viejo criado —un miserable ingrato que se quejaba puntualmente, al recibir el salario, de que le pagaban poco—, y se colaron de noche en el jardín, con linternas, picos y palas, y la emprendieron con el árbol. Él estaba acostado en una habitación de la torre, al otro lado de la casa (la Cámara de la Novia no se había vuelto a ocupar desde entonces), pero no tardó en soñar con picos y palas, y se levantó.
 
@@ -276,13 +276,13 @@ La primera vez que se apareció alguien en la Cámara de la Novia, me fue dado s
 
 Al fin, los rumores de que la habitación andaba turbada por espíritus trajeron a dos hombres que quisieron probar la aventura. Apenas me vi clavado junto al hogar, a medianoche (aparezco allí como si el Rayo me fulminase a la existencia), los oí subir la escalera. Después los vi entrar. Uno era un hombre intrépido, alegre, activo, en la flor de la vida, de unos cuarenta y cinco años; el otro, unos doce años más joven. Traían provisiones en una cesta, y botellas. Los acompañaba una moza con leña y carbón para encender la lumbre. Cuando la hubo encendido, el hombre intrépido, alegre y activo la acompañó por la galería que hay delante del cuarto, para verla bajar sin tropiezo la escalera, y volvió riendo.
 
-Echó la llave, examinó la cámara, puso el contenido de la cesta en la mesa, delante del fuego, bien ajeno a que yo estaba en mi puesto señalado del hogar, a su lado mismo; y llenó los vasos, y comió y bebió. Su compañero hizo otro tanto, y estaba tan animado y tan seguro como él; aunque era él quien llevaba la voz cantante. Cuando hubieron cenado, dejaron unas pistolas sobre la mesa, se volvieron hacia el fuego y se pusieron a fumar en sus pipas de fabricación extranjera.
+Echó la llave, examinó la cámara, puso el contenido de la cesta en la mesa, delante del fuego, bien ajeno a que yo estaba en mi puesto señalado del hogar, a su lado mismo; y llenó los vasos, y comió y bebió. Su compañero hizo otro tanto, y estaba tan animado y tan seguro como él; aunque era el primero quien llevaba la voz cantante. Cuando hubieron cenado, dejaron unas pistolas sobre la mesa, se volvieron hacia el fuego y se pusieron a fumar en sus pipas de fabricación extranjera.
 
 Habían viajado juntos, habían pasado mucho tiempo juntos y tenían en común temas en abundancia. En medio de la charla y de las risas, el más joven aludió a que el otro estaba siempre dispuesto a cualquier aventura; a aquella o a la que fuese. Él contestó con estas palabras:
 
 —No del todo, Dick; aunque no le tenga miedo a ninguna otra cosa, me tengo miedo a mí mismo.
 
-Su compañero, que parecía ponerse algo torpe, le preguntó en qué sentido. ¿Cómo?
+Su compañero, que parecía ir amodorrándose un poco, le preguntó en qué sentido. ¿Cómo?
 
 —Pues así —replicó él—. Hay aquí un Fantasma que desmentir. ¡Bien! No respondo de lo que haría mi fantasía si estuviese aquí solo, ni de las jugarretas que podrían hacerme mis sentidos si me tuvieran para ellos solos. Pero en compañía de otro hombre, y sobre todo de Dick, me avendría a plantar cara a todos los Fantasmas de que se haya hablado en el universo.
 
@@ -292,7 +292,7 @@ Su compañero, que parecía ponerse algo torpe, le preguntó en qué sentido. ¿
 
 Faltaban pocos minutos para la Una. Al más joven se le había caído la cabeza al hacer su última observación, y ahora se le cayó más.
 
-—¡Despierto, Dick! —dijo el otro alegremente—. Las primeras horas son las peores.
+—¡Despierto, Dick! —dijo el otro alegremente—. Las horas de la madrugada son las peores.
 
 Lo intentó, pero la cabeza volvió a caérsele.
 
@@ -308,7 +308,7 @@ De nada sirvió ponerse detrás de la silla del durmiente y sacudirlo. Sonó la 
 
 Solo a él me vi obligado a referir mi historia, sin esperanza de provecho. Solo para él fui un espantoso fantasma que hacía una confesión del todo inútil. Preveo que siempre será lo mismo. Los dos hombres vivos que han de venir juntos a liberarme no vendrán nunca. Cuando aparezca, los sentidos de uno de los dos estarán presos del sueño; ni me verá ni me oirá; mi comunicación se hará siempre a un oyente solitario, y nunca servirá de nada. ¡Ay de mí! ¡Ay! ¡Ay!
 
-Mientras los Dos ancianos, con estas palabras, se retorcían las manos, le cruzó por la mente al señor Goodchild, como un disparo, que se hallaba en la terrible situación de estar prácticamente a solas con el espectro, y que la inmovilidad del señor Idle se explicaba porque un hechizo lo había dormido a la Una. En el terror de este descubrimiento repentino, que le produjo un espanto indescriptible, forcejeó con tanta fuerza por soltarse de los cuatro hilos de fuego que los partió, después de haberlos estirado hasta un grosor considerable. Libre ya de sus ataduras, cogió en brazos al señor Idle del sofá y se precipitó con él escaleras abajo.
+Mientras los Dos ancianos, con estas palabras, se retorcían las manos, le cruzó por la mente al señor Goodchild, como un disparo, que se hallaba en la terrible situación de estar prácticamente a solas con el espectro, y que la inmovilidad del señor Idle se explicaba porque un hechizo lo había dormido a la Una. En el terror de este descubrimiento repentino, que le produjo un espanto indescriptible, forcejeó con tanta fuerza por soltarse de los cuatro hilos de fuego que los partió, después de haberlos estirado a gran distancia. Libre ya de sus ataduras, cogió en brazos al señor Idle del sofá y se precipitó con él escaleras abajo.
 
 ***
 

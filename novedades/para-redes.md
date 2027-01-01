@@ -512,3 +512,16 @@ atribuirla a un artista.
   3. Antes de empezar, pruebe a mover un dedo.
 - Los casos de 1896 son «según la prensa de la época»: no presentarlos como hechos probados. «El enterrado vivo» es «atribuido a» John Galt.
 - **Portada** (propuesta): `proyectos/el-libro-de-los-enterrados-vivos/cubierta/el-libro-de-los-enterrados-vivos_portada_ebook.jpg`.
+
+
+## El libro de los ajusticiados · Archivo Arcano XIX, propuesto (envío a KDP: semana del 14 al 20 de marzo de 2027)
+
+- **Formato**: tapa dura (204 págs.) y ebook, con láminas de Goya, Piranesi y Callot. Cubierta, precio, volumen y subtítulo **pendientes de aprobación; no publicar todavía**.
+- **Sinopsis breve**: Un cirujano le pide a un condenado el último favor de su vida. La cabeza de Charlotte Corday se ruboriza en la mano del verdugo. Un oficial enseña con orgullo la máquina que escribe la sentencia. Cuentos del
+  patíbulo, de Balzac y Dumas a Dickens, Hardy y Kafka.
+- **Ganchos para redes:**
+  1. En estos cuentos, lo peor lo hacen siempre personas con un cargo.
+  2. En 1795 los médicos franceses discutían en serio si una cabeza cortada sabe que lo está. Dumas tomó nota.
+  3. Kafka trabajaba en un instituto de seguros y sabía cómo se redacta un informe. Por eso da tanto miedo.
+- **Con tacto**: nada de imágenes de ejecuciones (la lámina de Raffet, nunca). No adelantar el final de Bierce, Villiers ni Hardy.
+- **Portada** (propuesta): `proyectos/el-libro-de-los-ajusticiados/cubierta/el-libro-de-los-ajusticiados_portada_ebook.jpg`.

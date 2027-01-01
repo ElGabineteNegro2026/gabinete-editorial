@@ -10,10 +10,10 @@
 
 ## 1-1-2027 · Producción nocturna
 - **Sumario cerrado**, el de la ficha: Balzac, Larra, Dumas (dos), Dickens, Villiers (dos), Hardy, Bierce y Kafka. **Documento del archivo**: páginas de las *Memorias de los Sanson*.
-- **Texto completo** (≈ @PAL@ palabras), traducción propia del francés, el inglés y el alemán; Larra, con la ortografía al día. En selección: las memorias de los Sanson; de Dickens, el cuento con su marco. Revisión independiente:
+- **Texto completo** (≈ 59.500 palabras), traducción propia del francés, el inglés y el alemán; Larra, con la ortografía al día. En selección: las memorias de los Sanson; de Dickens, el cuento con su marco. Revisión independiente:
   `notas_traduccion/revision_*.md`.
 - **8 láminas** (`laminas/CREDITOS.md`): Goya (dos), Piranesi, Callot, Raffet, Müller, el príncipe Ruperto y Van de Velde.
-- **Maqueta: @PAGS@ páginas**, DOCX y EPUB; comprobado que no falta ningún párrafo.
+- **Maqueta: 204 páginas**, DOCX y EPUB; comprobado que no falta ningún párrafo.
 - **Cubierta** (1 imagen de OpenAI), lomo **provisional**. Prólogo (borrador), apéndice y `kdp.md`.
 
 ## Pendiente del responsable (EJ-74)

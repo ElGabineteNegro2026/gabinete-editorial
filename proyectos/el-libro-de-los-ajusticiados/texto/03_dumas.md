@@ -1,5 +1,7 @@
 ## LA BOFETADA A CHARLOTTE CORDAY
 
+@lamina laminas/03_raffet_un-verdugo.jpg | Auguste Raffet, *Un verdugo* (dibujo, h. 1848)
+
 -->*Alexandre Dumas, «Le Soufflet de Charlotte Corday»,* Les Mille et Un Fantômes *(1849), cap. V*
 
 > *Alexandre Dumas (1802-1870) reunió en* Los mil y un fantasmas *las historias que cuentan, una tras otra, los comensales del señor Ledru, alcalde de Fontenay-aux-Roses, el 1 de septiembre de 1831. Esa tarde un cantero, Jacquemin, se ha entregado a la justicia: ha decapitado a su mujer y jura que la cabeza, posada sobre un saco de yeso, le ha hablado. El narrador es el propio Dumas. Durante la sobremesa se discute si las cabezas cortadas sienten.*
@@ -196,19 +198,19 @@ Desde las dos de la tarde había ocupado mi puesto cerca de la estatua de la Lib
 
 A las cuatro estalló la tormenta; fue en ese mismo momento, según dicen, cuando Charlotte subió a la carreta.
 
-Habían ido a buscarla a su prisión cuando un joven pintor estaba ocupado en hacer su retrato. La muerte, celosa, parecía querer que nada sobreviviera de la muchacha, ni siquiera su imagen.
+Habían ido a buscarla a su prisión cuando un joven pintor le estaba haciendo el retrato. La muerte, celosa, parecía querer que nada sobreviviera de la muchacha, ni siquiera su imagen.
 
 La cabeza estaba bosquejada en el lienzo y, ¡cosa extraña!, cuando entró el verdugo, el pintor iba por aquel lugar del cuello que la hoja de la guillotina se disponía a cortar.
 
 Brillaban los relámpagos, caía la lluvia, retumbaba el trueno; pero nada había podido dispersar al populacho curioso; los muelles, los puentes, las plazas estaban atestados; los rumores de la tierra casi cubrían los rumores del cielo. Aquellas mujeres a las que se llamaba con el nombre enérgico de *lamedoras de guillotina* la perseguían con maldiciones. Oía yo aquellos rugidos venir hacia mí como se oyen los de una catarata. Mucho antes de que se pudiera divisar nada, la multitud onduló; por fin, como un navío fatal, apareció la carreta, que surcaba el oleaje, y pude distinguir a la condenada, a la que no conocía, a la que no había visto jamás.
 
-Era una hermosa joven de veintisiete años, con unos ojos magníficos, una nariz de dibujo perfecto, unos labios de regularidad suprema. Iba en pie, con la cabeza erguida, no tanto por aparentar que dominaba a aquella multitud como porque las manos, atadas a la espalda, la obligaban a llevar así la cabeza. La lluvia había cesado; pero, como la había soportado durante las tres cuartas partes del camino, el agua que había corrido sobre ella dibujaba en la lana húmeda los contornos de su cuerpo encantador; se diría que salía del baño. La camisa roja con que la había vestido el verdugo daba un aspecto extraño, un esplendor siniestro, a aquella cabeza tan altiva y tan enérgica. En el momento en que llegaba a la plaza, cesó la lluvia, y un rayo de sol, deslizándose entre dos nubes, vino a jugar en sus cabellos, que hizo resplandecer como una aureola. En verdad se lo juro: aunque había detrás de aquella joven un homicidio, acción terrible aun cuando vengue a la humanidad, y aunque yo detestaba aquel homicidio, no habría sabido decir si lo que veía era una apoteosis o un suplicio. Al divisar el cadalso palideció; y aquella palidez se hizo notar, sobre todo, a causa de la camisa roja que le subía hasta el cuello; pero casi enseguida hizo un esfuerzo, acabó de volverse hacia el cadalso y lo miró sonriendo.
+Era una hermosa joven de veintisiete años, con unos ojos magníficos, una nariz de dibujo perfecto, unos labios de regularidad suprema. Iba en pie, con la cabeza erguida, no tanto por aparentar que dominaba a aquella multitud como porque las manos, atadas a la espalda, la obligaban a llevarla así. La lluvia había cesado; pero, como la había soportado durante las tres cuartas partes del camino, el agua que había corrido sobre ella dibujaba en la lana húmeda los contornos de su cuerpo encantador; se diría que salía del baño. La camisa roja con que la había vestido el verdugo daba un aspecto extraño, un esplendor siniestro, a aquella cabeza tan altiva y tan enérgica. En el momento en que llegaba a la plaza, cesó la lluvia, y un rayo de sol, deslizándose entre dos nubes, vino a jugar en sus cabellos, que hizo resplandecer como una aureola. En verdad se lo juro: aunque había detrás de aquella joven un homicidio, acción terrible aun cuando vengue a la humanidad, y aunque yo detestaba aquel homicidio, no habría sabido decir si lo que veía era una apoteosis o un suplicio. Al divisar el cadalso palideció; y aquella palidez se hizo notar, sobre todo, a causa de la camisa roja que le subía hasta el cuello; pero casi enseguida hizo un esfuerzo, acabó de volverse hacia el cadalso y lo miró sonriendo.
 
 La carreta se detuvo; Charlotte saltó a tierra sin permitir que la ayudaran a bajar, y luego subió los peldaños del cadalso, resbaladizos por la lluvia que acababa de caer, tan deprisa como se lo permitían el largo de la camisa, que le arrastraba, y el estorbo de las manos atadas. Al sentir que la mano del ejecutor se posaba en su hombro para arrancarle el pañuelo que le cubría el cuello, palideció por segunda vez, pero al instante una última sonrisa vino a desmentir aquella palidez, y por sí misma, sin que la ataran a la infame báscula, en un impulso sublime y casi gozoso, pasó la cabeza por la horrenda abertura. La cuchilla se deslizó; la cabeza, separada del tronco, cayó sobre la plataforma y rebotó. Fue entonces, escuche bien esto, doctor, escuche bien esto, poeta, fue entonces cuando uno de los criados del verdugo, llamado Legros, agarró aquella cabeza por los cabellos y, por una vil adulación a la multitud, le dio una bofetada. Pues bien, yo les digo que a aquella bofetada la cabeza enrojeció; yo la vi, la cabeza, no la mejilla, ¿me oyen bien?, no solo la mejilla golpeada, sino las dos mejillas, y con un rubor igual, porque la sensibilidad vivía en aquella cabeza, y se indignaba de haber sufrido un ultraje que no figuraba en la sentencia.
 
 También el pueblo vio aquel rubor, y tomó el partido de la muerta contra el vivo, de la ajusticiada contra el verdugo. Pidió allí mismo venganza de aquella indignidad, y allí mismo el miserable fue entregado a los gendarmes y conducido a la cárcel.
 
-—Esperen —dijo el señor Ledru, que vio que el doctor quería hablar—, esperen, que no es todo.
+—Esperen —dijo el señor Ledru, que vio que el doctor quería hablar—, esperen, que eso no es todo.
 
 Quería yo saber qué sentimiento había podido llevar a aquel hombre al acto infame que había cometido. Me informé del lugar en que se hallaba; pedí permiso para visitarlo en la Abadía, donde lo habían encerrado, lo obtuve y fui a verlo.
 
@@ -230,6 +232,8 @@ Ya sabía todo lo que quería saber; salí perseguido por una idea: que, en efec
 
 ## SOLANGE
 
+@lamina laminas/03b_muller_el-llamamiento.jpg | Charles-Louis Müller, *El llamamiento de las últimas víctimas del Terror* (óleo, h. 1850)
+
 -->*Alexandre Dumas, «Solange» y «Albert»,* Les Mille et Un Fantômes *(1849), caps. VI y VII*
 
 > *Continúa la velada de Fontenay-aux-Roses y continúa el relato del señor Ledru, en el punto mismo en que lo dejaba la historia anterior: sale de la prisión de la Abadía, en pleno Terror, después de hablar con el criado del verdugo. Dumas repartió esta segunda historia en dos capítulos, titulados con los nombres de sus protagonistas; aquí se reúnen en un solo relato, sin supresión alguna. La nota al pie que defiende la oportunidad de tan crudo asunto es del propio autor.*
@@ -250,7 +254,7 @@ La mujer, por su parte, me vio y, al advertir por mi traje que yo no era del tod
 
 —¡Miren, aquí está precisamente el señor Albert, a quien conozco! Él les dirá que soy de verdad la hija de la comadre Ledieu, la lavandera.
 
-Y al mismo tiempo la pobre mujer, toda pálida y temblorosa, me asió del brazo y se aferró a mí como el náufrago a la tabla de salvación.
+Y al mismo tiempo la pobre mujer, muy pálida y temblorosa, me asió del brazo y se aferró a mí como el náufrago a la tabla de salvación.
 
 —La hija de la comadre Ledieu, todo lo que tú quieras; pero no tienes carta de civismo, buena moza, ¡y vas a seguirnos al cuerpo de guardia!
 
@@ -280,7 +284,7 @@ Y había en aquella respuesta, dada con voz temblorosa, una burla imperceptible 
 
 —Pues bien, hoy es día de sesión en los Cordeleros; vamos hasta allí.
 
-—Vamos hasta allí —dijo el sargento—. Ciudadanos *sans-culottes*, adelante, ¡marchen!
+—Vamos hasta allí —dijo el sargento—. Ciudadanos *sans-culottes*, ¡de frente, marchen!
 
 El club de los Cordeleros se reunía en el antiguo convento de los Cordeleros, en la calle de l’Observance; llegamos en un instante. Ya en la puerta, arranqué una página de mi cartera, escribí unas palabras a lápiz y se las entregué al sargento, invitándolo a llevárselas a Danton mientras nosotros quedábamos en manos del cabo y de la patrulla.
 
@@ -342,7 +346,7 @@ Hicimos todo aquel camino sin haber cambiado una palabra.
 
 Eso sí, a los rayos de la luna, que brillaba en todo su esplendor, había podido examinarla a mi gusto.
 
-Era una criatura encantadora, de veinte a veintidós años, morena, con grandes ojos azules, más ingeniosos que melancólicos, una nariz fina y recta, unos labios burlones, unos dientes como perlas, unas manos de reina, unos pies de niña; y todo ello, bajo el traje vulgar de la hija de la comadre Ledieu, había conservado un aire aristocrático que, con buen motivo, había despertado la suspicacia del bravo sargento y de su belicosa patrulla.
+Era una criatura encantadora, de veinte a veintidós años, morena, con grandes ojos azules, más chispeantes que melancólicos, una nariz fina y recta, unos labios burlones, unos dientes como perlas, unas manos de reina, unos pies de niña; y todo ello, bajo el traje vulgar de la hija de la comadre Ledieu, había conservado un aire aristocrático que, con buen motivo, había despertado la suspicacia del bravo sargento y de su belicosa patrulla.
 
 Al llegar a la puerta nos detuvimos, y nos miramos un instante en silencio.
 
@@ -386,7 +390,7 @@ Al llegar a la puerta nos detuvimos, y nos miramos un instante en silencio.
 
 —¿Y su padre?
 
-—No tengo secretos para usted, mi querido señor Albert, mientras esos secretos sean míos; pero los secretos de mi padre no son los míos. Mi padre se esconde por su lado, a la espera de una ocasión para emigrar. Es todo lo que puedo decirle.
+—No tengo secretos para usted, mi querido señor Albert, mientras esos secretos sean míos; pero los secretos de mi padre no son los míos. Mi padre se esconde por su cuenta, a la espera de una ocasión para emigrar. Es todo lo que puedo decirle.
 
 —Y usted, ¿qué piensa hacer?
 
@@ -460,7 +464,7 @@ Y pronunció estas palabras con una adorable expresión de gratitud anticipada. 
 
 —¡De maravilla! Ya verá cómo Solange acaba siendo mi único y verdadero nombre.
 
-—¿Su hora?
+—¿A qué hora?
 
 —La misma a la que nos hemos encontrado hoy. Las diez, si le parece.
 
@@ -564,9 +568,9 @@ Los dos nos habíamos adelantado a la hora. De un salto me planté a su lado.
 
 —¡A mi padre!
 
-—Sí, en calidad de secretario. Una vez en la Vendée, su padre empeña a Marceau su palabra de no servir contra Francia y, una noche, gana un campamento vandeano; de la Vendée pasa a Bretaña, a Inglaterra. Cuando esté instalado en Londres, le escribe a usted; yo le consigo un pasaporte, y va a reunirse con él en Londres.
+—Sí, en calidad de secretario. Una vez en la Vendée, su padre empeña a Marceau su palabra de no servir contra Francia y, una noche, gana un campamento vandeano; de la Vendée pasa a Bretaña, a Inglaterra. Cuando esté instalado en Londres, le escribe a usted; yo le consigo un pasaporte, y usted va a reunirse con él en Londres.
 
-—¡Mañana! —exclamó Solange—. ¡Que mi padre se marcharía mañana!
+—¡Mañana! —exclamó Solange—. ¡Mi padre se marcharía mañana!
 
 —Es que no hay tiempo que perder.
 
@@ -642,7 +646,7 @@ El padre y la hija se miraron.
 
 —¿Me acompaña usted hasta allí?
 
-—Lo seguiré por detrás, para poder traer a la señorita cuando haya entrado usted.
+—Los seguiré a cierta distancia, para poder acompañar a la señorita a la vuelta, cuando haya entrado usted.
 
 —¿Y cómo sabrá Marceau que soy el hombre del que le ha hablado?
 
@@ -678,7 +682,7 @@ Al cabo de diez minutos volvió a abrirse la puerta.
 
 —¡Oh!, desde luego que iré. ¿Su padre no le ha dicho nada para mí?
 
-—Le da las gracias por su carta, que aquí tiene, y le ruega que me envíe con él lo antes que le sea posible.
+—Le da las gracias por su carta, que aquí tiene, y le ruega que me envíe con él lo antes posible.
 
 —Será cuando usted quiera, Solange —respondí con el corazón encogido.
 
@@ -748,7 +752,7 @@ Sin embargo, no había renunciado al propósito que me había venido a raíz de 
 
 —Sea —dijo el doctor—, pero volvamos a los experimentos. Estoy impaciente por llegar a esa famosa cabeza que habló.
 
-Creí oír como un suspiro que se escapaba del pecho del señor Ledru. En cuanto a ver su rostro, era imposible. La noche era completa.
+Creí oír como un suspiro que se escapaba del pecho del señor Ledru. En cuanto a ver su rostro, era imposible. La oscuridad era completa.
 
 —Sí —dijo—, en efecto, me aparto del asunto, doctor; volvamos a mis experimentos.
 
@@ -760,7 +764,7 @@ El foso estaba cubierto de tablas.
 
 Una de aquellas tablas giró bajo el pie de un niño de ocho o diez años, que cayó en el horrendo foso y se ahogó en él.
 
-Ni que decir tiene que me guardé mucho de contar a Solange en qué ocupaba el tiempo los días en que no la veía; por lo demás, debo confesar que al principio había sentido una repugnancia tan fuerte por aquellos pobres despojos humanos que me había espantado el dolor añadido que mis experimentos sumaban quizá al suplicio. Pero, en fin, me había dicho que aquellos estudios a los que me entregaba se hacían en provecho de la sociedad entera, visto que, si alguna vez conseguía que una asamblea de legisladores compartiera mis convicciones, quizá lograra que se aboliera la pena de muerte.
+Ni que decir tiene que me guardé mucho de contar a Solange en qué ocupaba el tiempo los días en que no la veía; por lo demás, debo confesar que al principio había sentido una repugnancia tan fuerte por aquellos pobres despojos humanos que me había espantado el dolor posterior que mis experimentos añadían quizá al suplicio. Pero, en fin, me había dicho que aquellos estudios a los que me entregaba se hacían en provecho de la sociedad entera, visto que, si alguna vez conseguía que una asamblea de legisladores compartiera mis convicciones, quizá lograra que se aboliera la pena de muerte.
 
 A medida que mis experimentos daban resultados, los consignaba en una memoria.
 
@@ -862,7 +866,7 @@ Luego salieron sin cerrar la puerta, que empezó a golpear contra el marco y a d
 
 Los oí desenganchar el caballo, cerrar el cementerio y marcharse, dejando el volquete lleno de cadáveres.
 
-Había tenido muchas ganas de irme con ellos; pero, no sé por qué, algo me retenía en mi sitio, todo estremecido. Desde luego, no tenía miedo; pero el ruido de aquel viento, el azote de aquella lluvia, el grito de aquellos árboles que se retorcían, los silbidos de aquel aire que hacía temblar mi luz, todo aquello sacudía sobre mi cabeza un vago espanto que, desde la raíz húmeda de mis cabellos, se difundía por todo mi cuerpo.
+Había tenido muchas ganas de irme con ellos; pero, no sé por qué, algo me retenía en mi sitio, estremecido de pies a cabeza. Desde luego, no tenía miedo; pero el ruido de aquel viento, el azote de aquella lluvia, el grito de aquellos árboles que se retorcían, los silbidos de aquel aire que hacía temblar mi luz, todo aquello sacudía sobre mi cabeza un vago espanto que, desde la raíz húmeda de mis cabellos, se difundía por todo mi cuerpo.
 
 De pronto me pareció que una voz dulce y lastimera a un tiempo, una voz que salía del recinto mismo de la capillita, pronunciaba el nombre de Albert.
 

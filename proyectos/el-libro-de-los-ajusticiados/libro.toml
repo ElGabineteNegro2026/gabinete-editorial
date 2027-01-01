@@ -15,7 +15,7 @@ creditos_obra = [
   "Thomas Hardy: «The Withered Arm» (1888)",
   "Ambrose Bierce: «An Occurrence at Owl Creek Bridge» (1890)",
   "Franz Kafka: «In der Strafkolonie» (1919)",
-  "Henri-Clément Sanson: «Sept générations d’exécuteurs. Mémoires des Sanson» (1862-1863), selección",
+  "Henri-Clément Sanson: «Sept générations d’exécuteurs. Mémoires des Sanson» (1862-1863), selección; la carta al «Thermomètre du jour», según G. Lenotre, «La Guillotine» (1920)",
 ]
 traduccion = "Traducción: El Gabinete Negro"
 capitulos_en_impar = false
@@ -24,7 +24,7 @@ capitulos_en_impar = false
 papel = "crema"
 
 [cubierta_maestra]
-paginas = 240
+paginas = 204
 volumen = "XIX"
 autores = "Kafka · Dumas · Dickens|Hardy · Balzac · Villiers · Bierce"
 titulo = "~El libro de los|Ajusticiados"   # título grande (norma del 30-12-2026)

@@ -1,5 +1,7 @@
 ## UN REO DE MUERTE
 
+@lamina laminas/02_goya_el-agarrotado.jpg | Francisco de Goya, *El agarrotado* (aguafuerte, 1778-1780)
+
 -->*Mariano José de Larra, «Un reo de muerte» (1835)*
 
 > *Mariano José de Larra (1809-1837) firmó como «Fígaro» los artículos que hicieron de él el gran periodista del romanticismo español. Este apareció en la* Revista Mensajero, *en marzo de 1835, en plena guerra carlista y bajo la censura de prensa, y pasó después a sus obras completas. No es un cuento: es la crónica de una ejecución pública en la plazuela de la Cebada de Madrid. Se reproduce íntegro; solo se han modernizado la ortografía, la acentuación y la puntuación.*
@@ -25,7 +27,7 @@ En tan críticos instantes, sin embargo, rara vez desmiente cada cual su vida en
 
 Llegada la hora fatal, entonan todos los presos de la cárcel, compañeros de destino del sentenciado, y sus sucesores acaso, una salve en un compás monótono, y que contrasta singularmente con las jácaras y coplas populares, inmorales e irreligiosas, que momentos antes componían, juntamente con las preces de la religión, el ruido de los patios y calabozos del espantoso edificio. El que hoy canta esa salve se la oirá cantar mañana.
 
-En seguida, la cofradía vulgarmente dicha de la Paz y Caridad recibe al reo, que, vestido de una túnica y un bonete amarillos, es trasladado atado de pies y manos sobre un animal que, sin duda por ser el más útil y paciente, es el más despreciado, y la marcha fúnebre comienza.
+Enseguida, la cofradía vulgarmente dicha de la Paz y Caridad recibe al reo, que, vestido de una túnica y un bonete amarillos, es trasladado atado de pies y manos sobre un animal que, sin duda por ser el más útil y paciente, es el más despreciado, y la marcha fúnebre comienza.
 
 Un pueblo entero obstruye ya las calles del tránsito. Las ventanas y balcones están coronados de espectadores sin fin, que se pisan, se apiñan y se agrupan para devorar con la vista el último dolor del hombre.
 

@@ -26,3 +26,8 @@ Abierto la noche del 31-12-2026 (producción nocturna). Cada traductor añade al
 - **Sömmering** (Dumas: *Sommering*; Villiers: *Sœmmering*), **Sue** (Villiers: *Süe*): misma grafía en todo el libro, también en 09 y en el apéndice.
 - *valet du bourreau* → criado del verdugo; *aides* → ayudantes; *exécuteur* → ejecutor; *bascule* → báscula; *supplicié* → ajusticiado; *supplice* → suplicio; *la toilette* del condenado → *toilette*, en cursiva; *l'abbé* → el abate; *place de la Révolution* → plaza de la Révolution.
 - Tratamiento de usted en los siglos XVIII y XIX; de vos en la Zaragoza inquisitorial de Villiers.
+
+## Añadido por 04, 06, 07 y 08
+- Verbo de *to hang* → **ahorcar**; *to cut down* → **descolgar**; *reprieve* → **indulto**; *to anatomise* → **disecar** (los cirujanos).
+- Medidas inglesas sin convertir (pies, yardas o varas, millas). Relatos largos dentro de un diálogo: raya al abrir, párrafos siguientes sin comillas, `***` solo donde el original corta.
+- Kafka: «la culpa es siempre indudable» es la fórmula exacta si se cita en el prólogo o en el apéndice; en Hardy, «dar un vuelco la sangre».
