@@ -1,3 +1,7 @@
+# OTROS FANTASMAS DE PRAGA
+
+## Gustav Meyrink y las leyendas del gueto
+
 ## EL PREPARADO ANATÓMICO
 
 -->*Gustav Meyrink, «Das Präparat» (1905)*
@@ -22,7 +26,7 @@ Los dos amigos estaban sentados junto a una ventana de esquina del café Radetzk
 
 —Hum. ¿Y tú crees que el persa pudo realmente asesinar a Axel y…?
 
-—Eso no lo sé, Ottokar, pero tenemos los dos el deber de conciencia de averiguar con certeza qué fue de Axel. ¿Y si aquella vez lo hubieran sumido, con algún veneno, en una mera rigidez cadavérica? ¡Dios mío, lo que insistí con los médicos del Instituto Anatómico, cómo les supliqué que intentaran reanimarlo una vez más! «Pero ¿qué pretende usted?», me decían. «Ese hombre está muerto, eso está claro, y no se puede tocar el cadáver sin permiso del doctor Darasche-Koh». Y me enseñaron el contrato, donde constaba expresamente que Axel vendía su cuerpo, para después de su muerte, a quien en cada momento fuese titular de aquel documento, y que a cambio había recibido ya, en tal y tal fecha, quinientos florines, de los que firmaba recibo.
+—Eso no lo sé, Ottokar, pero tenemos los dos el deber de conciencia de averiguar con certeza qué fue de Axel. ¿Y si aquella vez lo hubieran sumido, con algún veneno, en una simple rigidez parecida a la de la muerte? ¡Dios mío, lo que insistí con los médicos del Instituto Anatómico, cómo les supliqué que intentaran todavía reanimarlo! «Pero ¿qué pretende usted?», me decían. «Ese hombre está muerto, eso está claro, y no se puede tocar el cadáver sin permiso del doctor Darasche-Koh». Y me enseñaron el contrato, donde constaba expresamente que Axel vendía su cuerpo, para después de su muerte, a quien en cada momento fuese titular de aquel documento, y que a cambio había recibido ya, en tal y tal fecha, quinientos florines, de los que firmaba recibo.
 
 —No, es espantoso… Que algo así tenga todavía fuerza de ley en nuestro siglo… Cada vez que lo pienso me entra una rabia que no tiene nombre. ¡Pobre Axel! ¡Si hubiera sospechado que ese persa, su enemigo más encarnizado, podía ser el dueño del contrato! Él siempre pensó que el propio Instituto Anatómico…
 
@@ -86,7 +90,7 @@ De allí, del nicho, sale la cuenta.
 
 ***
 
-Del techo del hueco de la pared, en el extremo de una varilla de cobre, colgaba una cabeza humana de cabellos rubios. La varilla se hundía en mitad de la coronilla. El cuello estaba envuelto, bajo la barbilla, en un chal de seda… y debajo, con la tráquea y los bronquios, los dos lóbulos rojizos de los pulmones. Entre ellos se movía rítmicamente el corazón, enrollado en hilos de oro que bajaban hasta un pequeño aparato eléctrico colocado en el suelo. Las venas, tensas y llenas, subían sangre de dos frascos de cuello delgado.
+Del techo del hueco de la pared, en el extremo de una varilla de cobre, colgaba una cabeza humana de cabellos rubios. La varilla se hundía en mitad de la coronilla. El cuello estaba envuelto, bajo la barbilla, en un chal de seda… y debajo, con la tráquea y los bronquios, los dos lóbulos rojizos de los pulmones. Entre ellos se movía rítmicamente el corazón, rodeado de hilos de oro que bajaban hasta un pequeño aparato eléctrico colocado en el suelo. Las venas, tensas y llenas, hacían subir la sangre de dos frascos de cuello delgado.
 
 Ottokar Dohnal había puesto la vela en una pequeña palmatoria y se aferraba al brazo de su amigo para no caer redondo.
 
@@ -112,7 +116,7 @@ Se le abrieron los labios; la lengua se adelantó con torpeza, se dobló tras lo
 
 *Y cuaaar… rrr… to.*
 
-Luego la boca se cerró y la cara siguió mirando al frente, embobada.
+Luego la boca se cerró y la cara volvió a clavar la vista al frente.
 
 —¡Qué horror! El *cerebro* funciona… vive… ¡Vámonos, vámonos… al aire libre… fuera de aquí! ¡La vela, Sinclair, coge la vela!
 
@@ -166,7 +170,7 @@ Por mucho que me mienta y me invente otras causas, vuelve a aparecer una y otra 
 
 Y adónde lleve ese camino, si a la luz del conocimiento o a un espanto cada vez mayor, no quiero saberlo; solo quiero agarrarme a los breves días de descanso que mi destino me concede hasta la siguiente sacudida.
 
-En Tebas la desenterré de la arena del desierto, la estatuilla, por pura casualidad, con el bastón; y desde el primer momento en que la examiné de cerca me acometió una curiosidad enfermiza por averiguar qué significaba en realidad. ¡Y eso que nunca he tenido tantas ansias de saber!
+En Tebas la desenterré de la arena del desierto, la estatuilla, por pura casualidad, con el bastón; y desde el primer momento en que la examiné de cerca me acometió una curiosidad enfermiza por averiguar qué significaba en realidad. ¡Yo, que nunca he sido tan ávido de saber!
 
 Al principio pregunté a toda clase de investigadores, sin éxito.
 
@@ -256,7 +260,7 @@ Los portales viejísimos apretaban los labios, callados.
 
 Torcí por la calle de los Thun, donde está el palacio de la condesa Morzin.
 
-Allí, en la bruma, se agazapaba una casa estrecha, de solo dos ventanas de ancho, unos muros tísicos y malignos. Ante ella me detuve, sujeto, y sentí que me venía aquel estado de vigilia extrema.
+Allí, en la bruma, se agazapaba una casa estrecha, de solo dos ventanas de ancho, unos muros tísicos y malignos. Algo me retuvo ante ella, y sentí que me venía aquel estado de vigilia extrema.
 
 En casos así obro con la rapidez del rayo, como bajo una voluntad ajena, y apenas sé lo que va a ordenarme el segundo siguiente.
 
@@ -308,7 +312,7 @@ Sentí que iba a desplomarme y me lancé dos, tres pasos hacia la negrura; me sa
 
 Me flaqueaban las rodillas y manoteé como un loco. Entonces ardió ante mí una especie de anillito incandescente: la mecha moribunda de una lámpara de aceite, que al instante siguiente echó una última llamarada humosa.
 
-Salté hacia ella y subí la mecha con dedos temblorosos, y así pude salvar aún una llamita tiznada.
+Salté hacia ella y subí la mecha con dedos temblorosos, y así pude salvar aún una llamita que soltaba hollín.
 
 Luego me di la vuelta de golpe, con la lámpara por delante, como para protegerme.
 
@@ -342,7 +346,7 @@ La dejé caer con un escalofrío y apreté los dientes: ¡afuera, había que sal
 
 Y ya estaba junto a él, a punto de abalanzarme, cuando vi que estaba muerto, amarillo como la cera.
 
-En las manos retorcidas… las uñas, arrancadas. Unos cortes pequeños de bisturí en el pecho y las sienes mostraban que lo habían disecado.
+En las manos retorcidas… las uñas, arrancadas. Unos cortes pequeños de cuchillo en el pecho y las sienes mostraban que lo habían diseccionado.
 
 Quise pasar por su lado, y creo que lo rocé con la mano. En ese mismo instante pareció que resbalaba dos peldaños hacia mí, y de repente estaba en pie, erguido, con los brazos doblados hacia arriba y las manos en la coronilla.
 
@@ -358,7 +362,7 @@ Y llegué a un cuarto mal iluminado; había pipas apoyadas en la pared, y de un 
 
 Un guardia me sostenía.
 
-El comisario, sentado a una mesa, no me miraba; apartaba siempre la vista de mí. Murmuró:
+El comisario, sentado a una mesa, apartaba siempre la vista de mí. Murmuró:
 
 —¿Le ha tomado la filiación?
 
@@ -422,7 +426,7 @@ Sinclair se había levantado y, por toda respuesta, señaló a través del crist
 
 Se veía a un hombre alto y flaco que subía a toda prisa por la calle.
 
-—A veces se nos deslizan por la conciencia unos segundos en que los sucesos más cotidianos nos parecen nuevos de un modo aterrador. ¿A ti también te ocurre de cuando en cuando, Sinclair? Es como si de pronto uno se hubiera despertado y se hubiera vuelto a dormir en el acto, y entretanto, lo que dura un latido, hubiera estado mirando dentro de unos acontecimientos llenos de sentido y de misterio.
+—A veces se nos deslizan por la conciencia unos segundos en que los sucesos más cotidianos nos parecen nuevos de un modo aterrador. ¿A ti también te ocurre de cuando en cuando, Sinclair? Es como si de pronto uno se hubiera despertado y se hubiera vuelto a dormir en el acto, y entretanto, lo que dura un latido, se hubiera asomado a unos acontecimientos llenos de sentido y de misterio.
 
 Sinclair miró con atención a su amigo.
 
@@ -498,7 +502,7 @@ El doctor Kreuzer negó con la cabeza.
 
 ***
 
-Había terminado el número de «Fátima, la perla de Oriente», y los espectadores iban de acá para allá o miraban, por los agujeros de las paredes forradas de paño rojo, un panorama toscamente pintado que representaba el asalto a Delhi.
+Había terminado el número de «Fatme, la perla de Oriente», y los espectadores iban de acá para allá o miraban, por los agujeros de las paredes forradas de paño rojo, un panorama toscamente pintado que representaba el asalto a Delhi.
 
 Otros estaban en silencio ante un ataúd de cristal donde yacía un turco^[Tirador argelino del ejército francés. (*N. del T.*)] moribundo, respirando a duras penas, con el pecho desnudo atravesado por una bala de cañón y los bordes de la herida gangrenados y azulencos.
 
@@ -510,7 +514,7 @@ Tocaba una música sin aliento, a trompicones, de sonidos que, a la vez fuertes 
 
 Olía a cera y a lámparas de aceite humeantes.
 
-—«Número 311: cráneos mágicos Obeah Wanga de los vudúes» —leyó Sinclair en su programa, a modo de explicación, mientras contemplaba con Sebaldus, en un rincón, tres cabezas humanas cortadas que, con infinita fidelidad, la boca y los ojos abiertos de par en par, miraban con expresión horrible desde una pequeña vitrina.
+—«Número 311: cráneos mágicos Obeah Wanga de los vudúes» —leyó Sinclair en su programa, a modo de explicación, mientras contemplaba con Sebaldus, en un rincón, tres cabezas humanas cortadas, de una fidelidad infinita, que, con la boca y los ojos abiertos de par en par, miraban con expresión horrible desde una pequeña vitrina.
 
 —¿Sabes que no son de cera, sino auténticas? —dijo Obereit, asombrado, y sacó una lupa—. Lo que no entiendo es cómo las habrán preparado… Es curioso: toda la superficie del corte del cuello está cubierta de piel, o la piel ha crecido encima. ¡Y no encuentro ninguna costura! Se diría que se han criado sueltas, como calabazas, y que nunca han estado sobre unos hombros humanos… ¡Si se pudiera levantar un poco la tapa de cristal!
 
@@ -518,7 +522,7 @@ Olía a cera y a lámparas de aceite humeantes.
 
 Los dos se miraron, asustados.
 
-—Esperemos que el negro no haya oído nada; hace un segundo estábamos hablando de Daraschekoh —dijo Sinclair al cabo de un rato—. ¿Conseguirá el doctor Kreuzer sonsacar a Fátima? En el peor de los casos habría que invitarla esta noche a una botella de vino. Sigue ahí fuera hablando con ella.
+—Esperemos que el negro no haya oído nada; hace un segundo estábamos hablando de Daraschekoh —dijo Sinclair al cabo de un rato—. ¿Conseguirá el doctor Kreuzer sonsacar a Fatme? En el peor de los casos habría que invitarla esta noche a una botella de vino. Sigue ahí fuera hablando con ella.
 
 Por un momento calló la música, alguien golpeó un gong, y tras una cortina gritó una estridente voz de mujer:
 
@@ -610,15 +614,15 @@ Se oyó cerrarse la puerta; el doctor Kreuzer entró en la sala y se estrecharon
 
 »Yo hice que los detuvieran a todos sin contemplaciones. Congo-Brown confesó que los gemelos, y en general el panóptico entero, se los había regalado Mohammed Daraschekoh en pago de antiguos servicios. Que Vayu y Dhanánjaya eran una criatura doble engendrada por medios artificiales, que el persa había preparado hacía ocho años a partir de un solo niño, el hijo de Thomas Charnoque, sin aniquilar la actividad vital. Que no había hecho más que separar distintas corrientes magnéticas, que todo ser humano posee y que pueden apartarse unas de otras por ciertos métodos secretos, y que después, con ayuda de sustancias animales de reemplazo, había logrado al fin que de un cuerpo salieran dos, con superficies de conciencia y cualidades completamente distintas.
 
-»Que Daraschekoh, en general, dominaba las artes más singulares. Que los tres famosos cráneos Obeah Wanga no eran tampoco otra cosa que restos de experimentos, y que en otro tiempo habían estado vivos, y durante mucho tiempo. Esto lo confirmaron también Fátima, la amante de Congo-Brown, y todos los demás, que por lo demás eran gente inofensiva.
+»Que Daraschekoh, en general, dominaba las artes más singulares. Que los tres famosos cráneos Obeah Wanga no eran tampoco otra cosa que restos de experimentos, y que antes habían estado vivos, y durante mucho tiempo. Esto lo confirmaron también Fatme, la amante de Congo-Brown, y todos los otros, gente, por lo demás, inofensiva.
 
-»Fátima declaró, además, que Congo-Brown era epiléptico, y que en ciertas fases de la luna le entraba una excitación extraña, en la que se figuraba ser él mismo Mohammed Daraschekoh. Que en ese estado se le paraban el corazón y el aliento, y que sus facciones cambiaban, al parecer, de tal modo que uno creía tener delante a Daraschekoh, a quien ella había visto antes a menudo en París. Y, lo que es más, que irradiaba entonces una fuerza magnética tan invencible que, sin pronunciar una sola palabra de mando, podía obligar a cualquiera a imitar en el acto todos los movimientos o contorsiones que él hiciera.
+»Fatme declaró, además, que Congo-Brown era epiléptico, y que en ciertas fases de la luna le entraba una excitación extraña, en la que se figuraba ser él mismo Mohammed Daraschekoh. Que en ese estado se le paraban el corazón y el aliento, y que sus facciones cambiaban, al parecer, de tal modo que uno creía tener delante a Daraschekoh, a quien ella había visto antes a menudo en París. Y, lo que es más, que irradiaba entonces una fuerza magnética tan invencible que, sin pronunciar una sola palabra de mando, podía obligar a cualquiera a imitar en el acto todos los movimientos o contorsiones que él hiciera.
 
 »Que se contagiaba como el baile de San Vito, sin resistencia posible. Que poseía una flexibilidad sin igual y dominaba a la perfección, por ejemplo, todas esas raras contorsiones de los derviches con las que se pueden producir los fenómenos y las alteraciones de conciencia más enigmáticos; se las había enseñado el propio persa, y eran tan difíciles que no hay contorsionista en el mundo capaz de imitarlas.
 
 »En sus viajes de ciudad en ciudad con el gabinete de figuras de cera, había ocurrido también alguna vez que Congo-Brown intentara servirse de esa fuerza magnética para adiestrar así a niños como contorsionistas. Pero a la mayoría se les partía el espinazo, y a los otros les afectaba demasiado al cerebro y se volvían idiotas.
 
-»Nuestros médicos, claro está, menearon la cabeza ante las declaraciones de Fátima, pero lo que sucedió más tarde debió de darles mucho que pensar. Porque Congo-Brown escapó de la sala de interrogatorios por un cuarto contiguo, y cuenta el juez de instrucción que, justo cuando iba a tomar declaración al negro, este se le quedó mirando de pronto e hizo con los brazos unos movimientos extraños. El juez, asaltado por una sospecha, quiso llamar al timbre para pedir ayuda, pero ya había caído en catalepsia: la lengua se le había torcido automáticamente de una manera que ya no podía recordar (el estado aquel, en general, tuvo que empezar por la cavidad bucal), y luego había perdido el conocimiento.
+»Nuestros médicos, claro está, menearon la cabeza ante las declaraciones de Fatme, pero lo que sucedió más tarde debió de darles mucho que pensar. Porque Congo-Brown escapó de la sala de interrogatorios por un cuarto contiguo, y cuenta el juez de instrucción que, justo cuando iba a tomar declaración al negro, este se le quedó mirando de pronto e hizo con los brazos unos movimientos extraños. El juez, asaltado por una sospecha, quiso llamar al timbre para pedir ayuda, pero ya había caído en catalepsia: la lengua se le había torcido automáticamente de una manera que ya no podía recordar (de hecho, aquel estado debió de empezar por la cavidad bucal), y luego había perdido el conocimiento.
 
 —¿Y no se pudo averiguar nada sobre el modo en que Mohammed Daraschekoh consiguió la criatura doble sin matar al niño? —lo interrumpió Sebaldus.
 
@@ -677,9 +681,9 @@ Ariost se pasó los dedos por la larga barba blanca y, como vacilando, por la go
 
 —Le has tocado una herida del corazón, Fortunat —susurró «Baal Schem», el archicensor de la Orden, revestido como los rabinos medievales, y salió de la penumbra de una ventana para acercarse a la mesa, al que había preguntado—. ¡Habla de otra cosa! —Y siguió en voz alta—: ¿Cómo se llamaba este gran maestre en la vida profana?
 
-—El conde Ferdinand Paradies —se apresuró a contestar alguien sentado junto a Ariost, que había entendido la intención y se sumaba al tema—. Sí, nombres ilustres eran los de aquel tiempo, y más aún los de antes. ¡Los condes Spork, Norbert Wrbna, Wenzel Kaiserstein, el poeta Ferdinand van der Roxas! Todos ellos celebraban el «Ghonsla», el rito de logia de los «Hermanos Asiáticos», en el viejo jardín del Ángelus, donde ahora está la central de Correos. Envueltos en el espíritu de Petrarca y de Cola di Rienzo, que también fueron «hermanos» nuestros.
+—El conde Ferdinand Paradies —se apresuró a contestar alguien sentado junto a Ariost, que había entendido la intención y se sumaba al tema—. Sí, nombres ilustres eran los de aquel tiempo, y más aún los de antes. ¡Los condes Spork, Norbert Wrbna, Wenzel Kaiserstein, el poeta Ferdinand van der Roxas! Todos ellos celebraban el «Ghonsla», el rito de logia de los «Hermanos Asiáticos», en el viejo jardín de Angelus, donde ahora está la central de Correos. Envueltos en el espíritu de Petrarca y de Cola di Rienzo, que también fueron «hermanos» nuestros.
 
-—Así es. ¡En el jardín del Ángelus! Llamado así por Angelus de Florentia, médico de cámara del emperador Carlos IV, en cuya casa halló asilo Rienzo hasta que lo entregaron al papa —intervino con celo el «escriba» Ismael Gneiting—. ¿Y sabéis también que los «Sat-Bhais», los antiguos Hermanos Asiáticos, fundaron incluso Praga y… y… y Allahabad; en suma, todas esas ciudades cuyo nombre viene a significar «el umbral»? ¡Dios del cielo, qué hazañas, qué hazañas!
+—Así es. ¡En el jardín de Angelus! Llamado así por Angelus de Florentia, médico de cámara del emperador Carlos IV, en cuya casa halló asilo Rienzo hasta que lo entregaron al papa —intervino con celo el «escriba» Ismael Gneiting—. ¿Y sabéis también que los «Sat-Bhais», los antiguos Hermanos Asiáticos, fundaron incluso Praga y… y… y Allahabad; en suma, todas esas ciudades cuyo nombre viene a significar «el umbral»? ¡Dios del cielo, qué hazañas, qué hazañas!
 
 »Y todo, todo se ha hecho humo, se ha volatilizado.
 
@@ -715,7 +719,7 @@ Volvió a tomar la palabra Ismael Gneiting, y habló de los dogmas olvidados de 
 
 De las graves y sombrías profecías que, con el tiempo, se habían cumplido todas, todas, letra por letra y frase por frase, hasta hacer desesperar a cualquiera de la libre voluntad de los vivos; y de la «Carta Sellada de Praga», la última reliquia auténtica que la Orden poseía aún.
 
-—¡Curioso! Quien por imprudente quiera abrirla, esa *sealed letter from Prague*, antes de que el tiempo se cumpla, ese… ¿cómo dice el original, «lord Kelwyn»? —Ismael Gneiting volvió la mirada, interrogante, a un hermano viejísimo que estaba sentado enfrente, hundido e inmóvil en un sillón tallado y dorado—. *¡Ese se pierde antes de empezar!* Las tinieblas devorarán su rostro y no lo devolverán…
+—¡Curioso! Quien por indiscreto quiera abrirla, esa *sealed letter from Prague*, antes de que el tiempo se cumpla, ese… ¿cómo dice el original, «lord Kelwyn»? —Ismael Gneiting volvió la mirada, interrogante, a un hermano viejísimo que estaba sentado enfrente, hundido e inmóvil en un sillón tallado y dorado—. *¡Ese se pierde antes de empezar!* Las tinieblas devorarán su rostro y no lo devolverán…
 
 —«La mano del destino ocultará sus rasgos en el reino de la forma hasta el Día del Juicio» —completó despacio el anciano, moviendo a cada palabra la cabeza calva, como si quisiera dar a las sílabas una fuerza particular—, «y borrará su cara del mundo de los contornos. Invisible será su semblante, ¡invisible para siempre! *Encerrado como el fruto en la nuez…*», como el fruto en la nuez.
 
@@ -823,7 +827,7 @@ Las manos del que hablaba temblaban como con fiebre y derramaron el vino que que
 
 »A intervalos regulares, con la puntualidad de un reloj, me llegaban sus informes sobre ciertos experimentos fisiológicos y de vivisección que él, «para expiar culpas ajenas y por el bien de la ciencia», practicaba en el pequeño Manuel, que no era hijo *suyo*, «como yo mismo había admitido con mi silencio»; que practicaba como en un ser más ajeno a su corazón que cualquier animal de laboratorio.
 
-»Y las fotografías que adjuntaba confirmaban la espantosa verdad de sus palabras. Cuando llegaba una de esas cartas y la tenía delante, cerrada, creía que iba a tener que meter las manos en las llamas para acallar la horrible tortura que me desgarraba al pensar que de nuevo iba a saber de horrores nuevos y mayores.
+»Y las fotografías que adjuntaba confirmaban la espantosa verdad de sus palabras. Cuando llegaba una de esas cartas y la tenía delante, cerrada, creía que iba a tener que meter las manos en las llamas para acallar la horrible tortura que me desgarraba al pensar que otra vez iba a enterarme de horrores nuevos y mayores.
 
 »Solo la esperanza de descubrir al fin, al fin, el verdadero paradero de Kassekanari, y de poder liberar a la pobre víctima, me apartó del suicidio.
 
@@ -857,7 +861,7 @@ Los hermanos de la logia se habían puesto en pie de un salto y miraban fijament
 
 ***
 
-»*¡Pero eso no puede, no puede, no puede ser!* ¡El crimen, todo ese remordimiento interminable, para nada! ¿Verdad? —gritó de repente Ariost, como un demente—. ¿Verdad, hermanos, decidme, verdad que «Corvinus» es hijo mío, mi vivo retrato?
+—*¡Pero eso no puede, no puede, no puede ser!* ¡El crimen, todo ese remordimiento interminable, para nada! ¿Verdad? —gritó de repente Ariost, como un demente—. ¿Verdad, hermanos, decidme, verdad que «Corvinus» es hijo mío, mi vivo retrato?
 
 Los hermanos bajaron la vista, azorados, y no consiguieron que la mentira les pasara de los labios.
 
@@ -949,7 +953,7 @@ Por puertas de pisos abiertas y cuartos vacíos y sin ventanas siguieron a tient
 
 Por fin fueron a parar a una estancia donde, por lo visto, tenían que esperar, porque la voz se había callado y ya nadie contestaba a sus preguntas.
 
-No se oía nada.
+Nada se movía.
 
 ***
 
@@ -983,7 +987,7 @@ Pareció que, con las últimas palabras, la voz sin timbre se acercaba flotando,
 
 —Pero, Trixie, no puedo hacer semejante ridículo; seguro que ya se está pensando que tenemos miedo todos.
 
-Y, resuelto, echó a andar hacia la masa blanquecina, para desaparecer con ella, al instante, tras la puerta del tapizado, en las tinieblas.
+Y, resuelto, echó a andar hacia la masa blanquecina, y al instante desapareció con ella tras la puerta del tapizado, en las tinieblas.
 
 Beatrix gimoteaba, llena de angustia, y los jóvenes intentaban por todos los medios infundirle ánimo.
 
@@ -1047,7 +1051,7 @@ Muchos se lanzaron como locos a buscar con qué salvarlo; trozos de sillas, list
 
 Antes habría saltado un bloque de granito.
 
-Otros corrían por las estancias oscuras, y gritaban, y buscaban sin fruto al albino; destrozaban lo que se les ponía por delante, maldecían su nombre, caían al suelo en la oscuridad y se herían y ensangrentaban a golpes.
+Otros corrían por las estancias oscuras, y gritaban, y buscaban sin fruto al albino; destrozaban lo que se les ponía por delante, maldecían su nombre, caían al suelo en la oscuridad y se golpeaban hasta hacerse sangre.
 
 ***
 

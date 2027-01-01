@@ -1,5 +1,5 @@
 # Archivo Arcano XVIII (propuesto) · tapa dura + ebook. Título aprobado el 31-12-2026. Envío: 21-27 feb. 2027.
-# Todos los autores, fallecidos antes de 1946 (Tebb y Vollum, por confirmar). Fuentes: fuente/. Traducciones propias.
+# Todos los autores, fallecidos antes de 1946 (Tebb, 1917; Vollum, 1902). Fuentes: fuente/. Traducciones propias.
 coleccion = "archivo-arcano"
 titulo = "El libro de los enterrados vivos"
 subtitulo = "Catalepsias, criptas y ataúdes arañados"
@@ -23,19 +23,21 @@ capitulos_en_impar = false
 papel = "crema"
 
 [cubierta_maestra]
-paginas = 240
+paginas = 182
 volumen = "XVIII"
 autores = "Poe · Zola · Balzac|Maupassant · Corelli · Feijoo"
 titulo = "~El libro de los|Enterrados|vivos"   # título grande (norma del 30-12-2026)
 margen_titulo = 0.95
-cuerpo_menor = 26
-cuerpos_titulo = [51, 51]
+cuerpo_menor = 24
+cuerpos_titulo = [44, 44]
 aire_lineas = 0.08
+ancla_ilustracion = 0.6
 escala_ilustracion = 0.90
 fundido_arriba = 0.06
 subtitulo = "Catalepsias, criptas y ataúdes arañados"
 lomo = "El libro de los enterrados vivos"
-ilustracion = "cubierta/ilustracion_portada.png"
-gancho = "Todos lloran. Nadie mira si respira."
+ilustracion = "cubierta/ilustracion_portada.png"   # montaje: la imagen original, con la franja central de tierra acortada
+ilustracion_contra = "cubierta/ilustracion_contra.png"
+gancho = "Todos lloran. ¿Respira?"
 aire_subtitulo = 0.14
-sinopsis = "PENDIENTE"
+sinopsis = "Un hombre oye llorar a su mujer, oye atornillar la tapa y no puede mover un dedo. Un marido manda tapiar un armario delante de su esposa, que jura que dentro no hay nadie. Un conde despierta en la cripta de sus antepasados, en una Nápoles que muere de cólera.\n\nDurante dos siglos, Europa tuvo miedo de despertar dentro del ataúd. Aquí están los cuentos que lo contaron, de Balzac y Poe a Zola y Maupassant, y los documentos de quienes lo tomaron en serio, con láminas de Harry Clarke, Wiertz y Vallotton."

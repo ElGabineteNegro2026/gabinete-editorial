@@ -23,3 +23,11 @@ Abierto el 31-12-2026 (producción nocturna). Cada traductor añade al final (co
 ## Añadidos de 01 (Leppin)
 - Topónimos fijados: Vinohrady (Weinberge), Vyšehrad, Petřín (Hasenburg/Laurenziberg), Olšany (Wolschan), Pankrác, Podskalí, František, plaza de la Ciudad Vieja (Altstädter Ring), plaza de Carlos (Karlsplatz), calle de Fernando (Ferdinandsstraße), Mercado de la Fruta (Obstmarkt), calle de las Espuelas (Spornergasse).
 - Saneamiento del barrio judío (*Assanation*): «saneamiento», ya con nota al pie en 01, libro primero, II; no repetirla. Panoptikum = gabinete de figuras de cera. Kreuzer y heller, en redonda e invariables.
+
+## Añadidos de 02 (Meyrink) y 03 (*Sippurim*) · 1-1-2027
+- Títulos de 03: EL GOLEM · LA CALLE DE PINCHAS · EL KADDISH ANTES DE KOL NIDRÉ. En el texto corrido, «gólem» (con tilde y en redonda) para la criatura.
+- *Sippurim*: se usa la Volksausgabe de Jakob B. Brandeis (Praga, 1888); la colección la fundó Wolf Pascheles (1847).
+- Lugares: Hradčany; Escalera del Castillo (Schloßstiege); Torre del Hambre (Hungerturm); calle de los Thun (Thunsche Gasse); plaza de la Ciudad Vieja (Altstädter Ring); iglesia y patio de Týn (Teinkirche, Teinhof); Sinagoga Vieja-Nueva (Altneu-Synagoge); la Judería (Judenstadt); calle de los Judíos (Judengasse); calle de los Rabinos; calle de la Carpa (Karpfengasse).
+- Judaísmo: rabí Löw (el Alto Rabí Löw), *shem*, *shabes* (yidis; «sábado» en la narración), *kaddish*, *Kol Nidré*, *Yom Kipur* (Día de la Expiación), *séder*, *rav*, reb, *parnés*, *almemor*, el Arca, *jasid*. La jota española representa la *ch/ḥ*.
+- Notas del autor original: `(*N. del A.*)`; las nuestras: `(*N. del T.*)`.
+- Fechas de Meyrink: «Das Präparat», 1905 (*Orchideen*); los otros tres, 1908 (*Wachsfigurenkabinett*).

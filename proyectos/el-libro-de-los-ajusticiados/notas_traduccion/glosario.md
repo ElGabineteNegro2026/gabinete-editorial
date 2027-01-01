@@ -21,3 +21,8 @@ Abierto la noche del 31-12-2026 (producción nocturna). Cada traductor añade al
 01 `01_balzac.md` EL VERDUGO (1830) · 02 `02_larra.md` UN REO DE MUERTE (1835) · 03 `03_dumas.md` LA BOFETADA A CHARLOTTE CORDAY · SOLANGE (1849; caps. V-VII) · 04 `04_dickens.md` LA CÁMARA DE LA NOVIA (1857) ·
 05 `05_villiers.md` EL SECRETO DEL CADALSO (1883) · LA TORTURA POR LA ESPERANZA (1888) · 06 `06_hardy.md` EL BRAZO MARCHITO (1888) · 07 `07_bierce.md` UN SUCESO EN EL PUENTE SOBRE EL RÍO OWL (1890) ·
 08 `08_kafka.md` EN LA COLONIA PENITENCIARIA (1919) · 09 `09_documento.md` DOCUMENTO DEL ARCHIVO (memorias o crónicas de ejecuciones, siglo XIX; ≈ 3.500 palabras)
+
+## Añadidos del traductor de 01, 02, 03 y 05 (31-12-2026)
+- **Sömmering** (Dumas: *Sommering*; Villiers: *Sœmmering*), **Sue** (Villiers: *Süe*): misma grafía en todo el libro, también en 09 y en el apéndice.
+- *valet du bourreau* → criado del verdugo; *aides* → ayudantes; *exécuteur* → ejecutor; *bascule* → báscula; *supplicié* → ajusticiado; *supplice* → suplicio; *la toilette* del condenado → *toilette*, en cursiva; *l'abbé* → el abate; *place de la Révolution* → plaza de la Révolution.
+- Tratamiento de usted en los siglos XVIII y XIX; de vos en la Zaragoza inquisitorial de Villiers.

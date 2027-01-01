@@ -1,5 +1,7 @@
 ## LA MUERTE DE OLIVIER BÉCAILLE
 
+@lamina laminas/05_vallotton_los-porteadores.jpg | Félix Vallotton, *Los porteadores del ataúd* (xilografía, 1892)
+
 -->*Émile Zola, «La Mort d'Olivier Bécaille» (1879)*
 
 > *Émile Zola (1840-1902) publicó esta novela corta en 1879 y la reunió con otras en el volumen* Naïs Micoulin, *que el editor Charpentier puso a la venta en París en 1884. El maestro del naturalismo aplica al más fantástico de los miedos el método de sus grandes novelas: la pensión barata, la vecina que manda, la prisa de los empleados, el precio de las cosas. Cuenta el propio interesado, en primera persona y sin alzar la voz. Se traduce íntegra.*

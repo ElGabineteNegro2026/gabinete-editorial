@@ -9,8 +9,8 @@ isbn = "En trámite"
 creditos_obra = [
   "Contenido y títulos originales:",
   "Paul Leppin: «Severins Gang in die Finsternis. Ein Prager Gespensterroman» (1914)",
-  "Gustav Meyrink: «Das Präparat», «Die Pflanzen des Dr. Cinderella», «Das Wachsfigurenkabinett» y «Der Albino» (1903-1908)",
-  "Leyendas de «Sippurim» (ed. de Wolf Pascheles, Praga, 1847 y ss.): L. Weisel, «Der Golem» y «Die Pinchasgasse»; S. Kohn, «Der Kadisch vor Col-Nidre in der Altneu-Synagoge»",
+  "Gustav Meyrink: «Das Präparat», «Die Pflanzen des Dr. Cinderella», «Das Wachsfigurenkabinett» y «Der Albino» (1905-1908)",
+  "Leyendas de «Sippurim», colección fundada por Wolf Pascheles (Praga, 1847; reedición de 1888): L. Weisel, «Der Golem» y «Die Pinchasgasse»; S. Kohn, «Der Kadisch vor Col-Nidre in der Altneu-Synagoge»",
 ]
 traduccion = "Traducción: El Gabinete Negro"
 capitulos_en_impar = false

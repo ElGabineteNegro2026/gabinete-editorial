@@ -1,5 +1,7 @@
 ## EL ENTERRADO VIVO
 
+@lamina laminas/02_debucourt_entierro-nocturno.jpg | Philibert-Louis Debucourt, *Entierro nocturno junto a una pirámide* (aguada, sin fecha)
+
 -->*Atribuido a John Galt, «The Buried Alive» (1821)*
 
 > *Se publicó sin firma en octubre de 1821, en la* Blackwood's Edinburgh Magazine, *revista que haría del terror contado en primera persona una de sus especialidades. Salió encajado entre unas cartas de Coleridge y una balada burlesca, con una fila de asteriscos delante y otra detrás, como un fragmento arrancado de un relato mayor. Suele atribuirse al novelista escocés John Galt (1779-1839), aunque nada en la página lo confirma. Se traduce íntegro.*

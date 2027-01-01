@@ -1,5 +1,7 @@
 ## EL ENTIERRO PREMATURO
 
+@lamina laminas/04_clarke_el-entierro-prematuro.jpg | Harry Clarke, ilustración para «The Premature Burial» (*Tales of Mystery and Imagination*, Londres, 1923)
+
 -->*Edgar Allan Poe, «The Premature Burial» (1844)*
 
 > *Edgar Allan Poe (1809-1849) publicó este relato en 1844 y lo recogió al año siguiente, el 14 de junio de 1845, en las columnas del* Broadway Journal. *Empieza como un artículo de prensa: el autor alega casos, cita lugares y fechas, apela a los médicos. El entierro en vida ronda también otros cuentos suyos, de «Berenice» a «La caída de la Casa Usher», pero solo aquí es el asunto declarado, tratado de frente y con nombre propio. Se ofrece en traducción nueva e íntegra.*

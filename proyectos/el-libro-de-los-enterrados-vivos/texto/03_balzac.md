@@ -1,5 +1,7 @@
 ## LA GRANDE BRETÈCHE
 
+@lamina laminas/03_gonzaga_mausoleo-subterraneo.jpg | Pietro di Gottardo Gonzaga, *Mausoleo subterráneo* (aguada, 1780-1790)
+
 -->*Honoré de Balzac, «La Grande Bretèche» (1832)*
 
 > *Honoré de Balzac (1799-1850) publicó esta historia a comienzos de la década de 1830 y la incorporó después a* La comedia humana *como remate de* Otro estudio de mujer, *de donde procede el texto que aquí se traduce, íntegro. La cuenta de madrugada, en una sobremesa parisina, el doctor Horace Bianchon, el médico que recorre buena parte de aquel ciclo de novelas. El escenario es una casa abandonada a orillas del Loir, junto a Vendôme, ciudad que Balzac conocía bien: en su colegio pasó interno seis años de la infancia.*

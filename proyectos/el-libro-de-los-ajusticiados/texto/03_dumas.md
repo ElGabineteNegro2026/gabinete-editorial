@@ -2,7 +2,7 @@
 
 -->*Alexandre Dumas, «Le Soufflet de Charlotte Corday»,* Les Mille et Un Fantômes *(1849), cap. V*
 
-> *Alexandre Dumas (1802-1870) reunió en* Los mil y un fantasmas *las historias que cuentan, una tras otra, los comensales del señor Ledru, alcalde de Fontenay-aux-Roses, el 1 de septiembre de 1831. Esa tarde un cantero, Jacquemin, se ha entregado a la justicia: ha decapitado a su mujer y jura que la cabeza, posada sobre un montón de yeso, le ha hablado. El narrador es el propio Dumas. Durante la sobremesa se discute si las cabezas cortadas sienten.*
+> *Alexandre Dumas (1802-1870) reunió en* Los mil y un fantasmas *las historias que cuentan, una tras otra, los comensales del señor Ledru, alcalde de Fontenay-aux-Roses, el 1 de septiembre de 1831. Esa tarde un cantero, Jacquemin, se ha entregado a la justicia: ha decapitado a su mujer y jura que la cabeza, posada sobre un saco de yeso, le ha hablado. El narrador es el propio Dumas. Durante la sobremesa se discute si las cabezas cortadas sienten.*
 
 Como todo lo que había en casa del señor Ledru, aquella mesa tenía su carácter.
 
@@ -760,7 +760,7 @@ El foso estaba cubierto de tablas.
 
 Una de aquellas tablas giró bajo el pie de un niño de ocho o diez años, que cayó en el horrendo foso y se ahogó en él.
 
-Ni que decir tiene que me guardé mucho de contar a Solange en qué ocupaba el tiempo los días en que no la veía; por lo demás, debo confesar que al principio había sentido una repugnancia tan fuerte por aquellos pobres despojos humanos que me había espantado el dolor añadido que mis experimentos sumaban quizá al suplicio. Pero, en fin, me había dicho que aquellos estudios a los que me entregaba se hacían en provecho de la sociedad entera, visto que, si llegaba alguna vez a compartir mis convicciones con una asamblea de legisladores, quizá lograra que se aboliera la pena de muerte.
+Ni que decir tiene que me guardé mucho de contar a Solange en qué ocupaba el tiempo los días en que no la veía; por lo demás, debo confesar que al principio había sentido una repugnancia tan fuerte por aquellos pobres despojos humanos que me había espantado el dolor añadido que mis experimentos sumaban quizá al suplicio. Pero, en fin, me había dicho que aquellos estudios a los que me entregaba se hacían en provecho de la sociedad entera, visto que, si alguna vez conseguía que una asamblea de legisladores compartiera mis convicciones, quizá lograra que se aboliera la pena de muerte.
 
 A medida que mis experimentos daban resultados, los consignaba en una memoria.
 
@@ -810,7 +810,7 @@ Bajé del coche; pero, en lugar de irme por mi lado, me quedé clavado en el mis
 
 Me pareció que Solange me llamaba; pero todas aquellas lágrimas, todas aquellas vacilaciones podían llamar la atención. Tuve el fatal valor de no volverme.
 
-Regresé a casa desesperado. Pasé el día escribiendo a Solange; por la noche le envié un volumen.
+Regresé a casa desesperado. Pasé el día escribiendo a Solange; por la noche le envié un tomo entero.
 
 Acababa de hacer echar mi carta al correo cuando recibí una suya.
 
@@ -858,7 +858,7 @@ Uno era aquel mismo Legros al que había visitado en la cárcel; el otro era un 
 
 Y, con una risa repugnante, aquellos dos asalariados de la muerte dejaron su saco en el rincón, cerca del antiguo altar, a mi izquierda, delante de mí.
 
-Luego salieron sin cerrar la puerta, que empezó a golpear contra el marco y a dejar pasar bocanadas de viento que hacían vacilar la llama de mi vela, que subía pálida y, por así decirlo, moribunda, a lo largo de su mecha ennegrecida.
+Luego salieron sin cerrar la puerta, que empezó a golpear contra el marco y a dejar pasar bocanadas de viento que hacían vacilar la llama de mi vela, alzada, pálida y, por así decirlo, moribunda, a lo largo de su mecha ennegrecida.
 
 Los oí desenganchar el caballo, cerrar el cementerio y marcharse, dejando el volquete lleno de cadáveres.
 

@@ -1,8 +1,10 @@
 ## DOCUMENTOS DEL ARCHIVO: CASOS DE ENTIERRO PREMATURO
 
+@lamina laminas/08_wiertz_el-entierro-precipitado.jpg | Antoine Wiertz, *El entierro precipitado* (óleo, 1854)
+
 -->*William Tebb y Edward Perry Vollum,* Premature Burial and How It May Be Prevented *(1896). Selección*
 
-> *El reformador William Tebb (1830-1917) y el coronel Edward Perry Vollum (muerto en 1902), médico del ejército de los Estados Unidos, reunieron en 1896 cientos de noticias de enterrados vivos y de muertos que volvieron a tiempo. Las tomaron de revistas médicas, periódicos, libros antiguos y cartas. Son casos «según la prensa de la época»: muchos no se pueden comprobar, y algunos tienen toda la traza de la leyenda. Se traduce una selección, ordenada por asuntos; cada caso va íntegro y con la fuente que da el libro.*
+> *El reformador William Tebb (1830-1917) y el coronel Edward Perry Vollum (muerto en 1902), médico del ejército de los Estados Unidos, reunieron en 1896 cientos de noticias de enterrados vivos y de muertos que volvieron a tiempo. Las tomaron de revistas médicas, periódicos, libros antiguos y cartas. Son casos «según la prensa de la época»: muchos no se pueden comprobar, y algunos tienen toda la traza de la leyenda. Se traduce una selección, ordenada por asuntos: cada caso va completo y con la fuente que da el libro; solo se han abreviado las frases de enlace.*
 
 Comentando algunos casos reales de entierro prematuro, *The Lancet* del 17 de marzo de 1866 dice, en la página 295:
 
@@ -45,20 +47,6 @@ De Köppen,^[Heinrich Friedrich Köppen, autor de una compilación de casos de e
 De un discurso del doctor Brewer ante los administradores de beneficencia de St. George, recogido por *The Lancet* el 2 de junio de 1866, página 611:
 
 «Me quedo corto si digo que he conocido una veintena de casos de personas a las que se creía muertas y que se reanimaron. No hace muchos meses, a un amigo mío, párroco de una feligresía de las afueras, su médico lo declaró muerto. Se arregló el lecho y se dejó la habitación en su silencio. Su hija había vuelto a entrar y estaba sentada a los pies, y el solemne doblar de la campana de su propia iglesia vibraba en la cámara, cuando una mano descorrió la cortina cerrada y del ocupante de la cama salió una voz: “Elizabeth, querida, ¿por quién dobla esa campana?”. La respuesta de la hija fue, acaso, desafortunada: “*Por ti, papá*”».
-
-***
-
-De una carta de Cassandra M…, publicada en el *Daily Chronicle* de Londres el 24 de septiembre de 1895:
-
-«Señor: A la interesante correspondencia sobre los enterrados vivos querría añadir lo que sigue, que oí directamente de labios de una persona que, de no ser por la fidelidad de su marido, habría aumentado, probablemente, el número. La conocí muy bien. Era hija de un médico de mi ciudad natal, y su marido, profesor de música; contaré el suceso, tanto como lo recuerdo, con sus propias palabras. Decía: “En los primeros tiempos de mi matrimonio me espantaba la idea de que se cometiera algún error acerca de mi muerte, y rogué a mi marido que, si me sobrevivía, velara él mismo mi cuerpo, y me lo prometió. Algún tiempo después me sobrevino un terrible ataque de fiebre, al que siguió un agotamiento completo, y yo, según creyeron los que me asistían, me morí; así que me amortajaron para el entierro. Mi buen marido fue fiel a su promesa, y él y mi hermana velaron el cadáver, y durante la noche percibieron alguna señal de que la vida volvía; y, por supuesto, se emplearon los medios para reanimarme”.
-
-»No puedo asegurar cuántos años vivió después, pero en la época de la que hablo había criado una familia de cuatro hijos y una hija, y llegó a edad avanzada».
-
-***
-
-Dice el doctor Moore Russell Fletcher en su obra *Suspended Animation*, página 26:
-
-«En junio de 1869, una muchacha de Cleveland, Ohio, cayó enferma y, al cabo de una breve dolencia, murió, y la amortajaron para el entierro; pero, como su madre insistía en que no estaba muerta, se hicieron durante algún tiempo esfuerzos por volverla a la vida, aunque en vano. La madre, sin embargo, se negó a dejar que la enterraran; y al quinto día de la fecha fijada para el funeral la despertó un portazo, y así se recobró. Declaró que, durante la mayor parte de los ocho días que pasó allí tendida, estuvo consciente y oyó lo que se decía, aunque era del todo incapaz de hacer el menor movimiento».
 
 ***
 
@@ -135,20 +123,6 @@ Del *Undertakers' Journal*, 22 de agosto de 1893:
 El 2 de julio de 1896, el autor visitó la tumba de madam Blunden, en el cementerio de Basingstoke, Hampshire, la cual, según la inscripción (hoy borrada), fue enterrada viva. El siguiente relato aparece en *The Uncertainty of the Signs of Death* [La incertidumbre de las señales de la muerte], del cirujano M. Cooper, Londres, 1746, páginas 78 y 79:
 
 «En Basingstoke, en Hampshire, no hace muchos años, una dama de buena reputación y fortuna cayó enferma y, según todas las apariencias, murió mientras su marido estaba de viaje en Londres. Se despachó enseguida un mensajero al caballero, que volvió de inmediato y ordenó todo lo necesario para que se la enterrase con decoro. Así, al tercer día de su supuesto fallecimiento, la enterraron en la capilla del Espíritu Santo, a las afueras de la ciudad, en una cripta perteneciente a la familia, sobre la cual hay una escuela para niños pobres, dotada por un caballero caritativo en el reinado de Eduardo VI. Sucedió al día siguiente que los muchachos, mientras jugaban, oyeron un ruido en la cripta, y uno de ellos corrió a contárselo al maestro, el cual, no dando crédito a sus palabras, le soltó un sopapo y lo mandó a sus quehaceres; pero, como los demás muchachos vinieron con el mismo cuento, se despertó su curiosidad, de modo que mandó llamar en el acto al sacristán y abrió la cripta y el ataúd de la señora, a la que hallaron a punto de expirar. Se emplearon todos los medios posibles para devolverle la vida, pero en vano, porque en su agonía se había arrancado a mordiscos las uñas de los dedos y se había desgarrado la cara y la cabeza hasta tal extremo que, a pesar de todos los cuidados que se le prodigaron, murió a las pocas horas entre tormentos indecibles».
-
-***
-
-El *Sunday Times* de Londres del 30 de diciembre de 1838 contiene lo que sigue:
-
-«No hace mucho ocurrió un espantoso caso de inhumación prematura en Tonneins, en el Bajo Garona. Sobre la fosa de la víctima, un hombre en la flor de la vida, no se habían echado más que unas paletadas de tierra cuando se oyó un ruido confuso que salía del ataúd. El sepulturero, aterrado más allá de toda ponderación, huyó al instante en busca de ayuda, y transcurrió algún tiempo antes de su regreso, cuando la multitud, que para entonces se había congregado en gran número en torno a la fosa, insistió en que se abriera el ataúd. En cuanto se quitaron las primeras tablas se comprobó, sin sombra de duda, que habían inhumado vivo a su ocupante. Tenía el rostro horriblemente contraído por la agonía que había sufrido; y, en sus forcejeos, el desdichado había sacado por completo los brazos de la mortaja, en la que se los habían sujetado con firmeza. Un médico que se hallaba en el lugar le abrió una vena, pero no salió sangre. El infeliz estaba fuera del alcance de la ciencia».
-
-***
-
-El señor Oscar F. Shaw, abogado, de Broadway, 145, Nueva York, proporcionó al autor los pormenores del siguiente caso, del que tenía conocimiento personal:
-
-«En el año 1851, o hacia él, Virginia M'Donald, que hasta entonces había vivido con su padre en Catharine Street, en la ciudad de Nueva York, murió en apariencia y fue enterrada en el cementerio de Greenwood, en Brooklyn.
-
-»Después del entierro, su madre declaró que creía que la hija no estaba muerta cuando la enterraron, y se mantuvo con obstinación en su creencia. La familia intentó de varias maneras convencer a la madre de la muerte de su hija, y llegó a recurrir con ese fin a la burla; pero la madre insistió tanto tiempo y con tanto ahínco en que a su hija la habían enterrado viva que al fin la familia consintió en que se exhumara el cuerpo; y entonces, con horror, lo descubrieron tendido de costado, con las manos llenas de terribles mordiscos y todas las señales de un entierro prematuro».
 
 ***
 
@@ -248,7 +222,7 @@ El caso siguiente es instructivo, porque se exhumó a la víctima sin orden del 
 
 ->**Médicos equivocados**<-
 
-El doctor Johnson, de St. Charles, Illinois, declaró, en presencia del doctor Tanner y ante un numeroso público reunido en el Harrison's Hall de Minneapolis, que de joven lo había postrado una fiebre. Se desvaneció y quedó, en apariencia, muerto. El médico que lo asistía dijo que estaba muerto. Su padre, incrédulo y desconfiado, se negó a enterrarlo. En ese estado, muerto en apariencia, yació catorce días. El médico de cabecera llevó a otros médicos para que examinaran aquel cuerpo que parecía sin vida, y todos afirmaron sin reservas: «Está muerto». Unos catorce médicos, entre ellos muchos profesores eminentes, examinaron el cuerpo, y no hubo ambigüedad alguna en la expresión de su dictamen: el muchacho estaba muerto. Pero el padre seguía haciendo oídos sordos a todas las súplicas para que se preparase el cuerpo para la sepultura. Al fin se soliviantó la opinión pública. El inspector de sanidad y otros funcionarios de la ciudad, en ejercicio de su cargo y por consejo de los médicos, exigieron de manera perentoria que se inhumara el cuerpo sin demora. Al decimocuarto día, el padre cedió bajo protesta; se hicieron los preparativos para el funeral, y entonces las emociones del sujeto, que aún vivía y tenía conciencia de todo lo que pasaba a su alrededor, fueron tan intensas que se convirtieron en el instrumento de su liberación. Despertó del trance.
+El doctor Johnson, de St. Charles, Illinois, declaró, en presencia del doctor M. S. Tanner (que lo cuenta en una carta al *New York Times* del 18 de enero de 1880) y ante un numeroso público reunido en el Harrison's Hall de Minneapolis, que de joven lo había postrado una fiebre. Se desvaneció y quedó, en apariencia, muerto. El médico que lo asistía dijo que estaba muerto. Su padre, incrédulo y desconfiado, se negó a enterrarlo. En ese estado, muerto en apariencia, yació catorce días. El médico de cabecera llevó a otros médicos para que examinaran aquel cuerpo que parecía sin vida, y todos afirmaron sin reservas: «Está muerto». Unos catorce médicos, entre ellos muchos profesores eminentes, examinaron el cuerpo, y no hubo ambigüedad alguna en la expresión de su dictamen: el muchacho estaba muerto. Pero el padre seguía haciendo oídos sordos a todas las súplicas para que se preparase el cuerpo para la sepultura. Al fin se soliviantó la opinión pública. El inspector de sanidad y otros funcionarios de la ciudad, en ejercicio de su cargo y por consejo de los médicos, exigieron de manera perentoria que se inhumara el cuerpo sin demora. Al decimocuarto día, el padre cedió bajo protesta; se hicieron los preparativos para el funeral, y entonces las emociones del sujeto, que aún vivía y tenía conciencia de todo lo que pasaba a su alrededor, fueron tan intensas que se convirtieron en el instrumento de su liberación. Despertó del trance.
 
 ***
 
@@ -344,7 +318,7 @@ Del mismo artículo de 1869, acerca de las peticiones presentadas al Senado fran
 
 ->**Las casas de espera**<-
 
-Los países de lengua alemana han ido más lejos que ningún otro en esta dirección humanitaria, *al reconocer la muerte aparente como un peligro especial contra el que la ley debe precaver*, a fin de evitar los entierros en vida. Con este propósito han establecido, junto a los cementerios, depósitos mortuorios en los que se coloca a los muertos en apariencia, bajo la observación de médicos y vigilantes. Allí se ponen los cuerpos sobre unas mesas, vestidos con su ropa de diario, entre luz, calor y ventilación, y rodeados de plantas y de ofrendas de flores. Así se los guarda de cuarenta y ocho a setenta y dos horas, a menos que la descomposición sobrevenga antes o que la muerte se haya debido a una enfermedad infecciosa. Se concede una demora mayor si la solicita el médico de cabecera o algún miembro interesado de la familia. A los dedos se atan unos cordones que comunican con una campanilla de alarma, en la convicción de que el menor movimiento del cuerpo alertaría al vigilante, que está en una sala contigua. Sin duda estos depósitos han salvado a cierto número de personas de ser enterradas vivas; pero el sistema puede mejorarse si se prolonga la observación hasta que la muerte sea segura, porque la experiencia demuestra que ningún límite fijo de tiempo puede aplicarse a todos los casos de trance y de catalepsia, que son las causas principales de la muerte aparente.
+Los países de lengua alemana han ido más lejos que ningún otro en esta dirección humanitaria, *al reconocer la muerte aparente como un peligro especial contra el que la ley debe precaver*, a fin de evitar los entierros en vida. Con este propósito han establecido, junto a los cementerios, depósitos mortuorios de espera en los que se coloca a los muertos en apariencia, bajo la observación de médicos y vigilantes. Allí se ponen los cuerpos sobre unas mesas, vestidos con su ropa de diario, entre luz, calor y ventilación, y rodeados de plantas y de ofrendas de flores. Así se los guarda de cuarenta y ocho a setenta y dos horas, a menos que la descomposición sobrevenga antes o que la muerte se haya debido a una enfermedad infecciosa. Se concede una demora mayor si la solicita el médico de cabecera o algún miembro interesado de la familia. A los dedos se atan unos cordones que comunican con una campanilla de alarma, en la convicción de que el menor movimiento del cuerpo alertaría al vigilante, que está en una sala contigua. Sin duda estos depósitos han salvado a cierto número de personas de ser enterradas vivas; pero el sistema puede mejorarse si se prolonga la observación hasta que la muerte sea segura, porque la experiencia demuestra que ningún límite fijo de tiempo puede aplicarse a todos los casos de trance y de catalepsia, que son las causas principales de la muerte aparente.
 
 En la actualidad, la ciudad de Múnich está construyendo en el cementerio del Sur un depósito de coste muy elevado, que superará en suntuosidad cuanto se ha intentado hasta ahora en Alemania en su género. No desmerecerá de los edificios públicos de la ciudad.
 

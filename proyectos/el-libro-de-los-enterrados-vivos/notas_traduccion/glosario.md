@@ -28,3 +28,10 @@ Abierto el 31-12-2026 (producción nocturna). Cada traductor añade al final (co
 - *Croque-mort, undertaker's man* → «hombre / empleado de la funeraria»; *bière* → «féretro» (para distinguir de *cercueil*, «ataúd»); *galvanic battery* → «batería galvánica».
 - *Monsieur / madame* + apellido → «el señor / la señora» (Balzac, Zola). En Poe se dejan en francés, porque así están en el original inglés.
 - La leyenda de la dama de la sortija (ladrón que corta el dedo y despierta a la muerta) es el asunto de Maupassant: si aparece en Tebb o en Feijoo, no contarla en notas ni en el prólogo.
+
+## Añadidos de los textos 01, 07 y 08
+- En Feijoo, las notas de la casa se firman (*N. del E.*); en los demás, (*N. del T.*).
+- Vesalio, Escoto, Asclepíades, Aviola y el cardenal Espinosa se cuentan en Feijoo (01) y no se repiten en Tebb (08).
+- Las sortijas robadas tienen apartado propio en 08, «Salvados por los ladrones», que va después de Maupassant (06).
+- La edición de 1896 de Tebb y Vollum no describe ataúdes de seguridad: no atribuírselos en prólogo, apéndice ni contracubierta.
+- Fechas: William Tebb (1830-1917); Edward Perry Vollum (muerto en 1902, sin año de nacimiento localizado).
