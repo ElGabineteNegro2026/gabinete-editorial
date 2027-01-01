@@ -1,5 +1,5 @@
 # Drácula: Los manuscritos perdidos · Archivo Arcano IV · reedición
-- **Fase**: revisión del responsable (1-1-2027). Interior de 522 págs., cubierta aprobada, DOCX, EPUB, ficha KDP y A+ preparados. Libro ya publicado: 522 págs., ISBN 9798167979758, ASIN B0HQJNHR8H.
+- **Fase**: enviado a KDP, en revisión de Amazon (1-1-2027). Interior de 522 págs., cubierta aprobada, DOCX, EPUB, ficha KDP y A+ preparados. Libro ya publicado: 522 págs., ISBN 9798167979758, ASIN B0HQJNHR8H.
 - **Decisiones del responsable**: 1-1-2027, empezar la reedición; no buscar el origen de la traducción, solo revisarla y plantear mejoras.
 - **Plan del responsable (1-1-2027, 13:53)**: cotejar y corregir todo el libro con el tono de la casa; revisión obligatoria (estilo y
   cotejo de control); prólogo, apéndices, notas y créditos; maqueta (máximo 550 págs.) y cubierta; A+. Se mantienen las notas
@@ -11,5 +11,5 @@
   y `scripts/aplus.py`.
 - **Aprobada su publicación (responsable, 1-1-2027, 17:29)**: «Adelante, sube los cambios a la web y a KDP. Y crea el contenido A+».
   - Web: actualizada el 1-1-2027. A+ (tapa dura y ebook): enviado a Amazon el 1-1-2027; pendiente de aprobación.
-  - KDP: cubierta y portada cargadas, sin guardar; faltan el interior y el EPUB, que elige el responsable en su navegador.
+  - KDP: tapa dura y ebook **enviados a Amazon el 1-1-2027, 19:28**, con la IA declarada en «Sí» (decisión del responsable) y los precios sin cambios; en revisión, hasta 72 h. Al aprobarse el ebook, Amazon rehace el audiolibro (lo revisa el responsable) y actualiza las traducciones de Kindle Translate.
 - **Permiso de los facsímiles (McFarland, 2008)**: confirmado por el responsable el 1-1-2027. Ebook: 3,99 €.
