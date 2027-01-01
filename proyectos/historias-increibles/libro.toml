@@ -2,13 +2,13 @@
 # Volumen y subtítulo, PROVISIONALES (CONSULTA). Jules Lermina, †23-6-1915: dominio público. Texto: Gutenberg 18415 y 18416.
 coleccion = "camara-sellada"
 titulo = "Historias increíbles"
-subtitulo = "Seis relatos de locura y misterio a la manera de Poe"
+subtitulo = "Cinco relatos de locura y misterio a la manera de Poe"
 autor = "Jules Lermina"
 volumen = "XXII"
 isbn = "En trámite"
 creditos_obra = [
   "Título original: «Histoires incroyables» (L. Boulanger, París, 1885), dos tomos",
-  "Jules Lermina: «Les Fous», «Le Clou», «Maison tranquille», «La Chambre d’hôtel», «La Peur» y «Le Testament»",
+  "Jules Lermina: «Les Fous», «Le Clou», «La Chambre d’hôtel», «La Peur» y «Le Testament»",
   "Jules Claretie: prefacio de la edición de 1885",
 ]
 traduccion = "Traducción del francés: El Gabinete Negro"
@@ -16,3 +16,13 @@ capitulos_en_impar = false
 
 [cubierta]
 papel = "crema"
+ilustracion = "cubierta/ilustracion_portada_x2.png"   # propuesta única (OpenAI, 1-1-2027; ampliada ×2)
+grabado = false
+encuadre = [0.5, 0.5]
+titulo_portada = "HISTORIAS|INCREÍBLES"
+subtitulo_portada = "Cinco relatos de locura y misterio a la manera de Poe"
+autor_portada = "Jules Lermina"
+paginas = 0
+sinopsis = "Todos los días, a las seis en punto, un abogado de Nueva York deja lo que esté haciendo y se marcha. Un caballero que presume de leer en las caras decide averiguar adónde va. Un oficinista sostiene que su compañero más amable es un asesino, aunque todavía no haya matado a nadie. Un estudiante aparece muerto en un cuarto de hotel, y su mejor amigo jura que no lo tocó. Cinco primos escuchan la lectura de un testamento.\n\nJules Lermina publicó estos relatos como si fueran de un norteamericano, y hasta sus amigos lo creyeron. Son de 1885 y vienen derechos de Edgar Allan Poe: locura razonada, crímenes casi perfectos y un detective anterior a Sherlock Holmes. En la Cámara Sellada, el horror no grita: susurra."
+cita = "«El rostro que no dice nada habla por dentro»."
+cita_autor = "Jules Lermina"

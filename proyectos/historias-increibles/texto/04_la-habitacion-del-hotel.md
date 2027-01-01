@@ -54,7 +54,7 @@ Nos instalamos, pues, a la izquierda del tribunal, cerca de la tribuna de los ju
 
 Tras los preliminares de costumbre, hicieron entrar al asesino. El movimiento habitual, mitad de curiosidad, mitad de interés, se manifestó en el público, apretado y compuesto en su mayoría por señoras, algunas de las cuales pertenecían a lo que se ha convenido en llamar la más alta sociedad.
 
-Nada más insignificante, por otra parte, que el acusado: se lo podía definir en dos palabras: un buen mozo. Cabellos castaños, naturalmente rizados, con pomada y separados por una raya irreprochable. Ojos grandes, demasiado rasgados, de largas pestañas; la mirada, sin expresión particular. Una barba de un hermoso castaño, cortada en abanico, peinada y rizada. La nariz recta, un poco fuerte. La boca, enmarcada por un bigote bastante poblado. El labio inferior, algo grueso. La tez, muy clara. En resumen, una de esas cabezas que se encuentran a cada paso. Nada que señalar en cuanto a la expresión, ni para bien ni para mal. Por atuendo, levita negra, chaleco cerrado, camisa muy blanca, de cuello vuelto que dejaba libre la garganta. Buena compostura, ninguna fanfarronería, pero también poca firmeza. En todas sus facciones, en todos sus gestos, una especie de inquietud asombrada. Mucha cortesía con los gendarmes. Cuando su abogado se volvió para hablarle, el acusado se ruborizó, como si le sorprendiera tanta condescendencia.
+Nada más insignificante, por otra parte, que el acusado: cabía definirlo diciendo que era un buen mozo, y nada más. Cabellos castaños, naturalmente rizados, con pomada y separados por una raya irreprochable. Ojos grandes, demasiado rasgados, de largas pestañas; la mirada, sin expresión particular. Una barba de un hermoso castaño, cortada en abanico, peinada y rizada. La nariz recta, un poco fuerte. La boca, enmarcada por un bigote bastante poblado. El labio inferior, algo grueso. La tez, muy clara. En resumen, una de esas cabezas que se encuentran a cada paso. Nada que señalar en cuanto a la expresión, ni para bien ni para mal. Por atuendo, levita negra, chaleco cerrado, camisa muy blanca, de cuello vuelto que dejaba libre la garganta. Buena compostura, ninguna fanfarronería, pero también poca firmeza. En todas sus facciones, en todos sus gestos, una especie de inquietud asombrada. Mucha cortesía con los gendarmes. Cuando su abogado se volvió para hablarle, el acusado se ruborizó, como si le sorprendiera tanta condescendencia.
 
 Hecho el silencio y constituido el jurado, el escribano dio lectura al acta de acusación.
 
@@ -66,11 +66,11 @@ Hecho el silencio y constituido el jurado, el escribano dio lectura al acta de a
 
 > El cuerpo no llevaba más ropa que una camisa de dormir. Presentaba en el cuello huellas de dedos fuertemente apretados. El llamado Pierre Beaujon, conducido de nuevo a la habitación, no pudo mirar de frente el cadáver aún caliente de su víctima. Se desmayó. El comisario de policía del barrio acudió para efectuar las primeras diligencias; después, la autoridad judicial se entregó a una larga y minuciosa investigación que ha revelado los hechos siguientes; los detalles recogidos arrojan sobre este misterioso asunto una luz que no deja circunstancia alguna en la sombra.
 
-> Jules Defodon nació en Rennes el 1 de mayo de 184… Pertenece a una de las mejores familias de la región, y su padre ocupó un cargo elevado en la magistratura; fue enviado a París hace seis años para terminar sus estudios de Derecho. Su conducta fue durante mucho tiempo ejemplar. Pero poco a poco trabó amistad con jóvenes de su edad y sus costumbres se volvieron menos ordenadas. Nervioso y enfermizo, se dejó arrastrar a excesos que, sin llegar a comprometer seriamente su porvenir, influyeron en la marcha de sus estudios. Entre estas nuevas amistades, la acusación señala a Pierre Beaujon.
+> Jules Defodon nació en Rennes el 1 de mayo de 184… Pertenecía a una de las mejores familias de la región, y su padre ocupó un cargo elevado en la magistratura; fue enviado a París hace seis años para terminar sus estudios de Derecho. Su conducta fue durante mucho tiempo ejemplar. Pero poco a poco trabó amistad con jóvenes de su edad y sus costumbres se volvieron menos ordenadas. Nervioso y enfermizo, se dejó arrastrar a excesos que, sin llegar a comprometer seriamente su porvenir, influyeron en la marcha de sus estudios. Entre estas nuevas amistades, la acusación señala a Pierre Beaujon.
 
 > El hombre que está sentado en este momento en el banquillo de los acusados nació en París; tiene tres años menos que Defodon. Estudiante de Derecho, se ha distinguido por su falta de asiduidad a las clases, y sus fracasos han sido numerosos en los exámenes a que se ha presentado. Huérfano desde la infancia, no recibió las preciosas enseñanzas de la familia. Nada, sin embargo, habría revelado en él las tendencias perversas que habían de arrastrarlo hasta el crimen si una de esas relaciones, por desgracia demasiado frecuentes en el mundo de los jóvenes, no hubiera venido a despertarle pasiones violentas.
 
-> Una de esas mujeres que hacen juego del honor de las familias, Annette Gangrelot, conocida en la sociedad de mal vivir con el nombre de *la Bestia*, atrajo los homenajes de Beaujon, que se enamoró locamente de ella.
+> Una de esas mujeres que hacen burla del honor de las familias, Annette Gangrelot, conocida en la sociedad de mal vivir con el nombre de *la Bestia*, atrajo los homenajes de Beaujon, que se enamoró locamente de ella.
 
 > Un encuentro fortuito la puso en relación con Defodon, y no tardó en abandonarse igualmente a él.
 
@@ -82,7 +82,7 @@ Hecho el silencio y constituido el jurado, el escribano dio lectura al acta de a
 
 > Las explicaciones dadas por el acusado pueden resumirse así:
 
-> Ni él ni Defodon sentían por la Gangrelot un afecto serio. Cada uno de ellos conocía perfectamente las relaciones que aquella mujer mantenía con su compañero, y era de común acuerdo como se divertían, dice Beaujon, en fingir unos celos que no sentían.
+> Ni él ni Defodon sentían por la Gangrelot un afecto serio. Cada uno de ellos conocía perfectamente las relaciones que aquella mujer mantenía con su compañero, y los dos se divertían de común acuerdo, dice Beaujon, en fingir unos celos que no sentían.
 
 > Sin detenernos en la profunda inmoralidad que revelaría semejante acuerdo, tan poco natural, por lo demás, y tan inverosímil, conviene fijar la atención en algunos detalles probatorios.
 
@@ -172,7 +172,7 @@ BEAUJON.—Lo niego en redondo. La conocimos juntos, un día que estábamos en B
 
 —Espera —le dijo Defodon—, nos lo vamos a jugar al *piquet*. Y, en efecto, nos la jugamos a ciento cincuenta tantos, al mejor de tres. Gané yo.
 
-Fácilmente se comprende la impresión desfavorable que estas explicaciones inconvenientes producen en el público y en el jurado. El presidente, con unas palabras muy sentidas, invita al acusado a respetarse a sí mismo y a respetar al tribunal.
+Fácilmente se comprende la impresión desfavorable que estas explicaciones inconvenientes producen en el público y en el jurado. El presidente, con unas palabras contundentes, invita al acusado a respetarse a sí mismo y a respetar al tribunal.
 
 —¿Qué quiere usted que le haga? —replica Beaujon—. Me pide la verdad y se la digo. Trata usted con estudiantes, que no valen menos que otros, que son chicos muy honrados, pero que no son ningunas vestales.
 
@@ -228,7 +228,7 @@ P.—¿Persiste en decir que se arrojó sobre usted sin provocación y que solo 
 
 R.—Lo juro.
 
-EL PRESIDENTE.—Los señores jurados apreciarán. Vamos a oír a los testigos.
+EL PRESIDENTE.—Los señores jurados juzgarán. Vamos a oír a los testigos.
 
 ->**IV**<-
 
@@ -496,7 +496,7 @@ En cuanto aquella idea me invadió el cerebro, la estudié cuidadosamente, y me 
 
 Me recreaba en la dulce persuasión de que Maurice había entrevisto sin duda aquel lado de la verdad. Para afianzarme yo mismo en ella, fui a ver al abogado de Beaujon. Lo encontré solo; teníamos bastante confianza para que yo pudiera entablar con él una conversación del todo amistosa.
 
-—¡Y bien! —le dije—. Ha obtenido usted un buen éxito.
+—Vaya —le dije—, ha obtenido usted un buen éxito.
 
 —Tiene usted razón —me respondió—; jamás he encontrado causa más embarazosa, y he triunfado más allá de mis esperanzas. Sabía muy bien que le evitaría la pena de muerte. Por eso puse especial empeño en librarlo de los trabajos forzados. A pesar de su violencia, es un hombre de buena sociedad, demasiado joven aún para ser dueño de sí mismo, y eso es lo que lo ha perdido. En el presidio habría sido horriblemente desgraciado, y la desesperación lo habría llevado a algún acto de insubordinación que le habría quitado para siempre toda esperanza de indulto… En cambio, cumplirá cinco o seis años de reclusión y conseguiremos que le perdonen el resto de la pena…
 
@@ -556,7 +556,7 @@ Nos separamos encantados el uno del otro. Y yo, muy orgulloso de mí mismo, me d
 
 En cuanto Maurice me vio:
 
-—Y bien —me dijo—, ¿me trae usted mi fotografía?
+—¿Qué? —me dijo—. ¿Me trae usted mi fotografía?
 
 Se la entregué enseguida. Aquel retrato se había tomado pocas horas después del crimen; la cabeza de la víctima respiraba terror, las facciones estaban convulsas, los ojos medio cerrados. Yo no comprendía, por lo demás, qué interés podía tener aquella pieza en la búsqueda de la verdad.
 
@@ -668,7 +668,7 @@ No había dejado un solo día de ver al abogado de Beaujon; le había hecho part
 
 —Debería usted conocer mejor a los jóvenes —me decía—. A menudo tienen pudores inauditos, y el temor al ridículo puede llevarlos a verdaderas aberraciones. Hubo disputa; para mí, eso no ofrece ni sombra de duda. Pero esa disputa procede tal vez de una de esas palabras sin importancia que a veces se escapan en la conversación, y es la misma trivialidad de ese punto de partida lo que impide que Beaujon lo dé a conocer. Estoy convencido, además, de que no tenía intención de matar. En aquella breve lucha, el mismo accidente habría podido producirse en sentido contrario: Defodon habría podido matar a Beaujon sin mayor premeditación.
 
-»En suma, el veredicto del jurado ha tenido en cuenta esas circunstancias. Si la conducta de Beaujon es satisfactoria, como espero, se le procurarán algunos alivios en su cautiverio. Podrá ser bibliotecario, contable, ¡qué sé yo! Y de aquí a unos años, en fin, se conseguirá que le perdonen parte de la pena. Créame, no se preocupe más de este asunto. Los hay, por desgracia, más terribles y, por consiguiente, más interesantes, y demasiados.
+»En suma, el veredicto del jurado ha tenido en cuenta esas circunstancias. Si la conducta de Beaujon es satisfactoria, como espero, se le procurarán algunos alivios en su cautiverio. Podrá ser bibliotecario, contable, ¡qué sé yo! Y de aquí a unos años, en fin, se conseguirá que le perdonen parte de la pena. Créame, no se preocupe más de este asunto. Por desgracia, hay demasiados que son más terribles y, por consiguiente, más interesantes.
 
 Quizá me habría rendido a aquellas razones. El plazo fijado por Maurice estaba a punto de expirar. No me había dado señales de vida… A veces pensaba que no había descubierto absolutamente nada, que quizá incluso desde el primer día supiera con exactitud a qué atenerse, y que solo el amor propio lo había inducido a retrasar la confesión.
 
@@ -732,7 +732,7 @@ Se observará que empleábamos indistintamente el *tú* y el *usted*. Cuando Mau
 
 »Quizá se habría confesado culpable, quizá habría inventado una fábula para dar cuerpo a la acusación y poner fin así a sus tormentos. Pero habría mentido, por la razón espantosa, increíble, de que no *conocía*, de que no *conoce* la verdad. Esto parece insensato, y todavía no es nada. Beaujon estaba solo con Defodon; nadie entró en la habitación; fue, en efecto, Beaujon quien mató a Defodon, y Beaujon no sabe ni cómo ni por qué se produjo el hecho. Cosa más espantosa aún: puede creer que una parte del sistema de la acusación tiene fundamento; *puede* suponer que Defodon se arrojó sobre él en un acceso de celos. En una palabra, ni el comisario de policía, ni el juez de instrucción, ni el fiscal general, ni los jurados, ni el presidente, ni el acusado saben la verdad…
 
-Maurice se detuvo. Yo estaba aterrado.
+Maurice se detuvo. Yo estaba anonadado.
 
 —De modo que sin ti —exclamé, recalcando con fuerza estas palabras—, sin ti jamás se habría conocido esa verdad…
 
@@ -742,13 +742,13 @@ En verdad, en aquel momento en que, dueño de sí, Maurice exponía despacio, co
 
 —Así pues, has captado bien —continuó— este hecho importante. Me faltaba todo punto de referencia. Había que reconstruir el drama por entero, no en lo que constituía la escena misma del homicidio, sino en sus antecedentes, en sus causas. Es, por lo demás, lo que había intentado hacer la acusación al aferrarse a la supuesta pasión de esos jóvenes por la Gangrelot. Pues bien, mi primer modo de proceder fue este. Estudiando con la más minuciosa atención, casi diría que con lupa, los términos del acta de acusación, las respuestas de Beaujon y las declaraciones de los testigos, me pregunté si no habrían pasado inadvertidos algunos detalles que merecieran un examen más serio. Y, ante todo, adquirí una convicción absoluta, fruto de una comprobación cuya exactitud vas a reconocer tú mismo. En todo este asunto se han ocupado del pasado del acusado o de los testigos; se han buscado y agrupado todas las circunstancias que pudieran ilustrar a la opinión sobre su carácter, sobre sus sentimientos probables. Se ha hecho, en una palabra, una investigación cuidadosa sobre Beaujon, sobre la *Bestia*. Pero se ha descuidado por completo hacer el mismo trabajo acerca de uno de los actores de este terrible drama; ni por un solo instante se ha averiguado quién era, moral y físicamente, Defodon, la víctima, el muerto. De investigarlo a él, ni se ha hablado. Así obra siempre la justicia, obedeciendo a una de las flaquezas de la naturaleza humana. Se da un objetivo; delimita de antemano el camino que habrá de seguir y no se aparta de él a ningún precio. Para ella, el razonamiento ha sido este: Beaujon es culpable; no puede no ser culpable; hay que justificar, por tanto, la acusación. Todos estos razonamientos son de buena fe.
 
-Entonces se busca, se construye un sistema sobre un plan dado de antemano, se desdeña lo que no parece concluyente, se da una importancia enorme a hechos en los que nadie se fijaría si, desde el primer momento, no se tuviera la convicción de la culpabilidad; y así es como se ven presentar ante los jurados esas conversaciones que no tenían ningún valor, como se recuerdan esas palabras que no tenían ningún sentido preciso. Se exprimen, se torturan los menores detalles para ajustarlos al molde fabricado por la prevención. En el caso actual es fácil reconocer las huellas de ese trabajo. Los elementos reunidos por la investigación no han convencido a nadie; el propio veredicto del jurado es la prueba. ¿Qué son en este caso las circunstancias atenuantes, sino la confirmación de una duda?
+»Entonces se busca, se construye un sistema sobre un plan dado de antemano, se desdeña lo que no parece concluyente, se da una importancia enorme a hechos en los que nadie se fijaría si, desde el primer momento, no se tuviera la convicción de la culpabilidad; y así es como se ven presentar ante los jurados esas conversaciones que no tenían ningún valor, como se recuerdan esas palabras que no tenían ningún sentido preciso. Se exprimen, se torturan los menores detalles para ajustarlos al molde fabricado por la prevención. En el caso actual es fácil reconocer las huellas de ese trabajo. Los elementos reunidos por la investigación no han convencido a nadie; el propio veredicto del jurado es la prueba. ¿Qué son en este caso las circunstancias atenuantes, sino la confirmación de una duda?
 
 —Ahora —continuó Maurice— vayamos a esto: tenemos ante nosotros tres sistemas diferentes. Uno, formulado por la acusación, atribuye la muerte de Defodon a un acto voluntario de Beaujon, no premeditado, pero determinado por una explosión irresistible de cólera y de celos. El segundo sistema, si es que merece tal nombre, es el de Beaujon. «No sé nada —dice—; Defodon se arrojó sobre mí, ignoro por qué razón. Me defendí y tuve la desgracia de matarlo». Y llego yo con el tercer sistema, que es la verdad…
 
 —¡Beaujon es inocente! —exclamé.
 
-—Absolutamente.
+—Por completo.
 
 —¡Entonces está loco!
 
@@ -760,7 +760,7 @@ Entonces se busca, se construye un sistema sobre un plan dado de antemano, se de
 
 —Entonces, según tú, Defodon, en un acceso de locura, se arrojó sobre Beaujon… Sí, en efecto, nada más racional, nada más plausible. ¡Qué extraño que a nadie se le haya ocurrido!
 
-—¡Afortunadamente! —replicó Maurice sonriendo—. Porque de un solo salto te vas a los últimos límites de lo posible. No te he traído a este punto de mi demostración para declararte que el estado de Defodon era tal o cual, sino únicamente para que comprendieras que ahí había todo un camino nuevo: el estudio del estado de Defodon. ¿Comprendes la falta que todos han cometido? El acto de Beaujon atrajo violentamente la atención sobre él; fue, pues, él quien, desde el principio, se convirtió en el blanco de todas las pesquisas. Y yo digo que era hacia Defodon hacia quien debía dirigirse la investigación… De esa tarea me he encargado yo.
+—¡Afortunadamente! —replicó Maurice sonriendo—. Porque de un solo salto te vas a los últimos límites de lo posible. No te he traído a este punto de mi demostración para declararte que el estado de Defodon era tal o cual, sino únicamente para que comprendieras que ahí había todo un camino nuevo: el estudio del estado de Defodon. ¿Comprendes el error que todos han cometido? El acto de Beaujon atrajo violentamente la atención sobre él; fue, pues, él quien, desde el principio, se convirtió en el blanco de todas las pesquisas. Y yo digo que era hacia Defodon hacia quien debía dirigirse la investigación… De esa tarea me he encargado yo.
 
 Yo escuchaba con creciente atención. Era toda una revelación, y sentía por instinto que Maurice estaba sobre la verdadera pista. Continuó:
 
@@ -778,7 +778,7 @@ Y Maurice salió.
 
 El hotel de la calle des Grès era una de esas viejas casas de aspecto pesado y respetable de las que hoy apenas quedan. Se adivinaba que generaciones de estudiantes habían pasado por allí; que en aquel rellano había tiritado bajo su traje raído más de uno que hoy ocupaba un puesto entre los privilegiados de la Facultad; que ante la portería había apretado el paso, temiendo una reclamación, más de uno que hoy contaba las rentas de una clientela seria; que de allí, en fin, había salido con la cabeza alta y la frente resplandeciente de esperanza más de uno que había muerto en algún rincón, royendo su última desilusión con su último mendrugo.
 
-Era, en resumen, una casa mal cuidada, de apariencia triste y *gruñona*. Su fachada parecía decir: «Soy lo que soy. Quien no me quiera, puede pasar de largo».
+Era, en resumen, una casa mal cuidada, de apariencia triste y *gruñona*. Su fachada parecía decir: «Soy lo que soy. Quien no me quiera puede pasar de largo».
 
 Allí habían vivido Beaujon y Defodon. Pregunté a la propietaria, que estaba en la oficina. Me indicó la habitación. Subí rápidamente por una vieja escalera, ancha y sólida, de barandal altivo y macizos balaustres, cargada de un polvo en el que mis dedos dejaron constancia escrita de que apenas se había limpiado.
 
@@ -788,7 +788,7 @@ Llamé a una pesada puerta, que se abrió al instante. Maurice estaba solo. Mir�
 
 La descripción que había hecho Beaujon en la vista era exacta. Era una gran pieza, de construcción y disposición antiguas, como toda la casa, una de esas habitaciones que ya solo se encuentran en el Marais o en el *faubourg* Saint-Germain. Cubría las paredes un papel decorado en otro tiempo con flores, pero hoy de un color tan deslucido, tan marchito, que todo desaparecía bajo un mismo tono grisáceo. Estaba desgarrado en varios sitios, sobre todo por encima del zócalo.
 
-Al entrar quedaba a la derecha la ventana, alta y ancha, que daba a la calle; a la izquierda, ocupando casi todo el ancho del paño, una cama de las llamadas «de barco». Grandes cortinas de calicó blanco, orladas con una banda de jaconá de flores amarillas, pendían de una flecha fija en la pared y envolvían la cama; demasiado cortas, sin embargo, para tocar el entarimado, se detenían a media altura del barco. A la cabecera, uno de esos muebles que nuestros padres conocían con el nombre de *servantes* hacía las veces de mesilla de noche. Frente a la puerta, una chimenea coronada por un espejo de dos piezas, enmarcado en madera pintada de blanco; en ese marco, encima del espejo, los restos de una vieja pintura que en tiempos había tenido la pretensión de representar a unos amorcillos retozando con una ninfa. Junto a la chimenea, un sillón de terciopelo de Utrecht, de los llamados *bergère*; en el suelo, delante de la cama, una alfombrilla recortada de algún viejo tapiz. Frente a la chimenea, es decir, junto a la puerta de entrada, un escritorio de madera ennegrecida.
+Al entrar quedaba a la derecha la ventana, alta y ancha, que daba a la calle; a la izquierda, ocupando casi todo el ancho del paño, una cama de las llamadas «de barco». Grandes cortinas de calicó blanco, orladas con una banda de jaconá de flores amarillas, pendían de un varal fijo en la pared y envolvían la cama; demasiado cortas, sin embargo, para tocar el entarimado, se detenían a media altura del barco. A la cabecera, uno de esos muebles que nuestros padres conocían con el nombre de *servantes* hacía las veces de mesilla de noche. Frente a la puerta, una chimenea coronada por un espejo de dos piezas, enmarcado en madera pintada de blanco; en ese marco, encima del espejo, los restos de una vieja pintura que en tiempos había tenido la pretensión de representar a unos amorcillos retozando con una ninfa. Junto a la chimenea, un sillón de terciopelo de Utrecht, de los llamados *bergère*; en el suelo, delante de la cama, una alfombrilla recortada de algún viejo tapiz. Frente a la chimenea, es decir, junto a la puerta de entrada, un escritorio de madera ennegrecida.
 
 Maurice había hecho disponer delante de la ventana una mesa redonda cubierta con un paño verde, especie de escritorio alrededor del cual unos sillones parecían aguardar a un consejo de administración.
 
@@ -858,11 +858,11 @@ Todos ejecutamos instintivamente el movimiento.
 
 —Vean: el labio superior sube con violencia; el inferior baja. Por la presión que ejerce sobre las mejillas el movimiento del labio superior, los dos pliegues de que hablaba hace un momento, los que surcan el rostro desde las aletas de la nariz hasta las comisuras de la boca, se acentúan vigorosamente y se ahondan. Al mismo tiempo, la nariz se levanta y se forman pliegues transversales en la unión de las cejas. Los ojos, en lugar de abrirse desmesuradamente, como en el terror, se achican, por el contrario, bajo la hinchazón de los párpados. La piel de la frente, tirante hacia abajo, no tiene arrugas… Miren este retrato. Es el prototipo del asco… y esto es lo que nos responde cuando lo interrogamos: el hombre murió en un acceso de asco terrible, irresistible… ¿Es lo que les digo una mera hipótesis, más o menos ingeniosa? La respuesta está en la contracción del labio inferior. *Ninguna sensación*, digo ninguna, tiene como carácter accesorio ese rasgo, que es inherente al asco. El primer grado del asco es el desdén; aquí la propia lengua nos ayuda. Labio *desdeñoso*: la fórmula existe, y es el labio inferior, que avanza mientras el superior se apoya en él con fuerza.
 
-—Todas esas deducciones —dijo el jurado— son de una exactitud admirable. Es evidente que, en la crisis fatal, Defodon estaba bajo el dominio del asco; pero ¿cómo conciliará usted el asco, sentimiento todo él de repulsión y de *retirada*, si puedo decirlo así, con la acción violenta que habría llevado a la víctima a arrojarse sobre Beaujon?
+—Todas esas deducciones —dijo el presidente del jurado— son de una exactitud admirable. Es evidente que, en la crisis fatal, Defodon estaba bajo el dominio del asco; pero ¿cómo conciliará usted el asco, sentimiento todo él de repulsión y de *retirada*, si puedo decirlo así, con la acción violenta que habría llevado a la víctima a arrojarse sobre Beaujon?
 
 ->**XIII**<-
 
-—Su observación —replicó Maurice— viene por sí misma en ayuda de la verdad; enseguida verá usted cómo. Retengo la palabra y, como se dice en el Palacio de Justicia, tomo nota de ella. Asco: sentimiento que tiene por resultado el deseo de alejarse, de emprender la *retirada*, como tan bien ha dicho usted. Ahora bien, retirarse *de aquí*, ¿no es ir *allá*, es decir, moverse en sentido opuesto al objeto que causa el asco? Cuanto más violento sea el asco, cuanta más repulsión inspire el objeto que lo ha causado, más vivo será el movimiento de *retirada*, de alejamiento, es decir, de tendencia hacia un punto alejado de aquel en que se encuentra el objeto en cuestión. Supongamos que me horrorizan los sapos. Voy andando por un prado. Usted está detrás de mí. Veo a mis pies uno de esos horribles animales, hago un movimiento de retroceso, de retirada, y choco violentamente con usted.
+—Su observación —replicó Maurice— viene por sí misma en ayuda de la verdad; enseguida verá usted cómo. Me quedo con la palabra y, como se dice en el Palacio de Justicia, tomo nota de ella. Asco: sentimiento que tiene por resultado el deseo de alejarse, de emprender la *retirada*, como tan bien ha dicho usted. Ahora bien, retirarse *de aquí*, ¿no es ir *allá*, es decir, moverse en sentido opuesto al objeto que causa el asco? Cuanto más violento sea el asco, cuanta más repulsión inspire el objeto que lo ha causado, más vivo será el movimiento de *retirada*, de alejamiento, es decir, de tendencia hacia un punto alejado de aquel en que se encuentra el objeto en cuestión. Supongamos que me horrorizan los sapos. Voy andando por un prado. Usted está detrás de mí. Veo a mis pies uno de esos horribles animales, hago un movimiento de retroceso, de retirada, y choco violentamente con usted.
 
 No sé qué idea surgió en aquel momento en mi mente. Me pareció entrever la meta hacia la que tendía aquella demostración; pero me contuve. En ese mismo instante me avisaron de que habían llegado los testigos que se esperaban. Fui a tomar las disposiciones de que me había hablado Maurice y volví después de dejar al médico junto al señor Defodon padre.
 
@@ -872,7 +872,7 @@ En cuanto hube entrado, Maurice tomó de nuevo la palabra:
 
 Maurice me hizo una seña e hice entrar a la señorita Annette, camarera del restaurante: aquella buena muchacha parecía sorprendida hasta más no poder por semejante aparato, tan poco usual en una habitación de hotel. Maurice la invitó a sentarse.
 
-—Señorita —le dijo—, sin duda le habrá sorprendido la carta que ha recibido. Por razones importantes, no he querido verla antes de hoy. Lo reconoce usted, ¿verdad?
+—Señorita —le dijo—, sin duda le habrá sorprendido la carta que ha recibido. Por razones importantes, no la he visto a usted antes de hoy. Lo reconoce, ¿verdad?
 
 —Sí, señor. No le conozco a usted.
 
@@ -902,11 +902,11 @@ Maurice me hizo una seña e hice entrar a la señorita Annette, camarera del res
 
 —¿Un *cricrí*?
 
-—Sí, uno de esos bichos negros que hay en las panaderías… Todavía lo estoy viendo: se puso blanco… y luego se levantó de la silla de golpe… Hasta por poco se cae de espaldas…
+—Sí, uno de esos bichos negros que hay en las panaderías… Todavía lo estoy viendo: se puso blanco… y luego se levantó de la silla de golpe… Como que por poco se cae de espaldas…
 
 —¿Era nervioso?
 
-—Nervioso, sí, eso es, y además… asquillo que le daba todo, ¡uy!, más escrupuloso que una señoritinga…
+—Nervioso, sí, eso es, y además… le daba asco todo, ¡uy!, un asco como a una señoritinga…
 
 Nos miramos con un gesto de inteligencia. Aquel interrogatorio, tan hábil y tan pacientemente conducido, corroboraba del modo más palmario y más inesperado las deducciones de Maurice.
 
@@ -928,13 +928,13 @@ El tío Lafond era un anciano de sesenta años, robusto y saludable. A las prime
 
 —¡Ah! ¿Aborrecía los insectos, las mariposas?
 
-—Las mariposas menos, porque eran bonitas. Pero los abejorros, las avispas, las arañas… Eso le daba asco, pobre inocente. Y cuando por casualidad uno de esos bichos feos se chocaba con él en el jardín, se ponía todo blanco y hacía un puchero enorme, muerto de asco…
+—Las mariposas menos, porque eran bonitas. Pero los abejorros, las avispas, las arañas… Eso le daba asco, pobre inocente. Y cuando por casualidad uno de esos bichos feos chocaba con él en el jardín, se ponía todo blanco y hacía un puchero enorme, muerto de asco…
 
 —¿No recuerda usted algún hecho particular a este respecto?
 
 —No… ¡no creo!… ¡Ah!, sí, mire… Me acuerdo de que durante casi quince días no quería pasar por una alameda, y eso que era bien bonita, bajo los árboles y con mucha sombra… Yo le decía: «Pero ¡ven acá, pequeño!». ¡Que no, que no! Y gritaba y pataleaba. Entonces lo cogí en brazos y quise pasar con él. Se puso a forcejear y a gritar: «¡El *bichito*! ¡El *bichito*!». ¿Querrán ustedes creerlo? Era porque una araña gorda había hecho su tela justo a la entrada de la alameda, el pobre animal. Pues nada, que la maté. Por lo demás, le venía de familia. El señor Defodon es así…
 
-Se despidió al jardinero. Maurice me rogó que llamase al médico. Era un amigo nuestro, el doctor R…
+Se hizo salir al jardinero. Maurice me rogó que llamase al médico. Era un amigo nuestro, el doctor R…
 
 —Querido —le dijo Maurice—, ¿has examinado bien al señor Defodon?
 
@@ -996,7 +996,7 @@ El médico le tomaba el pulso; nos tranquilizó con un gesto.
 
 »Beaujon le vio en la cara *algo negro, como una mancha*. El hombre se tiró de la cama y se lanzó hacia Beaujon, al que rodeó con los brazos… Luego un objeto, un ser capaz de provocar asco: eso era lo que había que encontrar… ¡Pues bien, señores, miren!
 
-Maurice apartó la cortina de la cama y vimos, pegada desde el techo hasta la flecha, una enorme telaraña, gris, espesa…
+Maurice apartó la cortina de la cama y vimos, pegada desde el techo hasta el varal, una enorme telaraña, gris, espesa…
 
 —De esa tela arranqué al animal. ¿Qué ocurrió, entonces? La lámpara estaba en esta chimenea, sin globo ni pantalla, arrojando la claridad mortecina del petróleo… El animal había salido de su tela… Estaba en la cortina, y su color negruzco resaltaba tanto más sobre la blancura del tejido… Por un accidente cuya causa no tenemos por qué buscar, mientras Defodon, fascinado al verla, clavaba en la araña su mirada despavorida, el animal le cayó en la cara. Esa es la mancha negra. Defodon agitó las manos en el aire, como para apartar al repugnante enemigo… y luego, en el paroxismo del asco, huyó… emprendió la *retirada* y se arrojó sobre Beaujon. El resto se explica por sí solo. En el momento en que agarraba a Beaujon por el cuello, este se soltó con un movimiento brutal. La conmoción determinó la muerte inmediata de Defodon… ¿No era, pues, inocente Beaujon?
 
@@ -1008,6 +1008,6 @@ La sentencia fue anulada por el Tribunal de Casación y la causa se remitió a o
 
 Maurice fue llamado en calidad de perito. Beaujon fue absuelto…
 
-—¡Y bien! —me dijo Maurice—. ¿Qué me dice usted?
+—Bueno —me dijo Maurice—, ¿qué le parece?
 
 —Le queda un deber por cumplir —le respondí—: haga discípulos.

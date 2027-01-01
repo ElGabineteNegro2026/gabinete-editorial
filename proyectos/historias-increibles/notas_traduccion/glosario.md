@@ -20,7 +20,7 @@ Abierto el 1-1-2027 (producción nocturna). Cada traductor añade al final (con 
 `notas_traduccion/NN_nombre.md`: decisiones, dudas, erratas del original, avisos de contenido, **resumen fiel del argumento (con el final) en 150-250 palabras**, una frase memorable citable y 3-6 datos comprobables para el apéndice.
 
 ## Sumario, títulos y ficheros
-01 `01_los-locos.md` LOS LOCOS (*Les Fous*) · 02 `02_el-clavo.md` EL CLAVO (*Le Clou*) · 03 `03_casa-tranquila.md` CASA TRANQUILA (*Maison tranquille*) · 04 `04_la-habitacion-del-hotel.md` LA HABITACIÓN DEL HOTEL (*La Chambre d'hôtel*) ·
+01 `01_los-locos.md` LOS LOCOS (*Les Fous*) · 02 `02_el-clavo.md` EL CLAVO (*Le Clou*) · (03 *Casa Tranquila*: RETIRADO el 1-1-2027) · 04 `04_la-habitacion-del-hotel.md` LA HABITACIÓN DEL HOTEL (*La Chambre d'hôtel*) ·
 05 `05_el-miedo.md` EL MIEDO (*La Peur*) · 06 `06_el-testamento.md` EL TESTAMENTO (*Le Testament*) · 07 `07_prefacio-claretie.md` PREFACIO DE LA EDICIÓN DE 1885 (Jules Claretie; va al final, como documento)
 
 ## Añadidos de 01 y 07 (1-1-2027)
@@ -34,3 +34,9 @@ Arthur y Georgy Simpson, Julius Tiresome, Smithlake, miss Stroke, Steney, Turnpi
 - *Maître* como tratamiento de sabio o doctor (*Casa Tranquila*): «maese»; *dame Tibby*: «la señora Tibby»; *azote*: nitrógeno; *Quiet-House* se conserva, con guion.
 - *Edwards* es nombre de pila en los dos cuentos; el destinatario de las cartas de Franz Kerry se unifica en «Edwards B…».
 - Cartas: `> ` en cada párrafo, sin comillas.
+
+## Añadidos de 02 y 04 (díptico de Maurice Parent)
+- Maurice Parent (detective aficionado) y el narrador, sin nombre: se tutean en *El clavo*; en *La habitación del hotel* alternan tú y usted a propósito (lo explica el cap. X).
+- «el asunto Lambert», «el asunto Beaujon». Charles Lambert, la señora Gérard, la señora Duméril; Pierre Beaujon, Jules Defodon, la Gangrelot (*la Bestia*).
+- Judicial: *cour d'assises* «la Audiencia»; *avocat général* «fiscal»; *procureur général* «fiscal general»; *juge d'instruction* «juez de instrucción»; *greffier* «escribano»; *huissier* «ujier»; *acte d'accusation* «acta de acusación»; *pièces à conviction* «piezas de convicción»; *réclusion* «reclusión»; *bagne* «presidio».
+- *Aliénation mentale* «enajenación mental»; *aliéniste* «alienista»; *livres de rente* «libras de renta»; *piquet* en cursiva.

@@ -24,3 +24,6 @@ Abierto el 1-1-2027 (producción nocturna). Cada traductor añade al final (con 
 05 `05_feijoo.md` SOBRE LOS LLAMADOS VAMPIROS (1753; selección, ≈ 5.000 palabras) · 06 `06_shelley.md` ROGER DODSWORTH, EL INGLÉS REANIMADO (1826; publ. 1863) · 07 `07_tolstoi.md` LA FAMILIA DEL VURDALAK (c. 1839; publ. 1884) · 08 `08_villiers.md` VÉRA (1874) ·
 09 `09_stevenson.md` LOS LADRONES DE CADÁVERES (1884) · 10 `10_stoker.md` EL SECRETO DEL ORO QUE CRECÍA (1892) · 11 `11_norris.md` LAUTH (1893) · 12 `12_hearn.md` EL JINETE DEL CADÁVER (1900) · 13 `13_andreiev.md` LÁZARO (1906) ·
 14 `14_quiroga.md` EL SÍNCOPE BLANCO (1924) · 15 `15_lovecraft.md` HERBERT WEST, REANIMADOR (1922) · 16 `16_seabrook.md` MUERTOS QUE TRABAJAN EN LOS CAÑAVERALES (1929; con «La pálida novia de Toussel»)
+
+## Añadido por el traductor de 01-05 (1-1-2027)
+- βρυκόλακας / brucolaque (Feijoo) → **brucolaco** (redonda); revenant (Feijoo) → **reviniente**, cursiva la primera vez. Estigia, Leteo, Érebo, Tártaro, Dite, Hécate; «la tesalia» = la bruja de Tesalia. Notas de Feijoo, «(*N. del E.*)»; las de los textos traducidos, «(*N. del T.*)».

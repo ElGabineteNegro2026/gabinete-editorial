@@ -350,7 +350,7 @@ Sentía un áspero placer al pasar revista a mi arsenal de investigador. ¡Estab
 
 ->**XIII**<-
 
-¡Estoy en casa!… ¡Por fin!… He vuelto corriendo, huyendo. ¿Cómo he encontrado el camino? Me parecía que me arrastraba un *rhombus* vertiginoso. La cabeza me estalla bajo los golpes de esa arpía, la jaqueca. ¿Confiaré al papel lo que he visto, lo que sé? Vacilo, pues yo mismo no puedo creer en la realidad de esa escena atroz. Y, sin embargo, *es*; yo estaba bien despierto… ¡oh, sí, bien despierto! Ahora la pesadilla danza en mi cerebro, cuyas paredes ceden bajo esa zarabanda como un entarimado mal ensamblado. Extraña pesadilla, en verdad, que no es sino el recuerdo de un hombre despierto, y que bien habría querido estar durmiendo…
+¡Estoy en casa!… ¡Por fin!… He vuelto corriendo, huyendo. ¿Cómo he encontrado el camino? Me parecía que me arrastraba un *rhombus*^[Peonza o rueda giratoria usada en la Antigüedad para los encantamientos. (*N. del T.*)] vertiginoso. La cabeza me estalla bajo los golpes de esa arpía, la jaqueca. ¿Confiaré al papel lo que he visto, lo que sé? Vacilo, pues yo mismo no puedo creer en la realidad de esa escena atroz. Y, sin embargo, *es*; yo estaba bien despierto… ¡oh, sí, bien despierto! Ahora la pesadilla danza en mi cerebro, cuyas paredes ceden bajo esa zarabanda como un entarimado mal ensamblado. Extraña pesadilla, en verdad, que no es sino el recuerdo de un hombre despierto, y que bien habría querido estar durmiendo…
 
 ¿Por dónde iba? ¡Ah, ya sé!… Había lanzado la escala de cuerda sobre el borde del muro, y los ganchos habían encontrado su punto de apoyo. Subí despacio, con precaución. Una vez en lo alto, tiré de la escala hacia mí y la colgué de manera que pudiese bajar. Hacía todo aquello ordenadamente, sin apresurarme, pues sabía que tenía todo el tiempo necesario.
 
@@ -570,7 +570,7 @@ Pero ¿*por qué* me creen loco? La verdad es que no lo sé. Ahora que lo pienso
 
 Y ese hombre no solo pretende que estoy loco, sino que además tiene la audacia ridícula (¡ridícula, porque me río de ella, por mi alma!) de querer curarme. ¿Qué entiende él por curarme, sino disminuirme? ¿Sino apagar en mí esa *superfacultad* que es a un tiempo mi vida y mi orgullo?
 
-¿Los sacaré de su error? ¿Les demostraré que tengo la mente más sana que ellos? No solo más sana, sino dotada de una salud absoluta, que tiende a la perfección misma por el desarrollo del órgano. Según y cómo. Por loco que esté, no he perdido la memoria, y recuerdo que las protestas casi siempre los vuelven más tercos en sus ideas. Y además, ¿a qué grado creen que he llegado? ¿Estoy en el periodo creciente o, por el contrario, en vías de curación?
+¿Los sacaré de su error? ¿Les demostraré que tengo la mente más sana que ellos? No solo más sana, sino dotada de una salud absoluta, que tiende a la perfección misma por el desarrollo del órgano. Según y cómo. Por loco que esté, no he perdido la memoria, y recuerdo que las protestas casi siempre los vuelven más tercos en sus ideas. Y además, ¿a qué grado creen que he llegado? ¿Estoy en el período creciente o, por el contrario, en vías de curación?
 
 Esperaré, y me reiré a mis anchas, *por dentro*, de la ignorancia de la ciencia. Y cuando el médico, con su aire docto, haya declarado que estoy curado, soltaré una carcajada y le gritaré:
 

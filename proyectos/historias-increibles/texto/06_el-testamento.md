@@ -360,7 +360,7 @@ Se han llevado a la mujer. Lo verdaderamente curioso es que no he sentido pasar 
 
 Volvemos a Green-House, los dos solos. ¡Oh, por mi alma, qué fuerte tentación siento de matarlo!… Tengo que apelar a toda mi razón… Está sentado frente a mí, con la cabeza entre las manos. No habla. Se encuentra, sin duda, en ese estado de entumecimiento que acompaña a la plétora del dolor.
 
-¡Extraña situación, en verdad, y que recuerdo con acre deleite! Estaba allí, bajo mis ojos, al alcance de mis manos. Podía agarrarlo por la garganta, hundirle las uñas en la carne… y no lo hice. Y permití que, vuelto en sí, me hablara de ella, me detallara sus perfecciones, me dijera cuán hermosa era, cuán dulces sus besos; que evocara en aquella estancia, murmurante aún de sus palabras de amor, esos sueños que son la vida… Permití todo eso. Seguí sonriendo. Aprobé con la cabeza, con la mirada, con el gesto. ¡Como si yo no supiera lo que ella era, lo que ella habría sido, para mí! No, créanme, no lo maté… Pero ¡cómo me aferraba al porvenir que él había empeñado, cómo anotaba una por una mis propias torturas, igual que el usurero avaro registra los pagarés que le han firmado!
+¡Extraña situación, en verdad, y que recuerdo con acre deleite! Estaba allí, bajo mis ojos, al alcance de mis manos. Podía agarrarlo por la garganta, hundirle las uñas en la carne… y no lo hice. Y permití que, vuelto en sí, me hablara de ella, me detallara sus perfecciones, me dijera cuán hermosa era, cuán dulces sus besos; que evocara en aquella estancia, murmurante aún de sus palabras de amor, esos sueños que son la vida… Permití todo eso. Seguí sonriendo. Aprobé con la cabeza, con la mirada, con el gesto. ¡Como si yo no supiera lo que ella era, lo que ella habría sido, para mí! No, créanme, no lo maté… Pero ¡cómo me aferraba a aquel porvenir malogrado, cómo anotaba una por una mis propias torturas, igual que el usurero avaro registra los pagarés que le han firmado!
 
 ->**XX**<-
 
@@ -506,7 +506,7 @@ Por fin, una noche, con la cabeza despejada y el corazón firme, me encerré en 
 
 Había tomado varias precauciones importantes. La puerta estaba sólidamente cerrada; el cuarto que ocupaba se encontraba en una parte retirada de la casa, junto a una larga sala en la que nunca entraba nadie de noche. Eran cerca de las ocho; todo estaba tranquilo a mi alrededor.
 
-Había preparado un cartel de papel blanco en el que había escrito dos palabras: *TURNPIKE. — VENGANZA*, porque temía que, en el periodo violento de la embriaguez, me fallara el recuerdo. Entonces, instalado en un ancho sillón, con la cabeza apoyada de tal modo que no pudiera ladearse ni a derecha ni a izquierda, había fijado el cartel justo enfrente de mí. Aun admitiendo que la embriaguez me hiciera perder la memoria, era bien seguro que en un momento dado los ojos se me irían hacia el cartel, colocado como un jalón en el camino del recuerdo. Yo mismo me había quedado en la sombra, y al cartel lo iluminaba por cada lado una lámpara provista de un reflector que dirigía todos los rayos de luz sobre el papel blanco.
+Había preparado un cartel de papel blanco en el que había escrito dos palabras: *TURNPIKE. — VENGANZA*, porque temía que, en el período violento de la embriaguez, me fallara el recuerdo. Entonces, instalado en un ancho sillón, con la cabeza apoyada de tal modo que no pudiera ladearse ni a derecha ni a izquierda, había fijado el cartel justo enfrente de mí. Aun admitiendo que la embriaguez me hiciera perder la memoria, era bien seguro que en un momento dado los ojos se me irían hacia el cartel, colocado como un jalón en el camino del recuerdo. Yo mismo me había quedado en la sombra, y al cartel lo iluminaba por cada lado una lámpara provista de un reflector que dirigía todos los rayos de luz sobre el papel blanco.
 
 Estaban, pues, bien tomadas todas mis precauciones; me replegué en mí mismo y me puse a pensar. ¿En qué? En el fin. ¿En quién? En él y en ella. Luego descorché las seis botellas, colocadas al alcance de la mano, y con la mirada prendida en el cartel comencé a beber. Me había tomado el pulso. Estaba absolutamente tranquilo.
 
@@ -518,7 +518,7 @@ Habría querido abalanzarme; una fuerza invencible me empujaba hacia delante; la
 
 —¿Cuál será mi venganza?
 
-Y seguí bebiendo. Entonces se arremolinaron ante mis ojos nuevas oleadas de sangre; era un *rhombus*^[Peonza o rueda giratoria usada en la Antigüedad para los encantamientos. (*N. del T.*)] vertiginoso, rojo, rojo, ardiente; me parecía que aquella sangre tenía olor y que también ella me embriagaba; y cuando me llevé a los labios la última botella, aspiré con voluptuosidad un líquido que sabía a sangre…
+Y seguí bebiendo. Entonces se arremolinaron ante mis ojos nuevas oleadas de sangre; era un *rhombus* vertiginoso, rojo, rojo, ardiente; me parecía que aquella sangre tenía olor y que también ella me embriagaba; y cuando me llevé a los labios la última botella, aspiré con voluptuosidad un líquido que sabía a sangre…
 
 Cuando volví en mí, seguía sentado en el sillón, con la cabeza echada hacia atrás.
 
@@ -534,7 +534,7 @@ Había adivinado lo que era aquella horrible embriaguez. No dudaba de que, pese 
 
 Presentía que yo acabaría así: me veía resbalando por la pendiente que lleva a la locura o escalando las cumbres demenciales del *delirium tremens*.
 
-Ya no bastaba con poner ante mis ojos un jalón en el que volviera a posarse la mirada en todos los periodos de la ebriedad… Había que dar a aquella llamada del recuerdo una forma más material, más impresionante, más irresistible. Y esto fue lo que imaginé.
+Ya no bastaba con poner ante mis ojos un jalón en el que volviera a posarse la mirada en todos los períodos de la ebriedad… Había que dar a aquella llamada del recuerdo una forma más material, más impresionante, más irresistible. Y esto fue lo que imaginé.
 
 Mandé fabricar un timbre: una ancha copa de bronce de sonido largo, sordo y pesado. A ese timbre, provisto de un martillo, se le adaptó un mecanismo de relojería capaz de funcionar veinticuatro horas. Cada dos minutos, el martillo se alzaba y volvía a caer sobre el bronce; el sonido estallaba, vibrante y fuerte, y luego se extendía en anchas ondas hasta apagarse poco a poco, como se borra en el mar la estela de una ola enorme. Pero en ese momento el martillo golpeaba de nuevo, voz siempre pronta, jamás cansada, que, semejante a un toque de difuntos, me gritaba: «Piensa en tu venganza».
 
@@ -594,7 +594,7 @@ Y en la cabeza me gira un corro trenzado de vestidos blancos y lentejuelas de pl
 
 ¡Salve, licor bendito que me has devuelto a mí mismo! ¡Salve, antídoto del dolor! ¡Salve, absenta esmeraldina, cuyas primeras gotas han abierto el cáliz de mi alma, como la perla de rocío que cae en la flor dolorida!
 
-Has acudido a mi llamada, hada del vestido verde; me has sonreído con tus labios pálidos, pálidos solo de tanto besar. No eres la virgen fría que se aparta, avergonzada y ruborosa, ignorante de la dicha que la espera y de los goces que puede dar… No, te reconozco: eres la sibila ardiente que ha apurado todas las copas, rendido todos los vigores, mordido todos los racimos y que, nunca cansada, halla una fuerza siempre nueva para abrazar al amante que la adora… Otros dirán quizá que tus mejillas están marchitas y tu frente sin lozanía; yo descubro en ellas la huella de quemaduras febriles… Es la pasión inextinguible la que te ha blanqueado la tez y apretado los labios; y en tus ojos, cuya atonía promete el relámpago, como el nubarrón que va a atravesar el rayo, leo todos los ardores dormidos… Ven, pitonisa del amor, tú debes de conocer secretos ignorados; sí, tú sabes palabras que ningún oído humano ha escuchado… Eres la reina, eres el demonio, eres Smarra, la Pesadilla^[Smarra es el demonio de las pesadillas en el cuento homónimo de Charles Nodier (1821). (*N. del T.*)], acurrucada sobre el pecho del durmiente; e, inclinándote sobre su oído, pronuncias palabras de un son tan extraño que nadie, al despertar, las ha recordado jamás.
+Has acudido a mi llamada, hada del vestido verde; me has sonreído con tus labios pálidos, pálidos solo de tanto besar. No eres la virgen fría que se aparta, avergonzada y ruborosa, ignorante de la dicha que la espera y de los goces que puede dar… No, te reconozco: eres la sibila ardiente que ha apurado todas las copas, rendido todos los vigores, mordido todos los racimos y que, nunca cansada, halla una fuerza siempre nueva para abrazar al amante que la adora… Otros dirán quizá que tus mejillas están marchitas y tu frente sin lozanía; yo descubro en ellas la huella de quemaduras febriles… Es la pasión inextinguible la que te ha blanqueado la tez y apretado los labios; y en tus ojos, cuya atonía promete el relámpago, como el nubarrón que va a atravesar el rayo, leo todos los ardores dormidos… Ven, pitonisa del amor, tú debes de conocer secretos ignorados; sí, tú sabes palabras que ningún oído humano ha escuchado… Eres la reina, eres el demonio, eres Smarra, la Pesadilla, acurrucada sobre el pecho del durmiente; e, inclinándote sobre su oído, pronuncias palabras de un son tan extraño que nadie, al despertar, las ha recordado jamás.
 
 ¡Salve! ¡Te llamo, te deseo, te adoro! ¡Venga a mí ese vaso mediado de absenta! Cuando mojo en él los labios, siento que me abismo todo entero en ese beso de amor…
 
@@ -688,7 +688,7 @@ Y yo murmuraba:
 
 —No hables así. ¿Cómo puedes tú, feliz, rico, cómo puedes pensar en la muerte?
 
-—Yo no pienso en ella, pero podría ser que ella pensara en mí —repuso con una sonrisa—. Mi resolución es, por lo demás, irrevocable y, para demostrártelo, has de saber que ayer fui a ver a mi agente y puse en sus manos la escritura que te nombra mi solo y único heredero… Para ti, cuando yo muera, todo cuanto poseo, todo sin excepción, sin apartar ni siquiera el retrato de la bienamada… Quiero que quede bajo tus ojos y que, al mirarla, recuerdes los días más felices que tu amigo Turnpike pasó en este mundo…
+—Yo no pienso en ella, pero podría ser que ella pensara en mí —repuso con una sonrisa—. Mi resolución es, por lo demás, irrevocable y, para demostrártelo, has de saber que ayer fui a ver a mi agente y puse en sus manos la escritura que te nombra mi único y universal heredero… Para ti, cuando yo muera, todo cuanto poseo, todo sin excepción, sin apartar ni siquiera el retrato de la bienamada… Quiero que quede bajo tus ojos y que, al mirarla, recuerdes los días más felices que tu amigo Turnpike pasó en este mundo…
 
 Protesté. No hace falta decirlo. ¿Por qué dármelo todo a mí? ¿Estaba seguro de que no era indigno de ello? Y además, ¿cómo iba a aceptar un don tan considerable, que parecería el pago de mi amistad?…
 
@@ -824,7 +824,7 @@ Segundo movimiento: la resistencia loca, irreflexiva… la protesta contra ese e
 
 Tercer movimiento: la postración. Inútil resistirse. La tumba no devuelve su presa… No poder moverse… sentirse aprisionado, incapaz de un esfuerzo violento… Recaer entonces sobre sí mismo y decirse: «Es el fin. Esperemos».
 
-Cuarto periodo: la esperanza. ¡Si gritara! La voz no está presa… Puede llegar afuera…, lejos. El azar puede traer a alguien al parque… si no enseguida, dentro de una hora, dentro de seis horas… ¡mañana!
+Cuarto período: la esperanza. ¡Si gritara! La voz no está presa… Puede llegar afuera…, lejos. El azar puede traer a alguien al parque… si no enseguida, dentro de una hora, dentro de seis horas… ¡mañana!
 
 Y el enterrado grita. La voz llega, aunque el peso de la tapa ahogue su intensidad: es un ulular largo, lúgubre…
 
@@ -928,7 +928,7 @@ Hace veinte años de aquello. Muero contento… He guardado este recuerdo de ven
 
 ->**XLIV**<-
 
-Los herederos están pálidos, aterrados.
+Los herederos están pálidos, anonadados.
 
 Georgy Simpson ya no oye; los brazos le cuelgan a lo largo del cuerpo. *Master* Julius Tiresome, zapatero, tiene los ojos cerrados; está insensible, sin movimiento. Smithlake mira al frente con aire alelado. Steney sostiene a miss Stroke, que se ha desmayado…
 
