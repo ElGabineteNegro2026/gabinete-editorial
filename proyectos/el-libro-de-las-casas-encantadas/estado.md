@@ -63,3 +63,6 @@
 ## 30-12-2026 · Cubierta con el título grande
 - **Aprobada** por el responsable: título en tres líneas, legible en miniatura. Archivos `cubierta/…_titulo_grande.*`; `libro.toml` ya la genera.
 - 31-12-2026: el responsable pide publicarla también en Amazon; tapa dura enviada a KDP el 31-12-2026, en revisión (hasta 72 h); declaración de IA «Sí», aprobada por el responsable. En la web, publicada.
+
+## 1-1-2027 · Contenido A+
+- Contenido A+ nuevo («Las cinco estancias») en `aplus/`, con la cubierta de título grande. Encargo del responsable del 1-1-2027.
