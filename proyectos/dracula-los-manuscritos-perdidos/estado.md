@@ -12,4 +12,4 @@
 - **Aprobada su publicación (responsable, 1-1-2027, 17:29)**: «Adelante, sube los cambios a la web y a KDP. Y crea el contenido A+».
   - Web: actualizada el 1-1-2027. A+ (tapa dura y ebook): enviado a Amazon el 1-1-2027; pendiente de aprobación.
   - KDP: cubierta y portada cargadas, sin guardar; faltan el interior y el EPUB, que elige el responsable en su navegador.
-- **Pendiente del responsable**: permiso de los facsímiles (McFarland, 2008).
+- **Permiso de los facsímiles (McFarland, 2008)**: confirmado por el responsable el 1-1-2027. Ebook: 3,99 €.
