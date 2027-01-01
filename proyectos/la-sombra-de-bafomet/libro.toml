@@ -1,0 +1,16 @@
+# Límite Abisal XXIV (propuesto) · tapa blanda + ebook. Título aprobado el 16-12-2026. Envío: 14-20 mar. 2027.
+# Stefan Grabiński, †12-11-1936: dominio público. Texto: pl.wikisource. Traducción directa del polaco.
+coleccion = "limite-abisal"
+titulo = "La sombra de Bafomet"
+subtitulo = "Novela de lo oculto, seguida de El libro del fuego"
+autor = "Stefan Grabiński"
+volumen = "XXIV"
+isbn = "En trámite"
+creditos_obra = [
+  "Stefan Grabiński: «Cień Bafometa» (Ossolineum, Leópolis, Varsovia y Cracovia, 1926) y ocho relatos de «Księga ognia» (Księgarnia Polska, Łódź, 1922)",
+]
+traduccion = "Traducción del polaco: El Gabinete Negro"
+capitulos_en_impar = false
+
+[cubierta]
+papel = "crema"

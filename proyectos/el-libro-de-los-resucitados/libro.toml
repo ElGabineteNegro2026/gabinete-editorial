@@ -1,0 +1,13 @@
+# Archivo Arcano XII (propuesto) · tapa dura + ebook. Título aprobado el 16-12-2026. Envío: 28 feb.-6 mar. 2027.
+# Todos los autores, fallecidos antes de 1946 (el más reciente, Seabrook, el 20-9-1945). Fuentes: fuente/FUENTES.md. Traducciones propias.
+coleccion = "archivo-arcano"
+titulo = "El libro de los resucitados"
+subtitulo = "Muertos que vuelven, de Lázaro a los zombis de Haití"
+autor = "H. P. Lovecraft · R. L. Stevenson · Bram Stoker y otros"
+volumen = "XII"
+isbn = "En trámite"
+traduccion = "Traducción: El Gabinete Negro"
+capitulos_en_impar = false
+
+[cubierta]
+papel = "crema"

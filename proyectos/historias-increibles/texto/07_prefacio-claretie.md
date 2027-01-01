@@ -1,0 +1,39 @@
+## PREFACIO DE LA EDICIÓN DE 1885
+
+-->*Jules Claretie, «Préface» (1885)*
+
+Siempre me han gustado mucho las historias fantásticas. Lo increíble es una de las formas de la poesía. Lo real, cuando lo deforman la alucinación o el sueño, se vuelve al instante enorme y quizá más atractivo que la verdad misma. Así esos rostros que ciertos espejos cóncavos o convexos alargan o achatan de maneras extravagantes. Nos fascinan. Los miramos con una fijeza un poco extraviada, cuando quizá dejaríamos pasar a una mujer bonita sin admirarla.
+
+Lo fantástico hipnotiza. De niño oí contar a menudo la historia de mi tío abuelo Gillet, muerto siendo granadero de la Guardia. En Nantes, cuando volvía a casa de su madre, tenía la costumbre de coger cada noche un poco de arena y arrojarla desde fuera contra el cristal, para avisar de que llegaba. Corrían a la puerta del jardín y abrían. Cadet (era el *cadet*, el menor de la familia) entraba, alegre. Una noche se oye el ruido de la grava contra el cristal. Mi bisabuela se levanta muy contenta y dice:
+
+—¡Es Cadet!
+
+Cadet, sin embargo, era soldado, estaba en el ejército y lejos de Francia. ¡Bah!, ¡sería que volvía! Y la madre corre a abrir la puerta. ¡Nadie!
+
+—¡Dios mío! —dice la anciana—. A Cadet le ha ocurrido una desgracia.
+
+Y miró el reloj.
+
+En efecto, a aquella misma hora, a la hora del crepúsculo, entre dos luces, el pobre muchacho recibía de un cazador tirolés, escondido tras una gavilla de heno, una bala que lo dejó muerto en el acto. Era la noche de Wagram. No hacía dos horas que Napoleón, de su propia mano, lo había condecorado en el campo de batalla con una crucecita que se había quitado del pecho. Aquí la tengo, esa crucecita. La miro mientras escribo. Me recuerda esa historia inolvidable que tanta impresión causó en mi infancia.
+
+Por eso, sin duda, cuando empecé, mis primeros relatos fueron cuentos fantásticos. Se los encontraría en la colección de *Diogène*, donde *fantasticábamos* a cuál mejor el poeta Ernest d’Hervilly, el novelista Jules Lermina y yo. Edgar Poe era nuestro dios, y Hoffmann, su profeta. Estábamos locos por las historias locas. Eran los buenos tiempos.
+
+Y no han pasado, ya lo veo, aquellos buenos tiempos, puesto que Jules Lermina, fiel a nuestros escalofríos de antaño, publica esta curiosa y punzante colección de *Historias increíbles*. Manes de Nathaniel Hawthorne y del autor de *Los crímenes de la calle Morgue*, ¡he aquí a un francés, muy francés, que os ha robado, sin embargo, el secreto de lo fantástico, ese natural *sublimado*! Un galo que tiene el sentido de la pesadilla sajona y cuyas invenciones hacen brotar en la piel del lector esas pequeñas granulaciones especiales que llamamos carne de gallina.
+
+Conocía yo en parte estas *Historias* arrebatadoras, y más de una vez me habían perseguido como la *Smarra* de Nodier. Hasta había creído sinceramente que las escribía un yanqui, cuando Lermina las firmaba con su seudónimo de *William Cobb*. Pero Lermina conoce América; ha vivido allí, creo, y se ha impregnado del espíritu mismo, sutil y poderoso, de Poe. Sus magistrales estudios a la manera del maestro americano no son, con todo, ni copias ni pastiches. Nunca, por el contrario, he encontrado más invención que en este libro. Lean *Los locos*, *La habitación del hotel*, *El miedo*, *El testamento*. O, mejor dicho, lean todas estas *Historias increíbles*. En una época en que la imaginación parece proscrita de la novela, Lermina posee ese don maravilloso de la invención. Agrada, divierte, arrastra; aquí, como lo hipernatural mismo, fascina.
+
+Interrumpo, para escribir este prefacio, una novela corta en la que estudio, desde un punto de vista especial, los fenómenos de la sugestión. La histeria y la neurosis me atraen, y sin embargo no son más que palabras. Lo verdadero es la sobreexcitación o la depresión cerebral. ¿Qué ocurre? ¿Qué se *piensa* en ese aparato desequilibrado? ¿Es imposible que tengamos alguna noción de ello? No. Desde que Maury demostró que el sueño podía ser domado, dirigido por la voluntad; desde que De Quincey, el comedor de opio, y Poe analizaron las sensaciones del narcotizado y del alcohólico, quedó probado que, para el observador lo bastante dueño de sí como para mirarse pensar, hay una mina profunda y siempre fecunda por explotar. En el pensamiento, como en la música, se descubren tonos, semitonos, cuartos de tono, *commas*, por emplear el término técnico. Son esos elementos infinitamente pequeños de la concepción cerebral los que interesa anotar. Ahí está lo verdaderamente fantástico, porque es lo inexplorado; porque, en ese terreno, las sorpresas, las antítesis y los absurdos son múltiples y renacen sin cesar.
+
+Ese estudio del pensamiento enfermo es el que ha intentado Jules Lermina, en una singular abstracción de su propio yo, que es una fuerza. El tiempo de la síntesis, madre del romanticismo, ha pasado. Ha llegado el tiempo del análisis. Corpúsculos, microbios, móneras de Haeckel, inconsciente de Hartmann: todo se mira hoy de cerca. Es la edad del microscopio. Se estudian los materiales del gran monumento humano para reconstruir su arquitectura primera. En el loco, en el alcohólico, hay disyunción de los pensamientos, y de ahí cierta facilidad para someterlos a la acción del microscopio.
+
+¡Qué diferencia entre estas experiencias sobre lo vivo, sobre lo pensante, y las imaginaciones puramente físicas de Hoffmann, que no comprendía otra antítesis que la de la vida y la muerte, la materia y su reflejo, el crimen y el remordimiento; las de Achim von Arnim, perdido entre las grisallas del sueño borroso, casi invisible —ilegible, podría decirse—; o incluso las de un Hawthorne, apegado a los contrastes de nieve y sol, de veneno y antídoto, de metal y papel! Edgar Poe fue el primero en estudiar no ya lo de fuera, sino *lo de dentro* del hombre. Su «Demonio de la perversidad» es un hallazgo cerebral, digno de un informe de médico forense. Es el psicópata antes de la psicopatía.
+
+Jules Lermina es de esa escuela. Trepana el cráneo y mira actuar al cerebro; y ve en él espectáculos mil veces más extraños que los fantasmas ridículos, blancos en lo negro, mil veces más espantosos que los pálidos gules o los vampiros verdosos del bueno de Nodier.
+
+Solo los libros sin mérito necesitan prefacio. Creería faltar al respeto al público, que conoce a los que ama, y a la justicia para con un viejo camarada si presentase a un literato que, desde hace tantos años, tan brillantemente se ha presentado a sí mismo. Pero quizá Jules Lermina quiera que diga que en este volumen particular ha puesto todavía más de sí mismo, búsquedas más profundas, una agudeza más afinada. Lo comprendo. Siempre se tiene un libro predilecto, un favorito dentro de una obra múltiple. Las *Historias increíbles* son tal vez ese «preferido» para su notable autor.
+
+El narrador ha encontrado, para ilustrarlo, a un artista de visiones originales, poderosamente sobrecogedoras, llenas también ellas de ese *fantástico real* que constituye el valor de los relatos de este originalísimo y turbador volumen. Más de una composición del señor Denisse podría tomarse por una de las extrañas viñetas, llenas de humor trágico, que Cruikshank intercaló en la traducción de Hugo, *Hans of Iceland*.
+
+Sea como fuere, estas páginas ocuparán sin duda un lugar de honor en la biblioteca de los cuentistas, entre las visiones románticas de Hoffmann y las concepciones poéticamente científicas de Edgar Allan Poe; y el autor, al que van a aplaudir mucho, descubrió un bonito rincón de América, lleno de flores raras y extrañas, inquietantes como las flores envenenadas del cuento de Hawthorne, el día en que le sopló al oído, muy bajito, a William Cobb las historias turbadoras y notables que ese William Cobb contaba tan bien y que hoy recoge, para nosotros, Jules Lermina.
+
+-->JULES CLARETIE

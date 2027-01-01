@@ -1,0 +1,18 @@
+# Cámara Sellada · tapa blanda + ebook. Título aprobado el 16-12-2026. Envío: 28 feb.-6 mar. 2027.
+# Volumen y subtítulo, PROVISIONALES (CONSULTA). Jules Lermina, †23-6-1915: dominio público. Texto: Gutenberg 18415 y 18416.
+coleccion = "camara-sellada"
+titulo = "Historias increíbles"
+subtitulo = "Seis relatos de locura y misterio a la manera de Poe"
+autor = "Jules Lermina"
+volumen = "XXII"
+isbn = "En trámite"
+creditos_obra = [
+  "Título original: «Histoires incroyables» (L. Boulanger, París, 1885), dos tomos",
+  "Jules Lermina: «Les Fous», «Le Clou», «Maison tranquille», «La Chambre d’hôtel», «La Peur» y «Le Testament»",
+  "Jules Claretie: prefacio de la edición de 1885",
+]
+traduccion = "Traducción del francés: El Gabinete Negro"
+capitulos_en_impar = false
+
+[cubierta]
+papel = "crema"

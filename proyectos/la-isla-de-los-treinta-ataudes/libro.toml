@@ -1,0 +1,13 @@
+# Archivo Lupin, Dossier VIII (propuesto) · tapa blanda + ebook. Título aprobado el 16-12-2026. Envío: 7-13 mar. 2027.
+# Maurice Leblanc, †6-11-1941: dominio público. Texto: fr.wikisource (Pierre Lafitte, 1919).
+coleccion = "archivo-lupin"
+titulo = "La isla de los treinta ataúdes"
+autor = "Maurice Leblanc"
+volumen = "VIII"
+isbn = "En trámite"
+creditos_obra = ["Título original: L’Île aux trente cercueils", "Maurice Leblanc, 1919 (folletín en Le Journal; libro, Pierre Lafitte, París, 1919)"]
+traduccion = "Traducción: El Gabinete Negro"
+capitulos_en_impar = false
+
+[cubierta]
+papel = "crema"
