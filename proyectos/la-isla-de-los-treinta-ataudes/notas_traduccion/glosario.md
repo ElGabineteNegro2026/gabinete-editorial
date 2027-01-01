@@ -44,3 +44,23 @@ Ficheros `texto/NN_capNN.md`.
 
 ## Reparto
 Tramo A: prólogo y I-V · Tramo B: VI-X · Tramo C: XI-XIV · Tramo D: XV-XVIII. Notas en `notas_traduccion/tramo_<letra>.md` (decisiones, dudas, avisos de contenido, resumen del argumento en 150 palabras, 3 datos para el apéndice).
+
+## Fijado por el tramo A (I-V leídos; antes de traducir)
+- **Aviso sobre la fuente**: al final de `fuente/04.txt` y `05.txt` hay pegado, por error de la extracción, el final del cap. II (desde «sauverai, votre père…» hasta «…à fleur d’eau.»). No pertenece al capítulo: no se traduce.
+- **Profecía personal** (aparte del poema; texto fijo): **«Vorski, hijo de rey, morirás a manos de un amigo y tu esposa será puesta en cruz»**. El cap. VIII la cita con variantes («ta femme mourra sur la croix»): traducir lo que dice.
+- *La Pierre-Dieu qui donne mort ou vie* → **«La Piedra-Dios que da muerte o da vida»**; *…qui donne vie ou mort* → «…que da vida o da muerte». La firma **V. d’H.**; *signature de jeune fille* → **firma de soltera**; *paraphe* → rúbrica.
+- **La nana** (TEXTO FIJO; vuelve en el cap. VI), como versos:
+| Y la mamá decía
+| al niño que mecía:
+| «No llores tú, que llora
+| también Nuestra Señora.
+| Que el niño cante y ría
+| y sonreirá María.
+| Y junta las manitas,
+| reza a la Virgencita».
+- **Lugares**: le Prieuré → el Priorato; la cabane / cahute (cerca de Le Faouët) → la cabaña; le kiosque / la cahute (junto al puente) → **el quiosco** / la caseta; l’îlot → el islote; les Landes-Noires → **las Landas Negras**; le Roc au Diable → **la Roca del Diablo**; la Dent de Sarek → **el Diente de Sarek**; la passe du Diable → **el paso del Diablo**; le bois du Grand-Chêne → el bosque del Gran Roble; le Calvaire-Fleuri → el Calvario Florido (con las dos mayúsculas, como el Gran Roble); le môle / la jetée → el muelle / el espigón; *l’Île aux trente cercueils* → la Isla de los Treinta Ataúdes cuando es el sobrenombre; «en Le Faouët», «a Le Faouët».
+- **Cosas**: coiffe aux ailes de velours noir → **la cofia de alas de terciopelo negro**; conque → **caracola**; canot (à moteur, à pétrole) → **la lancha**; barque → barca; béret rouge (François) / blanc (Stéphane) → **boina** roja / blanca; chemise de molleton / flanelle à boutons d’or → camisa de franela gruesa con botones dorados; bidons d’essence → bidones de gasolina; hache de pierre → hacha de piedra; *la pierre de foudre* → **la piedra del rayo**; serpe d’or → podadera de oro; le gui → el muérdago; *une opération interne / mutilé* (Stéphane) → mutilado de guerra; le professeur → **el profesor** (de François).
+- *Ceux d’autrefois* → **«los de antaño»**; *eux* (en boca de las Archignat) → **«ellos»**. *La fleur de maman* → **«La flor de mamá»**; véroniques → **verónicas**.
+- **Todo-Va-Bien**, «faire le beau» → **«hacer su gracia»** (sentado sobre el trasero, las patas delanteras cruzadas, un ojo cerrado, sonrisa). Frase hecha de François: «tout va bien» → **«todo va bien»**.
+- **Trato**: Véronique y su padre, **tú**. Honorine a Véronique: usted, «señora Véronique»; *ma bonne dame* → «mi buena señora». Corréjou a Honorine: usted, *m’ame Honorine* → «señora Honorine»; ella a él, tú. Las hermanas Archignat: tú entre ellas, usted a Véronique. *Monsieur Antoine / M. Stéphane* → el señor Antoine / el señor Stéphane. *Boches* → boches.
+- Las Archignat: **Gertrude** (la que lleva la voz), **Clémence** y la mayor, loca: **«la loca»** (Gemma).

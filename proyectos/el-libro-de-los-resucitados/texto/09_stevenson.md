@@ -2,7 +2,9 @@
 
 -->*Robert Louis Stevenson, «The Body-Snatcher» (1884)*
 
-> *En el Edimburgo de 1828, William Burke y William Hare vendían a una escuela privada de anatomía los cuerpos de gente a la que ellos mismos asesinaban. Burke acabó en la horca; el anatomista que compraba, el doctor Robert Knox, no llegó a ser juzgado. Stevenson, nacido en aquella ciudad, había crecido con la historia. En 1884 la convirtió en este cuento navideño para la* Pall Mall Gazette*, en el que apenas disimula al célebre profesor tras una inicial: K.*
+@lamina laminas/09_bell-hogarth_el-premio-de-la-crueldad.jpg | John Bell, según William Hogarth, *El premio de la crueldad* (xilografía, 1750)
+
+> *En el Edimburgo de 1828, William Burke y William Hare vendían a una escuela privada de anatomía los cuerpos de gente a la que ellos mismos asesinaban. Burke acabó en la horca; el anatomista que compraba, el doctor Robert Knox, no llegó a ser juzgado. Stevenson, nacido en aquella ciudad en 1850, convirtió la historia en este cuento navideño para la* Pall Mall Gazette*, en el que apenas disimula al célebre profesor tras una inicial: K.*
 
 Todas las noches del año nos sentábamos cuatro en el saloncito del George, en Debenham: el de las pompas fúnebres, el posadero, Fettes y yo. A veces había más; pero, soplara poco o mucho, lloviera, nevase o helara, los cuatro estábamos allí, plantado cada cual en su sillón. Fettes era un viejo escocés borrachín, hombre a todas luces instruido y con algunos posibles, puesto que vivía sin dar golpe. Había llegado a Debenham años atrás, todavía joven, y a fuerza de no marcharse había acabado por ser hijo adoptivo del pueblo. Su capa azul de camelote era una antigualla local, como el campanario. Su sitio en el saloncito del George, su ausencia de la iglesia, sus viejos vicios de crápula impresentable eran en Debenham cosas sabidas. Tenía unas vagas opiniones radicales y algún que otro arrebato de incredulidad, que exponía de cuando en cuando y subrayaba con manotazos vacilantes en la mesa. Bebía ron, cinco vasos cada noche sin falta; y durante la mayor parte de su visita diaria al George permanecía sentado, con el vaso en la mano derecha, en un estado de melancólica saturación alcohólica. Lo llamábamos el Doctor, porque se le atribuían ciertos conocimientos de medicina y se sabía que, en un apuro, había reducido una fractura o encajado una dislocación; pero, aparte de estos pequeños detalles, nada sabíamos de su carácter ni de sus antecedentes.
 
@@ -90,7 +92,7 @@ Y entonces, sin terminar siquiera el tercer vaso, y mucho menos aguardar los otr
 
 Los tres volvimos a nuestros sitios en el saloncito, con el gran fuego rojo y cuatro velas claras; y, mientras recapitulábamos lo sucedido, el primer escalofrío de la sorpresa se trocó pronto en el ardor de la curiosidad. Nos quedamos hasta tarde; no he conocido velada más larga en el viejo George. Antes de separarnos, cada uno tenía su teoría, que se consideraba obligado a demostrar; y ninguno de nosotros tuvo desde entonces en este mundo ocupación más urgente que rastrear el pasado de nuestro condenado compañero y sorprender el secreto que compartía con el gran médico de Londres. No es mucho presumir, pero creo que tuve mejor mano para sonsacar la historia que mis dos contertulios del George; y quizá no quede hoy otro hombre vivo que pueda narrarles los hechos infames y antinaturales que siguen.
 
-En su juventud, Fettes estudió medicina en las escuelas de Edimburgo. Tenía cierta clase de talento, ese que recoge al vuelo lo que oye y lo revende enseguida como propio. En casa trabajaba poco; pero ante sus maestros era cortés, atento e inteligente. Pronto se fijaron en él como en un muchacho que escuchaba con atención y recordaba bien; es más, por raro que me pareciera cuando me lo contaron, en aquellos días era bien parecido y estaba satisfecho de su aspecto. Había por entonces cierto profesor de anatomía, ajeno a la universidad, al que designaré aquí con la letra K. Su nombre fue luego demasiado conocido. El hombre que lo llevaba tuvo que escabullirse disfrazado por las calles de Edimburgo, mientras la chusma que aplaudía la ejecución de Burke reclamaba a gritos la sangre de quien le pagaba. Pero el señor K… estaba entonces en la cumbre de la moda; gozaba de una popularidad debida en parte a su propio talento y habilidad, y en parte a la incapacidad de su rival, el profesor de la universidad. Los estudiantes, por lo menos, juraban por su nombre, y Fettes creyó, como creyeron otros, que había puesto los cimientos del éxito cuando se ganó el favor de aquel hombre de fama meteórica. El señor K… era un *bon vivant* además de un docente consumado; le gustaba una alusión maliciosa tanto como una preparación esmerada. En ambos terrenos Fettes disfrutaba de su atención, y la merecía, y en su segundo año de asistencia ocupaba ya el puesto semioficial de segundo demostrador o ayudante auxiliar de la clase.
+En su juventud, Fettes estudió medicina en las escuelas de Edimburgo. Tenía cierta clase de talento, ese que recoge al vuelo lo que oye y lo revende enseguida como propio. En casa trabajaba poco; pero ante sus maestros era cortés, atento e inteligente. Pronto se fijaron en él como en un muchacho que escuchaba con atención y recordaba bien; es más, por raro que me pareciera cuando me lo contaron, en aquellos días era bien parecido y estaba satisfecho de su aspecto. Había por entonces cierto profesor de anatomía, ajeno a la universidad, al que designaré aquí con la letra K. Su nombre fue luego demasiado conocido. El hombre que lo llevaba tuvo que escabullirse disfrazado por las calles de Edimburgo, mientras la chusma que aplaudía la ejecución de Burke reclamaba a gritos la sangre de quien le pagaba. Pero el señor K… estaba entonces en la cumbre de la moda; gozaba de una popularidad debida en parte a su propio talento y habilidad, y en parte a la incapacidad de su rival, el profesor de la universidad. Los estudiantes, por lo menos, juraban por su nombre, y Fettes creyó, como creyeron otros, que había puesto los cimientos del éxito cuando se ganó el favor de aquel hombre de fama meteórica. El señor K… era un *bon vivant* además de un docente consumado; le gustaba una alusión maliciosa tanto como una preparación esmerada. En ambos terrenos Fettes disfrutaba de su atención, y la merecía, y en su segundo año de asistencia ocupaba ya el puesto semioficial de segundo demostrador o ayudante adjunto de la clase.
 
 En tal calidad, recaía en particular sobre él el cuidado del anfiteatro y del aula. Respondía de la limpieza de los locales y del comportamiento de los demás estudiantes, y formaba parte de sus deberes suministrar, recibir y repartir los distintos cuerpos. Con vistas a este último asunto, en aquella época muy delicado, el señor K… lo alojó primero en el mismo callejón y luego en el mismo edificio que las salas de disección. Allí, tras una noche de placeres turbulentos, con la mano aún temblorosa y la vista todavía nublada y confusa, lo sacaban de la cama, en las horas negras que preceden al alba de invierno, los sucios y desesperados traficantes que abastecían la mesa. Él abría la puerta a aquellos hombres, infames desde entonces en todo el país. Los ayudaba con su trágica carga, les pagaba su sórdido precio y, cuando se iban, se quedaba solo con aquellos poco amables despojos de humanidad. De semejante escena volvía a arrancar otra hora o dos de sueño, para reparar los excesos de la noche y reponerse para los trabajos del día.
 
@@ -134,17 +136,25 @@ Aquella mañana en concreto, Macfarlane llegó algo antes de lo habitual. Fettes
 
 —Y otra, probarlo. Sí, ya lo sé; y lamento tanto como tú que esto haya venido a parar aquí —dijo, dando unos golpecitos en el cuerpo con el bastón—. Lo mejor que puedo hacer, ya que está, es no reconocerla; y —añadió con frialdad— no la reconozco. Tú hazlo, si quieres. No pretendo mandar en nadie, pero creo que un hombre de mundo haría lo que yo; y me permito añadir que eso es, supongo, lo que K… esperaría de nosotros. La cuestión es: ¿por qué nos escogió como ayudantes a nosotros dos? Y yo respondo: porque no quería comadres.
 
-Era justo el tono más indicado para influir en un muchacho como Fettes. Accedió a imitar a Macfarlane. El cuerpo de la desdichada joven fue debidamente disecado, y nadie dijo nada ni pareció reconocerla.
+Era justo el tono más indicado para influir en un muchacho como Fettes. Accedió a imitar a Macfarlane. El cuerpo de la desdichada joven fue debidamente diseccionado, y nadie dijo nada ni pareció reconocerla.
 
 Una tarde, acabado el trabajo del día, Fettes entró en una taberna muy concurrida y encontró a Macfarlane sentado con un desconocido. Era un hombre pequeño, muy pálido y moreno, de ojos negros como el carbón. El corte de la cara prometía una inteligencia y un refinamiento que sus modales apenas cumplían, pues, tratado más de cerca, resultó zafio, vulgar y estúpido. Ejercía, sin embargo, un dominio muy notable sobre Macfarlane: daba órdenes como el Gran Turco, se encolerizaba a la menor discusión o demora y hacía groseros comentarios sobre el servilismo con que se le obedecía. Aquel individuo de lo más ofensivo se encaprichó de Fettes al instante, lo hinchó a beber y lo honró con insólitas confidencias sobre su pasado. Si era cierta la décima parte de lo que confesaba, se trataba de un granuja repugnante; y a la vanidad del muchacho le hacía cosquillas el interés de un hombre de tanta experiencia.
 
-—Yo soy bastante mala pieza —observó el desconocido—, pero aquí el bueno es Macfarlane; Toddy Macfarlane, lo llamo yo. Toddy, pide otro vaso para tu amigo. —O bien—: Toddy, levántate y cierra la puerta. Toddy me odia —dijo otra vez—. ¡Vaya que sí, Toddy, me odias!
+—Yo soy bastante mala pieza —observó el desconocido—, pero aquí el bueno es Macfarlane; Toddy Macfarlane, lo llamo yo. Toddy, pide otro vaso para tu amigo.
+
+O bien:
+
+—Toddy, levántate y cierra la puerta.
+
+Y al rato:
+
+—Toddy me odia. ¡Vaya que sí, Toddy, me odias!
 
 —No me llames por ese maldito nombre —gruñó Macfarlane.
 
 —¡Oídlo! ¿Habéis visto alguna vez a los chicos jugar a la navaja? A él le gustaría jugar así por todo mi cuerpo —comentó el desconocido.
 
-—Los médicos tenemos un sistema mejor —dijo Fettes—. Cuando un amigo muerto no nos cae bien, lo disecamos.
+—Los médicos tenemos un sistema mejor —dijo Fettes—. Cuando un amigo muerto no nos cae bien, lo diseccionamos.
 
 Macfarlane alzó la vista con brusquedad, como si la broma no le hiciera mucha gracia.
 
@@ -168,7 +178,7 @@ Fue el propio Macfarlane quien dio el primer paso. Se le acercó despacio por de
 
 —Richardson —dijo— puede quedarse con la cabeza.
 
-Richardson era un estudiante que llevaba mucho tiempo ansiando disecar esa parte del cuerpo humano. No hubo respuesta, y el asesino prosiguió:
+Richardson era un estudiante que llevaba mucho tiempo ansiando diseccionar esa parte del cuerpo humano. No hubo respuesta, y el asesino prosiguió:
 
 —Hablando de negocios, tienes que pagarme; tus cuentas, ya sabes, han de cuadrar.
 
@@ -252,4 +262,4 @@ Durante un rato, Macfarlane permaneció inmóvil, con el farol en alto. Un pavor
 
 —Sostén el farol —dijo el otro—. Tengo que verle la cara.
 
-Y, mientras Fettes sujetaba el farol, su compañero desató las ligaduras del saco y retiró la tela de la cabeza. La luz cayó con toda claridad sobre los rasgos morenos y bien modelados, sobre las mejillas afeitadas de un semblante más que conocido, que ambos jóvenes habían contemplado a menudo en sueños. Un alarido salvaje resonó en la noche; cada cual saltó por su lado al camino; el farol cayó, se rompió y se apagó; y el caballo, aterrorizado por aquel insólito alboroto, dio un brinco y partió al galope hacia Edimburgo, llevándose consigo, único ocupante del calesín, el cuerpo de Gray, muerto y disecado hacía ya mucho tiempo.
+Y, mientras Fettes sujetaba el farol, su compañero desató las ligaduras del saco y retiró la tela de la cabeza. La luz cayó con toda claridad sobre los rasgos morenos y bien modelados, sobre las mejillas afeitadas de un semblante más que conocido, que ambos jóvenes habían contemplado a menudo en sueños. Un alarido salvaje resonó en la noche; cada cual saltó por su lado al camino; el farol cayó, se rompió y se apagó; y el caballo, aterrorizado por aquel insólito alboroto, dio un brinco y partió al galope hacia Edimburgo, llevándose consigo, único ocupante del calesín, el cuerpo de Gray, muerto y diseccionado hacía ya mucho tiempo.

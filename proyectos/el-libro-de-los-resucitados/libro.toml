@@ -11,3 +11,23 @@ capitulos_en_impar = false
 
 [cubierta]
 papel = "crema"
+
+[cubierta_maestra]
+paginas = 290
+volumen = "XII"
+autores = "Lovecraft · Stevenson · Stoker|Mary Shelley · Andréiev · Feijoo"
+titulo = "~El libro de los|Resucitados"   # título grande (norma del 30-12-2026)
+margen_titulo = 0.85
+cuerpo_menor = 25
+cuerpos_titulo = [43]
+aire_lineas = 0.14
+ancla_ilustracion = 0.06
+escala_ilustracion = 0.80
+fundido_arriba = 0.06
+subtitulo = "Muertos que vuelven,|de Lázaro a los zombis de Haití"
+lomo = "El libro de los resucitados"
+ilustracion = "cubierta/ilustracion_portada.png"
+ilustracion_contra = "cubierta/ilustracion_contra.png"
+gancho = "Ha vuelto, y te mira"
+aire_subtitulo = 0.14
+sinopsis = "Una bruja de Tesalia le devuelve la voz a un soldado muerto. En la Inglaterra del siglo XII hay difuntos que salen de noche, y los vecinos buscan leña. Dos estudiantes de Edimburgo reciben cuerpos sin preguntar. Lázaro ha vuelto de la tumba, y nadie soporta mirarlo a los ojos. Herbert West tiene un suero que mejorar. En Haití, en 1929, un periodista ve trabajar en los cañaverales a unos hombres que fueron enterrados.\n\nDos mil años de muertos que vuelven, de Lucano a Lovecraft, en traducciones nuevas del latín, el griego, el ruso, el francés y el inglés, con láminas de Rembrandt, Goya y Redon."

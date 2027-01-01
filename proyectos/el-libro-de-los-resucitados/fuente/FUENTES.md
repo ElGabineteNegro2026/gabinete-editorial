@@ -3,7 +3,7 @@
 - 03 Flegón, *De mirabilibus* 1: A. Westermann, *Paradoxographoi* (1839), IA `paradoxographoi00pselgoog`, y C. Müller, *FHG* III, IA `fragmentahistori03mueluoft` (con versión latina). OCR: cotejar una con otra.
 - 04 Guillermo de Newburgh, *Historia rerum Anglicarum* V, 22-24: ed. R. Howlett, Rolls Series, IA `chroniclesofreig02howl` (latín, OCR). Cotejo: trad. inglesa de J. Stevenson (1861), Fordham.
 - 05 Feijoo, *Cartas eruditas* IV, carta XX (1753): filosofia.org, `bjf/bjfc420.htm`.
-- 06 Mary Shelley, «Roger Dodsworth»: primera edición, en Cyrus Redding, *Yesterday and To-day*, II (1863), IA `yesterdayandtod00reddgoog` (OCR).
+- 06 Mary Shelley, «Roger Dodsworth»: primera edición, en Cyrus Redding, *Yesterday and To-day*, II (1863), IA `yesterdayandtod00reddgoog` (OCR). Las sílabas que se come la encuadernación (págs. 150-164) se han completado con la transcripción de la misma edición de 1863 en *A Celebration of Women Writers*, Universidad de Pensilvania: https://digital.library.upenn.edu/women/shelley/redding/dodsworth.html (consultada el 1-1-2027).
 - 07 A. K. Tolstói, «La familia del vurdalak»: traducción rusa de B. M. Markévich, 1884 (ru.wikisource). El original francés (c. 1839) no se publicó hasta 1950: se traduce del ruso de 1884, dominio público.
 - 08 Villiers, «Véra»: *Contes cruels*, Gutenberg n.º 62874. 09 Stevenson, «The Body-Snatcher»: *Tales and Fantasies*, Gutenberg n.º 426. 10 Stoker, «The Secret of the Growing Gold»: Gutenberg n.º 10150.
 - 11 Frank Norris, «Lauth»: *The Overland Monthly*, marzo de 1893, págs. 241-260, IA `sim_overland-monthly-and-out-west-magazine_1893-03_21_123` (OCR a dos columnas).

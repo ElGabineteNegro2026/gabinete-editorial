@@ -2,6 +2,8 @@
 
 -->*Horacio Quiroga, «El síncope blanco» (1924)*
 
+@lamina laminas/14_rethel_la-muerte-amiga.jpg | Alfred Rethel, *La Muerte amiga* (xilografía, 1851)
+
 > *Uruguayo de Salto y argentino de adopción, Horacio Quiroga es el gran maestro del cuento de horror en lengua española, autor de* Cuentos de amor de locura y de muerte *y hombre a quien la muerte rondó de cerca toda la vida. «El síncope blanco» pertenece a* El desierto*, volumen publicado en Buenos Aires en 1924. Un paciente aspira cloroformo en la mesa de operaciones, pierde la noción de las cosas y despierta en otra parte: un lugar de luz tamizada, con porteros, números de orden y dos puertas.*
 
 Yo estaba dispuesto a cualquier cosa; pero no a que me dieran cloroformo.
@@ -184,7 +186,7 @@ Al quedar solo cerré de nuevo los ojos, porque lo que yo quería ver era muy di
 
 —No es pesadilla… ¡Después le explicaré! Óigame: ¿la ha visto bien cuando estaba vestida? ¿Puede describírmela con detalles?
 
-Fitzsimmons la había visto bien, y no tuve la menor duda. Era ella. ¡Ella! ¡A despecho de la vida y la muerte y la inmensidad de los mundos, la jovencita estaba a mi lado! ¡Viva, tangible, como lo estaba en un pasado remoto, infinitamente anterior, en la luz tamizada de una sala de espera ultraterrestre…
+Fitzsimmons la había visto bien, y no tuve la menor duda. Era ella. ¡Ella! ¡A despecho de la vida y la muerte y la inmensidad de los mundos, la jovencita estaba a mi lado! ¡Viva, tangible, como lo estaba en un pasado remoto, infinitamente anterior, en la luz tamizada de una sala de espera ultraterrestre…!
 
 El médico vio mi cambio de expresión y se mordió los labios.
 

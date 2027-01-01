@@ -27,3 +27,17 @@ Abierto el 1-1-2027 (producción nocturna). Cada traductor añade al final (con 
 
 ## Añadido por el traductor de 01-05 (1-1-2027)
 - βρυκόλακας / brucolaque (Feijoo) → **brucolaco** (redonda); revenant (Feijoo) → **reviniente**, cursiva la primera vez. Estigia, Leteo, Érebo, Tártaro, Dite, Hécate; «la tesalia» = la bruja de Tesalia. Notas de Feijoo, «(*N. del E.*)»; las de los textos traducidos, «(*N. del T.*)».
+
+## Añadidos de 06, 07 y 13
+- Reyes y personajes históricos antiguos, en forma española (Carlos I, Jacobo I, Augusto). Commonwealth (1649-1660) → **República**.
+- Pharsalia → ***Farsalia*** (06 remite al poema de 01). «Siete Durmientes»: aparecen en 06 y 07.
+- 07: **Gorcha**, **Georgi**, **Petar**, **Zdenka**, **Alibek**, marqués **d'Urfé**, duquesa de **Gramont**; осиновый кол → **estaca de álamo temblón**; Augustin **Calmet** (también en 05).
+- 13: Там → **el Allá**; чудесно воскресший → **el que había resucitado por milagro**.
+
+## Añadido por el traductor de 08-12 y 14 (1-1-2027)
+- dissect, dissecting-room → **diseccionar**, **sala de disección** (no «disecar»). Resurrection Man → **resurreccionista**. Mr. K— → **el señor K…**
+- Trato de **vos** en Norris (doctores) y en Hearn. Lauth resucitado e irreconocible → **la cosa**.
+
+## Añadido por el traductor de 15-16 (1-1-2027)
+- potter's field → **cementerio de los pobres**; typhoid → **fiebre tifoidea**; ghoul → **gul** (pl. gules); Voodoo → **vudú**; creole (lengua) → **criollo**; *ouanga*, *bocor*, *papaloi*, *houmfort*, en cursiva; Puerto Príncipe, La Gonâve.
+- Notas al pie: la llamada va **antes** del signo de puntuación (`palabra^[Texto. (*N. del T.*)],`); unificado en 01-07 por el revisor.

@@ -2,6 +2,8 @@
 
 -->*Flegón de Trales,* Sobre los prodigios, *1 (siglo II)*
 
+@lamina laminas/03_burgkmair_los-amantes-y-la-muerte.jpg | Hans Burgkmair el Viejo, *Los amantes sorprendidos por la Muerte* (xilografía a tres planchas, 1510)
+
 > *Flegón, natural de Trales, en Asia Menor, fue liberto del emperador Adriano y reunió un libro de prodigios. El primero tiene forma de carta, escrita por un funcionario. El comienzo se ha perdido en el manuscrito: el texto arranca a mitad de frase, cuando la nodriza de la casa va al cuarto de un huésped, Macates. Filinion, la hija de Demóstrato y Caritó, llevaba muerta menos de seis meses. De esta historia procede* La novia de Corinto, *de Goethe. Se traduce del griego todo lo conservado.*
 
 …se acerca a la puerta de la habitación de los huéspedes y, a la luz de la lámpara encendida, vio a la muchacha sentada junto a Macates. No pudo contenerse más, por lo asombroso de la aparición, y corrió hacia la madre gritando con todas sus fuerzas: «¡Caritó! ¡Demóstrato!». Quería que se levantaran y fuesen con ella a ver a su hija, porque se había aparecido viva y, por alguna voluntad divina, estaba con el forastero en la habitación.

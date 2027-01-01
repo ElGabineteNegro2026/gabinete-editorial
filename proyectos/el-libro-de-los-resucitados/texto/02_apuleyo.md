@@ -2,6 +2,8 @@
 
 -->*Apuleyo,* Metamorfosis o El asno de oro, *libro II, 21-30 (siglo II)*
 
+@lamina laminas/02_goya_a-caza-de-dientes.jpg | Francisco de Goya, *A caza de dientes* (aguafuerte y aguatinta, *Caprichos*, 12, 1799)
+
 > *Apuleyo, nacido en Madaura, en el norte de África, hacia el año 125, es autor de la única novela latina conservada entera:* Las metamorfosis *o* El asno de oro. *Su protagonista, Lucio, cena en Tesalia en casa de la rica Birrena. Se habla de las brujas que roban despojos a los muertos; alguien dice que tampoco respetan a los vivos, y todos miran, entre carcajadas, a un convidado del rincón. Birrena le ruega que cuente su historia. Se traduce del latín, íntegra.*
 
 Amontonó, pues, las colchas, se recostó en ellas apoyado en un codo y, a medio incorporar en el diván, alargó la mano derecha y compuso los dedos a la manera de los oradores: plegados los dos últimos, tendidos los demás y el pulgar apuntando al auditorio. Y, con una leve sonrisa, así empezó Telifrón:
@@ -14,13 +16,13 @@ Era yo todavía un mozalbete cuando salí de Mileto para ver los Juegos Olímpic
 
 —Y dime, por favor —le replico—, ¿en qué consiste esa vela fúnebre?
 
-—Lo primero de todo —me contesta—, hay que estar bien despierto la noche entera, con los ojos muy abiertos, sin un parpadeo, fijos siempre en el cadáver. La mirada no se puede apartar a ninguna parte, ni torcerla siquiera; porque esas malditas mudan de piel, toman la forma del animal que quieren y se cuelan con tal sigilo que burlarían sin esfuerzo hasta los ojos del Sol y de la Justicia. Se visten de pájaro, de perro, de ratón y, si se tercia, hasta de mosca. Y entonces, con sus conjuros infernales, entierran en sueño a los guardianes. No hay quien pueda enumerar las trampas que urden esas perversas para salirse con su antojo. Y, sin embargo, por un trabajo tan mortal no se ofrecen más que cuatro o seis monedas de oro. ¡Ah! Y se me olvidaba: si a la mañana siguiente el guardián no devuelve entero el cuerpo, todo lo que le hayan arrancado o mermado al muerto tiene que reponerlo con tajadas de su propia cara.
+—Lo primero de todo —me contesta—, hay que estar bien despierto la noche entera, con los ojos muy abiertos, sin un parpadeo, fijos siempre en el cadáver. La mirada no se puede apartar a ninguna parte, ni torcerla siquiera; porque esas malditas mudan de piel, toman la forma del animal que quieren y se cuelan con tal sigilo que burlarían sin esfuerzo hasta los ojos del Sol y de la Justicia. Se visten de pájaro, de perro, de ratón y, si se tercia, hasta de mosca. Y entonces, con sus conjuros infernales, entierran en sueño a los guardianes. No hay quien pueda enumerar las trampas que urden esas perversas para darse gusto. Y, sin embargo, por un trabajo tan mortal no se ofrecen más que cuatro o seis monedas de oro. ¡Ah! Y se me olvidaba: si a la mañana siguiente el guardián no devuelve entero el cuerpo, todo lo que le hayan arrancado o mermado al muerto tiene que reponerlo con tajadas de su propia cara.
 
 Enterado de esto, hago de tripas corazón, me voy derecho al pregonero y le digo:
 
 —Deja ya de gritar. Aquí tienes guardián dispuesto. Venga la paga.
 
-—Mil sestercios se depositarán a tu nombre —me dice—. Pero, ojo, muchacho: es hijo de una de las primeras familias de la ciudad. Mucho cuidado con guardar bien el cadáver de esas malas arpías.
+—Mil sestercios se depositarán a tu nombre —me dice—. Pero, ojo, muchacho: es hijo de una de las primeras familias de la ciudad. Pon mucho cuidado en proteger bien el cadáver contra esas malas arpías.
 
 —Tonterías —le contesto—, puras pamplinas. Tienes delante a un hombre de hierro, que no duerme nunca, con más vista que el propio Linceo y que Argo: a uno que es todo ojos.
 
@@ -54,7 +56,7 @@ Mientras lo decía, se volvió a una criadita:
 
 —Mirrina, dale ahora mismo el candil y el aceite, deja al guardián encerrado en el cuarto y vete enseguida.
 
-Abandonado así, a solas con el cadáver para hacernos compañía, me froté los ojos, los armé para la vigilia y fui entreteniendo el ánimo con canciones. Llegó en esto el anochecer, y la noche cerrada, y la noche avanzada, y la hora del primer sueño, y por fin lo más hondo de la noche. Y a mí se me iba amontonando el miedo, cuando de pronto se cuela una comadreja, se me planta delante y me clava una mirada tan penetrante que el descaro de aquel bicho menudo me turbó el ánimo.
+Abandonado así para consuelo del cadáver, me froté los ojos, los armé para la vigilia y fui entreteniendo el ánimo con canciones. Llegó en esto el anochecer, y la noche cerrada, y la noche avanzada, y la hora del primer sueño, y por fin lo más hondo de la noche. Y a mí se me iba amontonando el miedo, cuando de pronto se cuela una comadreja, se me planta delante y me clava una mirada tan penetrante que el descaro de aquel bicho menudo me turbó el ánimo.
 
 —¿No te vas, bestia inmunda —le digo al cabo—, a esconderte con los ratones, que son de tu ralea, antes de que pruebes en el acto de lo que soy capaz? ¿No te vas?
 
@@ -68,7 +70,7 @@ Yo, que no cabía en mí de gozo por la ganancia inesperada, embobado con las mo
 
 —Al contrario, señora: cuéntame entre tus criados y, siempre que necesites mis servicios, manda con toda confianza.
 
-Apenas lo dije, los de la casa, maldiciendo aquel agüero infame, echaron mano de lo primero que encontraron y se me vinieron encima. Uno me machaca a puñetazos las mandíbulas, otro me clava los codos en la espalda, aquel me hunde a manotazos las costillas; me patean, me tiran del pelo, me rasgan la ropa. Y así, despedazado y hecho jirones, igual que el soberbio mancebo de Aonia o que el poeta cantor del Pimpla,^[Penteo, rey de Tebas, y Orfeo: a los dos los despedazaron las bacantes (*N. del T.*).] me echan de la casa a empellones.
+Apenas lo dije, los de la casa, maldiciendo aquel agüero infame, echaron mano de lo primero que encontraron y se me vinieron encima. Uno me machaca a puñetazos las mandíbulas, otro me clava los codos en la espalda, aquel me hunde a manotazos las costillas; me patean, me tiran del pelo, me rasgan la ropa. Y así, despedazado y hecho jirones, igual que el soberbio mancebo de Aonia o que el poeta cantor del Pimpla^[Penteo, rey de Tebas, y Orfeo: a los dos los despedazaron las bacantes. (*N. del T.*)], me echan de la casa a empellones.
 
 Mientras me reponía en la calle de al lado, caí, demasiado tarde, en la cuenta de lo malhadado e imprudente de mis palabras, y reconocí que me había merecido aún más palos. En esto salía ya el muerto, llorado y llamado por última vez. Como era uno de los principales, lo llevaban por el foro, según la costumbre del país, con la pompa de un entierro público. Le sale al paso un anciano enlutado, deshecho en lágrimas, que se arrancaba las nobles canas. Se agarra al lecho fúnebre con las dos manos y, en voz alta, aunque a cada paso se la cortaban los sollozos, exclama:
 

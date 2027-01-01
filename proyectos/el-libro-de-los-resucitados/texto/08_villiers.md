@@ -2,6 +2,8 @@
 
 -->*Auguste Villiers de l’Isle-Adam, «Véra» (1874)*
 
+@lamina laminas/08_redon_el-contorno-vaporoso.jpg | Odilon Redon, *Vi abajo el contorno vaporoso de una forma humana* (litografía para *La casa encantada*, 1896)
+
 > *Aristócrata bretón sin fortuna, católico, wagneriano y enemigo jurado del siglo del progreso, Villiers de l’Isle-Adam publicó «Véra» en 1874 y la incluyó nueve años después en los* Cuentos crueles*, su obra maestra. El conde d’Athol acaba de enterrar a la mujer que amaba. Ha cerrado la cripta, ha arrojado la llave dentro y ha vuelto a casa. Esa misma noche ordena a su viejo criado que sirva la cena para dos.*
 
 ->*A la señora condesa d’Osmoy*<-

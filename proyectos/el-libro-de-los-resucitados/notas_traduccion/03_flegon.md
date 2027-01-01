@@ -31,5 +31,5 @@ Una nodriza ve a Filinion, muerta hace casi seis meses, sentada junto al huéspe
 1. Flegón fue liberto de Adriano, que reinó del 117 al 138.
 2. En el margen del códice, un lector anotó, según Westermann: «¡Qué mentira y qué necedad la del autor!» (ὢ τοῦ ψεύδους καὶ τῆς ματαιότητος τοῦ συγγραφέως).
 3. Goethe escribió *Die Braut von Korinth* en 1797 y cambió la ciudad y el conflicto: en su balada, la familia se ha hecho cristiana.
-4. Proclo (siglo V) resume el caso en su comentario a la *República* y da datos que faltan en Flegón (Anfípolis). Dato de memoria, **no comprobado en las fuentes del proyecto**: verificar antes de imprimirlo.
+4. Proclo (siglo V) resume el caso en su comentario a la *República* y da datos que faltan en Flegón (Anfípolis). Comprobado en la revisión (theoi.com, *Phasma Philinnion*, trad. inglesa del pasaje): en Proclo, Filinion es hija de «los anfipolitanos» Demóstrato y Caritó, recién casada con Crátero, en tiempos del rey Filipo; Macates viene de Pela.
 5. El prodigio siguiente del libro es el de Polícrito, otro aparecido.
