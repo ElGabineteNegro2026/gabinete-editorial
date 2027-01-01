@@ -663,6 +663,440 @@ Subieron luego tres notas perdidas. Un momento después repiqueteaba con fuerza 
 | «Yo tenía un camarada,
 | otro mejor no lo hallarás»^[«Der gute Kamerad», poema de Ludwig Uhland (1809) con melodía popular, canto habitual en los entierros militares alemanes. (*N. del T.*)].
 
+## BAL MACABRE
+
+-->*Gustav Meyrink, «Bal macabre» (1908)*
+
+> *Recogido en* Wachsfigurenkabinett *(Múnich, Albert Langen, 1908), este relato abandona los palacios y las callejas por otro decorado de la época: el local nocturno, con su champán, sus violines y el* cake-walk *recién llegado de América. Meyrink no nombra la ciudad ni fecha la velada. El lector hará bien en fijarse en los nombres de la concurrencia, porque casi ninguno está puesto al azar.*
+
+Lord Hopeless me había invitado a sentarme a su mesa y me presentó a los demás caballeros.
+
+Era muy pasada la medianoche, y de la mayoría de los nombres no me acuerdo.
+
+Al doctor Zitterbein ya lo conocía de antes.
+
+—Siempre está usted solo, es una lástima —me había dicho al estrecharme la mano—. ¿Por qué está siempre solo?
+
+Sé que no habíamos bebido mucho y que, sin embargo, nos hallábamos bajo esa embriaguez sutil, imperceptible, que nos hace oír algunas palabras como desde lejos; la que traen las horas de la noche, cuando nos envuelven el humo de los cigarrillos, las risas de mujer y una música trivial.
+
+¿Cómo pudo surgir de aquel ambiente de cancán, de una atmósfera de música cíngara, *cake-walk* y champán, una conversación sobre cosas fantásticas? Lord Hopeless contaba algo.
+
+Hablaba de una hermandad que existía con toda seriedad; de personas —o, mejor dicho, de muertos, o de muertos aparentes—, gente de la mejor sociedad que, en boca de los vivos, había fallecido hacía mucho, que tenía incluso en el cementerio lápidas y panteones con su nombre y la fecha de su muerte, pero que en realidad yacía en algún lugar de la ciudad, en el interior de una casa anticuada, dentro de unos cajones, en una catalepsia ininterrumpida de años, insensible, a salvo de la corrupción y bajo la custodia de un criado jorobado, con zapatos de hebilla y peluca empolvada, al que llamaban Aron el Moteado. Ciertas noches les asomaba a los labios un resplandor mate, fosforescente, y esa era para el tullido la señal de practicar una misteriosa operación en las vértebras cervicales de aquellos falsos cadáveres. Eso decía.
+
+Entonces sus almas podían vagar libres, desprendidas por breve tiempo de sus cuerpos, y entregarse a los vicios de la gran ciudad. Con una intensidad y una avidez que ni el más refinado alcanzaría a imaginar.
+
+Entre otras cosas, se adherían como vampiros, como garrapatas, a los vivos que iban dando tumbos de vicio en vicio: un robo, un enriquecerse a costa del cosquilleo nervioso de las masas. Hasta reglamento tenía aquel club, que por cierto llevaba, al parecer, el curioso nombre de Amanita; y estatutos, y severas disposiciones sobre la admisión de nuevos miembros. Pero sobre esto último pendía un velo impenetrable de misterio.
+
+El final de lo que contaba lord Hopeless no llegué a entenderlo; los músicos atacaron con demasiado estrépito la última canción de moda:
+
+| «Sí, sí, la Cla-ra,
+| joya bien ra-ra.
+| Tralá, tralá, tralá,
+| tra-lalalá-la».
+
+Las grotescas contorsiones de una pareja de mulatos, que bailaba a aquel son una especie de cancán de negros: todo ello obraba como un refuerzo sin palabras del desasosiego que el relato me había dejado.
+
+En aquel local nocturno, entre rameras pintadas, camareros de pelo rizado y alcahuetes engalanados con herraduras de brillantes, la impresión entera cobraba algo de incompleto, de mutilado, y se me cuajaba en los sentidos en una caricatura atroz, viva a medias.
+
+Como si el tiempo, en momentos en que nadie lo vigila, diera de pronto un paso presuroso y mudo, las horas arden en nuestra embriaguez hasta quedar en segundos, que relumbran en el alma como chispas para alumbrar un trenzado enfermizo de sueños curiosos y temerarios, tejido de ideas confusas, de pasado y de porvenir.
+
+Así, desde la oscuridad del recuerdo, oigo todavía una voz que dice: «*Deberíamos escribirle una tarjeta al club Amanita*».
+
+De lo que ahora deduzco que la conversación debió de volver una y otra vez al mismo asunto.
+
+Entre medias me alborean fragmentos de pequeñas percepciones: una copa de licor que se rompe, un silbido; luego, una francesa que se me había sentado en las rodillas, me besaba, me echaba en la boca el humo del cigarrillo y me metía en la oreja la punta de la lengua. Más tarde me pusieron delante una tarjeta llena de arabescos para que firmara yo también, y se me cayó el lápiz de la mano; y después tampoco hubo manera, porque la cocota me derramó una copa de champán en el puño de la camisa.
+
+Con claridad sé tan solo que a todos se nos pasó de golpe la embriaguez y nos pusimos a buscar en los bolsillos, encima y debajo de la mesa, la tarjeta, que lord Hopeless quería recuperar a toda costa, pero que había desaparecido sin dejar rastro.
+
+***
+
+| «Sí, sí, la Cla-ra,
+| joya bien ra-ra»,
+
+chillaban los violines el estribillo, y una y otra vez nos hundían la conciencia en noche profunda.
+
+Al cerrar los ojos, uno creía estar tendido en una alfombra de terciopelo negro, muy espesa, de la que surgía, aquí y allá, el fulgor de alguna flor roja como el rubí.
+
+—Quiero algo de comer —oí que gritaba alguien—. ¿Qué…? ¿Qué…? Caviar… Bobadas. Tráigame… tráigame, a ver… tráigame setas en conserva.
+
+Y todos comimos setas en vinagre, que nadaban con una hierba aromática en un líquido claro como el agua y que hacía hebras.
+
+| «Sí, sí, la Cla-ra,
+| joya bien ra-ra.
+| Tralá, tralá, tralá,
+| tra-lalalá-la».
+
+***
+
+De pronto había sentado a nuestra mesa un extraño acróbata, con una malla que le bailaba en el cuerpo, y a su derecha un jorobado con máscara y una peluca blanca de estopa.
+
+Junto a este, una mujer; y todos reían.
+
+¿Cómo habrá entrado, con… esos? Y me volví: aparte de nosotros, no quedaba nadie en la sala.
+
+Bah, pensé… Bah.
+
+Era muy larga la mesa a la que estábamos sentados, y la mayor parte del mantel relucía blanca, vacía de platos y de copas.
+
+—Monsieur Phalloides, báilenos algo —dijo uno de los caballeros, y le dio al acróbata una palmada en el hombro.
+
+Se tratan con confianza, me expliqué como en sueños; se… seguramente lleva ya mucho rato aquí sentado, ese… ese… la malla.
+
+Y entonces miré al jorobado de su derecha, y su mirada se encontró con la mía. Llevaba una máscara lacada de blanco y un jubón verde claro, desteñido, hecho jirones y cubierto de remiendos.
+
+¡De la calle!
+
+Cuando se reía, era como un cascabeleo vibrante.
+
+«*Crotalus! Crotalus horridus*», me vino a la cabeza, una expresión de mis tiempos de colegio; ya no sabía qué significaba, pero me estremecí al repetírmela en voz baja.
+
+Entonces sentí en la rodilla, por debajo de la mesa, los dedos de la joven ramera.
+
+—Me llamo Albine Veratrine —me susurró entrecortadamente, como si fuera a revelarme un secreto, cuando le cogí la mano.
+
+Se arrimó a mí, y recordé vagamente que en cierta ocasión me había derramado una copa de champán en el puño de la camisa. Sus ropas despedían un olor acre; casi había que estornudar cada vez que se movía.
+
+—Se llama Eléboro, naturalmente; señorita Eléboro, ¿sabe usted? —dijo en voz alta el doctor Zitterbein.
+
+El acróbata soltó una risa breve, la miró y se encogió de hombros, como si quisiera decir algo en su disculpa.
+
+Me daba asco: tenía alrededor del cuello unas degeneraciones de la piel, de un palmo de ancho, como las de un pavo, pero en forma de gorguera y de color pálido.
+
+Y la malla, de un color carne apagado, le colgaba de arriba abajo, porque era flaco y estrecho de pecho. En la cabeza llevaba una tapadera plana y verdosa, con motas y botones blancos. Se había levantado y bailaba con una que tenía al cuello un collar de bayas jaspeadas.
+
+«¿Han entrado más mujeres?», le pregunté con los ojos a lord Hopeless.
+
+—Es Ignatia…, mi hermana —dijo Albine Veratrine, y al decir la palabra «hermana» me guiñó el rabillo del ojo y se rio como una histérica.
+
+De repente me sacó la lengua, y vi que le corría por el centro una raya roja, larga y seca, y me horroricé.
+
+Es como un síntoma de envenenamiento, pensé; ¿por qué tiene una raya roja? Es como un síntoma de envenenamiento.
+
+Y volví a oír la música, como desde lejos:
+
+| «Sí, sí, la Cla-ra,
+| joya bien ra-ra»,
+
+y sabía, con los ojos cerrados, que todos llevaban el compás con la cabeza…
+
+Es como un síntoma de envenenamiento, soñaba, y me despertó un escalofrío:
+
+El jorobado del jubón verde y lleno de manchas tenía en el regazo a una ramera y le iba arrancando la ropa a tironcitos, con sacudidas angulosas de las manos, como en el baile de San Vito, como si quisiera marcar el ritmo de una música inaudible.
+
+El doctor Zitterbein se levantó entonces con esfuerzo y le desabrochó los tirantes de los hombros.
+
+***
+
+—Entre segundo y segundo hay siempre una frontera, que no está *en* el tiempo, que es solo pensada. Son como las mallas de una red —oí que hablaba el jorobado—, y esas fronteras, sumadas, siguen sin ser tiempo, pero nosotros las pensamos, una vez, y otra, y otra más, y una cuarta…
+
+»Y si vivimos solo en esas *fronteras*, y olvidamos los minutos y los segundos, y no sabemos ya de ellos, entonces hemos muerto, entonces vivimos la muerte.
+
+»Vivís cincuenta años; diez os los roba la escuela: quedan cuarenta.
+
+»Y veinte los devora el sueño: quedan veinte.
+
+»Y diez son preocupaciones: hacen diez.
+
+»Y cinco años llueve: quedan cinco.
+
+»De estos, os pasáis cuatro temiendo el mañana; así que vivís un año… *¡quizá!*
+
+»¿Por qué no queréis morir?
+
+»La muerte es hermosa.
+
+»Allí hay descanso, siempre descanso.
+
+»Y ningún desvelo por el mañana.
+
+»Allí está el presente callado, el que no conocéis; allí no hay antes ni hay después.
+
+»¡Allí yace el presente callado, el que no conocéis! Esas son las mallas ocultas entre segundo y segundo en la red del tiempo.
+
+***
+
+Las palabras del jorobado me cantaban en el corazón, y al alzar la vista vi que a la muchacha se le había caído la camisa y estaba sentada en su regazo, desnuda. No tenía pechos ni vientre: solo una niebla fosforescente, de la clavícula a la cadera.
+
+Y él metió los dedos en la niebla; sonó un bordoneo de cuerdas graves y, con estrépito, cayeron pedazos de costra, como la que se cría en las calderas. Así es la muerte, sentí: como la costra de una caldera.
+
+Entonces el centro del mantel blanco se fue levantando despacio, como una gran burbuja; sopló una corriente helada y disipó la niebla. Salieron a la luz unas cuerdas centelleantes, tendidas de la clavícula de la ramera hasta la cadera. ¡Un ser mitad arpa, mitad mujer!
+
+El jorobado, así lo soñé, tocaba en ella una canción de la muerte y del mal de Venus, que vino a acabar en un himno extraño:
+
+| «En dolor se convierte el placer,
+| en bien, de seguro, jamás.
+| Quien placer ansía, quien placer elige,
+| elige dolor, dolor ansía:
+| quien nunca placer ansía ni elige,
+| ni elige ni ansía nunca dolor».
+
+Y con aquellas estrofas me entró nostalgia de la muerte, y tuve ansia de morir.
+
+Pero en el corazón se encabritó la vida, un oscuro instinto. Y la muerte y la vida se alzaron, amenazantes, la una frente a la otra; eso es la catalepsia.
+
+Tenía los ojos inmóviles, y el acróbata se inclinó sobre mí, y vi su malla colgante, la tapadera verdosa de su cabeza y la gorguera.
+
+«Catalepsia», quise balbucear, y no pude.
+
+Cuando iba de uno en otro y nos miraba la cara, al acecho, supe que estábamos paralizados: él es como una *seta venenosa*.
+
+Hemos comido setas venenosas y, con ellas, *Veratrum album*, la hierba del eléboro blanco.
+
+¡Todo esto son visiones de la noche!
+
+Quería gritarlo, y no podía.
+
+Quería mirar hacia un lado, y no podía.
+
+El jorobado de la máscara lacada de blanco se levantó sin ruido, y los demás lo siguieron y se ordenaron en silencio por parejas.
+
+El acróbata con la francesa, el jorobado con el arpa humana, Ignatia con Albine Veratrine. Y así, de dos en dos, al paso del *cake-walk*, con los talones convulsos, se fueron metiendo en la pared.
+
+Una vez más se volvió hacia mí Albine Veratrine e hizo un movimiento obsceno.
+
+Quería desviar los ojos o cerrar los párpados, y no podía; tenía que ver sin descanso el reloj que colgaba de la pared, y cómo las agujas se deslizaban por la esfera como dedos de ladrón.
+
+Y entretanto me sonaba en los oídos la copla descarada:
+
+| «Sí, sí, la Cla-ra,
+| joya bien ra-ra.
+| Tralá, tralá, tralá,
+| tra-lalalá-la»,
+
+y en lo hondo, como un *basso ostinato*, predicaba:
+
+| «En dolor se convierte el placer:
+| quien nunca placer ansía ni elige,
+| ni elige ni ansía nunca dolor».
+
+De aquel envenenamiento sané al cabo de mucho, mucho tiempo; pero los otros están todos enterrados.
+
+Ya no se los pudo salvar, me han dicho, cuando llegó el auxilio.
+
+Yo, sin embargo, lo presiento: los sepultaron en muerte aparente, por más que diga el médico que la catalepsia no viene de las setas venenosas, que la intoxicación por muscarina es otra cosa; presiento que a todos los enterraron en muerte aparente, y con un escalofrío no puedo sino pensar en el club Amanita y en su espectral criado jorobado, Aron el Moteado, el de la máscara blanca^[Casi todos los nombres salen de la botánica tóxica: *Amanita phalloides* es la oronja verde; el aro manchado (*Arum maculatum*), una planta venenosa de bayas rojas; *Veratrum album*, el eléboro blanco; *Ignatia*, el haba de San Ignacio, rica en estricnina. *Crotalus horridus* es una serpiente de cascabel, y *hopeless*, en inglés, «sin esperanza». (*N. del T.*)].
+
+## EL HOMBRE SOBRE LA BOTELLA
+
+-->*Gustav Meyrink, «Der Mann auf der Flasche» (1905)*
+
+> *Pertenece, como «El preparado anatómico», al volumen* Orchideen *(Múnich, Albert Langen, 1905), y su anfitrión lleva el mismo nombre que el persa de aquel cuento: Mohammed Darasche-Koh. Aquí es príncipe y da un baile de máscaras, con función de marionetas «en el espíritu de Aubrey Beardsley», el dibujante inglés que había muerto en 1898, a los veinticinco años. En 1920 el relato se publicó suelto, en un cuaderno ilustrado, en Berlín.*
+
+Melanchthon bailaba con el murciélago, que llevaba la cabeza abajo y los pies arriba.
+
+Con las alas plegadas en torno al cuerpo y, en las garras de los pies, un gran aro de oro que mantenía tieso en lo alto, como para dar a entender que colgaba de algún sitio, presentaba un aspecto de lo más singular, y debía de causarle a Melanchthon una impresión curiosa verse obligado, mientras bailaban, a mirar sin cesar a través de aquel aro, que le quedaba justo a la altura de la cara.
+
+Era una de las máscaras más originales de la fiesta del príncipe persa —y también, es cierto, una de las más horrendas— aquel murciélago.
+
+Hasta a su alteza Mohammed Darasche-Koh, el anfitrión, le había llamado la atención.
+
+—Te conozco, *bella* mascarita —le había susurrado, con gran regocijo de los que estaban al lado.
+
+—Es la marquesita, seguro, la amiga íntima de la princesa —opinó un consejero holandés vestido al estilo de Rembrandt; no podía ser otra, decía, porque, a juzgar por lo que hablaba, conocía hasta el último rincón del palacio; y hacía un rato, cuando a varios caballeros se les había ocurrido la «gélida» idea de pedir al viejo ayuda de cámara botas de fieltro y antorchas para tirarse bolas de nieve en el parque, y el murciélago había retozado con ellos como el que más, habría apostado a que le había visto relucir en la muñeca cierta pulsera de jacintos que él conocía muy bien.
+
+—Ay, qué interesante —se metió en la conversación una mariposa azul—. ¿No podría Melanchthon sondear un poco, con cautela, si el conde de Faast es de verdad, como parece en los últimos tiempos, el gallo del corral de la princesa?
+
+—Te lo advierto, máscara, no hables tan alto —la interrumpió, muy serio, el consejero holandés—. Menos mal que la música ha tocado *fortissimo* el final del vals: ¡hace un instante el príncipe estaba aquí mismo!
+
+—Sí, sí, de esas cosas lo mejor es no decir ni palabra —aconsejó en un susurro un Anubis egipcio—; los celos de ese asiático no conocen límites, y quizá haya en este palacio más pólvora amontonada de la que todos sospechamos. El conde de Faast lleva demasiado tiempo jugando con fuego, y si Darasche-Koh supiera…
+
+Una figura áspera e hirsuta, que representaba una maraña de soga anudada, se abrió paso entre el grupo de máscaras, huyendo despavorida de un guerrero heleno de armas resplandecientes; los demás, sin entender nada, los vieron deslizarse a los dos, con ágiles suelas de goma, por el suelo de piedra, liso como un espejo.
+
+—¿Y no tendrías *tú* miedo de que te *cortaran por la mitad*, Mynheer Kannitverstahn^[El «señor No-le-entiendo»: en un cuento de Johann Peter Hebel, un aprendiz alemán toma por nombre propio la respuesta que le dan en Ámsterdam a todas sus preguntas. (*N. del T.*)], si fueras el nudo gordiano y supieras que te persigue Alejandro Magno? —se burló el murciélago del revés, y dio un golpecito con el abanico en la seria nariz del holandés.
+
+—¡Ay, ay, ay, bella marquesa Murciélago, que el ingenio agudo siempre se delata! —bromeó un «Junker Hans»^[«El hidalgo Hans», uno de los nombres familiares del diablo. (*N. del T.*)] altísimo, con rabo y pata de caballo—. ¡Qué lástima, pero qué lástima que solo de murciélago se te pueda ver así, cabeza abajo… y con los piececitos en alto!
+
+Alguien soltó una risotada que fue un bramido.
+
+Todos se volvieron y vieron a un viejo gordo, de calzones anchos y cabeza de buey.
+
+—Ah, se ha reído el señor vicepresidente jubilado del Tribunal de Comercio —dijo con sequedad el «Junker Hans».
+
+Resuena entonces un tañido sordo, y un verdugo con la túnica roja de la Santa Vehma de Westfalia,^[Tribunal secreto de la Alemania medieval. (*N. del T.*)] blandiendo una campana de bronce, se planta en medio de la inmensa sala, apoyado en su hacha reluciente.
+
+De los nichos y las galerías afluyen las máscaras: arlequines, *ladies with the rose*, antropófagos, ibis y gatos con botas, cincos de picas, chinas, poetas alemanes con el letrero «Solo un cuartito de hora», quijotes y jinetes de Wallenstein, colombinas, bayaderas y dominós de todos los colores.
+
+El verdugo rojo reparte entre la multitud unas tablillas de marfil con letras de oro.
+
+—¡Ah, los programas de la función!
+
+->**«EL HOMBRE EN LA BOTELLA»**<-
+
+->Comedia de marionetas en el espíritu de Aubrey Beardsley,<-
+
+->por el príncipe Mohammed Darasche-Koh<-
+
+->*Personajes:*<-
+
+->El hombre en la botella: Miguel, conde de Faast<-
+
+->El hombre sobre la botella: príncipe Mohammed Darasche-Koh<-
+
+->La dama de la silla de manos: N. N.<-
+
+->Vampiros, marionetas, jorobados, monos, músicos<-
+
+->*Lugar de la acción:*<-
+
+->Las fauces abiertas de un tigre<-
+
+—¡Cómo! ¿La comedia de marionetas es del propio príncipe?
+
+—¿Será una escena de *Las mil y una noches*?
+
+—¿Y quién va a hacer de dama de la silla de manos? —se oye preguntar, en confusión, a voces curiosas.
+
+—Hoy nos esperan todavía sorpresas inauditas, ya lo creo —gorjea una monísima *incroyable* vestida de armiño, y se cuelga del brazo de un abate—. ¿Sabes? El pierrot de antes, con el que he bailado la tarantela, era el conde de Faast, que va a hacer de hombre en la botella, y me ha confiado muchas cosas: las marionetas serán terriblemente inquietantes, pero solo para quienes lo entiendan, ¿sabes?, y un… un elefante ha pedido el príncipe por telégrafo, a Hamburgo, a propósito… ¡Pero si no me estás escuchando!
+
+Y, enfadada, la pequeña suelta el brazo de su acompañante y se aleja corriendo.
+
+Por las anchas puertas de dos hojas entran sin cesar en la sala, desde los aposentos contiguos, nuevas oleadas de máscaras; se juntan al azar en el centro, corren mezclándose como el juego de colores, siempre cambiante, de un caleidoscopio, o se apretujan contra las paredes para admirar los maravillosos frescos de Ghirlandaio, que suben hasta el techo azul sembrado de estrellas y ciñen la sala como un paisaje de cuento.
+
+Como una isla de vida, de mil colores tornasolados, yace la sala, bañada por los campos de unas fantasías presas en el color que, despertadas un día en el latido alegre de unos corazones de artista, murmuran a las almas presurosas de hoy una lengua sencilla y lenta que apenas se entiende ya.
+
+***
+
+Los criados ofrecen refrescos en bandejas de plata entre el alegre oleaje: sorbete y vino. Traen sillones y los colocan en los huecos de las ventanas.
+
+Con un ruido de arrastre se descorren los paneles de uno de los lados cortos, y de la oscuridad avanza, rodando despacio, un escenario con embocadura flameada de pardo rojizo y amarillo, y dientes blancos arriba y abajo: las fauces abiertas de un tigre, estilizadas.
+
+En el centro de la escena se alza una botella gigantesca, esférica. De un vidrio de un pie de grueso. Casi dos veces la altura de un hombre, y muy espaciosa. Cortinas de seda rosa al fondo del teatro.
+
+Las colosales puertas de ébano de la sala se abren de golpe, y con majestuosa calma entra un elefante, enjaezado de oro y piedras preciosas. Sobre la nuca, el verdugo rojo lo guía con el mango del hacha.
+
+De las puntas de los colmillos se mecen cadenas de amatistas y cabecean penachos de plumas de pavo real.
+
+Paños tejidos de oro le cuelgan por los flancos y rematan, a ras de suelo, en borlas de color de pasa.
+
+Con la frente inmensa tras una red de gemas centelleantes, el elefante cruza sereno la sala de fiestas.
+
+Las máscaras se agolpan en tropel a su alrededor y aclaman a la abigarrada compañía de nobles actores que viaja sobre su lomo en un palanquín: el príncipe Darasche-Koh, con turbante y broche de plumas de garza; a su lado, el conde de Faast, de pierrot. Las marionetas y los músicos se recuestan rígidos y tiesos, como muñecos de madera.
+
+El elefante ha llegado al escenario y con la trompa va sacando del palanquín a los hombres, uno tras otro; aplausos y gritos de júbilo cuando toma al pierrot, lo desliza por el cuello de la botella, cierra después la tapa de metal y sienta encima al príncipe.
+
+Los músicos se han acomodado en semicírculo y sacan unos instrumentos extraños, delgados, de aspecto fantasmal.
+
+El elefante los contempla con gravedad; luego da media vuelta, despacio, y se encamina a la entrada. Locas y desatadas como niños, las máscaras se le cuelgan a racimos de la trompa, las orejas y los colmillos y quieren retenerlo entre gritos de alegría; él apenas nota los tirones.
+
+Empieza la función. De alguna parte, como si subiera del suelo, suena una música queda.
+
+La orquesta de muñecos y las marionetas siguen sin vida, como de cera.
+
+El flautista mira fijo al techo con una expresión vidriosa, idiota; los rasgos de la directora rococó, con peluca y sombrero de plumas, alzada la batuta como si escuchase y puesto en los labios, misteriosamente, el dedo afilado, están desfigurados por una sonrisa de una lascivia atroz.
+
+En primer término, las marionetas —un enano jorobado de cara blanca como la cal, un diablo gris que hace muecas y una cantante lívida y pintada, de labios rojos y sedientos— parecen conocer, con satánica maldad, un secreto espantoso que las hubiera dejado yertas en un espasmo de celo…
+
+El horror de la muerte aparente, ese que eriza los cabellos, se cierne sobre el grupo inmóvil.
+
+Solo el pierrot de la botella se mueve sin descanso: agita el puntiagudo sombrero de fieltro, hace reverencias y a veces saluda hacia arriba, al príncipe persa, que está sentado en la tapa con las piernas cruzadas, sin moverse; otras veces hace muecas disparatadas.
+
+Sus cabriolas mueven a risa a los espectadores… ¡Qué grotesco está!
+
+El grueso vidrio deforma su figura de un modo tan raro… Tan pronto tiene unos ojos saltones, que se le desorbitan y centellean de la manera más peregrina, como no tiene ojos, sino solo frente y barbilla; o una cara triple; a ratos es gordo y abotagado, a ratos flaco como un esqueleto y zanquilargo como una araña. O el vientre se le hincha hasta volverse una bola.
+
+Cada cual lo ve distinto, según caiga la mirada sobre la botella.
+
+A breves intervalos, sin ninguna conexión lógica discernible, entra en las figuras, de un tirón, una vida espectral que dura unos segundos y que al punto vuelve a hundirse en la misma atroz rigidez de cadáver, de modo que el cuadro parece saltar de una impresión a otra por encima de espacios muertos, igual que la aguja de un reloj de torre avanza a sacudidas, como en sueños, de minuto en minuto.
+
+Una vez, con un resorte de las corvas, las figuras habían dado tres fantasmales pasos de baile de costado, hacia la botella; y al fondo un niño contrahecho se retorció como en un tormento vicioso.
+
+Uno de los músicos —un baskir de mirada extraviada, sin pestañas, y cráneo en forma de pera— asentía con la cabeza y, con una expresión de espantosa depravación, separaba los dedos, secos, horribles, que terminaban en bolas como palillos de tambor: símbolos de cera de una misteriosa degeneración.
+
+Otra vez, un fantástico ser andrógino con figura de mujer, de largos calzoncitos de encaje que le bailaban en las piernas, se había plantado de un salto junto a la cantante, y se había quedado yerto en un paso de danza.
+
+Fue literalmente como un respiro cuando, en medio de una de aquellas pausas de inmovilidad, dos negros sacaron a escena del fondo, por entre las cortinas de seda rosa, una silla de manos cerrada, de madera de sándalo, y la depositaron cerca de la botella, sobre la que cayó de repente, desde lo alto, una luz lívida, como de luna.
+
+Los espectadores estaban, por así decirlo, divididos en dos bandos: los unos, incapaces de moverse, sin habla, enteramente bajo el hechizo de aquellas enigmáticas danzas de marionetas, vampíricas, soñadas, de las que manaba un fluido demoníaco de voluptuosidad envenenada, inexplicable; los otros, demasiado toscos para semejantes terrores del alma, no paraban de reír con los cómicos modales del hombre de la botella.
+
+Este, bien es verdad, había dejado sus alegres danzas, pero su conducta de ahora no les parecía menos chistosa.
+
+Era evidente que trataba por todos los medios de dar a entender al príncipe, sentado en la tapa, algo que le parecía de extrema urgencia.
+
+Es más: acabó golpeando las paredes y saltando contra ellas, como si quisiera romperlas, o incluso volcar la botella.
+
+Parecía, además, que gritara con todas sus fuerzas, aunque, naturalmente, a través del vidrio de un pie de grueso no salía ni el más leve sonido.
+
+A los gestos de pantomima y las contorsiones del pierrot respondía el persa, de cuando en cuando, con una sonrisa; o señalaba con el dedo la silla de manos.
+
+La curiosidad del público llegó al colmo cuando, en una de estas ocasiones, se advirtió con claridad que el pierrot pegaba largo rato la cara al vidrio, como para distinguir algo al otro lado, en la ventanilla de la silla de manos, y que de pronto, como un loco, se golpeaba la cabeza con las manos, como si hubiera visto algo atroz, caía de rodillas y se mesaba los cabellos. Después se levantó de un salto y se puso a correr por la botella con tal velocidad que, entre los reflejos y las deformaciones, a veces no se creía ver más que un paño claro que revoloteaba.
+
+Mucho cavilaba también el público sobre qué misterio sería aquel de la «dama de la silla de manos»; podía distinguirse, sí, un rostro blanco pegado a la ventanilla, que miraba inmóvil hacia la botella, pero todo lo demás lo tapaba la sombra, y no cabía sino hacer conjeturas.
+
+—¿Qué sentido tendrá esta inquietante función de títeres? —susurró el dominó azul, y se arrimó, medroso, al «Junker Hans».
+
+Con excitación y en voz baja intercambiaba cada cual sus pareceres.
+
+Lo que se dice un *sentido*, la pieza no lo tenía, opinó una salamandra; solo las cosas que *no significan nada cerebral* podían hallar la entrada oculta del alma; y así como había personas que, a la vista de las secreciones acuosas de cadáveres exangües, sacudidas por un vértigo erótico, lanzaban débiles gritos de éxtasis, así también habría, sin duda…
+
+—En resumidas cuentas: la voluptuosidad y el espanto crecen del mismo tronco —interrumpió el murciélago—. Pero creedme, me tiembla todo el cuerpo de excitación; hay en el aire algo indeciblemente horroroso que no consigo sacudirme; una y otra vez me envuelve como unos paños gruesos. ¿Viene de las marionetas? Yo digo que no: a mí me llega del príncipe Darasche-Koh. ¿Por qué está ahí arriba, sentado en la botella, con esa aparente indiferencia? ¡Y, sin embargo, a veces le cruza la cara un estremecimiento! Aquí está pasando algo siniestro, eso no hay quien me lo quite de la cabeza.
+
+—Pues yo creo haberle descubierto cierto significado simbólico, y con él casa muy bien lo que acabas de decir —terció Melanchthon—. ¿No es acaso el «hombre en la botella» la expresión del alma encerrada en el ser humano, que tiene que contemplar, impotente, cómo los sentidos, las marionetas, se recrean con descaro, y cómo todo camina hacia la imparable podredumbre del vicio?
+
+Grandes carcajadas y aplausos le cortaron el discurso.
+
+El pierrot se había encogido en el suelo de la botella y se aferraba el cuello con los dedos. Luego volvía a abrir la boca de par en par, se señalaba el pecho, señalaba hacia arriba, con desesperación frenética, y por último juntó las manos, suplicante, como si quisiera pedirle algo al público.
+
+—Quiere que le den de beber. Claro, una botella tan grande y sin champán… ¡Dadle de beber, marionetas! —gritó un espectador.
+
+Todos rieron y aplaudieron.
+
+Entonces el pierrot se levantó otra vez de un salto, se rasgó sobre el pecho la ropa blanca, hizo un movimiento vacilante y se desplomó cuan largo era.
+
+—¡Bravo, bravo, pierrot! ¡Qué actuación! *Da capo, da capo!* —gritaba alborozada la multitud.
+
+Pero como el hombre no volvió a moverse ni hizo ademán de repetir la escena, poco a poco se apagaron los aplausos, y la atención general se volvió hacia las marionetas.
+
+Seguían en la misma postura espectral que habían adoptado la última vez, pero había ahora en sus semblantes una especie de tensión que antes no se percibía. Parecía que esperasen el pie de alguna réplica.
+
+Al fin el enano jorobado de la cara blanca como la cal volvió con cautela los ojos hacia el príncipe Darasche-Koh.
+
+El persa no se movió.
+
+Tenía las facciones demacradas.
+
+Por último, de entre las figuras del fondo, uno de los negros se acercó, titubeando, a la silla de manos y abrió la portezuela.
+
+Y entonces sucedió algo sumamente extraño.
+
+Rígido, cayó de ella un cuerpo desnudo de mujer, que fue a dar de plano en el suelo con un chasquido sordo.
+
+Un instante de silencio mortal; luego, mil voces gritaron a la vez… La sala rugía.
+
+—¿Qué es? ¿Qué ha pasado?
+
+Marionetas, monos, músicos: todos acudieron corriendo; algunas máscaras se encaramaron al escenario.
+
+La princesa, la esposa de Darasche-Koh, yacía allí, completamente desnuda, atada a un armazón de barras de acero. Donde las cuerdas se le hundían en la carne, la piel estaba amoratada.
+
+Tenía en la boca una mordaza de seda.
+
+Un espanto indescriptible paralizó todos los brazos.
+
+—¡El pierrot! —chilló de pronto una voz—. ¡El pierrot!
+
+Un miedo demencial, impreciso, entró como una puñalada en todos los corazones.
+
+—¿Dónde está el príncipe?
+
+Durante el tumulto, el persa había desaparecido sin dejar rastro.
+
+***
+
+Ya estaba Melanchthon subido a los hombros del «Junker Hans»; en vano: no podía levantar la tapa de la botella, y la pequeña válvula del aire estaba… *¡atornillada!*
+
+—¡Pues romped las paredes, deprisa, deprisa!
+
+El consejero holandés le arrancó el hacha al verdugo rojo y, de un brinco, saltó al escenario.
+
+Sonaban como una campana rajada los golpes al caer con estruendo; un sonido espeluznante.
+
+Hondas grietas surcaron el vidrio como relámpagos blancos; el filo del hacha se dobló.
+
+Por fin… por fin… la botella cayó hecha añicos.
+
+Dentro yacía, asfixiado, el cadáver del conde de Faast, con los dedos clavados en el pecho.
+
+Por la sala de fiestas, con mudo batir de alas, invisibles, pasaban las negras aves gigantescas del espanto.
+
 ## EL ALBINO
 
 -->*Gustav Meyrink, «Der Albino» (1908)*
@@ -909,7 +1343,7 @@ Y a los pocos minutos estaba en el portal.
 
 —Encantadora, deliciosa, así, con el vestido de baile blanco, a la verde luz de la luna. —Y los jóvenes se apiñaban a su alrededor para besarle la mano.
 
-—Con el vestido de baile *verde*, a la *blanca* luz de la luna. —Beatrix hizo una reverencia coqueta y, defendiéndose, escondió las manos diminutas en un manguito gigantesco—. ¡Y rodeada de *negrísimos jueces de la Santa Vehma*^[Tribunal secreto de la Alemania medieval. (*N. del T.*)]! Hay que ver qué cosa más loca es una Orden venerable.
+—Con el vestido de baile *verde*, a la *blanca* luz de la luna. —Beatrix hizo una reverencia coqueta y, defendiéndose, escondió las manos diminutas en un manguito gigantesco—. ¡Y rodeada de *negrísimos jueces de la Santa Vehma*! Hay que ver qué cosa más loca es una Orden venerable.
 
 Y examinó con curiosidad las largas y solemnes vestiduras de los señores, con sus capuchas siniestras y sus signos cabalísticos bordados en oro.
 

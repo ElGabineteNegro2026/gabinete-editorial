@@ -24,7 +24,7 @@ Arcano XVIII, propuesto). **Envío propuesto: semana de KDP del 21 al 27 de febr
 
 ```html
 <p><b>Oye llorar a su mujer. Oye atornillar la tapa. Y no puede mover un dedo.</b> Cuentos clásicos y casos documentados de enterrados vivos, de Edgar Allan Poe a Émile Zola.</p>
-<p>Un marido manda tapiar un armario delante de su esposa, que jura que dentro no hay nadie. Un conde despierta <b>en la cripta de sus antepasados</b>, en una Nápoles que muere de cólera. Un narrador acolcha su ataúd, ata una campana y sigue sin dormir. Durante dos siglos, Europa tuvo un miedo muy concreto, y los médicos lo compartían.</p>
+<p>Un marido manda tapiar un gabinete delante de su esposa, que jura que dentro no hay nadie. Un conde despierta <b>en la cripta de sus antepasados</b>, en una Nápoles que muere de cólera. Un narrador acolcha su ataúd, ata una campana y sigue sin dormir. Durante dos siglos, Europa tuvo un miedo muy concreto, y los médicos lo compartían.</p>
 <h4>Contenido</h4>
 <ul>
 <li>Benito Jerónimo Feijoo, «Señales de muerte actual» (selección)</li>

@@ -16,9 +16,9 @@ Abierto el 31-12-2026 (producción nocturna). Cada traductor añade al final (co
 ## Sumario, títulos y ficheros
 01 `01_leppin.md`: EL PASEO DE SEVERIN HACIA LAS TINIEBLAS. Una novela de fantasmas de Praga (Paul Leppin, 1914). `# EL PASEO DE SEVERIN HACIA LAS TINIEBLAS` y `## Una novela de fantasmas de Praga` abren la parte; los dos libros, como
   `->**LIBRO PRIMERO. Título**<-` al empezar su primer capítulo; capítulos `## LIBRO PRIMERO · I`, etc.
-02 `02_meyrink.md`: EL PREPARADO ANATÓMICO · LAS PLANTAS DEL DOCTOR CINDERELLA · EL GABINETE DE FIGURAS DE CERA · EL ALBINO (Gustav Meyrink, 1903-1908)
-03 `03_sippurim.md`: leyendas del gueto (*Sippurim*, ed. de Wolf Pascheles): EL GOLEM y otras de L. Weisel; EL KADDISH ANTES DE KOL NIDRÉ, de S. Kohn
-04 `04_wiener.md`: por decidir (Oskar Wiener, *Das Haupt der Medusa*, 1919)
+02 `02_meyrink.md`: seis relatos de Meyrink (1905-1908): EL PREPARADO ANATÓMICO · LAS PLANTAS DEL DOCTOR CINDERELLA · EL GABINETE DE FIGURAS DE CERA · BAL MACABRE · EL HOMBRE SOBRE LA BOTELLA · EL ALBINO
+03 `03_sippurim.md`: LA CALLE DE PINCHAS · EL GOLEM (L. Weisel, *Sippurim*). Retirado: EL KADDISH ANTES DE KOL NIDRÉ
+(Oskar Wiener: descartado.)
 
 ## Añadidos de 01 (Leppin)
 - Topónimos fijados: Vinohrady (Weinberge), Vyšehrad, Petřín (Hasenburg/Laurenziberg), Olšany (Wolschan), Pankrác, Podskalí, František, plaza de la Ciudad Vieja (Altstädter Ring), plaza de Carlos (Karlsplatz), calle de Fernando (Ferdinandsstraße), Mercado de la Fruta (Obstmarkt), calle de las Espuelas (Spornergasse).

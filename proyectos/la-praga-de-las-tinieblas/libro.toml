@@ -9,8 +9,8 @@ isbn = "En trámite"
 creditos_obra = [
   "Contenido y títulos originales:",
   "Paul Leppin: «Severins Gang in die Finsternis. Ein Prager Gespensterroman» (1914)",
-  "Gustav Meyrink: «Das Präparat», «Die Pflanzen des Dr. Cinderella», «Das Wachsfigurenkabinett» y «Der Albino» (1905-1908)",
-  "Leyendas de «Sippurim», colección fundada por Wolf Pascheles (Praga, 1847; reedición de 1888): L. Weisel, «Der Golem» y «Die Pinchasgasse»; S. Kohn, «Der Kadisch vor Col-Nidre in der Altneu-Synagoge»",
+  "Gustav Meyrink: «Das Präparat», «Die Pflanzen des Dr. Cinderella», «Das Wachsfigurenkabinett», «Bal macabre», «Der Mann auf der Flasche» y «Der Albino» (1905-1908)",
+  "Leyendas de «Sippurim», colección fundada por Wolf Pascheles (Praga, 1847; reedición de 1888): Leopold Weisel, «Die Pinchasgasse» y «Der Golem»",
 ]
 traduccion = "Traducción: El Gabinete Negro"
 capitulos_en_impar = false
@@ -24,6 +24,6 @@ titulo_portada = "LA PRAGA|DE LAS TINIEBLAS"
 subtitulo_portada = "Relatos de fantasmas de la ciudad de Kafka y del Golem"
 autor_portada = "Paul Leppin y Gustav Meyrink"
 paginas = 0
-sinopsis = "Severin tiene veintitrés años y un empleo que lo consume. De noche echa a andar por Praga, por las tabernas, los jardines de los hospitales y los solares de la Judería derribada, buscando un destino que no sabe nombrar. La ciudad se lo va ofreciendo en forma de mujeres, de venenos y de un sótano llamado La Araña.\n\n*El paseo de Severin hacia las tinieblas* (1914), de Paul Leppin, es la novela de fantasmas de la Praga en la que vivía Kafka. La acompañan cuatro relatos de Gustav Meyrink, el autor de *El Golem*, y tres leyendas del gueto, entre ellas la del rabino Löw y su criatura de barro. En la Cámara Sellada, el horror no grita: susurra."
+sinopsis = "Severin tiene veintitrés años y un empleo que lo consume. De noche echa a andar por Praga, por las tabernas, los jardines de los hospitales y los solares de la Judería derribada, buscando un destino que no sabe nombrar. La ciudad se lo va ofreciendo en forma de mujeres, de venenos y de un sótano llamado La Araña.\n\n*El paseo de Severin hacia las tinieblas* (1914), de Paul Leppin, es la novela de fantasmas de la Praga en la que vivía Kafka. La acompañan seis relatos de Gustav Meyrink, el autor de *El Golem*, y dos leyendas del gueto, entre ellas la del rabino Löw y su criatura de barro. En la Cámara Sellada, el horror no grita: susurra."
 cita = "«Tenía siempre la sensación de que lo rozaban unas manos invisibles»."
 cita_autor = "Paul Leppin"

@@ -10,7 +10,7 @@ Esa es la gran distracción de los balnearios. Se espera la cena para inspeccion
 
 Se tienen antipatías de una semana y amistades de un mes; se ve a la gente con otros ojos, a través de la óptica especial de las relaciones de balneario. En una charla de una hora, por la noche, después de cenar, bajo los árboles del parque donde borbotea el manantial que cura, se descubre de pronto en los hombres una inteligencia superior y unos méritos sorprendentes; y un mes más tarde se ha olvidado por completo a esos nuevos amigos, tan encantadores los primeros días.
 
-También se forman allí lazos duraderos y serios, más deprisa que en cualquier otra parte. Se ve uno todo el día, se conoce uno muy pronto; y en el afecto que empieza se mezcla algo de la dulzura y el abandono de las viejas intimidades. Más tarde se guarda el recuerdo querido y enternecido de esas primeras horas de amistad, el recuerdo de esas primeras charlas en que se va descubriendo el alma, de esas primeras miradas que interrogan y responden a las preguntas y a los pensamientos secretos que la boca no dice todavía, el recuerdo de esa primera confianza cordial, el recuerdo de esa sensación deliciosa de abrir el corazón a alguien que también parece abrirnos el suyo.
+También se forman allí lazos duraderos y serios, más deprisa que en cualquier otra parte. Nos vemos todo el día, nos conocemos muy pronto; y en el afecto que empieza se mezcla algo de la dulzura y el abandono de las viejas intimidades. Más tarde se guarda el recuerdo querido y enternecido de esas primeras horas de amistad, el recuerdo de esas primeras charlas en que se va descubriendo el alma, de esas primeras miradas que interrogan y responden a las preguntas y a los pensamientos secretos que la boca no dice todavía, el recuerdo de esa primera confianza cordial, el recuerdo de esa sensación deliciosa de abrir el corazón a alguien que también parece abrirnos el suyo.
 
 Y la tristeza del balneario, la monotonía de los días todos iguales, hacen más completo, de hora en hora, ese brotar del afecto.
 
@@ -114,7 +114,7 @@ No encontré nada que decir, salvo un «¡Ah!» de sorpresa y de emoción.
 
 »Después, cuando hube recobrado un poco el pensamiento, tan trastornado aún que apenas comprendía la felicidad terrible que me llegaba, la hice subir a mi habitación, la hice sentarse en mi sillón; luego llamé a Prosper a campanillazos, para que volviera a encender el fuego, preparase algo de beber y fuera a buscar ayuda.
 
-»El hombre entró, miró a mi hija, abrió la boca en un espasmo de espanto y de horror, y cayó de espaldas, muerto en el acto, rígido.
+»El hombre entró, miró a mi hija, abrió la boca en un espasmo de espanto y de horror, y cayó de espaldas, fulminado.
 
 »Era él quien había abierto el panteón, quien había mutilado y luego abandonado a mi hija, porque no podía borrar las huellas del robo. Ni siquiera se había molestado en volver a meter el ataúd en su nicho, seguro como estaba, por lo demás, de que yo no sospecharía de él, que gozaba de toda mi confianza.
 

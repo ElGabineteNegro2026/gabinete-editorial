@@ -486,3 +486,16 @@ atribuirla a un artista.
   3. Según los chinos, todos tenemos dos almas. La buena se marcha al morir. La otra, a veces, se queda.
 - **No decir** «inédito» ni «primera traducción». Los relatos chinos y coreanos se traducen de versiones inglesas y francesas de época.
 - **Portada** (propuesta): `proyectos/el-libro-negro-de-los-espiritus-de-oriente/cubierta/el-libro-negro-de-los-espiritus-de-oriente_portada_ebook.jpg`. Láminas en `laminas/`: las cuatro de Hokusai son excelentes para carrusel.
+
+
+## La Praga de las tinieblas · Cámara Sellada XXI, propuesto (envío a KDP: semana del 21 al 27 de febrero de 2027)
+
+- **Formato**: tapa blanda (176 págs.) y ebook. Subtítulo, cubierta, precio y volumen **pendientes de aprobación; no publicar todavía**.
+- **Sinopsis breve**: Severin tiene veintitrés años, un empleo que lo consume y la sensación de que la ciudad le oculta algo. *El paseo de Severin hacia las tinieblas* (1914), de Paul Leppin, novela de fantasmas de la Praga de
+  Kafka, con seis cuentos de Gustav Meyrink y dos leyendas del gueto, entre ellas la del Golem.
+- **Ganchos para redes:**
+  1. Una novela de fantasmas en la que no sale ninguno. Cuando llegues al final, vuelve a leer el título.
+  2. Derribaron la Judería de Praga y por los solares paseaban de noche unos escritores. Uno era Kafka. Este libro es de los demás.
+  3. El rabino olvidó quitarle una palabra de la boca a su criado de barro. Era viernes.
+- **No decir** «inédito» ni «primera traducción» hasta que se compruebe. No citar sueltos los pasajes con tópicos de época sobre judíos.
+- **Portada** (propuesta): `proyectos/la-praga-de-las-tinieblas/cubierta/la-praga-de-las-tinieblas_portada_ebook.jpg`.

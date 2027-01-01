@@ -35,7 +35,8 @@ La cubierta sugiere, sin mostrar una ejecución (normas de publicidad de Amazon)
 <li>Thomas Hardy, «El brazo marchito»</li>
 <li>Ambrose Bierce, «Un suceso en el puente sobre el río Owl»</li>
 <li><b>Franz Kafka, «En la colonia penitenciaria»</b></li>
-@DOC@</ul>
+<li>Documento del archivo: páginas de las <i>Memorias de los Sanson</i>, verdugos de París (selección)</li>
+</ul>
 <p>Con prólogo, notas, un apéndice sobre los textos y láminas de Goya, Piranesi y Callot.</p>
 <p><i>El libro de los ajusticiados</i> forma parte de <b>Archivo Arcano</b>, la colección de antologías y ediciones de lujo de El Gabinete Negro.</p>
 ```

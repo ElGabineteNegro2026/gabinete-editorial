@@ -30,3 +30,30 @@
 4. Sinclair y el persa anatomista enlazan «El preparado anatómico» con «El gabinete de figuras de cera».
 5. Topografía real: la Escalera del Castillo, el parque Fürstenberg, la calle de los Thun (Thunovská), la plaza de la Ciudad Vieja, el patio de Týn.
 6. Angelus de Florentia, boticario y botánico de Carlos IV, tuvo su jardín en la Ciudad Nueva; Rienzo estuvo en Praga en 1350. *(El dato del jardín y de Rienzo lo da el relato; comprobar en otra fuente antes de usarlo.)*
+
+# Ampliación (1-1-2027): «Bal macabre» y «El hombre sobre la botella»
+
+**Fuente**: `fuente/02b_meyrink.txt` (Project Gutenberg 69604). Traducción propia e íntegra, releída frase a frase. Van entre «El gabinete de figuras de cera» y «El albino»: el capítulo tiene ya seis relatos.
+
+## Fechas (comprobadas)
+- «Bal macabre»: *Wachsfigurenkabinett* (Múnich, Langen, **1908**), p. 129 (índice del ejemplar `gustavmeyrinksw01meyrgoog` y Wikisource alemana).
+- «Der Mann auf der Flasche»: *Orchideen* (Múnich, Langen, **c. 1905**, sin año en la portada; otras fuentes dan 1904), p. 126 (índice de Wikisource alemana). Edición suelta: Berlín-Charlottenburg, Hoennicke, 1920, 12 pp. y 11 ilustraciones. Posible aparición previa en *Simplicissimus*, sin comprobar.
+
+## Decisiones
+- **Nombres botánicos de «Bal macabre»**: la clave del relato. Aron el Moteado (*gefleckter Aron*, aro manchado), Monsieur Phalloides, Ignatia, Albine Veratrine, club Amanita. «Fräulein Germer» (*Germer*, eléboro blanco) se traduce «señorita Eléboro» para que enlace con «la hierba del eléboro blanco». La nota va en la última línea para no destripar. Zitterbein («pierna temblona») no se anota.
+- *Starrkrampf* = catalepsia (no «tétanos»); *Kesselstein* = costra de caldera; *Lustseuche* = mal de Venus.
+- Cuplé «Ja, ja die Klare…»: recreado con rima («Sí, sí, la Cla-ra, / joya bien ra-ra»). El himno, literal y sin rima, como el original.
+- «Der Mann *in* / *auf* der Flasche»: «en la botella» (la pieza) y «sobre la botella» (el relato); la diferencia es deliberada.
+- «durchgehauen» juega con «azotar» y «cortar de un tajo»: «que te cortaran por la mitad». «Hahn im Korbe» = gallo del corral. «Die Dame in der Sänfte: * * *» = N. N. (el maquetador no admite asteriscos sueltos).
+- El paso del pasado al presente (entrada del verdugo) y la vuelta al pasado son del original: se conservan.
+- Notas al pie: Kannitverstahn (Hebel), Junker Hans (el diablo) y los nombres botánicos.
+
+## Dudas
+- La **Santa Vehma** aparece ahora por primera vez en «El hombre sobre la botella», antes que en «El albino», donde está la nota. Valorar si se adelanta.
+- «Junker Hans» como nombre del diablo: deducido del rabo y la pata de caballo y de la tradición popular; no cotejado en una fuente.
+- «Rosinfarben» se ha leído como «color de pasa».
+
+## Avisos de contenido
+- Racismo de época: «pareja de mulatos» y «cancán de negros» (*Niggercancan*) en «Bal macabre»; «ese asiático», dos negros (*Mohren*) como porteadores y un músico baskir descrito como degenerado en «El hombre sobre la botella», con el persa celoso como villano.
+- Prostitución, desnudo y erotismo macabro, intoxicación y entierro en vida; asesinato por asfixia, mujer desnuda y atada, alusión a la necrofilia, un niño contrahecho en escena.
+- Ninguno de los dos relatos nombra Praga ni lugar reconocible.
