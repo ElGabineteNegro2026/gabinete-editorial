@@ -74,13 +74,20 @@
 }
 
 #let bloque(b) = {
+  if b.at("menor", default: false) {
+    // notas finales y bibliografía («@menor»): 9 pt
+    let c = b; let _ = c.remove("menor")
+    return { set text(size: 9pt); set par(leading: 0.15em, spacing: 0.5em); bloque(c) }
+  }
   if "pagina" in b { pagebreak(weak: true) }
   else if "sep" in b { align(center, block(above: 1em, below: 1em, text(tracking: 0.3em)[\* \* \*])) }
   else if "cita" in b { pad(left: 1cm, right: 1cm, par(runs(b.cita))) }
   else if "verso" in b { pad(left: 1.5cm, par(justify: false, b.verso.map(l => runs(l)).join(linebreak()))) }
   else if "centrado" in b {
     // centrado y en negrita: epígrafe interno; va unido al párrafo siguiente
-    block(sticky: b.centrado.len() > 0 and b.centrado.at(0).at(1) == "b", width: 100%, align(center, par(justify: false, runs(b.centrado))))
+    // `aire_rotulos = true` en libro.toml: aire sobre los rótulos en negrita (novelas de documentos, como Drácula)
+    let rot = b.centrado.len() > 0 and b.centrado.at(0).at(1) == "b"
+    block(sticky: rot, above: if rot and L.at("aire_rotulos", default: false) { 1.5em } else { auto }, width: 100%, align(center, par(justify: false, runs(b.centrado))))
   }
   else if "derecha" in b { align(right, par(justify: false, runs(b.derecha))) }
   else if "imagen" in b {
@@ -108,6 +115,17 @@
 // Portadilla
 #sin-folio({
   set par(justify: false)
+  let ilustrada = L.at("portadilla_imagen", default: none) != none
+  if ilustrada {
+    align(center, text(size: 22pt, weight: "bold", hyphenate: false, L.titulo))
+    if L.subtitulo != none and L.subtitulo != "" { v(0.1cm); align(center, text(size: 14pt, hyphenate: false, L.subtitulo)) }
+    v(0.35cm)
+    align(center, text(size: 12pt, L.autor))
+    v(0.45cm)
+    align(center, image("/" + L.portadilla_imagen, height: 12.2cm))
+    v(0.4cm)
+    align(center, text(size: 9pt)[#C.linea_coleccion · #L.volumen \ El Gabinete Negro])
+  } else {
   v(2.2cm)
   align(center, text(size: 22pt, weight: "bold", hyphenate: false, L.titulo))
   if L.subtitulo != none and L.subtitulo != "" {
@@ -120,6 +138,7 @@
   align(center, text(size: 14pt, L.autor))
   v(2.4cm)
   align(center, text(size: 9pt)[#C.linea_coleccion · #L.volumen \ El Gabinete Negro])
+  }
 })
 
 // Créditos (verso)
@@ -359,6 +378,8 @@
       image("/" + L.apendice_pdf.ruta, page: i + 1, width: 100%, height: 100%)
     })
   }
+} else if L.apendice == none or L.apendice.len() == 0 {
+  a-impar()   // sin apéndice explicativo (p. ej. Drácula, con su propio aparato documental)
 } else {
   a-impar()
   v(1cm)

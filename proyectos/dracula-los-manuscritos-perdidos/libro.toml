@@ -1,4 +1,5 @@
-# Drácula: Los manuscritos perdidos · Archivo Arcano IV · reedición (1-1-2027). Solo cubierta: el texto NO va en este repositorio público.
+# Drácula: Los manuscritos perdidos · Archivo Arcano IV · reedición (1-1-2027). El texto y las láminas NO van en este repositorio público:
+# están en gabinete-coordinacion, privado/dracula-los-manuscritos-perdidos/ (ver estado.md, «Cómo se maqueta»).
 titulo = "Drácula"
 subtitulo = "Los manuscritos perdidos"
 autor = "Bram Stoker"
@@ -6,6 +7,16 @@ coleccion = "archivo-arcano"
 volumen = "IV"
 isbn = "9798167979758"
 slug = "dracula-los-manuscritos-perdidos"
+isbn_ebook = ""
+aire_rotulos = true
+portadilla_imagen = "laminas/portadilla_conde.jpg"   # petición del responsable, 1-1-2027
+creditos_obra = [
+  "Dracula. Bram Stoker, 1897 (Archibald Constable and Company, Westminster)",
+  "Dracula’s Guest. Bram Stoker, 1914 (en Dracula’s Guest and Other Weird Stories, George Routledge & Sons, Londres; publicación póstuma)",
+  "Expediente documental, cronología y notas: El Gabinete Negro",
+]
+nota_dp = "Las obras de Bram Stoker (1847-1912) están en dominio público."
+traduccion = "Traducción cotejada con los originales ingleses, revisada y corregida por El Gabinete Negro"
 
 [cubierta]
 papel = "crema"

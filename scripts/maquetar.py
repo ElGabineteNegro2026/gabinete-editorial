@@ -95,6 +95,7 @@ def bloques_de(lineas, base=RAIZ):
 
     `![pie opcional](ruta)` en una línea propia inserta una imagen (ruta relativa al proyecto)."""
     bloques, buf, tipo = [], [], "p"
+    menor = None   # «@menor»: el resto del capítulo va en cuerpo 9 pt (notas finales, bibliografía; 1-1-2027)
     def cierra():
         nonlocal buf, tipo
         if buf:
@@ -106,6 +107,8 @@ def bloques_de(lineas, base=RAIZ):
             cierra(); continue
         if s in ("***", "* * *", "---"):
             cierra(); bloques.append({"sep": True}); continue
+        if s == "@menor":
+            cierra(); menor = len(bloques); continue
         if s == "@pagina":   # salto de página manual, solo en el PDF de imprenta (25-12-2026)
             cierra(); bloques.append({"pagina": True}); continue
         if s.startswith("|"):   # verso: «| línea» conserva cada línea; una línea en blanco separa estrofas
@@ -131,7 +134,7 @@ def bloques_de(lineas, base=RAIZ):
                                        **({"ancho_cm": float(m.group(3))} if m.group(3) else {})}); continue
         buf.append(s)
     cierra()
-    return bloques
+    return [dict(b, menor=True) if menor is not None and k >= menor else b for k, b in enumerate(bloques)]
 
 # Página de petición de reseña (encargo del 20-11-2026): breve, sin promesas ni incentivos
 # (Amazon prohíbe ofrecer nada a cambio de una reseña). Se desactiva con `pagina_resena = false`
@@ -225,6 +228,9 @@ def lee_proyecto(dir_proy: Path, tapa_dura=False):
         "isbn": meta.get("isbn", "En trámite"),
         # ISBN del ebook: el de KDP para tapa blanda (979-8…) no vale para el ebook; "" = sin línea de ISBN
         "isbn_ebook": meta.get("isbn_ebook", meta.get("isbn", "En trámite")),
+        "aire_rotulos": meta.get("aire_rotulos", False),
+        # ilustración en la portadilla (1-1-2027): `portadilla_imagen = "laminas/x.jpg"`
+        "portadilla_imagen": (str((dir_proy / meta["portadilla_imagen"]).resolve().relative_to(RAIZ)) if meta.get("portadilla_imagen") else None),
         "creditos_obra": meta.get("creditos_obra"), "traduccion": meta.get("traduccion"),
         "proximo_titulo": meta.get("proximo_titulo"),
         # `nota_dp` en libro.toml sustituye la nota de dominio público; `apendice_titulo`, el título del apéndice
@@ -357,7 +363,10 @@ def hace_docx(dir_proy, slug, meta, col, datos):
     centrado(datos["titulo"], 22, True, 60)
     if datos["subtitulo"]: centrado(datos["subtitulo"], *((14, False) if len(datos["subtitulo"]) > 40 else (22, True)))
     centrado(datos["autor"], 14, antes=30)
-    centrado(f"{col['linea_coleccion']} · {datos['volumen']}\nEl Gabinete Negro", 9, antes=60)
+    if datos.get("portadilla_imagen"):
+        p = d.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; p.paragraph_format.space_before = Pt(12)
+        p.add_run().add_picture(str(RAIZ / datos["portadilla_imagen"]), height=Cm(11))
+    centrado(f"{col['linea_coleccion']} · {datos['volumen']}\nEl Gabinete Negro", 9, antes=12 if datos.get("portadilla_imagen") else 60)
     salto()
     # Créditos
     T = datos["textos"]

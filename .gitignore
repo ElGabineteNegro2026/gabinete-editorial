@@ -5,3 +5,10 @@ __pycache__/
 
 # temporales de scripts/cubierta_archivo_arcano.py
 proyectos/*/cubierta/_*
+
+# Drácula: texto, láminas y maqueta son privados (gabinete-coordinacion, privado/)
+proyectos/dracula-los-manuscritos-perdidos/texto/
+proyectos/dracula-los-manuscritos-perdidos/laminas/
+proyectos/dracula-los-manuscritos-perdidos/interior/
+proyectos/dracula-los-manuscritos-perdidos/ebook/
+proyectos/dracula-los-manuscritos-perdidos/aplus/fuente/
