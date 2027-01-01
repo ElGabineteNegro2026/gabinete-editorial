@@ -499,3 +499,16 @@ atribuirla a un artista.
   3. El rabino olvidó quitarle una palabra de la boca a su criado de barro. Era viernes.
 - **No decir** «inédito» ni «primera traducción» hasta que se compruebe. No citar sueltos los pasajes con tópicos de época sobre judíos.
 - **Portada** (propuesta): `proyectos/la-praga-de-las-tinieblas/cubierta/la-praga-de-las-tinieblas_portada_ebook.jpg`.
+
+
+## El libro de los enterrados vivos · Archivo Arcano XVIII, propuesto (envío a KDP: semana del 21 al 27 de febrero de 2027)
+
+- **Formato**: tapa dura (182 págs.) y ebook, con láminas de Harry Clarke, Wiertz y Vallotton. Cubierta, precio, volumen y subtítulo **pendientes de aprobación; no publicar todavía**.
+- **Sinopsis breve**: Un hombre oye llorar a su mujer, oye atornillar la tapa y no puede mover un dedo. Cuentos de Poe, Zola, Balzac, Maupassant y Corelli, un discurso de Feijoo y los casos que dos caballeros victorianos
+  reunieron en 1896 para demostrar que pasaba de verdad.
+- **Ganchos para redes:**
+  1. Hans Christian Andersen dejaba una nota pidiendo que se asegurasen de que estaba muerto. Wilkie Collins, otra.
+  2. En algunas ciudades alemanas los muertos esperaban el entierro entre flores, con un cordel en el dedo atado a una campanilla.
+  3. Antes de empezar, pruebe a mover un dedo.
+- Los casos de 1896 son «según la prensa de la época»: no presentarlos como hechos probados. «El enterrado vivo» es «atribuido a» John Galt.
+- **Portada** (propuesta): `proyectos/el-libro-de-los-enterrados-vivos/cubierta/el-libro-de-los-enterrados-vivos_portada_ebook.jpg`.

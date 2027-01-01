@@ -12,7 +12,7 @@
 - **Sumario cerrado**, el de la ficha: Feijoo, «El enterrado vivo» (atribuido a John Galt), Balzac, Poe, Zola, Maupassant, Corelli y los casos de Tebb y Vollum.
 - **Texto completo** (≈ 56.000 palabras), traducción propia del inglés y del francés; Feijoo, con la ortografía al día. En selección: Feijoo, Corelli y Tebb y Vollum. Revisión independiente: `notas_traduccion/revision_*.md`.
 - **Láminas** (`laminas/CREDITOS.md`): Harry Clarke (hecha para el cuento de Poe), Wiertz, Vallotton, Desprez, Gonzaga, Debucourt.
-- **Maqueta**, DOCX y EPUB; comprobado que no falta ningún párrafo.
+- **Maqueta: 182 páginas**, DOCX y EPUB; comprobado que no falta ningún párrafo.
 - **Cubierta** (1 imagen de OpenAI; la franja central de tierra se acortó en el montaje para que se vean la campana y el ataúd), lomo **provisional**. Prólogo (borrador), apéndice y `kdp.md`.
 
 ## Pendiente del responsable (EJ-73)

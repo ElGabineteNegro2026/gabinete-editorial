@@ -60,7 +60,7 @@ Arcano XVIII, propuesto). **Envío propuesto: semana de KDP del 21 al 27 de febr
 |---|---|
 | ISBN | En trámite |
 | Tinta y papel | Blanco y negro, **papel crema** · 6 × 9 in, sin sangrado · acabado mate |
-| Manuscrito | `interior/el-libro-de-los-enterrados-vivos_interior_6x9.pdf` (**@PAGS@ páginas**) |
+| Manuscrito | `interior/el-libro-de-los-enterrados-vivos_interior_6x9.pdf` (**182 páginas**) |
 | Cubierta | `cubierta/el-libro-de-los-enterrados-vivos_cubierta_tapa_dura.pdf`, **lomo provisional** |
 | Precio (Amazon.es) | **24,95 €** tapa dura · **5,99 €** ebook (propuesta, escala DC-2). Otros mercados: pendientes |
 
