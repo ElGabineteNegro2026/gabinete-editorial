@@ -1,0 +1,30 @@
+# Narraciones del abismo · Límite Abisal VII (publicado: ISBN 9798197055200).
+# Reedición (encargo del responsable, 31-12-2026): los once relatos, traducidos de nuevo desde el inglés de Poe; créditos nuevos,
+# plantilla de la casa y cubierta de Límite Abisal. El texto está en gabinete-coordinacion/privado/narraciones-del-abismo/texto/:
+# se copia a texto/ para maquetar (no se sube a este repositorio público).
+coleccion = "limite-abisal"
+titulo = "Narraciones del abismo"
+subtitulo = "Relatos escogidos de horror, locura y muerte"
+autor = "Edgar Allan Poe"
+volumen = "VII"
+traduccion = "Traducción del inglés: El Gabinete Negro"
+isbn = "9798197055200"
+isbn_ebook = ""
+creditos_obra = [
+  "Títulos originales: «Berenice» (1835) · «Ligeia» (1838) · «The Tell-Tale Heart» (1843) · «The Black Cat» (1843) · «The Facts in the Case of M. Valdemar» (1845) · «The Fall of the House of Usher» (1839) · «The Premature Burial» (1844) · «The Cask of Amontillado» (1846) · «The Oval Portrait» (1842) · «MS. Found in a Bottle» (1833) · «The Masque of the Red Death» (1842)",
+  "Edgar Allan Poe (1809-1849)",
+  "Edición revisada, con traducción nueva, 2027.",
+]
+nota_dp = "La obra original está en dominio público; la traducción tiene derechos propios."
+capitulos_en_impar = true
+
+[cubierta]
+# Misma ilustración que la edición publicada, extraída de su PDF de cubierta.
+ilustracion = "cubierta/ilustracion_cubierta_anterior.png"
+grabado = false
+encuadre = [0.5, 0.5]
+titulo_portada = "NARRACIONES|DEL ABISMO"
+subtitulo_portada = "Relatos escogidos de horror,|locura y muerte"
+papel = "crema"
+paginas = 0
+sinopsis = "Hay libros que se leen. Y libros que dejan una cicatriz.\n\nEn estas páginas, Edgar Allan Poe abre las puertas de un universo dominado por la obsesión, la culpa, la decadencia y el terror psicológico. Casas que parecen respirar. Cadáveres que regresan. Narradores consumidos por la locura. Miedos enterrados vivos bajo el peso de la culpa.\n\n*Narraciones del abismo* reúne once relatos esenciales, de *Berenice* y *Ligeia* a *El corazón delator*, *El gato negro*, *La caída de la Casa Usher*, *El entierro prematuro* y *La máscara de la Muerte Roja*.\n\nAquí no encontrará monstruos convencionales. El verdadero horror habita en la mente humana."
