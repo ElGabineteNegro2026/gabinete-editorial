@@ -21,3 +21,6 @@ Una mujer repudiada por su marido muere de pena y de rabia, y su cuerpo no se co
 - *Shadowings* (Boston, Little, Brown, 1900).
 - El relato figura allí en la sección «Stories from Strange Books» (comprobable en Gutenberg n.º 34215).
 - *Inyoshi* (*onmyōji*): practicante del *in-yo*, el yin y el yang.
+
+## Revisión (1-1-2027)
+- La fuente ya está completa: el aviso de fichero cortado queda sin efecto. La identificación *Konseki* = *Konjaku* no se ha podido confirmar en la red: no usarla sin comprobarla.

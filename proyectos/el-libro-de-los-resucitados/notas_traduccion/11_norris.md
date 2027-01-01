@@ -29,3 +29,6 @@ París medieval. En un motín, Lauth, joven erudito, mata por primera vez y se e
 - *The Overland Monthly*, vol. XXI, n.º 123, marzo de 1893, con ilustraciones.
 - Las primeras transfusiones documentadas de sangre de cordero a un ser humano son de Jean-Baptiste Denis (París, 1667).
 - Los cambistas dieron nombre al Pont-au-Change, sucesor del Grand Pont.
+
+## Revisión (1-1-2027)
+- Retirado de la cabecera «deslumbrado por la Edad Media»: no se ha podido confirmar en la red.

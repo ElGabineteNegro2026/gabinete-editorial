@@ -58,7 +58,7 @@ Mientras los zombis se afanaban un día tras otro, mudos, al sol, Joseph les peg
 
 Todos los sábados por la tarde iba Joseph a cobrar el jornal de todos, y cómo lo repartiera no era asunto de Hasco, con tal de que el trabajo siguiera adelante. Unas veces Joseph solo, y otras Croyance sola, iban a Croix-des-Bouquets, a la *bamboche* del sábado por la noche o a la riña de gallos del domingo, pero siempre se quedaba uno de los dos con los zombis para prepararles la comida y cuidar de que no se extraviasen.
 
-Así siguieron durante todo febrero, hasta que se acercó la Fête-Dieu, el Corpus,^[El Corpus cae siempre en mayo o junio, no en febrero ni antes del Carnaval. El desajuste está en el original. (*N. del T.*)] con sábado, domingo y lunes de fiesta para todos los trabajadores. Joseph, con los bolsillos llenos de dinero, se fue a Puerto Príncipe y dejó allí a Croyance, con las advertencias de siempre; y ella se avino a quedarse al cuidado de los zombis, porque él le prometió que en Carnaval le tocaría a ella ir a la ciudad.
+Así siguieron durante todo febrero, hasta que se acercó la Fête-Dieu, el Corpus^[El Corpus cae siempre en mayo o junio, no en febrero ni antes del Carnaval. El desajuste está en el original. (*N. del T.*)], con sábado, domingo y lunes de fiesta para todos los trabajadores. Joseph, con los bolsillos llenos de dinero, se fue a Puerto Príncipe y dejó allí a Croyance, con las advertencias de siempre; y ella se avino a quedarse al cuidado de los zombis, porque él le prometió que en Carnaval le tocaría a ella ir a la ciudad.
 
 Pero cuando amaneció el domingo había mucha soledad en los campos, y su bondadoso corazón de vieja se llenó de lástima por los zombis, y pensó: «Quizá los alegre un poco ver el gentío de fiesta y las procesiones en Croix-des-Bouquets, y, como toda la gente de Morne-au-Diable se habrá vuelto a la montaña a celebrar la Fête-Dieu en su casa, nadie los reconocerá y no puede haber ningún mal en ello». Y la verdad es que Croyance también tenía ganas de ver la alegre procesión.
 
@@ -148,7 +148,7 @@ No hay en todo Haití mente más clara ni de mayor formación científica, ni ra
 
 Y, subido a una silla, bajó de un estante alto un libro en rústica. No era nada misterioso ni esotérico. Era el *Code Pénal*, el Código Penal oficial y vigente de la República de Haití. Lo hojeó y me señaló un párrafo que decía:
 
-> «Artículo 249. Se calificará asimismo de tentativa de asesinato el empleo que se haga contra una persona de sustancias que, sin causar la muerte real, produzcan un coma letárgico más o menos prolongado. Si, tras la administración de tales sustancias, la persona hubiera sido enterrada, el acto se considerará asesinato, sea cual fuere el resultado».^[Este es el texto francés del *Code Pénal*: «Article 249. Est aussi qualifié attentat à la vie d’une personne, l’emploi qui sera fait contre elle de substances qui, sans donner la mort, produisent un effet léthargique plus ou moins prolongé, de quelque manière que ces substances aient été administrées, quelles qu’en aient été les suites. Si par suite de cet état léthargique la personne a été inhumée, l’attentat sera qualifié assassinat». (*N. del A.*)]
+> «Artículo 249. Se calificará asimismo de tentativa de asesinato el empleo que se haga contra una persona de sustancias que, sin causar la muerte real, produzcan un coma letárgico más o menos prolongado. Si, tras la administración de tales sustancias, la persona hubiera sido enterrada, el acto se considerará asesinato, sea cual fuere el resultado»^[Este es el texto francés del *Code Pénal*: «Article 249. Est aussi qualifié attentat à la vie d’une personne, l’emploi qui sera fait contre elle de substances qui, sans donner la mort, produisent un effet léthargique plus ou moins prolongé, de quelque manière que ces substances aient été administrées, quelles qu’en aient été les suites. Si par suite de cet état léthargique la personne a été inhumée, l’attentat sera qualifié assassinat». (*N. del A.*)].
 
 ***
 
@@ -244,4 +244,4 @@ Entonces, ¿qué queda?
 
 Lo que queda puede decirse en una sola frase:
 
-Matthieu Toussel dispuso para su novia una cena de aniversario de boda en la que se pusieron seis cubiertos, y, cuando ella miró a la cara a sus otros cuatro invitados, se volvió loca.
+Matthieu Toussel dispuso para su novia una cena de aniversario de boda en la que se pusieron seis cubiertos, y, cuando ella miró a la cara a los otros cuatro invitados, se volvió loca.

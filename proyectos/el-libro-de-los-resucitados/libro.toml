@@ -6,6 +6,24 @@ subtitulo = "Muertos que vuelven, de Lázaro a los zombis de Haití"
 autor = "H. P. Lovecraft · R. L. Stevenson · Bram Stoker y otros"
 volumen = "XII"
 isbn = "En trámite"
+creditos_obra = [
+  "Lucano: «Bellum civile», VI, 507-830 (c. 62-65)",
+  "Apuleyo: «Metamorphoses», II, 21-30 (siglo II)",
+  "Flegón de Trales: «Περὶ θαυμασίων», 1 (siglo II)",
+  "Guillermo de Newburgh: «Historia rerum Anglicarum», V, 22-24 (c. 1198)",
+  "Benito Jerónimo Feijoo: «Cartas eruditas y curiosas», IV, 20 (1753), selección",
+  "Mary Shelley: «Roger Dodsworth: The Reanimated Englishman» (1826; publicado en 1863)",
+  "Alekséi K. Tolstói: «La Famille du vourdalak» (c. 1839; en ruso, «Семья вурдалака», 1884)",
+  "Auguste Villiers de l’Isle-Adam: «Véra» (1874)",
+  "Robert Louis Stevenson: «The Body-Snatcher» (1884)",
+  "Bram Stoker: «The Secret of the Growing Gold» (1892)",
+  "Frank Norris: «Lauth» (1893)",
+  "Lafcadio Hearn: «The Corpse-Rider» (1900)",
+  "Leonid Andréiev: «Елеазар» (1906)",
+  "Horacio Quiroga: «El síncope blanco» (1924)",
+  "H. P. Lovecraft: «Herbert West—Reanimator» (1922)",
+  "William Seabrook: «The Magic Island» (1929), dos capítulos",
+]
 traduccion = "Traducción: El Gabinete Negro"
 capitulos_en_impar = false
 
@@ -13,7 +31,7 @@ capitulos_en_impar = false
 papel = "crema"
 
 [cubierta_maestra]
-paginas = 290
+paginas = 286
 volumen = "XII"
 autores = "Lovecraft · Stevenson · Stoker|Mary Shelley · Andréiev · Feijoo"
 titulo = "~El libro de los|Resucitados"   # título grande (norma del 30-12-2026)

@@ -4,7 +4,7 @@
 
 > *Nacido en una isla griega, criado en Irlanda y curtido como reportero en Estados Unidos, Lafcadio Hearn llegó a Japón en 1890, se casó allí y adoptó la nacionalidad japonesa con el nombre de Koizumi Yakumo. De sus lecturas de viejos libros y de lo que oía contar sacó una larga serie de relatos de espectros. Este, tomado, según su propia nota, del* Konseki-Monogatari*, apareció en* Shadowings *(1900). Es brevísimo, y el propio Hearn no quedó contento con el desenlace.*
 
-El cuerpo estaba frío como el hielo; hacía mucho que el corazón no latía. Y, sin embargo, no había ningún otro signo de muerte. Nadie hablaba siquiera de enterrar a la mujer. Había muerto de pena y de rabia al verse repudiada. Enterrarla habría sido inútil, porque el último deseo de venganza de un moribundo, que no muere nunca, puede reventar cualquier tumba y quebrar la lápida más pesada. Los que vivían cerca de la casa donde yacía habían huido de las suyas. Sabían que solo estaba *esperando a que volviera el hombre que la había repudiado*^[Del *Konseki-Monogatari*. (*N. del A.*)].
+El cuerpo estaba frío como el hielo; hacía mucho que el corazón no latía. Y, sin embargo, no había ningún otro signo de muerte. Nadie hablaba siquiera de enterrar a la mujer. Había muerto de pena y de rabia al verse repudiada. Enterrarla habría sido inútil, porque el último deseo de venganza de quien muere es inmortal, y puede reventar cualquier tumba y quebrar la lápida más pesada. Los que vivían cerca de la casa donde yacía habían huido de las suyas. Sabían que solo estaba *esperando a que volviera el hombre que la había repudiado*^[El relato procede del *Konseki-Monogatari*. (*N. del A.*)].
 
 Cuando ella murió, él estaba de viaje. Al regresar y enterarse de lo ocurrido, lo sobrecogió el terror. «Si no encuentro ayuda antes de que anochezca —pensó—, me hará pedazos». No era más que la hora del Dragón^[*Tatsu no koku*, la hora del Dragón, empezaba, según el antiguo cómputo japonés, hacia las ocho de la mañana. (*N. del A.*)]; pero sabía que no había tiempo que perder.
 
@@ -32,7 +32,7 @@ La muerta yacía boca abajo.
 
 El hombre tiritaba tanto que el *inyoshi* tuvo que sostenerlo; tiritaba de un modo horrible; pero obedeció.
 
-—Ahora tomadle el pelo —ordenó el *inyoshi*—: la mitad en la mano derecha, la mitad en la izquierda… ¡Así!… Tenéis que agarrarlo como una brida. Enrolláoslo en las manos, en las dos, bien apretado. ¡Eso es!… ¡Escuchadme! Tenéis que quedaros así hasta la mañana. Esta noche tendréis motivos para pasar miedo; motivos de sobra. Pero, pase lo que pase, no le soltéis el pelo. Si lo soltáis, aunque sea un solo segundo, ¡os hará jirones!
+—Ahora asidle los cabellos —ordenó el *inyoshi*—: la mitad en la mano derecha, la mitad en la izquierda… ¡Así!… Tenéis que agarrarlos como una brida. Enrolláoslos en las manos, en las dos, bien apretados. ¡Eso es!… ¡Escuchadme! Tenéis que quedaros así hasta la mañana. Esta noche tendréis motivos para pasar miedo; motivos de sobra. Pero, pase lo que pase, no le soltéis el pelo. Si lo soltáis, aunque sea un solo segundo, ¡os hará jirones!
 
 El *inyoshi* susurró entonces unas palabras misteriosas al oído del cuerpo y dijo al jinete:
 
@@ -56,7 +56,7 @@ Pero el hombre, dando diente con diente, siguió sentado sobre ella hasta que al
 
 Volvió a susurrar algo al oído del cadáver, y luego dijo al hombre:
 
-—Habéis debido de pasar una noche espantosa; pero ninguna otra cosa podía salvaros. De aquí en adelante podéis sentiros a salvo de su venganza.
+—Debéis de haber pasado una noche espantosa; pero ninguna otra cosa podía salvaros. De aquí en adelante podéis sentiros a salvo de su venganza.
 
 ***
 

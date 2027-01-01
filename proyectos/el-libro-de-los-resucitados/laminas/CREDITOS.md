@@ -7,7 +7,7 @@ Recortadas al borde de la estampa, en gris y con el contraste ajustado.
 | 02 | Francisco de Goya (1746-1828), *A caza de dientes*, *Caprichos*, 12, aguafuerte y aguatinta, 1799 | Cleveland, 1922.607 |
 | 03 | Hans Burgkmair el Viejo (1473-1531), *Los amantes sorprendidos por la Muerte*, xilografía a tres planchas, 1510 | Art Institute of Chicago, 147064 |
 | 04 | Rodolphe Bresdin (1822-1885), *La comedia de la muerte*, litografía, 1854 | Cleveland, 1945.352 |
-| 05 | Francisco de Goya, *Nada. Ello dirá*, *Desastres de la guerra*, 69, publ. 1863 (994 px: no ampliar a más de 8,5 cm) | Chicago, 124922 |
+| 05 | Francisco de Goya, *Nada. Ello dirá*, *Desastres de la guerra*, 69, publ. 1863 (994 px: ≈ 250 ppp en la página) | Chicago, 124922 |
 | 07 | Odilon Redon (1840-1916), *Clavó en mí los ojos, con una expresión muy extraña*, litografía para *La casa encantada*, 1896 | Cleveland, 1966.413.4 |
 | 08 | Odilon Redon, *Vi abajo el contorno vaporoso de una forma humana*, ídem, 1896 | Cleveland, 1966.413.2 |
 | 09 | John Bell (1721-1780), según William Hogarth (1697-1764), *El premio de la crueldad*, xilografía, 1750 | Chicago, 227322 |

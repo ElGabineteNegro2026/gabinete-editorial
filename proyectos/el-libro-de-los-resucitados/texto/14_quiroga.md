@@ -142,7 +142,7 @@ Y sin poder cambiar una sola promesa, porque ni ella ni yo conocíamos nuestros 
 
 —Otro error… Habrá que vigilar a los guardianes de abajo…
 
-¿Qué error? ¿Y quiénes son los guardianes de abajo? Vuelvo a sentarme, indiferente al nocturno vaivén, cuando el guardián de la puerta del fondo grita: «¡124!»
+¿Qué error? ¿Y quiénes son los guardianes de abajo? Vuelvo a sentarme, indiferente al nocturno vaivén, cuando el guardián de la puerta del fondo grita: «¡124!».
 
 Mi vecino, un hombre de rostro enérgico y al parecer de negocios, se levanta indiferente como si fuera a su despacho como todos los días. Y en ese instante, al oír el 4 final recién cantado, siento por primera vez la probabilidad de que yo puedo ser llamado desde la otra puerta.
 
@@ -212,7 +212,7 @@ Pero mi médico:
 
 —No sé de dónde saca usted ahora sus diagnósticos… Síncope blanco, le digo, de lo más fulminante que se pueda pedir. Y sosiéguese ahora… Deje sus sueños de cloroformo que a nada lo conducirán.
 
-Quedé otra vez solo. ¡Síncope blanco! Súbitamente se hizo la luz: volví a ver a los jefes en la sala de espera, revisando el número de la joven; y aprecié ahora en su total alcance las palabras que en aquel momento no había comprendido: «Ha habido un error…»
+Quedé otra vez solo. ¡Síncope blanco! Súbitamente se hizo la luz: volví a ver a los jefes en la sala de espera, revisando el número de la joven; y aprecié ahora en su total alcance las palabras que en aquel momento no había comprendido: «Ha habido un error…».
 
 El error consistía en que la jovencita había muerto en la mesa de operaciones, del síncope blanco; que había entrado muerta en la sala de espera, por el error de algún guardián; y que yo había estado haciendo el amor, cuarenta minutos, a una joven ya muerta, que por error me sonreía y cruzaba aún los pies.
 

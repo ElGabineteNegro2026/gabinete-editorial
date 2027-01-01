@@ -525,3 +525,27 @@ atribuirla a un artista.
   3. Kafka trabajaba en un instituto de seguros y sabía cómo se redacta un informe. Por eso da tanto miedo.
 - **Con tacto**: nada de imágenes de ejecuciones (la lámina de Raffet, nunca). No adelantar el final de Bierce, Villiers ni Hardy.
 - **Portada** (propuesta): `proyectos/el-libro-de-los-ajusticiados/cubierta/el-libro-de-los-ajusticiados_portada_ebook.jpg`.
+
+
+## El libro de los resucitados · Archivo Arcano XII, propuesto (envío a KDP: semana del 28 de febrero al 6 de marzo de 2027)
+
+- **Formato**: tapa dura (286 págs.) y ebook, con láminas de Rembrandt, Goya, Redon y Munch. Cubierta, precio, volumen y subtítulo **pendientes de aprobación; no publicar todavía**.
+- **Sinopsis breve**: Lázaro ha vuelto de la tumba y nadie soporta mirarlo a los ojos. Dieciséis textos sobre muertos que vuelven, de la bruja de Lucano a Herbert West y a los zombis de Haití, pasando por Mary Shelley, Stevenson, Stoker y el padre Feijoo.
+- **Ganchos para redes:**
+  1. El Evangelio cuenta cómo salió Lázaro de la tumba y calla lo demás. Andréiev se atrevió a seguirlo los días siguientes.
+  2. En 1753, un benedictino de Oviedo leyó los informes sobre vampiros y pidió, con toda cortesía, pruebas.
+  3. El primer zombi no daba miedo por lo que comía, sino por lo que trabajaba.
+- **Con tacto**: el capítulo de Haití es «lo que Seabrook vio, o creyó ver». No citar sueltos los pasajes racistas de Lovecraft. La lámina de Hogarth (una disección), mejor no.
+- **Portada** (propuesta): `proyectos/el-libro-de-los-resucitados/cubierta/el-libro-de-los-resucitados_portada_ebook.jpg`.
+
+
+## Historias increíbles · Cámara Sellada XXII, propuesto (envío a KDP: semana del 28 de febrero al 6 de marzo de 2027)
+
+- **Formato**: tapa blanda (232 págs.) y ebook. Cubierta, precio, volumen y subtítulo **pendientes de aprobación; no publicar todavía**.
+- **Sinopsis breve**: Todos los días, a las seis en punto, un abogado deja lo que esté haciendo y se marcha. Cinco relatos de 1885 que Jules Lermina publicó como si fueran de un norteamericano: locura razonada, crímenes casi perfectos y un detective anterior a Sherlock Holmes.
+- **Ganchos para redes:**
+  1. Un francés firmó estos cuentos con nombre de yanqui. Hasta sus amigos lo creyeron.
+  2. Su compañero más amable es un asesino. Todavía no ha matado a nadie.
+  3. Cinco primos escuchan un testamento con cara de circunstancias y una cifra en la cabeza.
+- **No decir** «inédito» hasta que se compruebe. **No mencionar arañas**: es la solución de uno de los relatos.
+- **Portada** (propuesta): `proyectos/historias-increibles/cubierta/historias-increibles_portada_ebook.jpg`.

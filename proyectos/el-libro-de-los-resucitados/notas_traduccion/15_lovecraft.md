@@ -31,3 +31,6 @@ El narrador, ayudante de Herbert West, cuenta diecisiete años de ensayos para r
 4. De memoria, por comprobar antes de usarlo: Lovecraft cobraba cinco dólares por entrega y se quejaba en sus cartas de tener que resumir y rematar cada una.
 5. De memoria, por comprobar: la película *Re-Animator* (Stuart Gordon, 1985) se basa en este relato.
 6. «Una de las primeras apariciones de la Universidad Miskatonic» (nota de cabecera): de conocimiento general; conviene que lo confirme el revisor.
+
+## Revisión (1-1-2027)
+- Confirmado (Wikipedia en inglés): cinco dólares por entrega; es el **primer** relato que nombra la Universidad Miskatonic. El rótulo *Grewsome Tales* solo figura en las cuatro primeras entregas.

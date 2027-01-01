@@ -279,5 +279,3 @@ Volvió Lázaro al desierto, y el desierto lo acogió con el aliento silbante de
 Y al atardecer, cuando el sol, más rojo y más ancho, se inclinaba hacia el ocaso, lo seguía despacio Lázaro, ciego. Tropezaba con las piedras y caía, obeso y débil; se levantaba con esfuerzo y seguía andando; y, sobre el rojo dosel del crepúsculo, su cuerpo negro y sus brazos extendidos formaban un remedo monstruoso de la cruz.
 
 Sucedió que un día se fue y no volvió más. Así, al parecer, acabó la segunda vida de Lázaro, que había estado tres días bajo el enigmático poder de la muerte y había resucitado por milagro.
-
--->*Agosto de 1906*
