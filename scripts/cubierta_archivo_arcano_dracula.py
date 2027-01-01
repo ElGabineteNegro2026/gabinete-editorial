@@ -8,6 +8,7 @@ Usa la misma sección [cubierta_maestra] de libro.toml que scripts/cubierta_arch
   aire_subtitulo      espacio entre título y subtítulo, en pulgadas (0.05; con títulos de una sola línea, 0.20)
   margen_titulo, cuerpo_menor, cuerpos_titulo, aire_lineas   título grande, legible en miniatura (30-12-2026; ver Cultos
                       prohibidos): margen lateral total (1.5 in), cuerpo de la línea «~» (24 pt), cuerpos de las demás, aire (0.04 in)
+  cuerpo_subtitulo    cuerpo máximo del subtítulo en puntos (14)
   escala_ilustracion, fundido_arriba   ilustración más estrecha para que se vea más alta (1.0; 0.22)
   ilustracion_contra  imagen para el eco de la contracubierta (por defecto, el pie de `ilustracion`)
 Diseño: marco dorado de filigrana (colecciones/recursos/archivo-arcano/marco_dracula_ia.png, generado con la API de OpenAI)
@@ -134,7 +135,7 @@ def main():
             tit.append(f'block(above: 0pt, below: {float(cfg.get("aire_lineas", 0.04)):.2f}in, text(font: "Cinzel", weight: "bold", size: {tam:.1f}pt, fill: rgb("{MARFIL}"){borde})[{esc(t)}])')
     sub = " \\ ".join(esc(x.upper()) for x in cfg.get("subtitulo", "").split("|")) if cfg.get("subtitulo") else ""
     lineas_sub = cfg.get("subtitulo", "x").split("|")
-    tam_sub = min(14.0, bw * 72 / (0.74 * max(len(x) for x in lineas_sub)))   # cada línea del subtítulo cabe entera
+    tam_sub = min(float(cfg.get('cuerpo_subtitulo', 14.0)), bw * 72 / (0.74 * max(len(x) for x in lineas_sub)))   # cada línea del subtítulo cabe entera
     # margen superior de 0,06 in: sin él, las tildes de la primera línea (MÉRIMÉE) se cortaban (15-12-2026)
     tit_typ = f'''#set page(width: {bw}in, height: auto, margin: (top: 0.06in, rest: 0pt), fill: none)
 #set text(lang: "es", hyphenate: false)

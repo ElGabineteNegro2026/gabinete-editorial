@@ -1,0 +1,34 @@
+# Drácula: Los manuscritos perdidos · Archivo Arcano IV · reedición (1-1-2027). Solo cubierta: el texto NO va en este repositorio público.
+titulo = "Drácula"
+subtitulo = "Los manuscritos perdidos"
+autor = "Bram Stoker"
+coleccion = "archivo-arcano"
+volumen = "IV"
+isbn = "9798167979758"
+slug = "dracula-los-manuscritos-perdidos"
+
+[cubierta]
+papel = "crema"
+ancho_total_in = 15.069
+alto_total_in = 10.417
+lomo_in = 1.494
+
+[cubierta_maestra]
+paginas = 522            # interior publicado; recalcular el lomo si cambia
+volumen = "IV"
+autores = "Bram Stoker"
+titulo = "Drácula"
+aire_subtitulo = 0.22
+cuerpo_subtitulo = 22
+margen_titulo = 0.95
+cuerpos_titulo = [63]
+escala_ilustracion = 0.95
+fundido_arriba = 0.10
+subtitulo = "Los manuscritos|perdidos"
+lomo = "Drácula · Los manuscritos perdidos"
+ilustracion = "cubierta/ilustracion_20270101_1330_1.png"   # API de OpenAI (gpt-image-2), 1-1-2027
+ventana = [318.0, 640.0]
+gancho = "Hay sombras que no terminan en la última página"
+sinopsis = "Un viaje a Transilvania. Un castillo aislado. Un anfitrión cuya hospitalidad encierra una amenaza que pronto alcanzará Inglaterra.\n\nEsta edición reúne *Drácula*, la novela íntegra de 1897, y *El huésped de Drácula*, el relato publicado póstumamente. Los documentos que los acompañan exploran el final volcánico suprimido, el comienzo epistolar proyectado y las notas con las que Stoker dio forma a su obra."
+pie_contra = "Edición ilustrada · Con documentos y notas"
+autor_lomo = "BRAM|STOKER"
