@@ -29,6 +29,11 @@ ESTILO = {
                      "elegant gentleman thief in top hat seen from behind, mansions, safes, marble busts",
     "black-cabinet-classics": "bold modern linocut / woodcut print, strong carved lines and flat areas, only two inks "
                               "(black and one flat accent colour) on warm bone-white paper, no gradients, no photorealism",
+    # Línea infantil y juvenil (piloto, 2-1-2027): cromoxilografía victoriana, a juego con las láminas de Walter Crane
+    "linea-juvenil": "Victorian children's picture-book colour woodblock print of the 1870s, bold black keyline drawing, flat "
+                     "muted colours, decorative Arts and Crafts patterning, limited palette of midnight blue, forest green, "
+                     "ochre, old gold and ivory with one small accent of red, slightly textured aged paper, mysterious but "
+                     "gentle, not cartoonish, no gradients, no photorealism",
 }
 TAMANOS = {"vertical": "1024x1536", "horizontal": "1536x1024", "cuadrado": "1024x1024"}
 
@@ -39,7 +44,7 @@ def main():
     n = int(opc("--n", "2")); formato = opc("--formato", "vertical"); modelo = opc("--modelo", "gpt-image-2")
     import tomllib
     col = tomllib.loads((dir_proy / "libro.toml").read_text(encoding="utf-8"))["coleccion"]
-    prompt = (f"{escena}. Style: {ESTILO[col]}. Book cover artwork for a classic horror/mystery edition. "
+    prompt = (f"{escena}. Style: {ESTILO[col]}. Book cover artwork for {'a classic illustrated children’s novel, ages 8 to 12' if col == 'linea-juvenil' else 'a classic horror/mystery edition'}. "
               "No text, no letters, no typography, no title, no border, no frame, no watermark.")
     cuerpo = json.dumps({"model": modelo, "prompt": prompt, "n": n, "size": TAMANOS[formato], "quality": "high"}).encode()
     req = urllib.request.Request("https://api.openai.com/v1/images/generations", data=cuerpo, headers={

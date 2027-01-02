@@ -1,0 +1,11 @@
+#set page(width: 5.5in, height: 8.5in, margin: 0pt, background: image("fondo.jpg", width: 100%, height: 100%))
+#let marfil = rgb("#F3E9D2")
+#let oro = rgb("#D2A95B")
+#set align(center)
+#place(top + center, dy: 1.76in, rect(width: 78%, height: 0.34in, fill: gradient.linear(rgb(10,20,40,0), rgb(10,20,40,215), rgb(10,20,40,215), rgb(10,20,40,0))))
+#place(top + center, dy: 0.42in, text(font: "Cinzel", size: 9.5pt, tracking: 2.4pt, fill: oro, weight: "bold")[MARY LOUISA MOLESWORTH])
+#place(top + center, dy: 0.72in, text(font: "Playfair Display", size: 25pt, fill: marfil)[La habitación])
+#place(top + center, dy: 1.12in, text(font: "Playfair Display", size: 42pt, fill: marfil)[de los tapices])
+#place(top + center, dy: 1.83in, text(font: "Cormorant Garamond", style: "italic", size: 14pt, weight: "bold", fill: oro)[Con las ilustraciones originales de Walter Crane])
+#place(bottom + center, dy: -0.28in, [
+  #text(font: "Playfair Display", size: 14pt, fill: oro)[Pequeños horrores] #h(5pt) #text(font: "Cinzel", size: 7.5pt, tracking: 1.4pt, fill: marfil)[· 1 · EL GABINETE NEGRO]])

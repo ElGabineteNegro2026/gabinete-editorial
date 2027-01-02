@@ -1,0 +1,6 @@
+
+## 20270102_1111 · gpt-image-2 · 1024x1536
+
+A moonlit old French mansion bedroom at night whose whole wall is a huge antique tapestry that is coming alive: in the tapestry a fairy-tale castle with a flight of stone steps, two peacocks spreading their tails, dark woodland; the steps spill out of the tapestry onto the wooden floor. In the lower part, seen from behind, a small girl of seven with two long dark plaits and a boy of eight with fair curly hair, both in long white nightgowns, hand in hand, about to step into it. A big black raven perched on the stone balustrade looks back at them knowingly. A tall window with snow outside lets in the moonlight. Keep the upper third calm and dark (night sky and castle towers) to leave room for a title. Style: Victorian children's picture-book colour woodblock print of the 1870s, bold black keyline drawing, flat muted colours, decorative Arts and Crafts patterning, limited palette of midnight blue, forest green, ochre, old gold and ivory with one small accent of red, slightly textured aged paper, mysterious but gentle, not cartoonish, no gradients, no photorealism. Book cover artwork for a classic illustrated children’s novel, ages 8 to 12. No text, no letters, no typography, no title, no border, no frame, no watermark.
+
+- ilustracion_20270102_1111_1.png
