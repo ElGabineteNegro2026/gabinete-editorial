@@ -1,0 +1,90 @@
+# Contenido A+ de Drácula: Los manuscritos perdidos (Archivo Arcano IV, tapa dura, ASIN B0HQJNHR8H). Reedición de 2027.
+# Genera las imágenes:  python3 scripts/aplus.py proyectos/dracula-los-manuscritos-perdidos
+# (necesita laminas/ e interior/, que son privados: ver estado.md). Guía: plantillas/aplus.md
+
+[umbral]
+ilustracion = "cubierta/ilustracion_castillo_anterior.png"
+ancho = 1220
+desde = 60
+rotulo = "Archivo Arcano · IV"
+gancho = "Hay sombras|que no terminan|en la última página"
+firma = "Bram Stoker, con los documentos|del archivo del autor"
+texto_titulo = "Un viaje a Transilvania y un expediente abierto"
+texto = "Un joven procurador inglés cruza los Cárpatos para cerrar la compra de una casa. Su anfitrión lo recibe con una lámpara en la mano. Lo demás son papeles: diarios, cartas, telegramas y recortes que alguien tendrá que ordenar para entender qué ha llegado a Inglaterra."
+alt = "El castillo de Drácula, en sepia, con la frase «Hay sombras que no terminan en la última página»"
+
+[voz]
+ilustracion = "laminas/05_carruaje_camino_castillo.jpg"
+foco = [0.5, 0.72]
+cita = "«Escúchelos. Son los hijos de la noche. ¡Qué música la suya!»"
+autor_cuadro = "Bram Stoker, Drácula"
+alt = "Un carruaje sube por un camino de montaña hacia el castillo"
+
+[[laminas]]
+archivo = "laminas/07_harker_muros.jpg"
+caja = [0.0, 0.16, 1.0]
+titulo = "Los muros del castillo"
+texto = "Las puertas están cerradas con llave. Jonathan Harker busca otra salida sobre el precipicio."
+alt = "Lámina: Jonathan Harker trepa por el muro del castillo a la luz de la luna"
+
+[[laminas]]
+archivo = "laminas/08_demeter_whitby.jpg"
+caja = [0.0, 0.1, 1.0]
+titulo = "El Demeter"
+texto = "Una goleta rusa entra en el puerto de Whitby en plena tempestad. Nadie responde a bordo."
+alt = "Lámina: el Demeter entra en Whitby bajo la tormenta, con la abadía al fondo"
+
+[[laminas]]
+archivo = "laminas/11_mina_archivo.jpg"
+caja = [0.0, 0.18, 1.0]
+titulo = "El archivo de Mina"
+texto = "Mina Harker pasa a máquina diarios, cartas y cilindros de fonógrafo. De ese trabajo nace el libro."
+alt = "Lámina: Mina escribe junto a una lámpara, entre papeles y una máquina de escribir"
+
+[pieza]
+portada = "aplus/portada_tapa_dura.jpg"
+interior = "interior/dracula-los-manuscritos-perdidos_interior_6x9.pdf"
+doble_pagina = 52
+titulo = "Novela y archivo"
+texto_titulo = "Una pieza para leer y para conservar"
+texto = "Once láminas a página completa, tres hojas manuscritas de Stoker en facsímil y un expediente con cronología, notas y bibliografía. Tapa dura de 15,24 × 22,86 cm, papel crema y el ex libris de la colección en las primeras páginas."
+alt = "La edición en tapa dura de Drácula junto al libro abierto por la lámina del conde en el umbral"
+
+[coleccion]
+titulo = "Otras puertas de Archivo Arcano"
+filas = ["Qué acecha", "Quién lo cuenta", "Qué guarda además"]
+
+[[coleccion.libros]]
+slug = "dracula"
+asin = "B0HQJNHR8H"
+titulo = "Drácula: Los manuscritos perdidos"
+portada = "aplus/portada_tapa_dura.jpg"
+valores = ["El vampiro", "Bram Stoker", "El desenlace suprimido y «El huésped de Drácula»"]
+
+[[coleccion.libros]]
+slug = "casas-encantadas"
+asin = "B0H45DPVZ4"
+titulo = "El libro de las casas encantadas"
+portada = "../el-libro-de-las-casas-encantadas/cubierta/el-libro-de-las-casas-encantadas_portada_ebook.jpg"
+valores = ["Lo que habita la casa", "Poe, M. R. James, Lovecraft, Maupassant y otros", "Dieciocho relatos y diecisiete láminas"]
+
+[[coleccion.libros]]
+slug = "licantropos"
+asin = "B0HTFB3YCF"
+titulo = "El libro de los licántropos"
+portada = "../el-libro-de-los-licantropos/cubierta/el-libro-de-los-licantropos_portada_ebook.jpg"
+valores = ["El hombre lobo", "De Petronio a Saki", "Actas de los procesos de licantropía"]
+
+[[coleccion.libros]]
+slug = "momias"
+asin = "B0HV9BKNDH"
+titulo = "El libro de las momias"
+portada = "../el-libro-de-las-momias/cubierta/el-libro-de-las-momias_portada_ebook.jpg"
+valores = ["Los muertos de Egipto", "De Heródoto a Lovecraft", "Doce láminas, con grabados de la Description de l’Égypte"]
+
+[[coleccion.libros]]
+slug = "la-guerra-de-los-mundos"
+asin = "B0HW7ZKGH9"
+titulo = "La guerra de los mundos"
+portada = "../la-guerra-de-los-mundos/aplus/fuente/portada_tapa_dura.jpg"
+valores = ["Los marcianos", "H. G. Wells", "Dieciséis láminas de Warwick Goble"]

@@ -6,8 +6,11 @@ Uso:  python3 scripts/cubierta_archivo_arcano_dracula.py proyectos/<slug> [--sal
 Usa la misma sección [cubierta_maestra] de libro.toml que scripts/cubierta_archivo_arcano.py, más (opcional):
   autor_lomo   autor en el lomo («BRAM|STOKER»; «|» = salto de línea). Por defecto, nada.
   aire_subtitulo      espacio entre título y subtítulo, en pulgadas (0.05; con títulos de una sola línea, 0.20)
+  aire_titulo         espacio entre el filete superior y el título, en pulgadas (0.10; más si la primera línea lleva tilde)
+  titulo_imagen, ancho_titulo_imagen   PNG con el rótulo del título en lugar de Cinzel, y su ancho en pulgadas
   margen_titulo, cuerpo_menor, cuerpos_titulo, aire_lineas   título grande, legible en miniatura (30-12-2026; ver Cultos
                       prohibidos): margen lateral total (1.5 in), cuerpo de la línea «~» (24 pt), cuerpos de las demás, aire (0.04 in)
+  cuerpo_subtitulo    cuerpo máximo del subtítulo en puntos (14)
   escala_ilustracion, fundido_arriba   ilustración más estrecha para que se vea más alta (1.0; 0.22)
   ilustracion_contra  imagen para el eco de la contracubierta (por defecto, el pie de `ilustracion`)
 Diseño: marco dorado de filigrana (colecciones/recursos/archivo-arcano/marco_dracula_ia.png, generado con la API de OpenAI)
@@ -132,9 +135,12 @@ def main():
             # en las líneas con mayúscula acentuada, el borde superior se mide por el contorno real del glifo.
             borde = ', top-edge: "bounds"' if any(c in t for c in "ÁÉÍÓÚÜÑ") and linea != cfg["titulo"].split("|")[0] else ""
             tit.append(f'block(above: 0pt, below: {float(cfg.get("aire_lineas", 0.04)):.2f}in, text(font: "Cinzel", weight: "bold", size: {tam:.1f}pt, fill: rgb("{MARFIL}"){borde})[{esc(t)}])')
+    if cfg.get("titulo_imagen"):                                    # rótulo propio (PNG con transparencia) en lugar de Cinzel
+        import shutil; shutil.copy(dir_proy / cfg["titulo_imagen"], out / f"_rotulo{sal}.png")
+        tit = [f'block(above: 0pt, below: 0.04in, image("_rotulo{sal}.png", width: {float(cfg.get("ancho_titulo_imagen", bw))}in))']
     sub = " \\ ".join(esc(x.upper()) for x in cfg.get("subtitulo", "").split("|")) if cfg.get("subtitulo") else ""
     lineas_sub = cfg.get("subtitulo", "x").split("|")
-    tam_sub = min(14.0, bw * 72 / (0.74 * max(len(x) for x in lineas_sub)))   # cada línea del subtítulo cabe entera
+    tam_sub = min(float(cfg.get('cuerpo_subtitulo', 14.0)), bw * 72 / (0.74 * max(len(x) for x in lineas_sub)))   # cada línea del subtítulo cabe entera
     # margen superior de 0,06 in: sin él, las tildes de la primera línea (MÉRIMÉE) se cortaban (15-12-2026)
     tit_typ = f'''#set page(width: {bw}in, height: auto, margin: (top: 0.06in, rest: 0pt), fill: none)
 #set text(lang: "es", hyphenate: false)
@@ -144,7 +150,7 @@ def main():
   text(font: "Cinzel", weight: "bold", size: {tam_aut:.1f}pt, fill: rgb("{ORO_D}"), tracking: 0.10em)[{aut}]
   v(0.10in)
   {separador(bw * 0.82)}
-  v(0.10in)
+  v({float(cfg.get('aire_titulo', 0.10))}in)
   set par(leading: 0.15em)
   {" ; ".join(tit)}
   {f"v({float(cfg.get('aire_subtitulo', 0.05))}in) ; set par(leading: 0.30em) ; text(font: \"Cinzel\", weight: \"bold\", size: " + f"{tam_sub:.1f}" + "pt, fill: rgb(\"" + ROJO + "\"), tracking: 0.02em)[" + sub + "]" if sub else ""}
@@ -154,11 +160,11 @@ def main():
 '''
     (out / f"_titulo{sal}.typ").write_text(tit_typ, encoding="utf-8")
     import typst
-    t = np.asarray(Image.open(BytesIO(typst.compile(str(out / f"_titulo{sal}.typ"), format="png", ppi=300,
+    t = np.asarray(Image.open(BytesIO(typst.compile(str(out / f"_titulo{sal}.typ"), format="png", ppi=300, root=str(out),
                                                      font_paths=[str(RAIZ / "fuentes")]))).convert("RGBA")).astype(float)
     th, tw = t.shape[:2]; rng = np.random.default_rng(5)
     def nz(e): return np.asarray(Image.fromarray((rng.random((max(2, th // e), max(2, tw // e))) * 255).astype("uint8")).resize((tw, th), Image.BICUBIC)).astype(float) / 255
-    t = desgaste_suave(t, (t[..., 0] > 170) & (t[..., 2] > 130), rng, nz)
+    if not cfg.get("titulo_imagen"): t = desgaste_suave(t, (t[..., 0] > 170) & (t[..., 2] > 130), rng, nz)
     Image.fromarray(np.clip(t, 0, 255).astype("uint8"), "RGBA").save(out / f"_titulo{sal}.png")
 
     # ilustraciones (debajo del marco)
